@@ -1,0 +1,98 @@
+{
+  "ec2_before": {
+    "cpu_busy_percent_2s": 12.03,
+    "cpu_count": 8,
+    "load": [
+      0.376953125,
+      0.35986328125,
+      0.39990234375
+    ],
+    "memory": {
+      "MemTotal": 33084862464,
+      "MemAvailable": 13061787648,
+      "SwapTotal": 17179860992,
+      "SwapFree": 6739972096
+    },
+    "disk_root": {
+      "total": 310911414272,
+      "used": 168207253504,
+      "free": 142687383552
+    }
+  },
+  "ec2_after": {
+    "cpu_busy_percent_2s": 3.58,
+    "cpu_count": 8,
+    "load": [
+      0.53125,
+      0.5400390625,
+      0.54736328125
+    ],
+    "memory": {
+      "MemTotal": 33084862464,
+      "MemAvailable": 13022265344,
+      "SwapTotal": 17179860992,
+      "SwapFree": 6845112320
+    },
+    "disk_root": {
+      "total": 310911414272,
+      "used": 168305291264,
+      "free": 142589345792
+    }
+  },
+  "isolated_duration_seconds": 70.35364335495979,
+  "isolated_samples": 17,
+  "isolated_max_sampled_sum_container_memory_bytes": 398940176.384,
+  "isolated_max_sampled_sum_cpu_percent_one_core": 54.8,
+  "host_min_observed_available_memory_bytes": 12451647488,
+  "host_max_sampled_load1": 1.32421875,
+  "capacity_aborts": [],
+  "limits": {
+    "db": "384MiB/0.5CPU",
+    "redis": "128MiB/0.25CPU",
+    "tools_and_worker_each": "512MiB/0.5CPU"
+  },
+  "local_backend": {
+    "command": [
+      "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/bin/python",
+      "-m",
+      "pytest",
+      "backend/tests",
+      "-q",
+      "--junitxml=/Users/leandrosantos/Documents/ChatGPT/Social/private/phase37/backend.xml"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 36.97,
+    "user_cpu_seconds": 41.04,
+    "system_cpu_seconds": 11.71,
+    "largest_child_max_rss_bytes": 215547904,
+    "scope": "Local Mac process statistics; not EC2 or aggregate process-tree peak"
+  },
+  "local_typescript": {
+    "command": [
+      "node",
+      "node_modules/typescript/bin/tsc",
+      "-b"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 1.72,
+    "user_cpu_seconds": 3.33,
+    "system_cpu_seconds": 0.16,
+    "largest_child_max_rss_bytes": 427081728,
+    "scope": "Local Mac process statistics; not EC2 or aggregate process-tree peak"
+  },
+  "local_vite": {
+    "command": [
+      "node",
+      "node_modules/vite/bin/vite.js",
+      "build"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 1.36,
+    "user_cpu_seconds": 1.67,
+    "system_cpu_seconds": 0.39,
+    "largest_child_max_rss_bytes": 455720960,
+    "scope": "Local Mac process statistics; not EC2 or aggregate process-tree peak"
+  },
+  "private_disk_bytes_apparent": 56225289,
+  "note": "Container sums sampled, not continuous peaks; CPU percentage uses one logical core=100%. Local RSS is largest child, not aggregate tree. Final PG supplement not covered by first monitor."
+}

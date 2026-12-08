@@ -1,0 +1,21 @@
+{
+  "generation_calls": 0,
+  "rows": [
+    {
+      "endpoint": "/v1/user/subscription",
+      "http_status": 401,
+      "provider_error_code": "missing_permissions",
+      "required_read_scopes": [
+        "user_read"
+      ]
+    },
+    {
+      "endpoint": "/v2/voices?page_size=20&voice_type=default",
+      "http_status": 401,
+      "provider_error_code": "missing_permissions",
+      "required_read_scopes": [
+        "voices_read"
+      ]
+    }
+  ]
+}

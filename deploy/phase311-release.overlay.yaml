@@ -1,0 +1,16 @@
+# Release 0.3.1 authorized and deployed on 2026-11-05. Root compose.yaml is canonical.
+services:
+  api:
+    image: slax-social-api:0.3.1
+  worker:
+    image: slax-social-api:0.3.1
+  scheduler:
+    image: slax-social-api:0.3.1
+  qwen-bridge:
+    image: slax-social-api:0.3.1
+  migrate:
+    image: slax-social-api:0.3.1
+  video-worker:
+    image: slax-social-studio:0.3.1
+  web:
+    image: slax-social-web:0.3.1

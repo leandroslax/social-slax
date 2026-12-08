@@ -36,6 +36,10 @@ from .flow41.router import router as flow41_router
 from .youtube.router import router as youtube_router
 from .youtube.errors import YouTubeError
 from .viral47.router import router as viral47_router
+from .ai.router import router as ai_router
+from .instagram_graph.router import router as instagram_graph_router
+from .longcuts.router import router as longcuts_router
+from .agents.router import router as agents_router
 from .viral47.errors import ViralError
 from .reshare48.router import router as reshare48_router
 from .reshare48.errors import ReshareError
@@ -68,6 +72,10 @@ app.include_router(social_router)
 app.include_router(flow41_router)
 app.include_router(youtube_router)
 app.include_router(viral47_router)
+app.include_router(ai_router)
+app.include_router(instagram_graph_router)
+app.include_router(longcuts_router)
+app.include_router(agents_router)
 app.include_router(reshare48_router)
 
 

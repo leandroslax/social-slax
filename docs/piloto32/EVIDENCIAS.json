@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-05",
+  "initial": {
+    "containers": 29,
+    "social_health": {
+      "worker": "healthy",
+      "web": "healthy",
+      "video-worker": "healthy",
+      "api": "healthy",
+      "scheduler": "healthy",
+      "qwen-bridge": "healthy",
+      "db": "healthy",
+      "redis": "healthy"
+    },
+    "load": [
+      0.5712890625,
+      0.62158203125,
+      0.7138671875
+    ],
+    "disk_free_gib": 133.5,
+    "memory": {
+      "MemAvailable": 11188244,
+      "SwapTotal": 16777208,
+      "SwapFree": 8059632
+    },
+    "social_provider_env_present": {
+      "OPENAI_API_KEY": false,
+      "RUNWAYML_API_SECRET": false,
+      "ELEVENLABS_API_KEY": false
+    },
+    "social_secret_filenames": [
+      "app_password",
+      "bootstrap_token",
+      "postgres_password"
+    ],
+    "development_source": true,
+    "backup_exists": true
+  },
+  "final": {
+    "baseline_containers": 29,
+    "current_containers": 29,
+    "original_containers_started_unchanged": true,
+    "host_processes_unchanged": true,
+    "shared_health_http": {
+      "qwen": 200,
+      "openjarvis": 200
+    },
+    "social_health": {
+      "worker": "healthy",
+      "web": "healthy",
+      "video-worker": "healthy",
+      "api": "healthy",
+      "scheduler": "healthy",
+      "qwen-bridge": "healthy",
+      "db": "healthy",
+      "redis": "healthy"
+    },
+    "active_development_containers": 0,
+    "resource_samples": 20,
+    "observed_dev_cpu_peak_one_core_percent": 108.67,
+    "observed_dev_memory_peak_mib": 813.28,
+    "minimum_available_memory_mib": 9903.09,
+    "minimum_disk_free_gib": 133.5,
+    "production_code_sha256": {
+      "backend/app/main.py": "702b42d72ba31bd90562a83f9b7325a43a9a2331c27c17dbd503696c804a0a80",
+      "backend/app/studio/router.py": "d4124abc4776f0f8a85ac61cfc404c5f5b43f0c62acc99313dad784005f90d23",
+      "frontend/package.json": "ba5debf471fa35f793767f0b83f54665bcf8ee57d9d6b3eaab767542ecdd5280"
+    }
+  },
+  "test_summary": {
+    "python_passed": 124,
+    "python_seconds": 25.46,
+    "browser_passed": 1,
+    "browser_seconds": 30.2,
+    "build_seconds": 5.85,
+    "real_paid_generation_tested": false
+  },
+  "production_version": "0.3.1",
+  "production_schema": "005_editorial",
+  "candidate_version": "0.3.2-dev",
+  "development_schema": "006_generation",
+  "paid_calls": 0,
+  "qwen_inferences": 0,
+  "published": false,
+  "professional_video_created": false
+}

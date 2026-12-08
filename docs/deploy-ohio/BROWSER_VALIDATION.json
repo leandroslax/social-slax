@@ -1,0 +1,25 @@
+{
+  "version": "0.5.3",
+  "results": [
+    {
+      "name": "desktop",
+      "http_status": 200,
+      "no_horizontal_overflow": true,
+      "first_access_visible": true,
+      "login_image_loaded": true
+    },
+    {
+      "name": "mobile",
+      "http_status": 200,
+      "no_horizontal_overflow": true,
+      "first_access_visible": true,
+      "login_image_loaded": true
+    }
+  ],
+  "page_errors": [],
+  "anonymous_denied": true,
+  "csrf_denied": true,
+  "invalid_bootstrap_denied": true,
+  "admin_created": false,
+  "authenticated_production_test": "pending first administrator setup"
+}

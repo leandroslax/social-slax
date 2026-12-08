@@ -1,0 +1,18 @@
+{
+  "original_containers": 93,
+  "changed_original_containers": [],
+  "nginx_unchanged": true,
+  "units_unchanged": true,
+  "production_api_files_unchanged": true,
+  "production_version": {
+    "status": 200,
+    "data": {
+      "status": "ok",
+      "version": "0.4.4-rc1"
+    }
+  },
+  "production_database": "BEGIN\n{\"schema\" : \"018_accounts_workspaces\", \"users\" : 1, \"user_roles\" : { \"admin\" : 1 }, \"briefs\" : 0, \"articles\" : 611, \"tables\" : 68}\nCOMMIT",
+  "final_total_containers": 100,
+  "final_running": 39,
+  "new_lab_containers_stopped": true
+}

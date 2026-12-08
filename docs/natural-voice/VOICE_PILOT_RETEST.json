@@ -1,0 +1,18 @@
+{
+  "scope": "private_noncommercial_test",
+  "attempts": 1,
+  "previous_reserved_micro_usd": 74000,
+  "this_reservation_micro_usd": 74000,
+  "cumulative_reserved_micro_usd": 148000,
+  "invoice_verified": false,
+  "published": false,
+  "state": "blocked_or_uncertain",
+  "error_code": "provider_http_error",
+  "http": [
+    {
+      "http_status": 402,
+      "provider_error_code": "payment_required"
+    }
+  ],
+  "seconds": 0.151
+}

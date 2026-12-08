@@ -16,6 +16,17 @@ class Settings(BaseSettings):
     editor_alibaba_budget_micro_usd: int = Field(default=0, ge=0, le=500000)
     editor_alibaba_daily_calls: int = Field(default=20, ge=1, le=20)
     editor_chat_qwen_authorized: bool = False
+    ai_vault_key_file: str = '/run/secrets/ai_vault_key'
+    publish_daily_limit: int = Field(default=0, ge=0, le=1000)
+    instagram_graph_enabled: bool = False
+    instagram_app_id: str = ''
+    instagram_business_id: str = ''
+    instagram_token_file: str = '/run/secrets/instagram_graph_token'
+    instagram_app_secret_file: str = '/run/secrets/instagram_app_secret'
+    longcuts_root: str = '/data/media/longcuts'
+    longcuts_max_gb: int = Field(default=8, ge=1, le=32)
+    local_ai_base_url: str = 'http://ollama:11434'
+    local_ai_model: str = 'qwen2.5:1.5b'
     editor_opencode_authorized: bool = False
     editor_opencode_socket: str = ""
     editor_opencode_model: str = ""

@@ -1,0 +1,26 @@
+{
+  "backend": {
+    "passed": 261,
+    "skipped": 2,
+    "failed": 0,
+    "seconds": 35.85,
+    "skip_reason": "legacy_ffmpeg_not_in_PATH"
+  },
+  "new_cases": 28,
+  "playwright_full_flows_passed": 4,
+  "playwright_full_seconds": 54.0,
+  "playwright_affected_retest_passed": true,
+  "frontend_build_passed": true,
+  "migration_sqlite_passed": true,
+  "postgresql35_tested": false,
+  "qwen_real_tested": false,
+  "demo_real_durations": [
+    15,
+    30,
+    45,
+    60
+  ],
+  "paid_calls": 0,
+  "production_deployments": 0,
+  "aws_session": "expired"
+}

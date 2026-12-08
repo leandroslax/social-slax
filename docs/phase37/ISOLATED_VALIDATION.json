@@ -1,0 +1,1155 @@
+{
+  "validator_exit_code": 0,
+  "validation": {
+    "checks": [
+      {
+        "name": "005_user_preserved",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "schema010",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "postgres_four_admissions_one_run",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "no_verified_sources_blocks",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "postgres_two_claims_one_lease",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "cancel_fences_lease",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "real_redis_celery_roundtrip",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "real_celery_render",
+        "passed": true,
+        "detail": {
+          "state": "awaiting_review"
+        }
+      },
+      {
+        "name": "real_media_decode",
+        "passed": true,
+        "detail": {
+          "width": 1080,
+          "height": 1920,
+          "duration": 15.003667,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "fps": 24.0,
+          "full_decode_validated": true
+        }
+      },
+      {
+        "name": "render_unapproved",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "media_hash",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "maintenance_redispatch",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "recovery_render",
+        "passed": true,
+        "detail": {
+          "state": "awaiting_review",
+          "attempts": 2
+        }
+      }
+    ]
+  },
+  "backup_restore": {
+    "bytes": 131913,
+    "sha256": "b718382bce1a658620de56e9fc2f4dfcf48e8893e2b80c6500a116dacc7291d6",
+    "all_table_counts_and_hashes_match": true,
+    "tables": 49,
+    "snapshots": {
+      "slax_phase37_synthetic": {
+        "alembic_version": "1|35d070be0f3c0455dcc799fda871ff49",
+        "audit_events": "9|a663d2021725d54e5f677a6e4ef12a97",
+        "automation37_decisions": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "automation37_policy": "1|1493d4b14ba16d30b1158cc1d3bc905e",
+        "automation37_runs": "1|fe047cae636fad8b1749d1a761a40c4e",
+        "av35_demo_jobs": "3|e2a4346b6aab3dd409df59411bdcc959",
+        "av35_script_versions": "3|7ce8c527669ff59558fdbc43c58bb6b5",
+        "av_editorial_plan_reviews": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "av_generation_consents": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "av_provider_usage": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "av_scene_artifacts": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "av_scene_plans": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "av_simulation_budget_days": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "av_simulation_budget_months": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "av_simulation_reservations": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "av_simulation_runs": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "briefs": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "editorial_dispatches": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "editorial_settings": "1|470217d567d9b597d2613952ce26ef22",
+        "instagram_accounts": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "instagram_oauth_attempts": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "instagram_reel_operations": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "platform_assets": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "platform_metric_snapshots": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "platform_monitored_profiles": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "platform_publications": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "platform_queue_control": "1|07eec1ec7c6fadd6dd862829fc40ff76",
+        "platform_queue_items": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "platform_rights_records": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "pro_budget_account": "1|67cf3a60a1906505e97cf8b5bbb26468",
+        "pro_financial_grants": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "pro_paid_operations": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "pro_provider_licenses": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "pro_render_jobs": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "pro_spending_periods": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "pro_video_reviews": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "pro_video_versions": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "radar_analyses": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "radar_articles": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "radar_sources": "3|f18b126412b170bef645315b9defa36f",
+        "radar_trends": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "radar_verification_reviews": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "research_jobs": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "sessions": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "users": "1|4f87871fa5233045e56a3dfd3a654198",
+        "video_decisions": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "video_jobs": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "video_productions": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "video_scripts": "0|d41d8cd98f00b204e9800998ecf8427e"
+      },
+      "slax_phase37_restore": {
+        "alembic_version": "1|35d070be0f3c0455dcc799fda871ff49",
+        "audit_events": "9|a663d2021725d54e5f677a6e4ef12a97",
+        "automation37_decisions": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "automation37_policy": "1|1493d4b14ba16d30b1158cc1d3bc905e",
+        "automation37_runs": "1|fe047cae636fad8b1749d1a761a40c4e",
+        "av35_demo_jobs": "3|e2a4346b6aab3dd409df59411bdcc959",
+        "av35_script_versions": "3|7ce8c527669ff59558fdbc43c58bb6b5",
+        "av_editorial_plan_reviews": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "av_generation_consents": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "av_provider_usage": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "av_scene_artifacts": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "av_scene_plans": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "av_simulation_budget_days": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "av_simulation_budget_months": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "av_simulation_reservations": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "av_simulation_runs": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "briefs": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "editorial_dispatches": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "editorial_settings": "1|470217d567d9b597d2613952ce26ef22",
+        "instagram_accounts": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "instagram_oauth_attempts": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "instagram_reel_operations": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "platform_assets": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "platform_metric_snapshots": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "platform_monitored_profiles": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "platform_publications": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "platform_queue_control": "1|07eec1ec7c6fadd6dd862829fc40ff76",
+        "platform_queue_items": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "platform_rights_records": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "pro_budget_account": "1|67cf3a60a1906505e97cf8b5bbb26468",
+        "pro_financial_grants": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "pro_paid_operations": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "pro_provider_licenses": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "pro_render_jobs": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "pro_spending_periods": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "pro_video_reviews": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "pro_video_versions": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "radar_analyses": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "radar_articles": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "radar_sources": "3|f18b126412b170bef645315b9defa36f",
+        "radar_trends": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "radar_verification_reviews": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "research_jobs": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "sessions": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "users": "1|4f87871fa5233045e56a3dfd3a654198",
+        "video_decisions": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "video_jobs": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "video_productions": "0|d41d8cd98f00b204e9800998ecf8427e",
+        "video_scripts": "0|d41d8cd98f00b204e9800998ecf8427e"
+      }
+    }
+  },
+  "namespace": "slax-social-hom37-6f012caa",
+  "root": "/opt/slax-social/private/development/slax-social-hom37-6f012caa",
+  "elapsed_seconds": 70.35364335495979,
+  "capacity_aborts": [],
+  "samples": [
+    {
+      "at": 1793986410.3424668,
+      "mem_available": 12800974848,
+      "load": [
+        0.5703125,
+        0.5703125,
+        0.544921875
+      ],
+      "containers": [
+        {
+          "BlockIO": "2.72MB / 52.4MB",
+          "CPUPerc": "9.86%",
+          "Container": "slax-social-hom37-6f012caa-db",
+          "ID": "afa6a77b5be7",
+          "MemPerc": "5.80%",
+          "MemUsage": "22.27MiB / 384MiB",
+          "Name": "slax-social-hom37-6f012caa-db",
+          "NetIO": "1.31kB / 126B",
+          "PIDs": "6"
+        },
+        {
+          "BlockIO": "53.2kB / 8.19kB",
+          "CPUPerc": "0.39%",
+          "Container": "slax-social-hom37-6f012caa-redis",
+          "ID": "d8ead15568aa",
+          "MemPerc": "2.92%",
+          "MemUsage": "3.738MiB / 128MiB",
+          "Name": "slax-social-hom37-6f012caa-redis",
+          "NetIO": "1.24kB / 126B",
+          "PIDs": "6"
+        }
+      ]
+    },
+    {
+      "at": 1793986414.3673854,
+      "mem_available": 12646903808,
+      "load": [
+        0.76513671875,
+        0.61083984375,
+        0.55859375
+      ],
+      "containers": [
+        {
+          "BlockIO": "2.72MB / 53.3MB",
+          "CPUPerc": "0.02%",
+          "Container": "slax-social-hom37-6f012caa-db",
+          "ID": "afa6a77b5be7",
+          "MemPerc": "6.82%",
+          "MemUsage": "26.18MiB / 384MiB",
+          "Name": "slax-social-hom37-6f012caa-db",
+          "NetIO": "24.6kB / 10kB",
+          "PIDs": "7"
+        },
+        {
+          "BlockIO": "57.3kB / 12.3kB",
+          "CPUPerc": "0.64%",
+          "Container": "slax-social-hom37-6f012caa-redis",
+          "ID": "d8ead15568aa",
+          "MemPerc": "2.93%",
+          "MemUsage": "3.75MiB / 128MiB",
+          "Name": "slax-social-hom37-6f012caa-redis",
+          "NetIO": "9.47kB / 3.48kB",
+          "PIDs": "6"
+        },
+        {
+          "BlockIO": "8.19kB / 0B",
+          "CPUPerc": "50.44%",
+          "Container": "slax-social-hom37-6f012caa-tools",
+          "ID": "317aedbb1499",
+          "MemPerc": "14.55%",
+          "MemUsage": "74.52MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-tools",
+          "NetIO": "10.6kB / 23.1kB",
+          "PIDs": "3"
+        },
+        {
+          "BlockIO": "410kB / 0B",
+          "CPUPerc": "0.80%",
+          "Container": "slax-social-hom37-6f012caa-worker",
+          "ID": "94ece5c67426",
+          "MemPerc": "19.75%",
+          "MemUsage": "101.1MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-worker",
+          "NetIO": "6.92kB / 13.8kB",
+          "PIDs": "2"
+        }
+      ]
+    },
+    {
+      "at": 1793986418.396437,
+      "mem_available": 12634521600,
+      "load": [
+        0.70361328125,
+        0.6005859375,
+        0.55517578125
+      ],
+      "containers": [
+        {
+          "BlockIO": "2.72MB / 54.2MB",
+          "CPUPerc": "6.23%",
+          "Container": "slax-social-hom37-6f012caa-db",
+          "ID": "afa6a77b5be7",
+          "MemPerc": "9.33%",
+          "MemUsage": "35.81MiB / 384MiB",
+          "Name": "slax-social-hom37-6f012caa-db",
+          "NetIO": "120kB / 99.3kB",
+          "PIDs": "11"
+        },
+        {
+          "BlockIO": "69.6kB / 24.6kB",
+          "CPUPerc": "0.51%",
+          "Container": "slax-social-hom37-6f012caa-redis",
+          "ID": "d8ead15568aa",
+          "MemPerc": "3.26%",
+          "MemUsage": "4.168MiB / 128MiB",
+          "Name": "slax-social-hom37-6f012caa-redis",
+          "NetIO": "28.6kB / 14.7kB",
+          "PIDs": "6"
+        },
+        {
+          "BlockIO": "152kB / 24.6kB",
+          "CPUPerc": "23.56%",
+          "Container": "slax-social-hom37-6f012caa-tools",
+          "ID": "317aedbb1499",
+          "MemPerc": "17.04%",
+          "MemUsage": "87.27MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-tools",
+          "NetIO": "57.8kB / 97.2kB",
+          "PIDs": "2"
+        },
+        {
+          "BlockIO": "410kB / 0B",
+          "CPUPerc": "0.11%",
+          "Container": "slax-social-hom37-6f012caa-worker",
+          "ID": "94ece5c67426",
+          "MemPerc": "19.72%",
+          "MemUsage": "101MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-worker",
+          "NetIO": "9.24kB / 16.4kB",
+          "PIDs": "2"
+        }
+      ]
+    },
+    {
+      "at": 1793986422.4297657,
+      "mem_available": 12544983040,
+      "load": [
+        0.7275390625,
+        0.607421875,
+        0.5576171875
+      ],
+      "containers": [
+        {
+          "BlockIO": "2.72MB / 54.3MB",
+          "CPUPerc": "0.22%",
+          "Container": "slax-social-hom37-6f012caa-db",
+          "ID": "afa6a77b5be7",
+          "MemPerc": "9.38%",
+          "MemUsage": "36MiB / 384MiB",
+          "Name": "slax-social-hom37-6f012caa-db",
+          "NetIO": "137kB / 159kB",
+          "PIDs": "11"
+        },
+        {
+          "BlockIO": "69.6kB / 32.8kB",
+          "CPUPerc": "0.44%",
+          "Container": "slax-social-hom37-6f012caa-redis",
+          "ID": "d8ead15568aa",
+          "MemPerc": "3.10%",
+          "MemUsage": "3.973MiB / 128MiB",
+          "Name": "slax-social-hom37-6f012caa-redis",
+          "NetIO": "30.6kB / 16.5kB",
+          "PIDs": "6"
+        },
+        {
+          "BlockIO": "152kB / 24.6kB",
+          "CPUPerc": "0.01%",
+          "Container": "slax-social-hom37-6f012caa-tools",
+          "ID": "317aedbb1499",
+          "MemPerc": "16.99%",
+          "MemUsage": "87.01MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-tools",
+          "NetIO": "57.8kB / 97.2kB",
+          "PIDs": "2"
+        },
+        {
+          "BlockIO": "9.38MB / 0B",
+          "CPUPerc": "50.66%",
+          "Container": "slax-social-hom37-6f012caa-worker",
+          "ID": "94ece5c67426",
+          "MemPerc": "32.37%",
+          "MemUsage": "165.8MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-worker",
+          "NetIO": "108kB / 64.5kB",
+          "PIDs": "20"
+        }
+      ]
+    },
+    {
+      "at": 1793986426.4650967,
+      "mem_available": 12506484736,
+      "load": [
+        0.90966796875,
+        0.6474609375,
+        0.57080078125
+      ],
+      "containers": [
+        {
+          "BlockIO": "2.72MB / 54.5MB",
+          "CPUPerc": "0.28%",
+          "Container": "slax-social-hom37-6f012caa-db",
+          "ID": "afa6a77b5be7",
+          "MemPerc": "9.32%",
+          "MemUsage": "35.8MiB / 384MiB",
+          "Name": "slax-social-hom37-6f012caa-db",
+          "NetIO": "153kB / 208kB",
+          "PIDs": "11"
+        },
+        {
+          "BlockIO": "69.6kB / 32.8kB",
+          "CPUPerc": "0.38%",
+          "Container": "slax-social-hom37-6f012caa-redis",
+          "ID": "d8ead15568aa",
+          "MemPerc": "3.10%",
+          "MemUsage": "3.973MiB / 128MiB",
+          "Name": "slax-social-hom37-6f012caa-redis",
+          "NetIO": "32.5kB / 18.4kB",
+          "PIDs": "6"
+        },
+        {
+          "BlockIO": "152kB / 24.6kB",
+          "CPUPerc": "0.01%",
+          "Container": "slax-social-hom37-6f012caa-tools",
+          "ID": "317aedbb1499",
+          "MemPerc": "16.99%",
+          "MemUsage": "87.01MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-tools",
+          "NetIO": "57.9kB / 97.2kB",
+          "PIDs": "2"
+        },
+        {
+          "BlockIO": "9.38MB / 0B",
+          "CPUPerc": "50.17%",
+          "Container": "slax-social-hom37-6f012caa-worker",
+          "ID": "94ece5c67426",
+          "MemPerc": "36.16%",
+          "MemUsage": "185.2MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-worker",
+          "NetIO": "159kB / 81.2kB",
+          "PIDs": "20"
+        }
+      ]
+    },
+    {
+      "at": 1793986430.494005,
+      "mem_available": 12557455360,
+      "load": [
+        0.90966796875,
+        0.6474609375,
+        0.57080078125
+      ],
+      "containers": [
+        {
+          "BlockIO": "2.72MB / 54.6MB",
+          "CPUPerc": "0.30%",
+          "Container": "slax-social-hom37-6f012caa-db",
+          "ID": "afa6a77b5be7",
+          "MemPerc": "9.38%",
+          "MemUsage": "36.02MiB / 384MiB",
+          "Name": "slax-social-hom37-6f012caa-db",
+          "NetIO": "170kB / 268kB",
+          "PIDs": "11"
+        },
+        {
+          "BlockIO": "69.6kB / 32.8kB",
+          "CPUPerc": "0.44%",
+          "Container": "slax-social-hom37-6f012caa-redis",
+          "ID": "d8ead15568aa",
+          "MemPerc": "3.49%",
+          "MemUsage": "4.473MiB / 128MiB",
+          "Name": "slax-social-hom37-6f012caa-redis",
+          "NetIO": "34.4kB / 20.3kB",
+          "PIDs": "6"
+        },
+        {
+          "BlockIO": "152kB / 24.6kB",
+          "CPUPerc": "0.01%",
+          "Container": "slax-social-hom37-6f012caa-tools",
+          "ID": "317aedbb1499",
+          "MemPerc": "16.99%",
+          "MemUsage": "87.01MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-tools",
+          "NetIO": "57.9kB / 97.2kB",
+          "PIDs": "2"
+        },
+        {
+          "BlockIO": "9.38MB / 0B",
+          "CPUPerc": "51.62%",
+          "Container": "slax-social-hom37-6f012caa-worker",
+          "ID": "94ece5c67426",
+          "MemPerc": "36.10%",
+          "MemUsage": "184.8MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-worker",
+          "NetIO": "217kB / 100kB",
+          "PIDs": "20"
+        }
+      ]
+    },
+    {
+      "at": 1793986434.524976,
+      "mem_available": 12579676160,
+      "load": [
+        0.9169921875,
+        0.6533203125,
+        0.5732421875
+      ],
+      "containers": [
+        {
+          "BlockIO": "2.72MB / 54.7MB",
+          "CPUPerc": "0.29%",
+          "Container": "slax-social-hom37-6f012caa-db",
+          "ID": "afa6a77b5be7",
+          "MemPerc": "9.20%",
+          "MemUsage": "35.33MiB / 384MiB",
+          "Name": "slax-social-hom37-6f012caa-db",
+          "NetIO": "187kB / 325kB",
+          "PIDs": "11"
+        },
+        {
+          "BlockIO": "69.6kB / 32.8kB",
+          "CPUPerc": "0.44%",
+          "Container": "slax-social-hom37-6f012caa-redis",
+          "ID": "d8ead15568aa",
+          "MemPerc": "3.30%",
+          "MemUsage": "4.219MiB / 128MiB",
+          "Name": "slax-social-hom37-6f012caa-redis",
+          "NetIO": "36.4kB / 22.1kB",
+          "PIDs": "6"
+        },
+        {
+          "BlockIO": "152kB / 24.6kB",
+          "CPUPerc": "0.01%",
+          "Container": "slax-social-hom37-6f012caa-tools",
+          "ID": "317aedbb1499",
+          "MemPerc": "16.99%",
+          "MemUsage": "87.01MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-tools",
+          "NetIO": "57.9kB / 97.2kB",
+          "PIDs": "2"
+        },
+        {
+          "BlockIO": "9.38MB / 0B",
+          "CPUPerc": "49.82%",
+          "Container": "slax-social-hom37-6f012caa-worker",
+          "ID": "94ece5c67426",
+          "MemPerc": "49.58%",
+          "MemUsage": "253.9MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-worker",
+          "NetIO": "290kB / 123kB",
+          "PIDs": "11"
+        }
+      ]
+    },
+    {
+      "at": 1793986438.5546005,
+      "mem_available": 12451647488,
+      "load": [
+        1.32421875,
+        0.7421875,
+        0.6025390625
+      ],
+      "containers": [
+        {
+          "BlockIO": "2.72MB / 55MB",
+          "CPUPerc": "2.69%",
+          "Container": "slax-social-hom37-6f012caa-db",
+          "ID": "afa6a77b5be7",
+          "MemPerc": "9.95%",
+          "MemUsage": "38.21MiB / 384MiB",
+          "Name": "slax-social-hom37-6f012caa-db",
+          "NetIO": "202kB / 378kB",
+          "PIDs": "12"
+        },
+        {
+          "BlockIO": "69.6kB / 32.8kB",
+          "CPUPerc": "0.42%",
+          "Container": "slax-social-hom37-6f012caa-redis",
+          "ID": "d8ead15568aa",
+          "MemPerc": "2.91%",
+          "MemUsage": "3.723MiB / 128MiB",
+          "Name": "slax-social-hom37-6f012caa-redis",
+          "NetIO": "38.4kB / 24kB",
+          "PIDs": "6"
+        },
+        {
+          "BlockIO": "152kB / 24.6kB",
+          "CPUPerc": "0.01%",
+          "Container": "slax-social-hom37-6f012caa-tools",
+          "ID": "317aedbb1499",
+          "MemPerc": "16.99%",
+          "MemUsage": "87.01MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-tools",
+          "NetIO": "57.9kB / 97.2kB",
+          "PIDs": "2"
+        },
+        {
+          "BlockIO": "9.38MB / 0B",
+          "CPUPerc": "50.48%",
+          "Container": "slax-social-hom37-6f012caa-worker",
+          "ID": "94ece5c67426",
+          "MemPerc": "48.03%",
+          "MemUsage": "245.9MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-worker",
+          "NetIO": "331kB / 137kB",
+          "PIDs": "11"
+        }
+      ]
+    },
+    {
+      "at": 1793986442.5832074,
+      "mem_available": 12454961152,
+      "load": [
+        1.2177734375,
+        0.7294921875,
+        0.59912109375
+      ],
+      "containers": [
+        {
+          "BlockIO": "2.72MB / 55.2MB",
+          "CPUPerc": "0.25%",
+          "Container": "slax-social-hom37-6f012caa-db",
+          "ID": "afa6a77b5be7",
+          "MemPerc": "9.45%",
+          "MemUsage": "36.27MiB / 384MiB",
+          "Name": "slax-social-hom37-6f012caa-db",
+          "NetIO": "218kB / 430kB",
+          "PIDs": "11"
+        },
+        {
+          "BlockIO": "69.6kB / 32.8kB",
+          "CPUPerc": "0.38%",
+          "Container": "slax-social-hom37-6f012caa-redis",
+          "ID": "d8ead15568aa",
+          "MemPerc": "3.10%",
+          "MemUsage": "3.973MiB / 128MiB",
+          "Name": "slax-social-hom37-6f012caa-redis",
+          "NetIO": "40.3kB / 25.8kB",
+          "PIDs": "6"
+        },
+        {
+          "BlockIO": "152kB / 24.6kB",
+          "CPUPerc": "0.01%",
+          "Container": "slax-social-hom37-6f012caa-tools",
+          "ID": "317aedbb1499",
+          "MemPerc": "16.99%",
+          "MemUsage": "87.01MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-tools",
+          "NetIO": "58kB / 97.2kB",
+          "PIDs": "2"
+        },
+        {
+          "BlockIO": "9.38MB / 0B",
+          "CPUPerc": "50.09%",
+          "Container": "slax-social-hom37-6f012caa-worker",
+          "ID": "94ece5c67426",
+          "MemPerc": "48.01%",
+          "MemUsage": "245.8MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-worker",
+          "NetIO": "385kB / 154kB",
+          "PIDs": "7"
+        }
+      ]
+    },
+    {
+      "at": 1793986446.6161172,
+      "mem_available": 12542783488,
+      "load": [
+        1.2001953125,
+        0.734375,
+        0.6015625
+      ],
+      "containers": [
+        {
+          "BlockIO": "2.72MB / 57MB",
+          "CPUPerc": "0.37%",
+          "Container": "slax-social-hom37-6f012caa-db",
+          "ID": "afa6a77b5be7",
+          "MemPerc": "9.48%",
+          "MemUsage": "36.41MiB / 384MiB",
+          "Name": "slax-social-hom37-6f012caa-db",
+          "NetIO": "283kB / 558kB",
+          "PIDs": "11"
+        },
+        {
+          "BlockIO": "77.8kB / 45.1kB",
+          "CPUPerc": "0.38%",
+          "Container": "slax-social-hom37-6f012caa-redis",
+          "ID": "d8ead15568aa",
+          "MemPerc": "3.11%",
+          "MemUsage": "3.98MiB / 128MiB",
+          "Name": "slax-social-hom37-6f012caa-redis",
+          "NetIO": "47.7kB / 30.7kB",
+          "PIDs": "6"
+        },
+        {
+          "BlockIO": "152kB / 45.1kB",
+          "CPUPerc": "0.12%",
+          "Container": "slax-social-hom37-6f012caa-tools",
+          "ID": "317aedbb1499",
+          "MemPerc": "17.36%",
+          "MemUsage": "88.88MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-tools",
+          "NetIO": "74.6kB / 118kB",
+          "PIDs": "2"
+        },
+        {
+          "BlockIO": "10.1MB / 4.19MB",
+          "CPUPerc": "51.05%",
+          "Container": "slax-social-hom37-6f012caa-worker",
+          "ID": "94ece5c67426",
+          "MemPerc": "34.63%",
+          "MemUsage": "177.3MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-worker",
+          "NetIO": "497kB / 204kB",
+          "PIDs": "17"
+        }
+      ]
+    },
+    {
+      "at": 1793986450.6441894,
+      "mem_available": 12557066240,
+      "load": [
+        1.10400390625,
+        0.72216796875,
+        0.59814453125
+      ],
+      "containers": [
+        {
+          "BlockIO": "2.72MB / 57.9MB",
+          "CPUPerc": "0.28%",
+          "Container": "slax-social-hom37-6f012caa-db",
+          "ID": "afa6a77b5be7",
+          "MemPerc": "9.49%",
+          "MemUsage": "36.44MiB / 384MiB",
+          "Name": "slax-social-hom37-6f012caa-db",
+          "NetIO": "303kB / 614kB",
+          "PIDs": "11"
+        },
+        {
+          "BlockIO": "77.8kB / 45.1kB",
+          "CPUPerc": "0.42%",
+          "Container": "slax-social-hom37-6f012caa-redis",
+          "ID": "d8ead15568aa",
+          "MemPerc": "3.11%",
+          "MemUsage": "3.98MiB / 128MiB",
+          "Name": "slax-social-hom37-6f012caa-redis",
+          "NetIO": "49.6kB / 32.6kB",
+          "PIDs": "6"
+        },
+        {
+          "BlockIO": "152kB / 45.1kB",
+          "CPUPerc": "0.13%",
+          "Container": "slax-social-hom37-6f012caa-tools",
+          "ID": "317aedbb1499",
+          "MemPerc": "17.36%",
+          "MemUsage": "88.88MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-tools",
+          "NetIO": "79.7kB / 123kB",
+          "PIDs": "2"
+        },
+        {
+          "BlockIO": "10.1MB / 4.19MB",
+          "CPUPerc": "49.95%",
+          "Container": "slax-social-hom37-6f012caa-worker",
+          "ID": "94ece5c67426",
+          "MemPerc": "34.76%",
+          "MemUsage": "178MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-worker",
+          "NetIO": "555kB / 222kB",
+          "PIDs": "20"
+        }
+      ]
+    },
+    {
+      "at": 1793986454.670964,
+      "mem_available": 12559577088,
+      "load": [
+        1.10400390625,
+        0.72216796875,
+        0.59814453125
+      ],
+      "containers": [
+        {
+          "BlockIO": "2.72MB / 58.1MB",
+          "CPUPerc": "0.37%",
+          "Container": "slax-social-hom37-6f012caa-db",
+          "ID": "afa6a77b5be7",
+          "MemPerc": "9.66%",
+          "MemUsage": "37.08MiB / 384MiB",
+          "Name": "slax-social-hom37-6f012caa-db",
+          "NetIO": "325kB / 677kB",
+          "PIDs": "11"
+        },
+        {
+          "BlockIO": "77.8kB / 45.1kB",
+          "CPUPerc": "0.50%",
+          "Container": "slax-social-hom37-6f012caa-redis",
+          "ID": "d8ead15568aa",
+          "MemPerc": "3.30%",
+          "MemUsage": "4.227MiB / 128MiB",
+          "Name": "slax-social-hom37-6f012caa-redis",
+          "NetIO": "51.6kB / 34.4kB",
+          "PIDs": "6"
+        },
+        {
+          "BlockIO": "152kB / 45.1kB",
+          "CPUPerc": "0.12%",
+          "Container": "slax-social-hom37-6f012caa-tools",
+          "ID": "317aedbb1499",
+          "MemPerc": "17.41%",
+          "MemUsage": "89.13MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-tools",
+          "NetIO": "84.8kB / 128kB",
+          "PIDs": "2"
+        },
+        {
+          "BlockIO": "10.1MB / 4.19MB",
+          "CPUPerc": "49.43%",
+          "Container": "slax-social-hom37-6f012caa-worker",
+          "ID": "94ece5c67426",
+          "MemPerc": "30.96%",
+          "MemUsage": "158.5MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-worker",
+          "NetIO": "629kB / 245kB",
+          "PIDs": "20"
+        }
+      ]
+    },
+    {
+      "at": 1793986458.6988573,
+      "mem_available": 12585488384,
+      "load": [
+        1.09521484375,
+        0.72705078125,
+        0.6005859375
+      ],
+      "containers": [
+        {
+          "BlockIO": "2.73MB / 58.5MB",
+          "CPUPerc": "4.81%",
+          "Container": "slax-social-hom37-6f012caa-db",
+          "ID": "afa6a77b5be7",
+          "MemPerc": "10.32%",
+          "MemUsage": "39.62MiB / 384MiB",
+          "Name": "slax-social-hom37-6f012caa-db",
+          "NetIO": "347kB / 739kB",
+          "PIDs": "11"
+        },
+        {
+          "BlockIO": "77.8kB / 45.1kB",
+          "CPUPerc": "0.40%",
+          "Container": "slax-social-hom37-6f012caa-redis",
+          "ID": "d8ead15568aa",
+          "MemPerc": "3.30%",
+          "MemUsage": "4.227MiB / 128MiB",
+          "Name": "slax-social-hom37-6f012caa-redis",
+          "NetIO": "53.5kB / 36.2kB",
+          "PIDs": "6"
+        },
+        {
+          "BlockIO": "152kB / 45.1kB",
+          "CPUPerc": "0.13%",
+          "Container": "slax-social-hom37-6f012caa-tools",
+          "ID": "317aedbb1499",
+          "MemPerc": "17.36%",
+          "MemUsage": "88.88MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-tools",
+          "NetIO": "89.9kB / 133kB",
+          "PIDs": "2"
+        },
+        {
+          "BlockIO": "10.1MB / 4.19MB",
+          "CPUPerc": "49.46%",
+          "Container": "slax-social-hom37-6f012caa-worker",
+          "ID": "94ece5c67426",
+          "MemPerc": "35.43%",
+          "MemUsage": "181.4MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-worker",
+          "NetIO": "668kB / 259kB",
+          "PIDs": "17"
+        }
+      ]
+    },
+    {
+      "at": 1793986462.7288208,
+      "mem_available": 12514471936,
+      "load": [
+        1.00732421875,
+        0.71484375,
+        0.59716796875
+      ],
+      "containers": [
+        {
+          "BlockIO": "2.73MB / 58.6MB",
+          "CPUPerc": "0.26%",
+          "Container": "slax-social-hom37-6f012caa-db",
+          "ID": "afa6a77b5be7",
+          "MemPerc": "10.14%",
+          "MemUsage": "38.95MiB / 384MiB",
+          "Name": "slax-social-hom37-6f012caa-db",
+          "NetIO": "367kB / 793kB",
+          "PIDs": "11"
+        },
+        {
+          "BlockIO": "77.8kB / 45.1kB",
+          "CPUPerc": "0.39%",
+          "Container": "slax-social-hom37-6f012caa-redis",
+          "ID": "d8ead15568aa",
+          "MemPerc": "3.11%",
+          "MemUsage": "3.98MiB / 128MiB",
+          "Name": "slax-social-hom37-6f012caa-redis",
+          "NetIO": "55.4kB / 38.1kB",
+          "PIDs": "6"
+        },
+        {
+          "BlockIO": "152kB / 45.1kB",
+          "CPUPerc": "0.12%",
+          "Container": "slax-social-hom37-6f012caa-tools",
+          "ID": "317aedbb1499",
+          "MemPerc": "17.36%",
+          "MemUsage": "88.88MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-tools",
+          "NetIO": "93.7kB / 137kB",
+          "PIDs": "2"
+        },
+        {
+          "BlockIO": "10.1MB / 4.19MB",
+          "CPUPerc": "49.96%",
+          "Container": "slax-social-hom37-6f012caa-worker",
+          "ID": "94ece5c67426",
+          "MemPerc": "48.20%",
+          "MemUsage": "246.8MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-worker",
+          "NetIO": "738kB / 281kB",
+          "PIDs": "11"
+        }
+      ]
+    },
+    {
+      "at": 1793986466.7564778,
+      "mem_available": 12519243776,
+      "load": [
+        1.00634765625,
+        0.7197265625,
+        0.599609375
+      ],
+      "containers": [
+        {
+          "BlockIO": "2.73MB / 58.8MB",
+          "CPUPerc": "0.33%",
+          "Container": "slax-social-hom37-6f012caa-db",
+          "ID": "afa6a77b5be7",
+          "MemPerc": "10.21%",
+          "MemUsage": "39.2MiB / 384MiB",
+          "Name": "slax-social-hom37-6f012caa-db",
+          "NetIO": "387kB / 851kB",
+          "PIDs": "11"
+        },
+        {
+          "BlockIO": "77.8kB / 45.1kB",
+          "CPUPerc": "0.39%",
+          "Container": "slax-social-hom37-6f012caa-redis",
+          "ID": "d8ead15568aa",
+          "MemPerc": "3.11%",
+          "MemUsage": "3.984MiB / 128MiB",
+          "Name": "slax-social-hom37-6f012caa-redis",
+          "NetIO": "57.6kB / 40.1kB",
+          "PIDs": "6"
+        },
+        {
+          "BlockIO": "152kB / 45.1kB",
+          "CPUPerc": "0.12%",
+          "Container": "slax-social-hom37-6f012caa-tools",
+          "ID": "317aedbb1499",
+          "MemPerc": "17.36%",
+          "MemUsage": "88.88MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-tools",
+          "NetIO": "100kB / 143kB",
+          "PIDs": "2"
+        },
+        {
+          "BlockIO": "10.1MB / 4.19MB",
+          "CPUPerc": "50.00%",
+          "Container": "slax-social-hom37-6f012caa-worker",
+          "ID": "94ece5c67426",
+          "MemPerc": "48.44%",
+          "MemUsage": "248MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-worker",
+          "NetIO": "777kB / 294kB",
+          "PIDs": "11"
+        }
+      ]
+    },
+    {
+      "at": 1793986470.7848358,
+      "mem_available": 12544438272,
+      "load": [
+        1.166015625,
+        0.7578125,
+        0.61279296875
+      ],
+      "containers": [
+        {
+          "BlockIO": "2.74MB / 58.9MB",
+          "CPUPerc": "16.94%",
+          "Container": "slax-social-hom37-6f012caa-db",
+          "ID": "afa6a77b5be7",
+          "MemPerc": "9.91%",
+          "MemUsage": "38.05MiB / 384MiB",
+          "Name": "slax-social-hom37-6f012caa-db",
+          "NetIO": "405kB / 895kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "86kB / 53.2kB",
+          "CPUPerc": "0.43%",
+          "Container": "slax-social-hom37-6f012caa-redis",
+          "ID": "d8ead15568aa",
+          "MemPerc": "2.91%",
+          "MemUsage": "3.719MiB / 128MiB",
+          "Name": "slax-social-hom37-6f012caa-redis",
+          "NetIO": "62.4kB / 42.9kB",
+          "PIDs": "6"
+        },
+        {
+          "BlockIO": "152kB / 49.2kB",
+          "CPUPerc": "0.00%",
+          "Container": "slax-social-hom37-6f012caa-tools",
+          "ID": "317aedbb1499",
+          "MemPerc": "1.22%",
+          "MemUsage": "6.242MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-tools",
+          "NetIO": "106kB / 148kB",
+          "PIDs": "1"
+        },
+        {
+          "BlockIO": "10.1MB / 4.19MB",
+          "CPUPerc": "0.04%",
+          "Container": "slax-social-hom37-6f012caa-worker",
+          "ID": "94ece5c67426",
+          "MemPerc": "22.96%",
+          "MemUsage": "117.6MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-worker",
+          "NetIO": "834kB / 316kB",
+          "PIDs": "2"
+        }
+      ]
+    },
+    {
+      "at": 1793986474.8139217,
+      "mem_available": 12495400960,
+      "load": [
+        1.166015625,
+        0.7578125,
+        0.61279296875
+      ],
+      "containers": [
+        {
+          "BlockIO": "2.74MB / 84.1MB",
+          "CPUPerc": "51.29%",
+          "Container": "slax-social-hom37-6f012caa-db",
+          "ID": "afa6a77b5be7",
+          "MemPerc": "13.36%",
+          "MemUsage": "51.3MiB / 384MiB",
+          "Name": "slax-social-hom37-6f012caa-db",
+          "NetIO": "405kB / 895kB",
+          "PIDs": "8"
+        },
+        {
+          "BlockIO": "86kB / 53.2kB",
+          "CPUPerc": "0.40%",
+          "Container": "slax-social-hom37-6f012caa-redis",
+          "ID": "d8ead15568aa",
+          "MemPerc": "3.30%",
+          "MemUsage": "4.219MiB / 128MiB",
+          "Name": "slax-social-hom37-6f012caa-redis",
+          "NetIO": "65.3kB / 45.3kB",
+          "PIDs": "6"
+        },
+        {
+          "BlockIO": "152kB / 49.2kB",
+          "CPUPerc": "0.00%",
+          "Container": "slax-social-hom37-6f012caa-tools",
+          "ID": "317aedbb1499",
+          "MemPerc": "1.22%",
+          "MemUsage": "6.242MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-tools",
+          "NetIO": "106kB / 148kB",
+          "PIDs": "1"
+        },
+        {
+          "BlockIO": "10.1MB / 4.19MB",
+          "CPUPerc": "0.05%",
+          "Container": "slax-social-hom37-6f012caa-worker",
+          "ID": "94ece5c67426",
+          "MemPerc": "23.01%",
+          "MemUsage": "117.8MiB / 512MiB",
+          "Name": "slax-social-hom37-6f012caa-worker",
+          "NetIO": "836kB / 319kB",
+          "PIDs": "2"
+        }
+      ]
+    }
+  ],
+  "resources_limits": {
+    "db": "384MiB/0.5CPU",
+    "redis": "128MiB/0.25CPU",
+    "tools_and_worker_each": "512MiB/0.5CPU"
+  },
+  "own_containers_after": [
+    {
+      "name": "/slax-social-hom37-6f012caa-db",
+      "id": "afa6a77b5be777f9a0fd2a8377e11c8bb00923563c7b16736ff9e677408f4165",
+      "state": "exited",
+      "oom": false,
+      "restarts": 0
+    },
+    {
+      "name": "/slax-social-hom37-6f012caa-redis",
+      "id": "d8ead15568aae13e7eab9aad762e5e76b5e5b82edf14625a3721a98e9fc6510c",
+      "state": "exited",
+      "oom": false,
+      "restarts": 0
+    },
+    {
+      "name": "/slax-social-hom37-6f012caa-tools",
+      "id": "317aedbb1499796046ff3904a04ea5cddebeb51103cae113c95b09fc0987146a",
+      "state": "exited",
+      "oom": false,
+      "restarts": 0
+    },
+    {
+      "name": "/slax-social-hom37-6f012caa-worker",
+      "id": "94ece5c67426441b0e490d40180ef1af8891c83117fa8f4ac28a50bede98ce39",
+      "state": "exited",
+      "oom": false,
+      "restarts": 0
+    }
+  ],
+  "host_memory_available_after": 12611309568,
+  "host_disk_after": {
+    "total": 310911414272,
+    "used": 168301924352,
+    "free": 142592712704
+  }
+}

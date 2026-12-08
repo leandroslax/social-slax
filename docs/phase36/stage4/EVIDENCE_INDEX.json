@@ -1,0 +1,68 @@
+{
+  "generated_at_utc": "2026-11-06T16:24:57.214775+00:00",
+  "phase": "3.6",
+  "stage": 4,
+  "verdict": "NO-GO",
+  "verdict_scope": "Implantação/ativação integral; operação atual0.3.1 preservada",
+  "candidate": "0.3.5-dev/009_production35",
+  "production_observed": "0.3.1/005_editorial",
+  "app_source_files_unchanged": 196,
+  "helpers_current_hashes": {
+    "scripts/phase36_tasks.py": "fe891ee7a5b046903a8975bff2486e739b3ba7d373f9b672df0e9577129cd3bd",
+    "scripts/validate-phase36-integration.py": "6cde6eb9bfb7733e9c8175f492528b04553ff2a739adc995291fd14e6e57305f",
+    "scripts/validate-phase36-legacy-migration.py": "d1db4f5a8ca9383d695822f0901c726186ed87222999b28919f08ca0fd93f2dd",
+    "scripts/validate-phase36-editorial.py": "16c5cc17f21796b18240b8a35cdced8d35aa9078f82f3321357533410278658e"
+  },
+  "documents": {
+    "RELATORIO_FASE3_6_SOCIAL_SLAX.md": "f117de9f81756b09bded5efe5868e4327ac295cfe92e26da4e7818613531e53e",
+    "docs/RELATORIO_FASE3_6_SOCIAL_SLAX.md": "e60e5009804790fce8df82979e8a0a3fae01ad7b2752aee098a79bb70e3bc65f",
+    "README.md": "32d654c27f4cef32b071f2eb582c80bd22af20ae52c590a8a7ef7ce73e678b14",
+    "ROADMAP.md": "5c57fb5796c3bd2710b0cbaa28cb528dfd8a49bd7684b0ef6d3a6ea80049fb2f",
+    "ARCHITECTURE.md": "24a0f68f2d70bb5f8ea4f5dad033e1af346cd465fcc129c3ac81b198f33b8f39",
+    "DEPLOYMENT.md": "87872415a6f00fa72774c66fc12bf2348b2c2825b85ebc2ca47d3d1e80cacf22",
+    "docs/RELATORIO_PROJETO.md": "53550c8939a5d2a1812ced2d68c671b50f59f58d92f10a06c112bad7a720ef4e"
+  },
+  "artifacts": {
+    "docs/phase36/stage4/ACCEPTANCE_CRITERIA.json": "ac12c7c05cfd683ae7e00ddac061285623123cc662bb77f73088204715458ba6",
+    "docs/phase36/stage4/INFRA_READONLY.json": "adf2583447211ae4761c0afc287b424981704eb74ad36e11292470d0bdc8e4f1",
+    "docs/phase36/stage4/INTEGRATION_STATUS.json": "ecd92c72e770dbe9c8b279434973911b3bed5cdba712e3956b29b60fe15a8f7e",
+    "docs/phase36/stage4/MEDIA_LOCAL_VALIDATION.json": "19bfbe7d06d36889c15920c0aa99408fe5cd43e824a35a60375fbc4d33def0a9",
+    "docs/phase36/stage4/MEDIA_REMOTE_VALIDATION.json": "029cd0eb432f00d184276ce8206eadfc2d63135753744ddde02915d5b5266e33",
+    "docs/phase36/stage4/MEDIA_SUMMARY.json": "2d75be1d5ec9084c13fcbbb779a08f06f2899977adeb1f5da40699db2a8b3123",
+    "docs/phase36/stage4/PENDING_MIGRATIONS.json": "e52875bda1d5fa1c27f5b1bd5ce871aab967ca93e68fa99a41af3dab083da519",
+    "docs/phase36/stage4/PRESERVATION.json": "fd7501809bd2e221dda1dceb5ef4b82a5f67124d7b92df0430572a484167d105",
+    "docs/phase36/stage4/PRIOR_EVIDENCE_INTEGRITY.json": "1ab81bfa0b1b08c03c8dc7f3d37ef07d3b86e074c8316c6ea88d968ebcc67f52",
+    "docs/phase36/stage4/SECURITY_GROUPS_READONLY.json": "b2f5c78fa3b684e88e222acac22b4f59c77a068693bc2867260548a727e47b80",
+    "docs/phase36/stage4/SERVICE_INVENTORY.md": "0e87427bf07f66a4ada2644881d8159b2f7ea08de101bb4f093c3cac54e570f1",
+    "docs/phase36/stage4/TEST_RESULTS.json": "ccf339e97e513a2766edc78710679070e34525c41220b73430741db890a091d4",
+    "docs/phase36/stage4/VERSION_SOURCE_COMPARISON.json": "65b8474803f5d0f7e1e23eb143f9f7dc105863b167a892d0b9a01b6926dadc22",
+    "docs/phase36/stage4/panel-mobile.png": "ffef5186956889a52ffb8887ec5895fec16f276a8d35f5f9a3558efca2ac597f",
+    "docs/phase36/stage4/rights-desktop.png": "4910e1f095365813d0929798018eef80209936cc031658fe413ebd3ab08095e3",
+    "docs/phase36/stage4/studio35-desktop.png": "5110029d6f186b1e805bc835d10d061c345af2ac51a1087aef3ba84eda55fe45",
+    "docs/phase36/stage4/studio35-mobile.png": "53f42810a38bfbde08b54b3ebb348366b6b7d8cb589146a941f5c9e1f12ca3d4"
+  },
+  "private_reproduction_files": {
+    "private/phase36-stage4/run-local.py": "fdb3699bd9d3b188c1eba4a86cf25f23ba369a639d2aab5e5f5d27b390470097",
+    "private/phase36-stage4/check-media.py": "21efc58e3b84f3723ed11a87590c74e0b12510614dbd67187812e8abb089fea7",
+    "private/phase36-stage4/remote-readonly.sh": "ff1ecce5e567c609d1688a877f04497a86f93a45fe36cf5428f0bb0ba5fdda3a",
+    "private/phase36-stage4/screenshots-before.json": "c50018040cd156048b358cb0fae80c659da178d571b3d8e991813293877bf719"
+  },
+  "assertions": {
+    "pytest_passed": 272,
+    "playwright_passed": 5,
+    "typescript_passed": true,
+    "vite_passed": true,
+    "media_paths_checked": 7,
+    "distinct_media_hashes": 6,
+    "containers_preserved": 54,
+    "production_migrations": 0,
+    "production_deployment": false,
+    "shared_services_restarted": 0,
+    "real_qwen_inference_calls": 0,
+    "paid_generation_calls": 0,
+    "real_publications": 0,
+    "phase37_started": false
+  },
+  "tests_log_directory": "private/phase36-stage4",
+  "scope_of_metrics": "Stage4 local rerun, current read-only EC2 sample and explicitly historical stage1-3 experiments; not a load/SLA certification"
+}

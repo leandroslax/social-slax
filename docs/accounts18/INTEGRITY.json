@@ -1,0 +1,11 @@
+{
+  "changed_original_containers": [
+    "/slax-social-web-1",
+    "/slax-social-api-1"
+  ],
+  "unchanged_original_containers": 72,
+  "nginx_unchanged": true,
+  "systemd_units_unchanged": true,
+  "api_code_files": 137,
+  "api_source_differences": []
+}

@@ -1,0 +1,12 @@
+{
+  "api_version": "0.5.5",
+  "web_image": "slax-social-web:0.5.5-ui1",
+  "updated_services": [
+    "web"
+  ],
+  "health": "healthy",
+  "react_duplicate_keys_fixed": true,
+  "mobile_table_overflow_contained": true,
+  "source_hashes_verified": 266,
+  "production_database_modified": false
+}

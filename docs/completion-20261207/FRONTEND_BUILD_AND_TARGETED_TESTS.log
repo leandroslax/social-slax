@@ -1,0 +1,327 @@
+
+> slax-social@0.5.3 build
+> tsc -b && vite build
+
+vite v6.4.5 building for production...
+transforming...
+✓ 1650 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                   0.57 kB │ gzip:   0.38 kB
+dist/assets/editorial-ecosystem-D5hooeX2.png  2,673.67 kB
+dist/assets/index-D0VxfAh6.css                   44.23 kB │ gzip:  10.35 kB
+dist/assets/index-aKCa24OK.js                   450.80 kB │ gzip: 130.56 kB
+✓ built in 2.74s
+[2m[WebServer] [22mINFO:     Started server process [55754]
+[2m[WebServer] [22mINFO:     Waiting for application startup.
+[2m[WebServer] [22mINFO:     Application startup complete.
+[2m[WebServer] [22mINFO:     Uvicorn running on http://127.0.0.1:18120 (Press CTRL+C to quit)
+[2m[WebServer] [22m(node:55797) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[2m[WebServer] [22m(Use `node --trace-warnings ...` to show where the warning was created)
+SyntaxError: /Users/leandrosantos/Documents/ChatGPT/Social/frontend/tests/alibaba-completion.spec.ts: Missing semicolon. (23:672)
+
+  21 |   await route.fulfill({json:result})
+  22 |  })
+> 23 |  await page.route('**/alibaba-harness',route=>route.fulfill({contentType:'text/html',body:`<div id="test"></div><script type="module">import RefreshRuntime from '/@react-refresh';RefreshRuntime.injectIntoGlobalHook(window);window.$RefreshReg$=()=>{};window.$RefreshSig$=()=>type=>type;window.__vite_plugin_react_preamble_installed__=true;</script><script type="module">import React from '/node_modules/.vite/deps/react.js';import ReactDOM from '/node_modules/.vite/deps/react-dom_client.js';import{EditorialChat}from'/src/EditorialChat.tsx';ReactDOM.createRoot(document.getElementById('test')).render(React.createElement(EditorialChat,{user:{role:'admin'}}));</script>`})))
+     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 ^
+  24 |  await page.goto('/alibaba-harness')
+  25 |  return {requests,exhaust:()=>{ready=false}}
+  26 | }
+
+   at alibaba-completion.spec.ts:23
+
+  21 |   await route.fulfill({json:result})
+  22 |  })
+> 23 |  await page.route('**/alibaba-harness',route=>route.fulfill({contentType:'text/html',body:`<div id="test"></div><script type="module">import RefreshRuntime from '/@react-refresh';RefreshRuntime.injectIntoGlobalHook(window);window.$RefreshReg$=()=>{};window.$RefreshSig$=()=>type=>type;window.__vite_plugin_react_preamble_installed__=true;</script><script type="module">import React from '/node_modules/.vite/deps/react.js';import ReactDOM from '/node_modules/.vite/deps/react-dom_client.js';import{EditorialChat}from'/src/EditorialChat.tsx';ReactDOM.createRoot(document.getElementById('test')).render(React.createElement(EditorialChat,{user:{role:'admin'}}));</script>`})))
+     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                ^
+  24 |  await page.goto('/alibaba-harness')
+  25 |  return {requests,exhaust:()=>{ready=false}}
+  26 | }
+
+[2m[WebServer] [22mINFO:     Started server process [55863]
+[2m[WebServer] [22mINFO:     Waiting for application startup.
+[2m[WebServer] [22mINFO:     Application startup complete.
+[2m[WebServer] [22mINFO:     Uvicorn running on http://127.0.0.1:18120 (Press CTRL+C to quit)
+[2m[WebServer] [22m(node:55891) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[2m[WebServer] [22m(Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 4 tests using 1 worker
+
+(node:55896) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:55896) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+> slax-social@0.5.3 build
+> tsc -b && vite build
+
+vite v6.4.5 building for production...
+transforming...
+  ✘  1 tests/alibaba-completion.spec.ts:108:1 › Alibaba escolhido para conversa, equipe e novo vídeo; propostas escapadas e não aplicadas (30.2s)
+✓ 1650 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                   0.57 kB │ gzip:   0.38 kB
+dist/assets/editorial-ecosystem-D5hooeX2.png  2,673.67 kB
+dist/assets/index-D0VxfAh6.css                   44.23 kB │ gzip:  10.35 kB
+dist/assets/index-BTHkxJvZ.js                   450.94 kB │ gzip: 130.62 kB
+✓ built in 1.63s
+(node:56071) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:56071) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  2 tests/alibaba-completion.spec.ts:152:1 › saldo esgotado bloqueia engine escolhido sem trocar para outro provedor (30.1s)
+(node:56279) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:56279) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  3 tests/zzzzzzzzz_editorchat.spec.ts:2:1 › editor conversacional: proposta, comparação, aplicação explícita, histórico e mobile (2.6s)
+  ✓  4 tests/zzzzzzzzzz_videochat.spec.ts:2:1 › novo vídeo pela conversa: links bloqueados, trecho, roteiro, cenas e revisão (1.8s)
+
+
+  1) tests/alibaba-completion.spec.ts:108:1 › Alibaba escolhido para conversa, equipe e novo vídeo; propostas escapadas e não aplicadas 
+
+    [31mTest timeout of 30000ms exceeded.[39m
+
+    Error: locator.selectOption: Test timeout of 30000ms exceeded.
+    Call log:
+    [2m  - waiting for getByLabel('Conversa', { exact: true })[22m
+
+
+      27 | }
+      28 | test('Alibaba escolhido para conversa, equipe e novo vídeo; propostas escapadas e não aplicadas',async({page})=>{
+    > 29 |  const {requests}=await mount(page,true)
+         |                                         ^
+      30 |  await page.getByLabel('Conversa',{exact:true}).selectOption('chat1')
+      31 |  await expect(page.getByLabel('Modo do editor')).toHaveValue('alibaba')
+      32 |  await expect(page.getByLabel('Motor da equipe')).toHaveValue('alibaba')
+        at /Users/leandrosantos/Documents/ChatGPT/Social/frontend/tests/alibaba-completion.spec.ts:29:49
+
+    Error Context: test-results/alibaba-completion-Alibaba-681c6-s-escapadas-e-não-aplicadas/error-context.md
+
+  2) tests/alibaba-completion.spec.ts:152:1 › saldo esgotado bloqueia engine escolhido sem trocar para outro provedor 
+
+    [31mTest timeout of 30000ms exceeded.[39m
+
+    Error: locator.selectOption: Test timeout of 30000ms exceeded.
+    Call log:
+    [2m  - waiting for getByLabel('Conversa', { exact: true })[22m
+
+
+      51 |  await expect(page.locator('#test img, #test script')).toHaveCount(0)
+      52 |  expect(await page.evaluate(()=>Boolean((window as unknown as Record<string,unknown>).alibabaInjected))).toBe(false)
+    > 53 | })
+         |   ^
+      54 | test('saldo esgotado bloqueia engine escolhido sem trocar para outro provedor',async({page})=>{
+      55 |  const fixture=await mount(page,true)
+      56 |  await expect(page.getByLabel('Conversa',{exact:true})).toContainText('Fixture Alibaba')
+        at /Users/leandrosantos/Documents/ChatGPT/Social/frontend/tests/alibaba-completion.spec.ts:53:49
+
+    Error Context: test-results/alibaba-completion-saldo-e-aaba7--trocar-para-outro-provedor/error-context.md
+
+  2 failed
+    tests/alibaba-completion.spec.ts:108:1 › Alibaba escolhido para conversa, equipe e novo vídeo; propostas escapadas e não aplicadas 
+    tests/alibaba-completion.spec.ts:152:1 › saldo esgotado bloqueia engine escolhido sem trocar para outro provedor 
+  2 passed (1.8m)
+[2m[WebServer] [22mINFO:     Started server process [56391]
+[2m[WebServer] [22mINFO:     Waiting for application startup.
+[2m[WebServer] [22mINFO:     Application startup complete.
+[2m[WebServer] [22mINFO:     Uvicorn running on http://127.0.0.1:18120 (Press CTRL+C to quit)
+[2m[WebServer] [22m(node:56429) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[2m[WebServer] [22m(Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 2 tests using 1 worker
+
+(node:56439) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:56439) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/alibaba-completion.spec.ts:105:1 › Alibaba escolhido para conversa, equipe e novo vídeo; propostas escapadas e não aplicadas (1.2s)
+  ✓  2 tests/alibaba-completion.spec.ts:154:1 › saldo esgotado bloqueia engine escolhido sem trocar para outro provedor (473ms)
+
+  2 passed (6.5s)
+[2m[WebServer] [22mINFO:     Started server process [56509]
+[2m[WebServer] [22mINFO:     Waiting for application startup.
+[2m[WebServer] [22mINFO:     Application startup complete.
+[2m[WebServer] [22mINFO:     Uvicorn running on http://127.0.0.1:18120 (Press CTRL+C to quit)
+[2m[WebServer] [22m(node:56538) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[2m[WebServer] [22m(Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 22 tests using 1 worker
+
+(node:56544) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:56544) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/alibaba-completion.spec.ts:105:1 › Alibaba escolhido para conversa, equipe e novo vídeo; propostas escapadas e não aplicadas (4.7s)
+  ✓   2 tests/alibaba-completion.spec.ts:154:1 › saldo esgotado bloqueia engine escolhido sem trocar para outro provedor (816ms)
+  ✓   3 tests/editorial.spec.ts:2:1 › primeiro acesso, pauta, aprovação, configurações e sessão (18.1s)
+  ✓   4 tests/frontend-completion.spec.ts:51:1 › Qwen indisponível mantém roteiro manual; pauta importa só campos sem salvar (992ms)
+  ✘   5 tests/frontend-completion.spec.ts:109:35 › polling conclui e exportação real oferece download (7.8s)
+(node:56724) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:56724) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   6 tests/frontend-completion.spec.ts:109:35 › polling conclui e exportação simulada é identificada (8.3s)
+  ✓   7 tests/frontend-completion.spec.ts:182:1 › pauta409 preserva edição e erros422 descrevem campos sem ecoar entradas (635ms)
+  ✓   8 tests/instagram34.spec.ts:2:1 › Instagram simulado, fila local e estados mobile sem envio externo (2.8s)
+  ✓   9 tests/login-visual.spec.ts:2:1 › login com arte fornecida: desktop e mobile sem sobreposição (745ms)
+  ✓  10 tests/platform.spec.ts:2:1 › plataforma privada: terceiros, direitos, custos e publicação bloqueada (3.3s)
+  ✓  11 tests/production35.spec.ts:2:1 › motor35: limites, autorização local e apresentação desktop/mobile (1.6s)
+  ✓  12 tests/rights35.spec.ts:2:1 › direitos vinculados: revisão humana, revogação e origem preservada (2.8s)
+  ✓  13 tests/zz_automation37.spec.ts:2:1 › automação38: criar, revisar, rejeitar, pausar e regenerar desktop/mobile (2.5s)
+  ✓  14 tests/zzz_social40.spec.ts:2:1 › redes sociais 4.0: conexão simulada, publicação mock e desconexão (1.5s)
+  ✓  15 tests/zzzz_youtube46.spec.ts:2:1 › R4DAR / YouTube: conexão simulada, preparo e envio mock (1.4s)
+  ✓  16 tests/zzzzz_viral47.spec.ts:2:1 › radar de virais: dataset MOCK, score, recomendações e bloqueio de direitos (1.4s)
+  ✘  17 tests/zzzzzz_reshare48.spec.ts:4:1 › recompartilhamento: importar, adaptar 9:16, aprovar e exportar (6.3s)
+(node:56938) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:56938) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  18 tests/zzzzzzz_accounts18.spec.ts:2:1 › ambientes: seleção, convite, permissões e responsividade (contratos simulados) (2.7s)
+  ✓  19 tests/zzzzzzzz_professional.spec.ts:4:1 › evolução profissional: assunto, YouTube bloqueado, marca, SRT, cortes e mobile (3.2s)
+  ✓  20 tests/zzzzzzzzz_editorchat.spec.ts:2:1 › editor conversacional: proposta, comparação, aplicação explícita, histórico e mobile (2.4s)
+  ✓  21 tests/zzzzzzzzzz_videochat.spec.ts:2:1 › novo vídeo pela conversa: links bloqueados, trecho, roteiro, cenas e revisão (1.8s)
+  ✓  22 tests/zzzzzzzzzzz_editor_agents.spec.ts:2:1 › equipe editorial: contratos MOCK sequenciais sem aplicação automática (1.4s)
+
+
+  1) tests/frontend-completion.spec.ts:109:35 › polling conclui e exportação real oferece download ─
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m2[39m
+    Received: [31m3[39m
+
+      67 |   const completedPolls = polls
+      68 |   await page.waitForTimeout(3500)
+    > 69 |   expect(polls).toBe(completedPolls)
+         |                 ^
+      70 | })
+      71 |
+      72 | test('pauta409 preserva edição e erros422 descrevem campos sem ecoar entradas', async ({ page }) => {
+        at /Users/leandrosantos/Documents/ChatGPT/Social/frontend/tests/frontend-completion.spec.ts:69:17
+
+    Error Context: test-results/frontend-completion-pollin-b4d9d-tação-real-oferece-download/error-context.md
+
+  2) tests/zzzzzz_reshare48.spec.ts:4:1 › recompartilhamento: importar, adaptar 9:16, aprovar e exportar 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByText('Exportação local concluída (nada publicado).')
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 5000ms[22m
+    [2m  - waiting for getByText('Exportação local concluída (nada publicado).')[22m
+
+
+      33 |   await expect(page.getByText('Versão aprovada por humano.')).toBeVisible()
+      34 |   await page.getByRole('button', { name: 'Exportar' }).click()
+    > 35 |   await expect(page.getByText('Exportação local concluída (nada publicado).')).toBeVisible()
+         |                                                                                ^
+      36 |
+      37 |   await page.setViewportSize({ width: 1280, height: 900 })
+      38 |   await page.screenshot({ path: '../docs/phase48/reshare-desktop.png', fullPage: true })
+        at /Users/leandrosantos/Documents/ChatGPT/Social/frontend/tests/zzzzzz_reshare48.spec.ts:35:80
+
+    Error Context: test-results/zzzzzz_reshare48-recompart-3be1e-tar-9-16-aprovar-e-exportar/error-context.md
+
+  2 failed
+    tests/frontend-completion.spec.ts:109:35 › polling conclui e exportação real oferece download ──
+    tests/zzzzzz_reshare48.spec.ts:4:1 › recompartilhamento: importar, adaptar 9:16, aprovar e exportar 
+  20 passed (1.9m)
+
+> slax-social@0.5.4 build
+> tsc -b && vite build
+
+vite v6.4.5 building for production...
+transforming...
+✓ 1650 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                   0.57 kB │ gzip:   0.38 kB
+dist/assets/editorial-ecosystem-D5hooeX2.png  2,673.67 kB
+dist/assets/index-D0VxfAh6.css                   44.23 kB │ gzip:  10.35 kB
+dist/assets/index-B6llgtB1.js                   451.08 kB │ gzip: 130.63 kB
+✓ built in 1.71s
+[2m[WebServer] [22mINFO:     Started server process [57151]
+[2m[WebServer] [22mINFO:     Waiting for application startup.
+[2m[WebServer] [22mINFO:     Application startup complete.
+[2m[WebServer] [22mINFO:     Uvicorn running on http://127.0.0.1:18120 (Press CTRL+C to quit)
+[2m[WebServer] [22m(node:57179) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[2m[WebServer] [22m(Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 10 tests using 1 worker
+
+(node:57182) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:57182) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/alibaba-completion.spec.ts:105:1 › Alibaba escolhido para conversa, equipe e novo vídeo; propostas escapadas e não aplicadas (1.3s)
+  ✓   2 tests/alibaba-completion.spec.ts:154:1 › saldo esgotado bloqueia engine escolhido sem trocar para outro provedor (417ms)
+  ✓   3 tests/alibaba-completion.spec.ts:186:1 › Alibaba indisponível não escolhe OpenCode disponível automaticamente (293ms)
+  ✓   4 tests/frontend-completion.spec.ts:51:1 › Qwen indisponível mantém roteiro manual; pauta importa só campos sem salvar (650ms)
+  ✓   5 tests/frontend-completion.spec.ts:109:35 › polling conclui e exportação real oferece download (7.8s)
+  ✓   6 tests/frontend-completion.spec.ts:109:35 › polling conclui e exportação simulada é identificada (7.9s)
+  ✓   7 tests/frontend-completion.spec.ts:185:1 › pauta409 preserva edição e erros422 descrevem campos sem ecoar entradas (633ms)
+  ✓   8 tests/zzzzzz_reshare48.spec.ts:4:1 › recompartilhamento: importar, adaptar 9:16, aprovar e exportar (2.7s)
+  ✓   9 tests/zzzzzzzzz_editorchat.spec.ts:2:1 › editor conversacional: proposta, comparação, aplicação explícita, histórico e mobile (1.9s)
+  ✓  10 tests/zzzzzzzzzz_videochat.spec.ts:2:1 › novo vídeo pela conversa: links bloqueados, trecho, roteiro, cenas e revisão (1.7s)
+
+  10 passed (49.9s)
+
+> slax-social@0.5.4 build
+> tsc -b && vite build
+
+vite v6.4.5 building for production...
+transforming...
+✓ 1650 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                   0.57 kB │ gzip:   0.38 kB
+dist/assets/editorial-ecosystem-D5hooeX2.png  2,673.67 kB
+dist/assets/index-D0VxfAh6.css                   44.23 kB │ gzip:  10.35 kB
+dist/assets/index-D4Vk6x3t.js                   454.14 kB │ gzip: 131.39 kB
+✓ built in 1.66s
+[2m[WebServer] [22mINFO:     Started server process [59552]
+[2m[WebServer] [22mINFO:     Waiting for application startup.
+[2m[WebServer] [22mINFO:     Application startup complete.
+[2m[WebServer] [22mINFO:     Uvicorn running on http://127.0.0.1:18120 (Press CTRL+C to quit)
+[2m[WebServer] [22m(node:59590) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[2m[WebServer] [22m(Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 11 tests using 1 worker
+
+(node:59593) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:59593) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/alibaba-completion.spec.ts:105:1 › Alibaba escolhido para conversa, equipe e novo vídeo; propostas escapadas e não aplicadas (1.6s)
+  ✓   2 tests/alibaba-completion.spec.ts:157:1 › saldo esgotado bloqueia engine escolhido sem trocar para outro provedor (421ms)
+  ✓   3 tests/alibaba-completion.spec.ts:189:1 › Alibaba indisponível não escolhe OpenCode disponível automaticamente (411ms)
+  ✓   4 tests/frontend-completion.spec.ts:51:1 › Qwen indisponível mantém roteiro manual; pauta importa só campos sem salvar (727ms)
+  ✓   5 tests/frontend-completion.spec.ts:109:35 › polling conclui e exportação real oferece download (7.7s)
+  ✓   6 tests/frontend-completion.spec.ts:109:35 › polling conclui e exportação simulada é identificada (8.0s)
+  ✓   7 tests/frontend-completion.spec.ts:185:1 › pauta409 preserva edição e erros422 descrevem campos sem ecoar entradas (663ms)
+  ✓   8 tests/frontend-completion.spec.ts:239:1 › upload traduz erro controlado de mídia sem expor o payload (459ms)
+  ✓   9 tests/zzzzzz_reshare48.spec.ts:4:1 › recompartilhamento: importar, adaptar 9:16, aprovar e exportar (1.9s)
+  ✓  10 tests/zzzzzzzzz_editorchat.spec.ts:2:1 › editor conversacional: proposta, comparação, aplicação explícita, histórico e mobile (1.9s)
+  ✓  11 tests/zzzzzzzzzz_videochat.spec.ts:2:1 › novo vídeo pela conversa: links bloqueados, trecho, roteiro, cenas e revisão (1.7s)
+
+  11 passed (31.4s)
+
+> slax-social@0.5.4 build
+> tsc -b && vite build
+
+vite v6.4.5 building for production...
+transforming...
+✓ 1650 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                   0.57 kB │ gzip:   0.38 kB
+dist/assets/editorial-ecosystem-D5hooeX2.png  2,673.67 kB
+dist/assets/index-D0VxfAh6.css                   44.23 kB │ gzip:  10.35 kB
+dist/assets/index-C_0gcMH4.js                   454.18 kB │ gzip: 131.39 kB
+✓ built in 1.64s

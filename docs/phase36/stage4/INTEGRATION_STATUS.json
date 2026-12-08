@@ -1,0 +1,97 @@
+[
+  {
+    "integration": "PostgreSQL005→009",
+    "status": "Homologada",
+    "scope_and_limitations": "Dados sintéticos, FKs, concorrência e17 tabelas legadas preenchidas; não representa cópia produtiva"
+  },
+  {
+    "integration": "Redis/Celery",
+    "status": "Homologada",
+    "scope_and_limitations": "Broker exclusivo, dois workers, idempotência/cancelamento/timeout/recovery; outageRedis sem job ativo"
+  },
+  {
+    "integration": "Backup/restauração sintética",
+    "status": "Homologada",
+    "scope_and_limitations": "94registros/45tabelas de aplicação e39mídias; schemaAlembic conferido"
+  },
+  {
+    "integration": "Restauração/rollback da release com dados produtivos representativos",
+    "status": "Não testada",
+    "scope_and_limitations": "Necessita cópia isolada/sanitizada e compatibilidade de0.3.1 com009"
+  },
+  {
+    "integration": "Autenticação/RBAC/CSRF/auditoria",
+    "status": "Homologada",
+    "scope_and_limitations": "No escopo de fixtures/API/Chrome e integração PostgreSQL da etapa2; não certifica WORM"
+  },
+  {
+    "integration": "Qwen saúde/modelo/socket",
+    "status": "Homologada",
+    "scope_and_limitations": "Somente leitura/GET, sem geração"
+  },
+  {
+    "integration": "Qwen adaptador de roteiro",
+    "status": "Parcialmente homologada",
+    "scope_and_limitations": "Contratos por MockTransport; montagem extrativa"
+  },
+  {
+    "integration": "Inferência Qwen real",
+    "status": "Bloqueada",
+    "scope_and_limitations": "Sem autorização específica e sem amostra real medida"
+  },
+  {
+    "integration": "Instagram OAuth/cofre/expiração",
+    "status": "Parcialmente homologada",
+    "scope_and_limitations": "Mocks e controles locais; contrato oficial incompletamente reconfirmado"
+  },
+  {
+    "integration": "Instagram transporte/publicação real",
+    "status": "Bloqueada",
+    "scope_and_limitations": "Transporte real ausente, credenciais/permissões/contrato e homologação externos pendentes"
+  },
+  {
+    "integration": "Reconciliação Instagram uncertain",
+    "status": "Bloqueada",
+    "scope_and_limitations": "Não implementada; bloqueio de reenvio não resolve resultado remoto"
+  },
+  {
+    "integration": "Motor audiovisual técnico",
+    "status": "Homologada",
+    "scope_and_limitations": "Composição original sintética, PT-BR,1080x1920/H264/AAC, hash/decode e prévia"
+  },
+  {
+    "integration": "Qualidade audiovisual profissional",
+    "status": "Parcialmente homologada",
+    "scope_and_limitations": "45s com~24s fala/~21s padding; sem aceite humano"
+  },
+  {
+    "integration": "Aprovação independente de roteiro antes de render",
+    "status": "Bloqueada",
+    "scope_and_limitations": "Não implementada no motor3.5"
+  },
+  {
+    "integration": "Direitos/decisões do painel",
+    "status": "Parcialmente homologada",
+    "scope_and_limitations": "Controles com evidência/hash/escopo testados; revisão de demo não é gate editorial unificado"
+  },
+  {
+    "integration": "Direitos e consentimento de mídias reais de terceiros",
+    "status": "Não testada",
+    "scope_and_limitations": "Somente conteúdo original sintético nesta homologação"
+  },
+  {
+    "integration": "Frontend desktop/mobile",
+    "status": "Homologada",
+    "scope_and_limitations": "5fluxos Chrome e viewport móvel; não iOS/Safari/Android físico"
+  },
+  {
+    "integration": "Imagem final de release e configuração de ativação produtiva",
+    "status": "Não testada",
+    "scope_and_limitations": "Código montado em imagem de desenvolvimento; AV35 bloqueado em production"
+  },
+  {
+    "integration": "Concorrência entre motores legados/Qwen/outros projetos",
+    "status": "Não testada",
+    "scope_and_limitations": "Lock production35 não coordena todos os consumidores do host"
+  }
+]

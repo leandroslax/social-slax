@@ -1,0 +1,571 @@
+{
+  "checked_utc": "2026-11-05T12:45:12Z",
+  "baseline_total": 29,
+  "unchanged_services": [
+    {
+      "name": "/slax-social-db-1",
+      "same_id": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/slax-social-redis-1",
+      "same_id": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/slax-operations-ui-dashboard-1",
+      "same_id": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/slax-prospective-research-observer-1",
+      "same_id": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/smartpms-api",
+      "same_id": true,
+      "same_start": true,
+      "initial_health": null,
+      "final_health": null
+    },
+    {
+      "name": "/slax-operations-ui-data-exporter-1",
+      "same_id": true,
+      "same_start": true,
+      "initial_health": null,
+      "final_health": null
+    },
+    {
+      "name": "/slax-quantum-trading-freqtrade-1",
+      "same_id": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/slax-analytics-airflow-triggerer-1",
+      "same_id": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/slax-analytics-airflow-scheduler-1",
+      "same_id": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/slax-analytics-airflow-apiserver-1",
+      "same_id": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/slax-analytics-airflow-dag-processor-1",
+      "same_id": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/slax-analytics-postgres-1",
+      "same_id": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/robin-app-1",
+      "same_id": true,
+      "same_start": true,
+      "initial_health": null,
+      "final_health": null
+    },
+    {
+      "name": "/robin-db-1",
+      "same_id": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/robin-ollama-1",
+      "same_id": true,
+      "same_start": true,
+      "initial_health": null,
+      "final_health": null
+    },
+    {
+      "name": "/gitea-gitea-1",
+      "same_id": true,
+      "same_start": true,
+      "initial_health": null,
+      "final_health": null
+    },
+    {
+      "name": "/vaultwarden-vaultwarden-1",
+      "same_id": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/slax-remote-access-backend-1",
+      "same_id": true,
+      "same_start": true,
+      "initial_health": null,
+      "final_health": null
+    },
+    {
+      "name": "/slax-remote-access-db-1",
+      "same_id": true,
+      "same_start": true,
+      "initial_health": null,
+      "final_health": null
+    },
+    {
+      "name": "/zabbix-recovery-zabbix-server-1",
+      "same_id": true,
+      "same_start": true,
+      "initial_health": null,
+      "final_health": null
+    },
+    {
+      "name": "/zabbix-recovery-grafana-1",
+      "same_id": true,
+      "same_start": true,
+      "initial_health": null,
+      "final_health": null
+    },
+    {
+      "name": "/zabbix-recovery-zabbix-web-1",
+      "same_id": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/zabbix-recovery-postgres-1",
+      "same_id": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    }
+  ],
+  "social": [
+    {
+      "service": "worker",
+      "id": "f5190eb7b747d720386a84b1533adf6afccd41b82c73f525254c9dcd2e36f902",
+      "image": "slax-social-api:0.3.1",
+      "image_id": "sha256:12a3b2c308d4dcdce4b8d04f873ea50ab94a748e0bbd19f32e09a9f6db25f860",
+      "health": "healthy",
+      "restarts": 0,
+      "ports": {
+        "8000/tcp": null
+      }
+    },
+    {
+      "service": "web",
+      "id": "dc66a4a39cd955e50c420250d6d2efda070f57b64ee1ab4ebb043cf3864b55e7",
+      "image": "slax-social-web:0.3.1",
+      "image_id": "sha256:26df7dff7bf233325eab3d44dbf6ba0ab1e402103e7c7da5d58393bfd71127dc",
+      "health": "healthy",
+      "restarts": 0,
+      "ports": {
+        "8080/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18120"
+          }
+        ]
+      }
+    },
+    {
+      "service": "video-worker",
+      "id": "c35b31dfeb086c2355f94059da1728bdc7da6112897b9be1c4982abd39262023",
+      "image": "slax-social-studio:0.3.1",
+      "image_id": "sha256:0af9d12b973ab7a05952f3e2d28ecabb37d5e3aafa3ce3093e773c0ef0452819",
+      "health": "healthy",
+      "restarts": 0,
+      "ports": {
+        "8000/tcp": null
+      }
+    },
+    {
+      "service": "api",
+      "id": "ff0359c480f11b05a7f6af97ed1c59382a20f647e31a68cf25dcf485d2cfdd46",
+      "image": "slax-social-api:0.3.1",
+      "image_id": "sha256:12a3b2c308d4dcdce4b8d04f873ea50ab94a748e0bbd19f32e09a9f6db25f860",
+      "health": "healthy",
+      "restarts": 0,
+      "ports": {
+        "8000/tcp": null
+      }
+    },
+    {
+      "service": "scheduler",
+      "id": "9cb12b96afca4a186c7803a0e7f2f5977f1a671742ff3eb91cea4d6ea4a5efd4",
+      "image": "slax-social-api:0.3.1",
+      "image_id": "sha256:12a3b2c308d4dcdce4b8d04f873ea50ab94a748e0bbd19f32e09a9f6db25f860",
+      "health": "healthy",
+      "restarts": 0,
+      "ports": {
+        "8000/tcp": null
+      }
+    },
+    {
+      "service": "qwen-bridge",
+      "id": "17d245f28db79820b124a0ef7d1de526bbe25b52cd1dff17927017765a5ff8d8",
+      "image": "slax-social-api:0.3.1",
+      "image_id": "sha256:12a3b2c308d4dcdce4b8d04f873ea50ab94a748e0bbd19f32e09a9f6db25f860",
+      "health": "healthy",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "service": "db",
+      "id": "8eac4f64100ed6498a6b91f5de04c072ebaedc7ec45a3f63c3b8ffb650c0697f",
+      "image": "postgres:17-alpine",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "health": "healthy",
+      "restarts": 0,
+      "ports": {
+        "5432/tcp": null
+      }
+    },
+    {
+      "service": "redis",
+      "id": "8d741d99396330740771fdec0b392a0c6089e2263a9e8ade29c1233561bb1349",
+      "image": "redis:7.4-alpine",
+      "image_id": "sha256:8da19c7399dca900c6822a1cf30f9d2285585e2c4b457ff4095b0f4500054d3f",
+      "health": "healthy",
+      "restarts": 0,
+      "ports": {
+        "6379/tcp": null
+      }
+    }
+  ],
+  "host_services": {
+    "nginx": {
+      "same_process_and_start": true,
+      "active": true
+    },
+    "qwen-server": {
+      "same_process_and_start": true,
+      "active": true,
+      "metadata_http_status": 200,
+      "models_reported": 1,
+      "inference_executed": false
+    },
+    "openjarvis": {
+      "same_process_and_start": true,
+      "active": true,
+      "http_checks": [
+        {
+          "port": 8000,
+          "http_status": 200
+        }
+      ]
+    }
+  },
+  "host_nginx_config_unchanged": true,
+  "log_error_counts": {
+    "worker": 0,
+    "web": 0,
+    "video-worker": 0,
+    "api": 0,
+    "scheduler": 0,
+    "qwen-bridge": 0,
+    "db": 0,
+    "redis": 0
+  },
+  "startup_warnings": {
+    "worker": [],
+    "web": [],
+    "video-worker": [],
+    "api": [],
+    "scheduler": [
+      "    . logfile -> [stderr]@%WARNING"
+    ],
+    "qwen-bridge": [],
+    "db": [],
+    "redis": []
+  },
+  "metrics": {
+    "samples": 118,
+    "period_seconds": 5,
+    "elapsed_sample_window_seconds": 592,
+    "host_cpu_percent_peak": 27.65,
+    "load1_peak": 1.361328125,
+    "memory_available_min_mib": 10644.5,
+    "social_memory_peak_mib": 646.2,
+    "disk_free_min_gib": 134.45,
+    "current_memory_mib": {
+      "MemTotal": 31552.2,
+      "MemAvailable": 10815.0,
+      "SwapTotal": 16384.0,
+      "SwapFree": 7713.1
+    },
+    "current_load": [
+      0.3076171875,
+      0.4697265625,
+      0.54248046875
+    ],
+    "current_disk_free_gib": 134.46
+  },
+  "backup_restore": {
+    "database_tables": 16,
+    "all_row_counts_match": true,
+    "media_files": 239,
+    "all_media_sha256_match": true,
+    "production_schema": "003_studio",
+    "restored_schema": "003_studio",
+    "backups": {
+      "previous-source-config.tar.gz": {
+        "bytes": 150220,
+        "sha256": "2ea6c1a790d8ada4e883ed68e9a1c45cdffea46d364ebebed54673a49b9c97bc"
+      },
+      "database.dump": {
+        "bytes": 73774,
+        "sha256": "354b7e8e5e25ee796be1c18fed429b2a01c07dba126729d8ff448e6db8632dd3"
+      },
+      "media.tar.gz": {
+        "bytes": 54593682,
+        "sha256": "0703943f173e5332e50019626b9c41d8a2f7af384da073871e1f56b08988f18f"
+      },
+      "nginx-config.tar.gz": {
+        "bytes": 12339,
+        "sha256": "94059e5588415e3fa06815e614867d771719279952608927122ad796b5267aa7"
+      },
+      "previous-source-config-first-attempt.tar.gz": {
+        "bytes": 150220,
+        "sha256": "2ea6c1a790d8ada4e883ed68e9a1c45cdffea46d364ebebed54673a49b9c97bc"
+      },
+      "compose.previous.yaml": {
+        "bytes": 5761,
+        "sha256": "2e92a4ce983dc64b5d97c1496a4bfc26981fcc94a9b8c2cad15f5e751f0f7093"
+      }
+    }
+  },
+  "rollback_rehearsal": "MIGRATION_AND_ROLLBACK_REHEARSAL_PASSED",
+  "public_https": {
+    "base": "https://social.slax.com.br",
+    "tls_validation": true,
+    "checks": [
+      {
+        "path": "/",
+        "status": 200,
+        "content_type": "text/html"
+      },
+      {
+        "path": "/assets/index-CphxW4wU.js",
+        "status": 200,
+        "bytes": 282086,
+        "sha256": "d096ddafc7738b168656639a81e19255fc7fb8cc15641350b6e52eeab725fd6b"
+      },
+      {
+        "path": "/assets/index-CuLSXHB2.css",
+        "status": 200,
+        "bytes": 34621,
+        "sha256": "8be2ab84eb064c31d2ec41bc3e7a39d210020bef23309e3ef3c2128143de9475"
+      },
+      {
+        "path": "/api/health/live",
+        "status": 200,
+        "content_type": "application/json"
+      },
+      {
+        "path": "/api/health/ready",
+        "status": 200,
+        "content_type": "application/json"
+      },
+      {
+        "path": "/api/auth/me",
+        "status": 200,
+        "content_type": "application/json"
+      },
+      {
+        "path": "/api/audiovisual/templates",
+        "status": 200,
+        "content_type": "application/json"
+      },
+      {
+        "path": "/api/audiovisual/observability",
+        "status": 200,
+        "content_type": "application/json"
+      }
+    ]
+  },
+  "production_deployed": true,
+  "schema": "005_editorial",
+  "new_ports": false,
+  "api_validation": {
+    "transport": "internal web proxy; external HTTPS checked separately",
+    "version": "0.3.1",
+    "checks": [
+      {
+        "path": "/api/audiovisual/templates",
+        "anonymous": 401
+      },
+      {
+        "path": "/api/audiovisual/observability",
+        "anonymous": 401
+      },
+      {
+        "path": "/api/studio/productions",
+        "anonymous": 401
+      },
+      {
+        "method": "GET",
+        "path": "/api/auth/me",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/dashboard",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/briefs",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/settings",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/radar/sources",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/radar/trends",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/studio/productions",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/audit",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/audiovisual/capabilities",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/audiovisual/templates",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/audiovisual/productions/8c3d70fa-602e-4e86-8dde-94078bcdb65d/memory",
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/api/audiovisual/productions/8c3d70fa-602e-4e86-8dde-94078bcdb65d/plans",
+        "status": 201
+      },
+      {
+        "method": "POST",
+        "path": "/api/audiovisual/plans/5300b4d5-4e7f-42d0-ac94-775199cb7248/simulate",
+        "status": 422
+      },
+      {
+        "method": "POST",
+        "path": "/api/audiovisual/plans/5300b4d5-4e7f-42d0-ac94-775199cb7248/simulate",
+        "status": 202
+      },
+      {
+        "method": "POST",
+        "path": "/api/audiovisual/plans/5300b4d5-4e7f-42d0-ac94-775199cb7248/simulate",
+        "status": 202
+      },
+      {
+        "method": "GET",
+        "path": "/api/audiovisual/productions/8c3d70fa-602e-4e86-8dde-94078bcdb65d/plans",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/audiovisual/productions/8c3d70fa-602e-4e86-8dde-94078bcdb65d/plans",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/audiovisual/observability",
+        "status": 200
+      }
+    ],
+    "real_media_generated": false,
+    "real_inference_invoked": false,
+    "templates": 27,
+    "production_id": "8c3d70fa-602e-4e86-8dde-94078bcdb65d",
+    "script_id": "f02b5b07-72a1-4180-8771-a53d6fb3fc22",
+    "plan_id": "5300b4d5-4e7f-42d0-ac94-775199cb7248",
+    "plan_revision": 1,
+    "run_id": "1cd882ff-e7e6-4713-ba0e-d593d36ee178",
+    "run_state": "simulated",
+    "trace_steps": 10,
+    "simulation_wait_seconds": 1.05,
+    "idempotency_reused": true,
+    "positive_budget_rejected": true,
+    "billed_micro_usd": 0,
+    "editorial_state": "awaiting_human_review",
+    "human_approval": false,
+    "schema": "005_editorial"
+  },
+  "visual_validation": {
+    "public_login_desktop": true,
+    "public_login_mobile": true,
+    "mobile_width": 390,
+    "mobile_document_width": 390,
+    "mobile_horizontal_overflow": false,
+    "authenticated_editor_browser_this_deployment": false,
+    "authenticated_editor_browser_isolated_phase311_previously_passed": true
+  },
+  "data_preservation_final": {
+    "all_239_media_unchanged": true,
+    "media_files": 239,
+    "core_table_counts_unchanged": true,
+    "counts": {
+      "users": 1,
+      "briefs": 0,
+      "video_productions": 1,
+      "video_scripts": 5,
+      "video_jobs": 8,
+      "video_decisions": 0
+    },
+    "queues": {
+      "slax-social": 0,
+      "slax-video": 0
+    }
+  },
+  "temporary_monitor_stopped": true,
+  "source_packaging_changes": [
+    "backend/Dockerfile.studio",
+    "compose.yaml",
+    "deploy/phase311-release.overlay.yaml"
+  ]
+}

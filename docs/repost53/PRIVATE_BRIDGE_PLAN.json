@@ -1,0 +1,37 @@
+{
+  "component": "slax-social-opencode-bridge",
+  "status": "activated_and_real_openai_probe_passed",
+  "image_base": "slax-social-api:0.5.1 (already available)",
+  "user": "10001:10001",
+  "memory_limit": "128 MiB",
+  "cpu_limit": 0.25,
+  "pid_limit": 32,
+  "read_only_filesystem": true,
+  "drop_all_linux_capabilities": true,
+  "no_new_privileges": true,
+  "public_ports": [],
+  "listener": "Unix socket only",
+  "network": "host loopback to existing OpenCode; no TCP listener",
+  "upstream_routes": [
+    "GET /api/info",
+    "POST /api/experimental/generate"
+  ],
+  "public_application_routes": [
+    "GET /api/info",
+    "POST /api/experimental/generate/text"
+  ],
+  "fixed_provider": "openai",
+  "fixed_model": "gpt-5.6-sol",
+  "data_sent": "Only content/references/instructions explicitly submitted by the user to OpenAI in Social SLAX",
+  "credential": "New service session created by the user; no OpenAI OAuth-file copying",
+  "publishing_enabled": false,
+  "paid_api_activation": false,
+  "uses_existing_chatgpt_plan_limits": true,
+  "existing_opencode_sessions_changed": false,
+  "rollback": "Disable application flag/mount and stop ONLY this new container; preserve all databases and artifacts",
+  "validated_on": "2026-12-01",
+  "probe_elapsed_seconds": 1.568,
+  "observed_memory": "17 MiB",
+  "account_scope": "Root workspace only; other workspaces explicitly disable inherited OpenCode credentials",
+  "panel_deployment": "pending"
+}

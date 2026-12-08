@@ -1,0 +1,14 @@
+
+> slax-social@0.5.0 build
+> tsc -b && vite build
+
+vite v6.4.5 building for production...
+transforming...
+✓ 1647 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                   0.57 kB │ gzip:   0.38 kB
+dist/assets/editorial-ecosystem-D5hooeX2.png  2,673.67 kB
+dist/assets/index-BAH1csA3.css                   43.29 kB │ gzip:  10.11 kB
+dist/assets/index-DVGkpXyJ.js                   421.36 kB │ gzip: 121.28 kB
+✓ built in 1.63s

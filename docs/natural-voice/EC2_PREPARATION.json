@@ -1,0 +1,12 @@
+{
+  "primary_environment": "EC2",
+  "candidate_directory": "/opt/slax-social/development/natural-voice-20261207",
+  "verified_files": 260,
+  "test_exit": 0,
+  "configure_command": "sudo python3 /opt/slax-social/scripts/configure-elevenlabs.py",
+  "production_version": "0.5.4",
+  "production_application_updated": false,
+  "paid_calls": 0,
+  "new_ports": 0,
+  "secrets_copied_from_mac": false
+}

@@ -1,0 +1,71 @@
+{
+  "at_utc": "2026-11-07T17:19:10.252669+00:00",
+  "scope": "leitura da EC2 + namespace isolado ja encerrado; nenhuma escrita produtiva",
+  "production": {
+    "version": "0.3.1",
+    "schema": "005_editorial",
+    "source_hashes_equal": "113/113",
+    "social_services": 8,
+    "containers_registered": 59,
+    "containers_running": 29,
+    "health": {
+      "web": {
+        "http_status": 200
+      },
+      "live": {
+        "http_status": 200,
+        "version": "0.3.1"
+      },
+      "ready": {
+        "http_status": 200
+      },
+      "qwen": {
+        "http_status": 200
+      },
+      "openjarvis": {
+        "http_status": 200
+      }
+    },
+    "units": {
+      "nginx": {
+        "exit_code": 0,
+        "stdout": "MainPID=2383149\nNRestarts=0\nActiveState=active\nActiveEnterTimestamp=Wed 2026-11-04 06:42:26 UTC",
+        "stderr": ""
+      },
+      "qwen-server": {
+        "exit_code": 0,
+        "stdout": "MainPID=1654762\nNRestarts=0\nActiveState=active\nActiveEnterTimestamp=Fri 2026-10-30 16:40:31 UTC",
+        "stderr": ""
+      },
+      "openjarvis": {
+        "exit_code": 0,
+        "stdout": "MainPID=1280\nNRestarts=0\nActiveState=active\nActiveEnterTimestamp=Mon 2026-10-26 11:04:33 UTC",
+        "stderr": ""
+      }
+    },
+    "nginx_hashes_unchanged": true
+  },
+  "isolated_namespace": {
+    "name": "slax-social-hom38-ae7c419b",
+    "root": "/opt/slax-social/private/development/slax-social-hom38-ae7c419b",
+    "own_containers": [
+      "/slax-social-hom38-ae7c419b-db",
+      "/slax-social-hom38-ae7c419b-redis",
+      "/slax-social-hom38-ae7c419b-tools",
+      "/slax-social-hom38-ae7c419b-worker-a",
+      "/slax-social-hom38-ae7c419b-worker-b",
+      "/slax-social-hom38-ae7c419b-beat"
+    ],
+    "all_stopped_or_removed": true,
+    "prune": false,
+    "shared_network_dns_sg_cert_changes": false
+  },
+  "writes": {
+    "production_migrations": 0,
+    "deploys": 0,
+    "restarts_of_shared_services": 0,
+    "real_publications": 0,
+    "paid_calls": 0,
+    "real_qwen_inference": 0
+  }
+}

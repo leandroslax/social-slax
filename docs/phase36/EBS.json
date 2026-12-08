@@ -1,0 +1,11 @@
+[
+    {
+        "VolumeId": "vol-0bce7616bc725310b",
+        "SizeGiB": 300,
+        "Type": "gp3",
+        "Encrypted": true,
+        "Iops": 3000,
+        "ThroughputMiBs": 125,
+        "State": "in-use"
+    }
+]

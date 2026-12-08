@@ -1,0 +1,50 @@
+[
+    {
+        "GroupId": "sg-06d2c117f167b5d84",
+        "Ingress": [
+            {
+                "Protocol": "tcp",
+                "FromPort": 80,
+                "ToPort": 80,
+                "IPv4": [
+                    "0.0.0.0/0"
+                ],
+                "IPv6": [],
+                "GroupSources": []
+            },
+            {
+                "Protocol": "tcp",
+                "FromPort": 10051,
+                "ToPort": 10051,
+                "IPv4": [
+                    "45.71.109.174/32",
+                    "187.111.19.82/32",
+                    "0.0.0.0/0"
+                ],
+                "IPv6": [],
+                "GroupSources": []
+            },
+            {
+                "Protocol": "tcp",
+                "FromPort": 443,
+                "ToPort": 443,
+                "IPv4": [
+                    "0.0.0.0/0"
+                ],
+                "IPv6": [],
+                "GroupSources": []
+            }
+        ],
+        "Egress": [
+            {
+                "Protocol": "-1",
+                "FromPort": null,
+                "ToPort": null,
+                "IPv4": [
+                    "0.0.0.0/0"
+                ],
+                "IPv6": []
+            }
+        ]
+    }
+]

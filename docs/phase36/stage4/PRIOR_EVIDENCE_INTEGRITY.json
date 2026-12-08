@@ -1,0 +1,100 @@
+[
+  {
+    "stage": "stage2",
+    "artifact_checks": [
+      {
+        "file": "docs/phase36/stage2/FIXTURE_ISSUES.json",
+        "matches_recorded_hash": true
+      },
+      {
+        "file": "docs/phase36/stage2/LEGACY_MIGRATION_AND_FINAL.json",
+        "matches_recorded_hash": true
+      },
+      {
+        "file": "docs/phase36/stage2/PRESERVATION.json",
+        "matches_recorded_hash": true
+      },
+      {
+        "file": "docs/phase36/stage2/PRESERVATION_AFTER_COMPLEMENT.json",
+        "matches_recorded_hash": true
+      },
+      {
+        "file": "docs/phase36/stage2/SOURCE_HASHES.json",
+        "matches_recorded_hash": true
+      },
+      {
+        "file": "docs/phase36/stage2/SOURCE_INTEGRITY.json",
+        "matches_recorded_hash": true
+      },
+      {
+        "file": "docs/phase36/stage2/TEST_SUMMARY.json",
+        "matches_recorded_hash": true
+      },
+      {
+        "file": "docs/phase36/stage2/VALIDATION_EVIDENCE.json",
+        "matches_recorded_hash": true
+      }
+    ],
+    "all_match": true,
+    "historical_document_snapshots": "README/ROADMAP are chronological and may legitimately change; immutable artifact hashes checked separately."
+  },
+  {
+    "stage": "stage3",
+    "artifact_checks": [
+      {
+        "file": "docs/phase36/stage3/BACKEND_TEST_RESULTS.json",
+        "matches_recorded_hash": true
+      },
+      {
+        "file": "docs/phase36/stage3/BROWSER_PLAYBACK.json",
+        "matches_recorded_hash": true
+      },
+      {
+        "file": "docs/phase36/stage3/EDITORIAL_FLOW.json",
+        "matches_recorded_hash": true
+      },
+      {
+        "file": "docs/phase36/stage3/GAPS.json",
+        "matches_recorded_hash": true
+      },
+      {
+        "file": "docs/phase36/stage3/INFRA_FINAL_READONLY.json",
+        "matches_recorded_hash": true
+      },
+      {
+        "file": "docs/phase36/stage3/MEDIA_QC.json",
+        "matches_recorded_hash": true
+      },
+      {
+        "file": "docs/phase36/stage3/META_DOCUMENTATION_REVIEW.json",
+        "matches_recorded_hash": true
+      },
+      {
+        "file": "docs/phase36/stage3/PRESERVATION.json",
+        "matches_recorded_hash": true
+      },
+      {
+        "file": "docs/phase36/stage3/QWEN_CONTROLLED_TEST_PLAN.json",
+        "matches_recorded_hash": true
+      },
+      {
+        "file": "docs/phase36/stage3/QWEN_READONLY.json",
+        "matches_recorded_hash": true
+      },
+      {
+        "file": "docs/phase36/stage3/RESOURCE_DISK.json",
+        "matches_recorded_hash": true
+      },
+      {
+        "file": "docs/phase36/stage3/browser-preview-mobile.png",
+        "matches_recorded_hash": true
+      },
+      {
+        "file": "docs/phase36/stage3/editorial-frame.png",
+        "matches_recorded_hash": true
+      }
+    ],
+    "all_match": true,
+    "historical_document_snapshots": "README/ROADMAP are chronological and may legitimately change; immutable artifact hashes checked separately."
+  }
+]

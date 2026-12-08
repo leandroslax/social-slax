@@ -1,0 +1,199 @@
+{
+  "phase37_artifacts_valid": true,
+  "recorded": {
+    "ARCHITECTURE.md": {
+      "sha256": "c50b799e493afc3b2fb9acfcdc5d90e1d0b724974ee0b8560212e6245c86c777",
+      "bytes": 13615
+    },
+    "DEPLOYMENT.md": {
+      "sha256": "e02926482a719c890df6d3399480a552067d2a38260764c644ae261e77bde138",
+      "bytes": 15308
+    },
+    "README.md": {
+      "sha256": "c4c49a2ed02ca8488906f708591b3e90e88903dc1494f6ec42f2e9f27b295b99",
+      "bytes": 25635
+    },
+    "RELATORIO_FASE3_7_SOCIAL_SLAX.md": {
+      "sha256": "846562f5c7d1a2acc496c8d24d37316bac2e426a36592d4ffbc583eb197f38ab",
+      "bytes": 26460
+    },
+    "ROADMAP.md": {
+      "sha256": "a404d37fadf7f2c230256d645ce105d6641efa10d1563e6eb21ead300e028fc3",
+      "bytes": 22876
+    },
+    "backend/app/automation37/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "backend/app/automation37/gates.py": {
+      "sha256": "92656c3177db8a92f07994a855532981f53c8e73fc32227396dfaf00e8b86dc9",
+      "bytes": 2888
+    },
+    "backend/app/automation37/models.py": {
+      "sha256": "be43d2dbc14d590ba2254321496b7afeadab0a7058add5ba30ac3751c29a1598",
+      "bytes": 3017
+    },
+    "backend/app/automation37/router.py": {
+      "sha256": "00d64b212076b898fa73dee0469a572fe104d25423843873782c1bf820040644",
+      "bytes": 7971
+    },
+    "backend/app/automation37/service.py": {
+      "sha256": "641a89db206fa390c29c9c88375abdfaee2f4fa835a3ac84ebdd0c789961860d",
+      "bytes": 16690
+    },
+    "backend/app/instagram/api.py": {
+      "sha256": "dc7033f870cfe109f077e0b795254e1ce260d290fa38d71d1f3b795797d37ebe",
+      "bytes": 6560
+    },
+    "backend/app/instagram/reels.py": {
+      "sha256": "4d16123dfe63c5197aa57471f7975baa9532f4391c7bf0edc95b16ac8e701ea5",
+      "bytes": 11562
+    },
+    "backend/app/main.py": {
+      "sha256": "34d9c0c8c03041169ad7b2a816d699c934c2a7455e798b9f835bd6e9fa8e2bfe",
+      "bytes": 14765
+    },
+    "backend/app/production35/render.py": {
+      "sha256": "d3c28ceefb791bebaccd92215384634b61332938e5e99120b2ea7e7499d7d041",
+      "bytes": 14656
+    },
+    "backend/app/production35/router.py": {
+      "sha256": "fbf15604eda1c68e1d4b9fa2dd1187af1eeca2c10854eb3150237e008ad03741",
+      "bytes": 7040
+    },
+    "backend/app/production35/service.py": {
+      "sha256": "e9caa7369b46a4660af0e1c88b94cdc08b645b4f9a94bfabad693ddc0be054e8",
+      "bytes": 16617
+    },
+    "backend/app/worker.py": {
+      "sha256": "a7d801e9bf6ba6c928045276ba824bf719bad24ce882d4102a81cdd7cc66b13d",
+      "bytes": 3668
+    },
+    "backend/migrations/env.py": {
+      "sha256": "bde882ca8a6ea08cbdc5e9e7e16d26897fa8418d91068b6459a2445d57800f03",
+      "bytes": 927
+    },
+    "backend/migrations/versions/010_automation37_versioned_editorial.py": {
+      "sha256": "3b91be61761b10ca1076dd022dbd13cf12db4a894311975eeed4e54303ab4f34",
+      "bytes": 4094
+    },
+    "backend/tests/test_automation37.py": {
+      "sha256": "e3a94adba67d20ac7870fe6906b1463f6e7a9f6ae1f6f8f15e747c2d4e89da52",
+      "bytes": 15167
+    },
+    "backend/tests/test_reconciliation37.py": {
+      "sha256": "4b08112e187a6625cc3a6cfa7511f7a11b5b994a9b1ea6ab8683ea73ba58a7eb",
+      "bytes": 2570
+    },
+    "docs/RELATORIO_PROJETO.md": {
+      "sha256": "43fecc341126ff2c4dd37064502c3c8505a8f4627d9748a391f0f38e052f4235",
+      "bytes": 19916
+    },
+    "docs/phase37/ACCEPTANCE_CRITERIA.json": {
+      "sha256": "4188045a48b4b13dac78a0dedb5303104f5087ca32b43c264fbe81df4b88a304",
+      "bytes": 867
+    },
+    "docs/phase37/BROWSER_PLAYBACK.json": {
+      "sha256": "54bf894c6d8d1515779a4795df2d11337c760ab60cdc6af795537e954481b3cb",
+      "bytes": 1284
+    },
+    "docs/phase37/EDITORIAL_FLOW.json": {
+      "sha256": "4734a1616eb429bf88520a2a776b2558b31fa73ab874be5d8a35891535d37f53",
+      "bytes": 18550
+    },
+    "docs/phase37/FINAL_PG_VALIDATION.json": {
+      "sha256": "241dd1bce4ab14c58c5e758882021d56d0c7d6f37dd47be00085e3a1554aa86f",
+      "bytes": 10867
+    },
+    "docs/phase37/INFRA_READONLY_AFTER.json": {
+      "sha256": "5226e7d1508370bc8561b1681e49b205bb6d1183eb94c15c600412bf836dba52",
+      "bytes": 47163
+    },
+    "docs/phase37/INFRA_READONLY_BEFORE.json": {
+      "sha256": "ac9c9baee0c71772368996fe3e2eb4f488f14f032b7a023b64c82261e7182cfe",
+      "bytes": 44709
+    },
+    "docs/phase37/ISOLATED_VALIDATION.json": {
+      "sha256": "db0a1d68688777e8390184cc84d389c94f52d6cfefc1e7a7a6be06826081ca4b",
+      "bytes": 37670
+    },
+    "docs/phase37/MEDIA_BACKUP_RESTORE.json": {
+      "sha256": "7c19f27bc6e625d517516aec6e2853a8621b2351a60654425e872ce014f3f69d",
+      "bytes": 7675
+    },
+    "docs/phase37/MEDIA_QC.json": {
+      "sha256": "d34d2678b19f129d9ed75c62b17459590926804495962b38201e5bd269567fd8",
+      "bytes": 3081
+    },
+    "docs/phase37/MEDIA_RESULTS.json": {
+      "sha256": "90c812eaa063bad3622e0e53de1ea040ab13014eb8f63630971bc659f625502e",
+      "bytes": 13958
+    },
+    "docs/phase37/OPERATION_AND_ROLLBACK.md": {
+      "sha256": "bb19964d0e6e1ea712044c506bdba1721659c82ec47fe40b8e7e7b9634d3117a",
+      "bytes": 6851
+    },
+    "docs/phase37/PRESERVATION.json": {
+      "sha256": "30443710377410661f784f00c885c524b703ae6abb0a039e4ee18770a56ef4ce",
+      "bytes": 3155
+    },
+    "docs/phase37/QWEN_CONTROLLED_PLAN.json": {
+      "sha256": "c89d29984c12a44041f386399f7d1b2a9225427ba695845822eb0bb11a36467e",
+      "bytes": 1835
+    },
+    "docs/phase37/README.md": {
+      "sha256": "c40f571e675d1287b0dea7bed06a2e32d510a53d0df0b0b2b53ca0e089b4e799",
+      "bytes": 444
+    },
+    "docs/phase37/RESOURCES.json": {
+      "sha256": "813e7288e179a98903fd65e56ba86b6fc792c428c9fe20341c9bfae5bb6dab5a",
+      "bytes": 2756
+    },
+    "docs/phase37/SOURCE_CHANGES.json": {
+      "sha256": "7145cdc5619782a882f9817fbe43818410b2f9bad24ac264fb4d56f5951191e9",
+      "bytes": 4038
+    },
+    "docs/phase37/TEST_RESULTS.json": {
+      "sha256": "c15b3f97cc2e88c6d74a3fd1f044a097c06f4a5cb499343f6951c59017f726ca",
+      "bytes": 1591
+    },
+    "docs/phase37/automation-desktop.png": {
+      "sha256": "17ebedeed9a79045ca52f8f4f2709dc29e28fdc4e94e61e56f4d30a7634ca945",
+      "bytes": 282831
+    },
+    "docs/phase37/automation-mobile.png": {
+      "sha256": "ea7e43673689cbea67f1f53545b7bb379ebf3650b51a70fc796c126ff5789f3c",
+      "bytes": 231260
+    },
+    "docs/phase37/synthetic-frame.png": {
+      "sha256": "bc1690069d6594bd022a41cc50734949a6fe25b92fac2fc4e782f57387660cb0",
+      "bytes": 102943
+    },
+    "frontend/src/Automation37.tsx": {
+      "sha256": "0ecb0203c05154c699d97bc523ffde7fc465eb6a9f2ce6b1b60f806bf8b0dc40",
+      "bytes": 7017
+    },
+    "frontend/src/Production35.tsx": {
+      "sha256": "368cfb8e38c0ab5af3ea79b0c8a51612cf2ec1d627764eea10c06654783dc5b3",
+      "bytes": 9293
+    },
+    "frontend/tests/zz_automation37.spec.ts": {
+      "sha256": "af141ac869f37cb09a71509b8e74d37dd87a721c34e3a4741005ccd95853d7d3",
+      "bytes": 3786
+    },
+    "scripts/validate-phase37-editorial.py": {
+      "sha256": "fb83cde86c8c8efd1027cad184af6ca7892a778cc72ccfa9200b3418df8f60eb",
+      "bytes": 13760
+    },
+    "scripts/validate-phase37-isolated.py": {
+      "sha256": "c8c1a2ffc1e29977a6ee1dc58aeb35f68d43fba4f109518478075dabc64edd44",
+      "bytes": 5818
+    },
+    "scripts/validate-phase37-media.py": {
+      "sha256": "290b43443a339c393e60759bb301631e11a28065e79ba2122eaa7a97ec1308e6",
+      "bytes": 2436
+    }
+  },
+  "nominal_version": "0.3.5-dev",
+  "schema": "010_automation37"
+}

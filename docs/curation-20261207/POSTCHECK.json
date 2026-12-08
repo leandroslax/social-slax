@@ -1,0 +1,366 @@
+{
+  "deployed_version": "0.5.5",
+  "public": [
+    {
+      "path": "/",
+      "http_status": 200
+    },
+    {
+      "path": "/api/health/live",
+      "http_status": 200,
+      "body": {
+        "status": "ok",
+        "version": "0.5.5"
+      }
+    },
+    {
+      "path": "/api/health/ready",
+      "http_status": 200,
+      "body": {
+        "status": "ok"
+      }
+    },
+    {
+      "path": "/api/viral47/candidates",
+      "http_status": 401
+    },
+    {
+      "path": "/api/viral47/discovery-status",
+      "http_status": 401
+    },
+    {
+      "path": "/api/reshare48/jobs",
+      "http_status": 401
+    }
+  ],
+  "services": [
+    {
+      "name": "api",
+      "status": "running",
+      "health": "healthy"
+    },
+    {
+      "name": "web",
+      "status": "running",
+      "health": "healthy"
+    },
+    {
+      "name": "video-worker",
+      "status": "running",
+      "health": "healthy"
+    },
+    {
+      "name": "worker",
+      "status": "running",
+      "health": "healthy"
+    },
+    {
+      "name": "scheduler",
+      "status": "running",
+      "health": "healthy"
+    },
+    {
+      "name": "db",
+      "status": "running",
+      "health": "healthy"
+    },
+    {
+      "name": "redis",
+      "status": "running",
+      "health": "healthy"
+    }
+  ],
+  "other_projects": [
+    {
+      "name": "/smartpms-api",
+      "same_id": true,
+      "same_started_at": true,
+      "status": "running"
+    },
+    {
+      "name": "/smartpms-airflow-scheduler",
+      "same_id": true,
+      "same_started_at": true,
+      "status": "running"
+    },
+    {
+      "name": "/smartpms-airflow-dag-processor",
+      "same_id": true,
+      "same_started_at": true,
+      "status": "running"
+    },
+    {
+      "name": "/smartpms-airflow-apiserver",
+      "same_id": true,
+      "same_started_at": true,
+      "status": "running"
+    },
+    {
+      "name": "/smartpms-airflow-init",
+      "same_id": true,
+      "same_started_at": true,
+      "status": "exited"
+    },
+    {
+      "name": "/smartpms-airflow-triggerer",
+      "same_id": true,
+      "same_started_at": true,
+      "status": "running"
+    },
+    {
+      "name": "/smartpms-ollama",
+      "same_id": true,
+      "same_started_at": true,
+      "status": "running"
+    },
+    {
+      "name": "/smartpms-postgres",
+      "same_id": true,
+      "same_started_at": true,
+      "status": "running"
+    },
+    {
+      "name": "/zabbix-recovery-zabbix-server-1",
+      "same_id": true,
+      "same_started_at": true,
+      "status": "running"
+    },
+    {
+      "name": "/zabbix-recovery-zabbix-web-1",
+      "same_id": true,
+      "same_started_at": true,
+      "status": "running"
+    },
+    {
+      "name": "/zabbix-recovery-grafana-1",
+      "same_id": true,
+      "same_started_at": true,
+      "status": "running"
+    },
+    {
+      "name": "/zabbix-recovery-postgres-1",
+      "same_id": true,
+      "same_started_at": true,
+      "status": "running"
+    }
+  ],
+  "source_hashes_verified": 266,
+  "resources": {
+    "memory_kib": {
+      "MemTotal": 64770620,
+      "MemAvailable": 59690044,
+      "SwapTotal": 0,
+      "SwapFree": 0
+    },
+    "load_average": [
+      "0.10",
+      "0.35",
+      "0.44"
+    ],
+    "disk_used_bytes": 34798026752,
+    "disk_free_bytes": 484722987008,
+    "containers": [
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "e24c46c47255174cd74e8aa0cfa75f6d2b3b946b052f9edcbd21ccd9717cceac",
+        "ID": "e24c46c47255",
+        "MemPerc": "14.15%",
+        "MemUsage": "13.59MiB / 96MiB",
+        "Name": "slax-social-ohio-web-1",
+        "NetIO": "11.2kB / 12.7kB",
+        "PIDs": "17"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.09%",
+        "Container": "663f5702657871c7d512b89c0949b883bd6043b41a357d33825031f3c042b92b",
+        "ID": "663f57026578",
+        "MemPerc": "16.57%",
+        "MemUsage": "84.86MiB / 512MiB",
+        "Name": "slax-social-ohio-api-1",
+        "NetIO": "48.8kB / 52.1kB",
+        "PIDs": "3"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.03%",
+        "Container": "d2c9a5efdb69e14b74933e95e9046a57dc6217f02c46a89e905db9aabedc5f43",
+        "ID": "d2c9a5efdb69",
+        "MemPerc": "11.21%",
+        "MemUsage": "114.8MiB / 1GiB",
+        "Name": "slax-social-ohio-video-worker-1",
+        "NetIO": "6.01MB / 15.5MB",
+        "PIDs": "3"
+      },
+      {
+        "BlockIO": "0B / 164kB",
+        "CPUPerc": "0.05%",
+        "Container": "8b4cc0faa59f81b7e5eed391123d0b78bdf29085ccb5060f87a5d4e7fa91d42e",
+        "ID": "8b4cc0faa59f",
+        "MemPerc": "0.16%",
+        "MemUsage": "99.7MiB / 61.77GiB",
+        "Name": "smartpms-api",
+        "NetIO": "16.8MB / 52.6MB",
+        "PIDs": "17"
+      },
+      {
+        "BlockIO": "8.19kB / 51.4MB",
+        "CPUPerc": "2.47%",
+        "Container": "727e01755ea57b86eb9913dd822b3565ad535a86587f46d1a0bfa8d524290a43",
+        "ID": "727e01755ea5",
+        "MemPerc": "0.59%",
+        "MemUsage": "370.8MiB / 61.77GiB",
+        "Name": "smartpms-airflow-scheduler",
+        "NetIO": "10.1GB / 15.5GB",
+        "PIDs": "13"
+      },
+      {
+        "BlockIO": "0B / 14.5MB",
+        "CPUPerc": "0.44%",
+        "Container": "b0991cd17ccade4ce4e2c44d30cb44d8b4dc3626a62a8c97e3deb8662c4790b0",
+        "ID": "b0991cd17cca",
+        "MemPerc": "0.27%",
+        "MemUsage": "171.7MiB / 61.77GiB",
+        "Name": "smartpms-airflow-dag-processor",
+        "NetIO": "372MB / 379MB",
+        "PIDs": "3"
+      },
+      {
+        "BlockIO": "0B / 55.7MB",
+        "CPUPerc": "0.58%",
+        "Container": "9ac30f9905cad02a4eec683571cafca4b9cffabae10701e1d0e2efe04191bcbe",
+        "ID": "9ac30f9905ca",
+        "MemPerc": "0.55%",
+        "MemUsage": "347.6MiB / 61.77GiB",
+        "Name": "smartpms-airflow-apiserver",
+        "NetIO": "944MB / 965MB",
+        "PIDs": "7"
+      },
+      {
+        "BlockIO": "48.9MB / 0B",
+        "CPUPerc": "0.71%",
+        "Container": "7839fb22031b8bb749af181e837feeb7e27f8923e2b077f25e32b9a1213d955b",
+        "ID": "7839fb22031b",
+        "MemPerc": "63.84%",
+        "MemUsage": "245.1MiB / 384MiB",
+        "Name": "smartpms-airflow-triggerer",
+        "NetIO": "6.98MB / 13.2MB",
+        "PIDs": "8"
+      },
+      {
+        "BlockIO": "41kB / 523MB",
+        "CPUPerc": "0.00%",
+        "Container": "644a2e4038c28e0a1ba545f8945ed58152b8b400fa4fc406fc34203dafd8c24d",
+        "ID": "644a2e4038c2",
+        "MemPerc": "0.21%",
+        "MemUsage": "129.7MiB / 61.77GiB",
+        "Name": "smartpms-ollama",
+        "NetIO": "526MB / 1.75MB",
+        "PIDs": "18"
+      },
+      {
+        "BlockIO": "98.3kB / 29.3GB",
+        "CPUPerc": "1.02%",
+        "Container": "15d3d3094f987c11f44f65d986a8c2b10702d4a2b7f27892eca97a55086046e1",
+        "ID": "15d3d3094f98",
+        "MemPerc": "0.42%",
+        "MemUsage": "265MiB / 61.77GiB",
+        "Name": "smartpms-postgres",
+        "NetIO": "16.7GB / 13.3GB",
+        "PIDs": "16"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.00%",
+        "Container": "1cbbe054e3d571d398adbea7f51d05310e7ee766d1ba7609e15f9efc34e65fea",
+        "ID": "1cbbe054e3d5",
+        "MemPerc": "51.52%",
+        "MemUsage": "98.93MiB / 192MiB",
+        "Name": "slax-social-ohio-scheduler-1",
+        "NetIO": "5.13MB / 17.9MB",
+        "PIDs": "2"
+      },
+      {
+        "BlockIO": "0B / 0B",
+        "CPUPerc": "0.03%",
+        "Container": "4cb5f3f93082a2d32d93d74e0553faae9b31e007a89f14126ca4b27eca5c124b",
+        "ID": "4cb5f3f93082",
+        "MemPerc": "31.67%",
+        "MemUsage": "121.6MiB / 384MiB",
+        "Name": "slax-social-ohio-worker-1",
+        "NetIO": "137MB / 344MB",
+        "PIDs": "3"
+      },
+      {
+        "BlockIO": "242MB / 322MB",
+        "CPUPerc": "2.43%",
+        "Container": "e798f47e9714b74cf8f856b6257a15fc23b546b484a7a703a5445f59a74e3b30",
+        "ID": "e798f47e9714",
+        "MemPerc": "3.56%",
+        "MemUsage": "5.691MiB / 160MiB",
+        "Name": "slax-social-ohio-redis-1",
+        "NetIO": "723MB / 257MB",
+        "PIDs": "6"
+      },
+      {
+        "BlockIO": "0B / 95.3MB",
+        "CPUPerc": "0.00%",
+        "Container": "173a3fc167a21bb6a6944c6df01f78134bc54d8160bc547154431287c2ac4912",
+        "ID": "173a3fc167a2",
+        "MemPerc": "8.13%",
+        "MemUsage": "41.62MiB / 512MiB",
+        "Name": "slax-social-ohio-db-1",
+        "NetIO": "33.3MB / 40.3MB",
+        "PIDs": "9"
+      },
+      {
+        "BlockIO": "0B / 3.71MB",
+        "CPUPerc": "0.50%",
+        "Container": "e3a1cfc52c71b4e8c51f626ffbd5ee71d3cd87af3fb9105a7b17bf6221b0e300",
+        "ID": "e3a1cfc52c71",
+        "MemPerc": "0.24%",
+        "MemUsage": "153.8MiB / 61.77GiB",
+        "Name": "zabbix-recovery-zabbix-server-1",
+        "NetIO": "29GB / 1.53GB",
+        "PIDs": "77"
+      },
+      {
+        "BlockIO": "0B / 414kB",
+        "CPUPerc": "0.00%",
+        "Container": "1ae29a61b114bb31faf023d01b7eadf55087c41d4a9f9bbf253c4411d6f09526",
+        "ID": "1ae29a61b114",
+        "MemPerc": "0.11%",
+        "MemUsage": "71.3MiB / 61.77GiB",
+        "Name": "zabbix-recovery-zabbix-web-1",
+        "NetIO": "10GB / 3.96GB",
+        "PIDs": "18"
+      },
+      {
+        "BlockIO": "0B / 488MB",
+        "CPUPerc": "0.42%",
+        "Container": "a9e38caf537c0c15f7ac8ac61662ba553ac5ae6be8933b595b805eec19c311eb",
+        "ID": "a9e38caf537c",
+        "MemPerc": "1.26%",
+        "MemUsage": "797.6MiB / 61.77GiB",
+        "Name": "zabbix-recovery-grafana-1",
+        "NetIO": "3.46GB / 504MB",
+        "PIDs": "73"
+      },
+      {
+        "BlockIO": "0B / 32.6GB",
+        "CPUPerc": "0.14%",
+        "Container": "38fb54d7687db171ac9fab669f78478ed6c951a616b3c8fb2cab4927ab1f2bf3",
+        "ID": "38fb54d7687d",
+        "MemPerc": "0.52%",
+        "MemUsage": "329.2MiB / 61.77GiB",
+        "Name": "zabbix-recovery-postgres-1",
+        "NetIO": "2.44GB / 38.6GB",
+        "PIDs": "37"
+      }
+    ]
+  },
+  "nginx_active": "active",
+  "automatic_discovery": false,
+  "publication": false
+}

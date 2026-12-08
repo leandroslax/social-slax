@@ -1,0 +1,23 @@
+{
+  "isolated_validation": "GO_CONDICIONAL",
+  "production": "NO-GO",
+  "phase_fully_homologated": false,
+  "production_deployment_executed": false,
+  "production_migrations_executed": false,
+  "qwen_real_inference_calls": 0,
+  "paid_provider_calls": 0,
+  "real_social_publications": 0,
+  "production_version": "0.3.1",
+  "production_schema": "005_editorial",
+  "candidate_nominal_version": "0.3.5-dev",
+  "candidate_schema": "010_automation37",
+  "human_media_acceptance": "pending",
+  "remaining": [
+    "Human audiovisual quality acceptance",
+    "Long Beat/collection failure recovery/coexistence rehearsal",
+    "Real Meta contracts, rights mapping, transport and reconciliation",
+    "Qwen inference only after specific authorization",
+    "Final release images, representative restore, roles/grants and rollback validation"
+  ],
+  "next_phase_started": false
+}

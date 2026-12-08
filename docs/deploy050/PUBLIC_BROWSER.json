@@ -1,0 +1,29 @@
+{
+  "health": {
+    "status": "ok",
+    "version": "0.5.0"
+  },
+  "results": [
+    {
+      "name": "desktop",
+      "status": 200,
+      "image": {
+        "width": 1254,
+        "height": 1254,
+        "src": "/assets/editorial-ecosystem-D5hooeX2.png"
+      },
+      "no_overflow": true
+    },
+    {
+      "name": "mobile",
+      "status": 200,
+      "image": {
+        "width": 1254,
+        "height": 1254,
+        "src": "/assets/editorial-ecosystem-D5hooeX2.png"
+      },
+      "no_overflow": true
+    }
+  ],
+  "page_errors": []
+}

@@ -1,0 +1,19 @@
+{
+  "exit_code": 1,
+  "elapsed_seconds": 119.95,
+  "samples": 313,
+  "container_peaks": {
+    "dfa048b91ee319a50bb0b5c21f3115942fe0275e3b0b9d5d9e42381b59f339da": {
+      "cpu_peak_percent_one_core": 29.92859644125441,
+      "memory_peak_bytes": 87785472
+    },
+    "7d380a845105b417dc5f607dec8f79cd29ec2ca9c6a481d16855c4a5204964cc": {
+      "cpu_peak_percent_one_core": 115.8153296093303,
+      "memory_peak_bytes": 1079091200
+    }
+  },
+  "monitor_errors_or_pressure": [],
+  "minimum_mem_available_kib": 10873892,
+  "minimum_disk_free_bytes": 143016247296,
+  "original_containers_still_running": true
+}

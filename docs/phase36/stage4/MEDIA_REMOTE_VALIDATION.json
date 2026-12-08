@@ -1,0 +1,28 @@
+[
+  {
+    "file": "/opt/slax-social/private/development/slax-social-hom36-c4b856bb/media/av35/28f720ee-e665-4067-94e8-df056ab3cf2d/preview.mp4",
+    "sha256": "d7b6fffdcd99efe3ac4033f2476f24381ed1d328a829fd979024b54edf446683",
+    "hash_matches": true,
+    "full_decode_exit_code": 0,
+    "duration": 15.013333,
+    "width": 1080,
+    "height": 1920,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000,
+    "scope": "Previously generated isolated synthetic recovery video; read-only recheck"
+  },
+  {
+    "file": "/opt/slax-social/private/development/slax-social-hom36-c4b856bb/media/av35/fbee7715-0e07-44eb-a672-8f54b4fd3b8a/preview.mp4",
+    "sha256": "d7b6fffdcd99efe3ac4033f2476f24381ed1d328a829fd979024b54edf446683",
+    "hash_matches": true,
+    "full_decode_exit_code": 0,
+    "duration": 15.013333,
+    "width": 1080,
+    "height": 1920,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000,
+    "scope": "Previously generated isolated synthetic recovery video; read-only recheck"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "exit_code": 0,
+  "validation": {
+    "old_api_version": "0.3.1",
+    "schema": "011_stability38",
+    "sql_read_only": "on",
+    "old_user_count": 1,
+    "old_brief_query": true,
+    "responses": {
+      "/api/health/live": 200,
+      "/api/health/ready": 200,
+      "/api/auth/bootstrap": 200
+    },
+    "scope": "read smoke only; no writes/auth/render/migrator/rollback deployment"
+  },
+  "own_stopped": true
+}

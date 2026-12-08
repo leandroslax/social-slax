@@ -17,6 +17,9 @@ from app.videoapi import models as videoapi_models  # noqa: F401
 from app.social import models as social_models  # noqa: F401
 from app.youtube import models as youtube_models  # noqa: F401
 from app.viral47 import models as viral47_models  # noqa: F401
+from app.ai import models as ai_models  # noqa: F401
+from app.agents import models as agents_models  # noqa: F401
+from app.longcuts import models as longcuts_models  # noqa: F401
 from app.reshare48 import models as reshare48_models  # noqa: F401
 
 from app.accounts18 import models as account18_models  # noqa: F401

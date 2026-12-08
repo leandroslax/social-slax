@@ -1,0 +1,16 @@
+{
+  "remote_final_verification": "blocked_aws_expired",
+  "files": {
+    "README.md": "2148235cb3edb02801eadd1b9ba46c24cd8f3656f3a006db623830dfaed10bbe",
+    "ROADMAP.md": "244925d6ab35d72db4def5514fba3c299da49eb1017b1bf205c539cebcbfa626",
+    "ARCHITECTURE.md": "7f6254e016afc6cd661a433ee07667f6b5c456400a104fc15ebc7171c74e73af",
+    "DEPLOYMENT.md": "12f01cc405d1f9a5e17826529926e5d536efc879fdcb327362479fe35ad707c3",
+    "docs/RELATORIO_PROJETO.md": "a725e87ec74a11930ed016ce023d411893153424775fd4652cf8d997ba36268d",
+    "docs/RELATORIO_FASE3_4_SOCIAL_SLAX.md": "41f746564cf4d9f7668dc7ccd9a7cd7ca531fc5e237c545a2981e19242685325",
+    "docs/phase34/TECHNICAL_EVIDENCE.json": "7d85ef308b47a614c87fc29b105b170a2d833bb85fc59d532bd5c1de07398124",
+    "docs/phase34/TECHNICAL_CHANGESET.json": "feed4e90d47b0758b8425325188842652ce86976cbd134e6384f2aa0c295eb1b",
+    "docs/phase34/META_CONTRACTS.md": "d135cf90c1ec79c639bb42492bea9abfa30799dccbfe0aa6369b14802725e30c",
+    "docs/phase34/technical-instagram-desktop.png": "4fe499357112058eb4072c3fe63b0be3357c42debc02d5ecc7692d3d0b1cd8a6",
+    "docs/phase34/technical-queue-mobile.png": "27bb1dc0a2049190b3047e7a64c339bea33e30c0e75462536b2d8e14517004e5"
+  }
+}

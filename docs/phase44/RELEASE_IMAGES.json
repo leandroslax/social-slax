@@ -1,0 +1,43 @@
+{
+  "at_utc": "2026-11-07T19:59:32.334335+00:00",
+  "candidate": "0.4.1-rc1",
+  "schema": "014_videoapi44_cost_review",
+  "host": "EC2 i-0dce308878f46f79d / us-east-1a (build linux/amd64)",
+  "context_sha256": "0c8cd933c1740e9faeeada74a33e042d0c35a1b629665d7f6787e6f5dee8d207",
+  "images": [
+    {
+      "tag": "slax-social-api:0.4.1-rc1",
+      "id": "sha256:c464d7f5ebb741089e7f730735ad833d62097faff94918228e681f26aaf09e16",
+      "bytes": 322058355,
+      "created": "2026-11-07T19:36:50Z"
+    },
+    {
+      "tag": "slax-social-studio:0.4.1-rc1",
+      "id": "sha256:fe76248aabaef336b9249acb518687da6cfda2e4847e380b6c3e0ed32603e229",
+      "bytes": 989886222,
+      "created": "2026-11-07T19:37:25Z"
+    },
+    {
+      "tag": "slax-social-web:0.4.1-rc1",
+      "id": "sha256:4900b6ad8ee40177627234923d453ce0105eb01c5d4a80059b7a164cac36727a",
+      "bytes": 81988353,
+      "created": "2026-11-07T19:12:39Z"
+    }
+  ],
+  "sanity": {
+    "command": "python -c 'from app.main import app; print(app.version)' inside api image",
+    "output": "0.4.1-rc1"
+  },
+  "producao_intacta": {
+    "social_services": 8,
+    "version": "0.3.1",
+    "schema": "005_editorial",
+    "users": 1,
+    "articles": 163
+  },
+  "notas": [
+    "build executado em /opt/slax-social/private/development/phase44-v2/src com nice -n 15",
+    "imagem web reutilizou camadas idênticas (mesmo bundle), por isso o Created é anterior",
+    "nenhum container de produção foi substituído"
+  ]
+}

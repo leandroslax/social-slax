@@ -1,0 +1,20 @@
+{
+  "deployed_version": "0.5.4",
+  "previous_version": "0.5.3",
+  "updated_services": [
+    "api",
+    "web",
+    "video-worker"
+  ],
+  "health": {
+    "api": "healthy",
+    "web": "healthy",
+    "video-worker": "healthy"
+  },
+  "source_hashes_verified": 256,
+  "migration_executed": false,
+  "nginx_changed": false,
+  "publishing_enabled": false,
+  "alibaba_nonrenewing_cap_usd": 0.5,
+  "rollback_available": true
+}

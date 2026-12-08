@@ -1,0 +1,472 @@
+{
+  "at_utc": "2026-11-06T15:35:51.575052+00:00",
+  "containers": [
+    {
+      "name": "/slax-social-hom36-c4b856bb-rich-tools",
+      "id": "3f7513f74ecbc5008783ab1e476f2eb194ba2be01094848e817ba39a32dc98d9",
+      "started_at": "2026-11-06T15:13:04.667119912Z",
+      "state": "exited",
+      "health": null,
+      "restarts": 0
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-rich-db",
+      "id": "0c3dfefb825ab9de61d72dc105debdd53546653c1fc5df67ae0eb4b4df0d32e4",
+      "started_at": "2026-11-06T15:13:03.64475369Z",
+      "state": "exited",
+      "health": null,
+      "restarts": 0
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-worker-b",
+      "id": "6c9ae7263581aed67dd8c29cf7f5cb760bb336cb04c57bfb42ec0ccaf20185ea",
+      "started_at": "2026-11-06T14:51:21.56427208Z",
+      "state": "exited",
+      "health": null,
+      "restarts": 0
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-worker-a",
+      "id": "27b8e7567b7e2dd5c42861524f25cef6b11d52a3816988067a732e26952ebeb0",
+      "started_at": "2026-11-06T14:51:21.377109234Z",
+      "state": "exited",
+      "health": null,
+      "restarts": 0
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-tools",
+      "id": "bb9b771387021fac02d0ad5de3340d905520e8a1d990e9c74e775a766bbfd814",
+      "started_at": "2026-11-06T14:50:13.558486754Z",
+      "state": "exited",
+      "health": null,
+      "restarts": 0
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-redis",
+      "id": "b5d656c02b88bc2911176e2c6387e9611a8ffb9f9a3f0784240595f57cb84d6e",
+      "started_at": "2026-11-06T14:58:13.417566295Z",
+      "state": "exited",
+      "health": null,
+      "restarts": 0
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-db",
+      "id": "bbbf06f09457a39a14c0994edac3192b20bae5f8629557b0230d2699313ed955",
+      "started_at": "2026-11-06T14:50:10.89087638Z",
+      "state": "exited",
+      "health": null,
+      "restarts": 0
+    },
+    {
+      "name": "/slax-social-dev32-worker-1",
+      "id": "90850b9e5413bf5543a38a825462a4569b03cf3c5c159048d292b4111f2e6cd6",
+      "started_at": "2026-11-05T15:53:18.389797909Z",
+      "state": "exited",
+      "health": null,
+      "restarts": 0
+    },
+    {
+      "name": "/slax-social-dev32-db-1",
+      "id": "ec3f556c193631ced0268c5a4c87f2cf517300ad767673fc3e0e0928f9a04c57",
+      "started_at": "2026-11-05T17:40:07.359215334Z",
+      "state": "exited",
+      "health": "unhealthy",
+      "restarts": 0
+    },
+    {
+      "name": "/slax-social-dev32-redis-1",
+      "id": "fab176a91227f4ab562db68ceb95a0119056c29cf404d03f7a21b6d327f50987",
+      "started_at": "2026-11-05T17:40:07.193516127Z",
+      "state": "exited",
+      "health": "unhealthy",
+      "restarts": 0
+    },
+    {
+      "name": "/slax-social-worker-1",
+      "id": "f5190eb7b747d720386a84b1533adf6afccd41b82c73f525254c9dcd2e36f902",
+      "started_at": "2026-11-05T12:39:26.799048938Z",
+      "state": "running",
+      "health": "healthy",
+      "restarts": 0
+    },
+    {
+      "name": "/slax-social-web-1",
+      "id": "dc66a4a39cd955e50c420250d6d2efda070f57b64ee1ab4ebb043cf3864b55e7",
+      "started_at": "2026-11-05T12:39:17.050395662Z",
+      "state": "running",
+      "health": "healthy",
+      "restarts": 0
+    },
+    {
+      "name": "/slax-social-video-worker-1",
+      "id": "c35b31dfeb086c2355f94059da1728bdc7da6112897b9be1c4982abd39262023",
+      "started_at": "2026-11-05T12:38:56.296557304Z",
+      "state": "running",
+      "health": "healthy",
+      "restarts": 0
+    },
+    {
+      "name": "/slax-social-api-1",
+      "id": "ff0359c480f11b05a7f6af97ed1c59382a20f647e31a68cf25dcf485d2cfdd46",
+      "started_at": "2026-11-05T12:38:56.424024704Z",
+      "state": "running",
+      "health": "healthy",
+      "restarts": 0
+    },
+    {
+      "name": "/slax-social-scheduler-1",
+      "id": "9cb12b96afca4a186c7803a0e7f2f5977f1a671742ff3eb91cea4d6ea4a5efd4",
+      "started_at": "2026-11-05T12:38:56.545963705Z",
+      "state": "running",
+      "health": "healthy",
+      "restarts": 0
+    },
+    {
+      "name": "/slax-social-qwen-bridge-1",
+      "id": "17d245f28db79820b124a0ef7d1de526bbe25b52cd1dff17927017765a5ff8d8",
+      "started_at": "2026-11-05T12:38:56.209724085Z",
+      "state": "running",
+      "health": "healthy",
+      "restarts": 0
+    },
+    {
+      "name": "/slax-social-restore031-db-20261105",
+      "id": "e8d48fa6eca20eefab09b2ad45a9456eb65bc687f048ce4fe94f83199ba7d753",
+      "started_at": "2026-11-05T12:36:52.43918387Z",
+      "state": "exited",
+      "health": null,
+      "restarts": 0
+    },
+    {
+      "name": "/slax-social-dev311-worker-1",
+      "id": "751e4ae16fd4e5fe9c138610756ac07a4212897157bae656ddc6cb431e19ca6b",
+      "started_at": "2026-11-05T12:13:34.976386299Z",
+      "state": "exited",
+      "health": null,
+      "restarts": 0
+    },
+    {
+      "name": "/slax-social-dev311-db-1",
+      "id": "56d85b97a5af1accf510b7fdde821c4818e8e1f48a6d059cb115f3e22cb49b89",
+      "started_at": "2026-11-05T11:16:19.017286104Z",
+      "state": "exited",
+      "health": "unhealthy",
+      "restarts": 0
+    },
+    {
+      "name": "/slax-social-dev311-redis-1",
+      "id": "237a40acb1861dc79028ac371209daf6273a453e9221cfebcb673cbef9922b37",
+      "started_at": "2026-11-05T11:16:18.847506699Z",
+      "state": "exited",
+      "health": "unhealthy",
+      "restarts": 0
+    },
+    {
+      "name": "/slax-social-migrate-1",
+      "id": "1c77824467e749367f5c1435245a427ae80832597588817cdde0d77300c64ef4",
+      "started_at": "2026-11-04T19:29:07.357985452Z",
+      "state": "exited",
+      "health": null,
+      "restarts": 0
+    },
+    {
+      "name": "/slax-social-db-1",
+      "id": "8eac4f64100ed6498a6b91f5de04c072ebaedc7ec45a3f63c3b8ffb650c0697f",
+      "started_at": "2026-11-04T19:21:23.73088949Z",
+      "state": "running",
+      "health": "healthy",
+      "restarts": 0
+    },
+    {
+      "name": "/slax-social-redis-1",
+      "id": "8d741d99396330740771fdec0b392a0c6089e2263a9e8ade29c1233561bb1349",
+      "started_at": "2026-11-04T19:21:23.828619511Z",
+      "state": "running",
+      "health": "healthy",
+      "restarts": 0
+    },
+    {
+      "name": "/slax-operations-ui-dashboard-1",
+      "id": "14b50d6479b410495b93ec70d2d20a4066d4631076472b101be3613fb8a7c962",
+      "started_at": "2026-11-04T13:01:24.347759329Z",
+      "state": "running",
+      "health": "healthy",
+      "restarts": 0
+    },
+    {
+      "name": "/slax-prospective-research-observer-1",
+      "id": "35cb312895fa2af5190c25b19edad4072fb732333219a166a481b8d0dc83d9d1",
+      "started_at": "2026-11-04T13:01:24.167547766Z",
+      "state": "running",
+      "health": "healthy",
+      "restarts": 0
+    },
+    {
+      "name": "/smartpms-api",
+      "id": "5baecac433cf166e869bf502487481dbaa7806c27cc5ec10405b610b2dc0c3c2",
+      "started_at": "2026-11-02T16:44:24.459146245Z",
+      "state": "running",
+      "health": null,
+      "restarts": 0
+    },
+    {
+      "name": "/slax-paper-objective-watchdog-1",
+      "id": "cb466003c0213f1474269607136f7d754a38a0c8bb430eded2a2e72e65728dd8",
+      "started_at": "2026-11-02T16:07:06.575862953Z",
+      "state": "exited",
+      "health": null,
+      "restarts": 0
+    },
+    {
+      "name": "/slax-paper-observation-watchdog-1",
+      "id": "b57c5de831e171e0cfa37ff23856678d4dd0b73e67790d75d583ca95e317ef93",
+      "started_at": "2026-11-02T16:07:00.02153871Z",
+      "state": "exited",
+      "health": null,
+      "restarts": 0
+    },
+    {
+      "name": "/slax-operations-ui-data-exporter-1",
+      "id": "1ca70f88b7b9707331191b0ea23346e28f515562dd51f831de660507bfc277f8",
+      "started_at": "2026-11-02T13:09:21.988332858Z",
+      "state": "running",
+      "health": null,
+      "restarts": 0
+    },
+    {
+      "name": "/slax-paper-objective-objective-1",
+      "id": "1ee2c00df5a100cf2fdddb568a3aea0e382af75df1bca446adc6ee69b2fbc207",
+      "started_at": "2026-11-02T16:07:00.345617098Z",
+      "state": "exited",
+      "health": "unhealthy",
+      "restarts": 0
+    },
+    {
+      "name": "/slax-paper-observation-paper-1",
+      "id": "f7c04517af7ab66bfdc6c1f8f6b0bdc8340b1139bbf874143a6ebcbd5a4994c2",
+      "started_at": "2026-11-02T16:06:53.846593603Z",
+      "state": "exited",
+      "health": "unhealthy",
+      "restarts": 0
+    },
+    {
+      "name": "/slax-quantum-trading-freqtrade-1",
+      "id": "7117deb974cb37be4fdfd00e43eea6fda435ced6afd667a279d21a9cc94551bb",
+      "started_at": "2026-11-01T01:59:12.061755893Z",
+      "state": "running",
+      "health": "healthy",
+      "restarts": 0
+    },
+    {
+      "name": "/slax-analytics-airflow-triggerer-1",
+      "id": "31a315e2d86aaa6c746378de3436efcbc469c5b806a94ac37e5b5da0ee7e0e41",
+      "started_at": "2026-10-30T20:00:28.489355515Z",
+      "state": "running",
+      "health": "healthy",
+      "restarts": 0
+    },
+    {
+      "name": "/slax-analytics-airflow-scheduler-1",
+      "id": "a3ddaf83e404fcf4e369d69250794b39b38a4eb92ea5692d9450c969c5b4d92c",
+      "started_at": "2026-10-30T17:11:05.575105086Z",
+      "state": "running",
+      "health": "healthy",
+      "restarts": 0
+    },
+    {
+      "name": "/slax-analytics-airflow-apiserver-1",
+      "id": "72e2b54f25b7c314c21e52718b2d7faabf0dd9de4aaae813beca85d5ec42e1ef",
+      "started_at": "2026-10-30T15:56:06.399722556Z",
+      "state": "running",
+      "health": "healthy",
+      "restarts": 0
+    },
+    {
+      "name": "/slax-analytics-airflow-dag-processor-1",
+      "id": "27aff4302811f145842bd76803c180dd1b5df5c9612139980202124c6769a341",
+      "started_at": "2026-10-30T15:56:06.618257356Z",
+      "state": "running",
+      "health": "healthy",
+      "restarts": 0
+    },
+    {
+      "name": "/slax-analytics-airflow-init-1",
+      "id": "2e62bd409af822ec08049df7f8b38ff267ffcc8c00bd08e318a55bf57c701345",
+      "started_at": "2026-10-30T17:10:49.945243272Z",
+      "state": "exited",
+      "health": null,
+      "restarts": 0
+    },
+    {
+      "name": "/slax-analytics-postgres-1",
+      "id": "4a024a33219d69105536a4457e4af0e91fa6b9ec2d151e9cce0d09274d58b84b",
+      "started_at": "2026-10-30T15:37:00.929604084Z",
+      "state": "running",
+      "health": "healthy",
+      "restarts": 0
+    },
+    {
+      "name": "/robin-app-1",
+      "id": "2c2d4fcb9926c13141df327f518d0e47c181a7d11e87710c10c437ac41761a29",
+      "started_at": "2026-10-30T14:19:48.569351959Z",
+      "state": "running",
+      "health": null,
+      "restarts": 0
+    },
+    {
+      "name": "/robin-db-1",
+      "id": "9d4c95599a706601564a5cba8d24fef2f531f74f0757b0ab4d16bd649a23504d",
+      "started_at": "2026-10-30T14:19:38.145464151Z",
+      "state": "running",
+      "health": "healthy",
+      "restarts": 0
+    },
+    {
+      "name": "/robin-ollama-1",
+      "id": "81542f657eed6a0fde4ee4494ebf965bb7695bcfdca693fe9f26039df8fb1bd6",
+      "started_at": "2026-10-30T14:19:38.437688643Z",
+      "state": "running",
+      "health": null,
+      "restarts": 0
+    },
+    {
+      "name": "/gitea-gitea-1",
+      "id": "6aa0e3ce624d695f5ec38b94955311334a05b1edd8ae47694b9bc655635a3746",
+      "started_at": "2026-10-29T23:02:10.036114819Z",
+      "state": "running",
+      "health": null,
+      "restarts": 0
+    },
+    {
+      "name": "/vaultwarden-vaultwarden-1",
+      "id": "f2c4747ae840e5c85421d1d140e6274d7b181ce6ae71bc3541501b32edd95b38",
+      "started_at": "2026-10-29T14:03:00.629124298Z",
+      "state": "running",
+      "health": "healthy",
+      "restarts": 0
+    },
+    {
+      "name": "/slax-remote-access-backend-1",
+      "id": "76b92628536bfbda2299e4ade9afa3e84e6a30051c7dca34df455508e8a21ca6",
+      "started_at": "2026-10-27T19:16:26.807705044Z",
+      "state": "running",
+      "health": null,
+      "restarts": 0
+    },
+    {
+      "name": "/slax-remote-access-db-1",
+      "id": "e7976954480ae4daacd40a5226adc5de2af30aa27670fd2762cc3710f5c63e18",
+      "started_at": "2026-10-27T19:10:16.077114928Z",
+      "state": "running",
+      "health": null,
+      "restarts": 0
+    },
+    {
+      "name": "/polymarket-brasil-dashboard-1",
+      "id": "1d1a20b4b5d964255a7b46c24f9c8bd6200159e3df10adc125e86659924f9980",
+      "started_at": "2026-10-26T01:50:42.791489398Z",
+      "state": "exited",
+      "health": null,
+      "restarts": 0
+    },
+    {
+      "name": "/polymarket-brasil-collector-1",
+      "id": "c32fabf2b1a4c627434c3927d09d8522bd897eb4e6a0b9af064f825c171e06de",
+      "started_at": "2026-10-26T01:50:42.694772033Z",
+      "state": "exited",
+      "health": null,
+      "restarts": 0
+    },
+    {
+      "name": "/polymarket-brasil-db-1",
+      "id": "79c2d001a9e4c75099383e0d237c7528f9bcc7f68e8b614b5eda0ed9c733b015",
+      "started_at": "2026-10-26T01:50:42.565212218Z",
+      "state": "exited",
+      "health": "unhealthy",
+      "restarts": 0
+    },
+    {
+      "name": "/slax-quantum-ai",
+      "id": "d7b8c352057a8e7a726075dc1dcf2d7608ef727fcdc8c86c2c1c3437f5b06684",
+      "started_at": "2026-10-18T19:30:49.289065533Z",
+      "state": "exited",
+      "health": null,
+      "restarts": 0
+    },
+    {
+      "name": "/zabbix-recovery-zabbix-server-1",
+      "id": "57206bf54445cab124a55a2ee1e4f5e5704ed9eb60f58c06ec24a3b5477e0d5e",
+      "started_at": "2026-10-26T11:04:38.458713612Z",
+      "state": "running",
+      "health": null,
+      "restarts": 0
+    },
+    {
+      "name": "/zabbix-recovery-grafana-1",
+      "id": "9527a8b9b0ce3f405b361578ff854febb50a0a0c3d480857f9f514e9ce161980",
+      "started_at": "2026-10-26T11:04:38.519458265Z",
+      "state": "running",
+      "health": null,
+      "restarts": 0
+    },
+    {
+      "name": "/zabbix-recovery-zabbix-web-1",
+      "id": "e923d4ab22bf48be77b23529c3274bc610dc1f12a44ec8283e966c05e674f0c6",
+      "started_at": "2026-10-26T11:04:38.472472452Z",
+      "state": "running",
+      "health": "healthy",
+      "restarts": 0
+    },
+    {
+      "name": "/zabbix-recovery-postgres-1",
+      "id": "260ece1ce4fa768ff0b169aac537ada7eabf3f13649d26ad1982781418de7d33",
+      "started_at": "2026-10-26T11:04:38.51379145Z",
+      "state": "running",
+      "health": "healthy",
+      "restarts": 0
+    },
+    {
+      "name": "/open-webui",
+      "id": "a2098ffb56be0711c758dcdb6512366a5ec938e8d1dd3b3cf99acb8766d1f7f6",
+      "started_at": "2026-10-19T13:20:33.482568375Z",
+      "state": "exited",
+      "health": "unhealthy",
+      "restarts": 0
+    }
+  ],
+  "units": {
+    "nginx": "MainPID=2383149\nNRestarts=0\nActiveState=active\nActiveEnterTimestamp=Wed 2026-11-04 06:42:26 UTC\n",
+    "qwen-server": "MainPID=1654762\nNRestarts=0\nActiveState=active\nActiveEnterTimestamp=Fri 2026-10-30 16:40:31 UTC\n",
+    "openjarvis": "MainPID=1280\nNRestarts=0\nActiveState=active\nActiveEnterTimestamp=Mon 2026-10-26 11:04:33 UTC\n"
+  },
+  "health": {
+    "live": {
+      "status": 200,
+      "version": "0.3.1"
+    },
+    "ready": {
+      "status": 200
+    },
+    "qwen": {
+      "status": 200
+    },
+    "openjarvis": {
+      "status": 200
+    }
+  },
+  "nginx_hashes": {
+    "/etc/nginx/nginx.conf": "48c6a4ec1e1fd28ccf968490f07e34a1d7f755793b2108a3ed8670b1ee2a0aa2",
+    "/etc/nginx/sites-enabled/monitoramento.slax.com.br": "07edcc12bfb464fe3de34675d43040691a27ac34f4af6560671b8f85863d535a",
+    "/etc/nginx/sites-enabled/analytics.slax.com.br": "ddfd1b469bb7f3aa708e6a7ff30044bd176781ecd22d7e7315ff1169b96c13cb",
+    "/etc/nginx/sites-enabled/music.slax.com.br": "a356c2244917102068c81f398e7555f100640068699e1c0b2d5d89c32f3eaf62",
+    "/etc/nginx/sites-enabled/ai.slax.com.br": "cd4ef17adf5dff7e7f8539c84ed3c25c9d1b1c9b0a60e61fd67c3a83490f9a29",
+    "/etc/nginx/sites-enabled/trade.slax.com.br": "f109870f37b4d4e392a99b3a16404b2dfc4c7ce86d633176ffe949ab56053052",
+    "/etc/nginx/sites-enabled/gitea.slax.com.br": "81dcc08831104850374fc1341950d23e180e9b3e5b4d5e9aca4bd67096f0bfcb",
+    "/etc/nginx/sites-enabled/wallet.slax.com.br": "02967ccec5a5b071f757490b920e2374c968625497dff1cee674f2e683a30a24",
+    "/etc/nginx/sites-enabled/dark.slax.com.br": "f64c7ee55431e1e8d40f93ab3fc42a4ebe393be97ae8d8850a59b04404522d45",
+    "/etc/nginx/sites-enabled/social.slax.com.br": "a4dfac193be98cf20445db73d17e214f564a69eb3b78e4f6420457b7713c7e0f"
+  },
+  "qwen_inference_requests_sent": 0,
+  "paid_calls": 0,
+  "external_write_calls": 0
+}

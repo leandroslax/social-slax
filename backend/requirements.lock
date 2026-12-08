@@ -138,3 +138,7 @@ wcwidth==0.9.4
 
 cryptography==46.0.3
 python-multipart==0.0.20
+yt-dlp==2026.12.6
+bgutil-ytdlp-pot-provider==2.0.2
+faster-whisper==1.2.1
+av==12.3.0

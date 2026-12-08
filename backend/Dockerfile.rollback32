@@ -1,0 +1,4 @@
+# Compatibility artifact only: keeps 0.3.1 runtime and typed new plan fields.
+ARG ROLLBACK_BASE=slax-social-api:0.3.1
+FROM ${ROLLBACK_BASE}
+COPY --chown=slax:slax app/audiovisual/contracts.py /app/app/audiovisual/contracts.py

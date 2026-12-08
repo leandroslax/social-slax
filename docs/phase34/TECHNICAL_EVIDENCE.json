@@ -1,0 +1,87 @@
+{
+  "candidate": "0.3.4-dev",
+  "isolated_schema": "008_instagram_editorial",
+  "production": {
+    "version": "0.3.1",
+    "schema": "005_editorial",
+    "table_count": 22
+  },
+  "final_health": {
+    "baseline_count": 29,
+    "current_count": 29,
+    "original_ids_and_start_unchanged": true,
+    "shared_processes_unchanged": true,
+    "social_health": {
+      "worker": "healthy",
+      "web": "healthy",
+      "video-worker": "healthy",
+      "api": "healthy",
+      "scheduler": "healthy",
+      "qwen-bridge": "healthy",
+      "db": "healthy",
+      "redis": "healthy"
+    },
+    "temporary_remaining": 0
+  },
+  "host_health": {
+    "qwen_http_health": 200,
+    "openjarvis_http_health": 200,
+    "disk_free_gib": 133.19,
+    "memory": {
+      "MemAvailable": 12088740,
+      "SwapTotal": 16777208,
+      "SwapFree": 7863928
+    },
+    "load": [
+      0.6455078125,
+      0.68505859375,
+      0.67626953125
+    ]
+  },
+  "readiness": "ok",
+  "final_python_tests": {
+    "passed": 235,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 50.42
+  },
+  "postgres_checks": 13,
+  "full_browser_flows_passed": 3,
+  "affected_browser_retest_passed": 1,
+  "final_build_seconds": 5.74,
+  "resource_rerun": {
+    "exit_code": 0,
+    "elapsed_seconds": 63.97,
+    "samples": 168,
+    "container_peaks": {
+      "d5846c48bef6a71b0794b6d4d9e3002d593ce0fbc0bdfb9ad4dfaa69c7791a85": {
+        "cpu_peak_percent_one_core": 27.965621822893596,
+        "memory_peak_bytes": 81043456
+      },
+      "8939f35a798f4ed4b964f7e33e0ccee681d30ae862b71bc015ecd978846f328d": {
+        "cpu_peak_percent_one_core": 120.79265642887005,
+        "memory_peak_bytes": 180146176
+      }
+    },
+    "monitor_errors_or_pressure": [],
+    "minimum_mem_available_kib": 11435956,
+    "minimum_disk_free_bytes": 143015456768,
+    "original_containers_still_running": true
+  },
+  "real_meta_calls": 0,
+  "paid_calls": 0,
+  "qwen_inferences": 0,
+  "published_real": 0,
+  "production_migrations": 0,
+  "production_deployments": 0,
+  "existing_service_restarts": 0,
+  "meta_contract_fully_revalidated": false,
+  "credentials_available": false,
+  "phase_integrally_complete": false,
+  "final_remote_source_hash_verification": "blocked_aws_session_expired_after_one_model_format_difference",
+  "last_model_sync_command": "fa0b1590-48fa-46c9-8f6e-3e04a3a1de21",
+  "last_model_sync_completion_confirmed": false,
+  "final_ec2_artifact_transfer_completed": false,
+  "local_screenshots_pending_regeneration": false,
+  "local_final_frontend_flow": "passed"
+}

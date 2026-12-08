@@ -1,0 +1,20 @@
+{
+  "version": "0.5.4",
+  "authenticated": false,
+  "rows": [
+    {
+      "viewport": "desktop",
+      "status": 200,
+      "login_form": true,
+      "horizontal_overflow": false,
+      "js_errors": []
+    },
+    {
+      "viewport": "mobile",
+      "status": 200,
+      "login_form": true,
+      "horizontal_overflow": false,
+      "js_errors": []
+    }
+  ]
+}

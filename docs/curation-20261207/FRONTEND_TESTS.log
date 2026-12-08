@@ -1,0 +1,27 @@
+
+added 71 packages in 3s
+npm notice
+npm notice New major version of npm available! 10.9.3 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+
+> slax-social@0.5.5 build
+> tsc -b && vite build
+
+vite v6.4.5 building for production...
+transforming...
+✓ 1651 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                   0.57 kB │ gzip:   0.38 kB
+dist/assets/editorial-ecosystem-D5hooeX2.png  2,673.67 kB
+dist/assets/index-D0VxfAh6.css                   44.23 kB │ gzip:  10.27 kB
+dist/assets/index-DQ372g51.js                   460.85 kB │ gzip: 133.46 kB
+✓ built in 4.28s
+
+Running 2 tests using 1 worker
+
+[1A[2K[1/2] tests/curation-ui.spec.ts:2:31 › curadoria e descrição sem publicação 1440
+[1A[2K[2/2] tests/curation-ui.spec.ts:2:31 › curadoria e descrição sem publicação 390
+[1A[2K  2 passed (7.7s)

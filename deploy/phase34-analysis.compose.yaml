@@ -1,0 +1,32 @@
+# Temporary analysis/test tools only. No service restart, migrations or egress.
+name: slax-social-analysis34
+services:
+  tools:
+    image: slax-social-development:phase32
+    working_dir: /workspace/backend
+    environment:
+      ENVIRONMENT: test
+      PYTHONPATH: /workspace/private/python34:/workspace/backend
+      SLAX_TEST_PYTHON: python
+      ORIGIN: http://testserver
+      DATABASE_URL: sqlite:////tmp/slax34.db
+      REDIS_URL: redis://127.0.0.1:6379/15
+      PRO_PAID_ENABLED: 'false'
+      PRO_MEDIA_ROOT: /workspace/private/professional34
+      AV_QWEN_ENABLED: 'false'
+      AV_QWEN_REAL_AUTHORIZED: 'false'
+      AV_LOCAL_FIXTURE_RENDER: 'true'
+      AV_GENERATION_ROOT: /workspace/private/audiovisual34
+      PLAYWRIGHT_CHROMIUM_EXECUTABLE: /usr/bin/chromium
+      XDG_CONFIG_HOME: /tmp/chromium-config
+      XDG_CACHE_HOME: /tmp/chromium-cache
+    volumes: ['..:/workspace']
+    network_mode: none
+    mem_limit: 1536m
+    cpus: 1.0
+    pids_limit: 512
+    shm_size: 256m
+    read_only: true
+    security_opt: [no-new-privileges:true]
+    cap_drop: [ALL]
+    tmpfs: ['/tmp:size=256m,mode=1777']

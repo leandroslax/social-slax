@@ -1,0 +1,487 @@
+{
+  "folder": "/Users/leandrosantos/Documents/ChatGPT/Social/private/phase37/media-c6fd9c18",
+  "results": [
+    {
+      "file": "76ddfc7d-80ee-4daf-b418-89aa97691500/preview.mp4",
+      "sha256": "3cd5b9804ec0a06a5ae264e1edadefe327af4e7e4b84f1a17c58b9c629f6845f",
+      "bytes": 2197433,
+      "quality": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 15.012667,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "fps": 24.0,
+        "full_decode_validated": true
+      },
+      "caption_timing": "proportional_groups_within_measured_segment_speech_not_word_alignment",
+      "pacing": {
+        "measured_speech_seconds": 13.418911000000001,
+        "tempo": 0.8945940666666667,
+        "artificial_padding_seconds": 0,
+        "scene_lengths": [
+          2.4707742677479563,
+          8.851504045298459,
+          3.6777216869535834
+        ]
+      },
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.471,
+          "text": "Confira o que as fontes registram."
+        },
+        {
+          "start": 2.471,
+          "end": 5.421,
+          "text": "A fonte registra: Esta demonstração utiliza"
+        },
+        {
+          "start": 5.421,
+          "end": 8.372,
+          "text": "apenas formas gráficas originais e narração"
+        },
+        {
+          "start": 8.372,
+          "end": 11.322,
+          "text": "sintética autorizada."
+        },
+        {
+          "start": 11.322,
+          "end": 13.161,
+          "text": "Consulte as fontes e os limites"
+        },
+        {
+          "start": 13.161,
+          "end": 15.0,
+          "text": "desta informação."
+        }
+      ],
+      "tts": "macos-say",
+      "soundtrack": "none",
+      "rights": "original_synthetic_demo_only",
+      "synthetic_media": true,
+      "synthetic_script": true,
+      "demo_only": true,
+      "real_video_file_created": true,
+      "human_approval": false,
+      "publish_enabled": false,
+      "paid_calls": 0,
+      "processing_ms": 6762,
+      "elapsed_seconds": 6.764,
+      "requested_seconds": 15,
+      "path": "/Users/leandrosantos/Documents/ChatGPT/Social/private/phase37/media-c6fd9c18/76ddfc7d-80ee-4daf-b418-89aa97691500/preview.mp4",
+      "user_cpu_seconds": 6.853626,
+      "system_cpu_seconds": 0.502995,
+      "largest_child_max_rss_bytes": 142442496
+    },
+    {
+      "file": "c18fabe3-e8f6-4ca3-841e-a7152cec51c1/preview.mp4",
+      "sha256": "b3794d3c2805af248f5a6f3eead03687f8e8bc87a3af231c6a2be166356bec9c",
+      "bytes": 2599454,
+      "quality": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 30.004333,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "fps": 24.0,
+        "full_decode_validated": true
+      },
+      "caption_timing": "proportional_groups_within_measured_segment_speech_not_word_alignment",
+      "pacing": {
+        "measured_speech_seconds": 30.228797999999998,
+        "tempo": 1.0076265999999998,
+        "artificial_padding_seconds": 0,
+        "scene_lengths": [
+          2.193610212354458,
+          12.845434012956785,
+          11.695789888833822,
+          3.2651658858549397
+        ]
+      },
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.194,
+          "text": "Confira o que as fontes registram."
+        },
+        {
+          "start": 2.194,
+          "end": 4.763,
+          "text": "Este é um ensaio técnico, sem"
+        },
+        {
+          "start": 4.763,
+          "end": 7.332,
+          "text": "notícia real. As cenas utilizam cores"
+        },
+        {
+          "start": 7.332,
+          "end": 9.901,
+          "text": "e formas originais. A voz em"
+        },
+        {
+          "start": 9.901,
+          "end": 12.47,
+          "text": "português brasileiro foi criada localmente com"
+        },
+        {
+          "start": 12.47,
+          "end": 15.039,
+          "text": "autorização para esta demonstração."
+        },
+        {
+          "start": 15.039,
+          "end": 17.378,
+          "text": "As legendas acompanham grupos de palavras"
+        },
+        {
+          "start": 17.378,
+          "end": 19.717,
+          "text": "dentro do tempo medido da fala."
+        },
+        {
+          "start": 19.717,
+          "end": 22.057,
+          "text": "A revisão humana deve conferir clareza,"
+        },
+        {
+          "start": 22.057,
+          "end": 24.396,
+          "text": "pronúncia e ritmo antes de aprovar"
+        },
+        {
+          "start": 24.396,
+          "end": 26.735,
+          "text": "qualquer uso do material."
+        },
+        {
+          "start": 26.735,
+          "end": 28.367,
+          "text": "Consulte as fontes e os limites"
+        },
+        {
+          "start": 28.367,
+          "end": 30.0,
+          "text": "desta informação."
+        }
+      ],
+      "tts": "macos-say",
+      "soundtrack": "none",
+      "rights": "original_synthetic_demo_only",
+      "synthetic_media": true,
+      "synthetic_script": true,
+      "demo_only": true,
+      "real_video_file_created": true,
+      "human_approval": false,
+      "publish_enabled": false,
+      "paid_calls": 0,
+      "processing_ms": 10279,
+      "elapsed_seconds": 10.279,
+      "requested_seconds": 30,
+      "path": "/Users/leandrosantos/Documents/ChatGPT/Social/private/phase37/media-c6fd9c18/c18fabe3-e8f6-4ca3-841e-a7152cec51c1/preview.mp4",
+      "user_cpu_seconds": 12.942929999999999,
+      "system_cpu_seconds": 0.522399,
+      "largest_child_max_rss_bytes": 153501696
+    },
+    {
+      "file": "d68060fe-9f32-419e-8cd9-926469a82d87/preview.mp4",
+      "sha256": "4470a852567c995241b7404de6b8086cafb02f97fc0dbf1da94bdd93df40a13e",
+      "bytes": 3890395,
+      "quality": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 45.007,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "fps": 24.0,
+        "full_decode_validated": true
+      },
+      "caption_timing": "proportional_groups_within_measured_segment_speech_not_word_alignment",
+      "pacing": {
+        "measured_speech_seconds": 43.647619,
+        "tempo": 0.9699470888888888,
+        "artificial_padding_seconds": 0,
+        "scene_lengths": [
+          2.278825335237645,
+          13.344440277486843,
+          12.150135955869667,
+          13.834590725326851,
+          3.3920077060789966
+        ]
+      },
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.279,
+          "text": "Confira o que as fontes registram."
+        },
+        {
+          "start": 2.279,
+          "end": 4.948,
+          "text": "Este é um ensaio técnico, sem"
+        },
+        {
+          "start": 4.948,
+          "end": 7.617,
+          "text": "notícia real. As cenas utilizam cores"
+        },
+        {
+          "start": 7.617,
+          "end": 10.285,
+          "text": "e formas originais. A voz em"
+        },
+        {
+          "start": 10.285,
+          "end": 12.954,
+          "text": "português brasileiro foi criada localmente com"
+        },
+        {
+          "start": 12.954,
+          "end": 15.623,
+          "text": "autorização para esta demonstração."
+        },
+        {
+          "start": 15.623,
+          "end": 18.053,
+          "text": "As legendas acompanham grupos de palavras"
+        },
+        {
+          "start": 18.053,
+          "end": 20.483,
+          "text": "dentro do tempo medido da fala."
+        },
+        {
+          "start": 20.483,
+          "end": 22.913,
+          "text": "A revisão humana deve conferir clareza,"
+        },
+        {
+          "start": 22.913,
+          "end": 25.343,
+          "text": "pronúncia e ritmo antes de aprovar"
+        },
+        {
+          "start": 25.343,
+          "end": 27.773,
+          "text": "qualquer uso do material."
+        },
+        {
+          "start": 27.773,
+          "end": 30.54,
+          "text": "Nenhuma publicação externa ocorre neste teste."
+        },
+        {
+          "start": 30.54,
+          "end": 33.307,
+          "text": "Aprovar um roteiro não autoriza publicar"
+        },
+        {
+          "start": 33.307,
+          "end": 36.074,
+          "text": "um vídeo. Fontes, direitos e decisões"
+        },
+        {
+          "start": 36.074,
+          "end": 38.841,
+          "text": "precisam continuar válidos durante todo o"
+        },
+        {
+          "start": 38.841,
+          "end": 41.608,
+          "text": "fluxo editorial."
+        },
+        {
+          "start": 41.608,
+          "end": 43.304,
+          "text": "Consulte as fontes e os limites"
+        },
+        {
+          "start": 43.304,
+          "end": 45.0,
+          "text": "desta informação."
+        }
+      ],
+      "tts": "macos-say",
+      "soundtrack": "none",
+      "rights": "original_synthetic_demo_only",
+      "synthetic_media": true,
+      "synthetic_script": true,
+      "demo_only": true,
+      "real_video_file_created": true,
+      "human_approval": false,
+      "publish_enabled": false,
+      "paid_calls": 0,
+      "processing_ms": 14134,
+      "elapsed_seconds": 14.134,
+      "requested_seconds": 45,
+      "path": "/Users/leandrosantos/Documents/ChatGPT/Social/private/phase37/media-c6fd9c18/d68060fe-9f32-419e-8cd9-926469a82d87/preview.mp4",
+      "user_cpu_seconds": 19.011333000000004,
+      "system_cpu_seconds": 0.66442,
+      "largest_child_max_rss_bytes": 153501696
+    },
+    {
+      "file": "ebdd4815-27f9-4afd-bed4-f32e9177536e/preview.mp4",
+      "sha256": "5b95826e3072869cc8c4d0e83bf884dbf21cd329c5a56677844014cf3774de43",
+      "bytes": 4833291,
+      "quality": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 60.010667,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "fps": 23.98332175121612,
+        "full_decode_validated": true
+      },
+      "caption_timing": "proportional_groups_within_measured_segment_speech_not_word_alignment",
+      "pacing": {
+        "measured_speech_seconds": 56.289024999999995,
+        "tempo": 0.9381504166666665,
+        "artificial_padding_seconds": 0,
+        "scene_lengths": [
+          2.3560614169458436,
+          13.79672254049524,
+          12.561939738696843,
+          14.303485626194451,
+          13.474817870801637,
+          3.506972806865993
+        ]
+      },
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.356,
+          "text": "Confira o que as fontes registram."
+        },
+        {
+          "start": 2.356,
+          "end": 5.115,
+          "text": "Este é um ensaio técnico, sem"
+        },
+        {
+          "start": 5.115,
+          "end": 7.875,
+          "text": "notícia real. As cenas utilizam cores"
+        },
+        {
+          "start": 7.875,
+          "end": 10.634,
+          "text": "e formas originais. A voz em"
+        },
+        {
+          "start": 10.634,
+          "end": 13.393,
+          "text": "português brasileiro foi criada localmente com"
+        },
+        {
+          "start": 13.393,
+          "end": 16.153,
+          "text": "autorização para esta demonstração."
+        },
+        {
+          "start": 16.153,
+          "end": 18.665,
+          "text": "As legendas acompanham grupos de palavras"
+        },
+        {
+          "start": 18.665,
+          "end": 21.178,
+          "text": "dentro do tempo medido da fala."
+        },
+        {
+          "start": 21.178,
+          "end": 23.69,
+          "text": "A revisão humana deve conferir clareza,"
+        },
+        {
+          "start": 23.69,
+          "end": 26.202,
+          "text": "pronúncia e ritmo antes de aprovar"
+        },
+        {
+          "start": 26.202,
+          "end": 28.715,
+          "text": "qualquer uso do material."
+        },
+        {
+          "start": 28.715,
+          "end": 31.575,
+          "text": "Nenhuma publicação externa ocorre neste teste."
+        },
+        {
+          "start": 31.575,
+          "end": 34.436,
+          "text": "Aprovar um roteiro não autoriza publicar"
+        },
+        {
+          "start": 34.436,
+          "end": 37.297,
+          "text": "um vídeo. Fontes, direitos e decisões"
+        },
+        {
+          "start": 37.297,
+          "end": 40.158,
+          "text": "precisam continuar válidos durante todo o"
+        },
+        {
+          "start": 40.158,
+          "end": 43.018,
+          "text": "fluxo editorial."
+        },
+        {
+          "start": 43.018,
+          "end": 45.713,
+          "text": "O arquivo vertical permite testar reprodução"
+        },
+        {
+          "start": 45.713,
+          "end": 48.408,
+          "text": "e download autenticado. Esta amostra não"
+        },
+        {
+          "start": 48.408,
+          "end": 51.103,
+          "text": "representa uma reportagem e não oferece"
+        },
+        {
+          "start": 51.103,
+          "end": 53.798,
+          "text": "evidência de veracidade sobre acontecimentos do"
+        },
+        {
+          "start": 53.798,
+          "end": 56.493,
+          "text": "mundo real."
+        },
+        {
+          "start": 56.493,
+          "end": 58.247,
+          "text": "Consulte as fontes e os limites"
+        },
+        {
+          "start": 58.247,
+          "end": 60.0,
+          "text": "desta informação."
+        }
+      ],
+      "tts": "macos-say",
+      "soundtrack": "none",
+      "rights": "original_synthetic_demo_only",
+      "synthetic_media": true,
+      "synthetic_script": true,
+      "demo_only": true,
+      "real_video_file_created": true,
+      "human_approval": false,
+      "publish_enabled": false,
+      "paid_calls": 0,
+      "processing_ms": 18156,
+      "elapsed_seconds": 18.157,
+      "requested_seconds": 60,
+      "path": "/Users/leandrosantos/Documents/ChatGPT/Social/private/phase37/media-c6fd9c18/ebdd4815-27f9-4afd-bed4-f32e9177536e/preview.mp4",
+      "user_cpu_seconds": 24.943859999999994,
+      "system_cpu_seconds": 0.7967540000000002,
+      "largest_child_max_rss_bytes": 153501696
+    }
+  ]
+}

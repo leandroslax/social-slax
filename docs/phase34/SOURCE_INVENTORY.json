@@ -1,0 +1,1642 @@
+{
+  "method": "Full byte read and Python AST inventory; targeted semantic review of integration/security modules. Not exhaustive security certification.",
+  "files": {
+    "backend/Dockerfile.rollback32": {
+      "sha256": "1af1a10658b13f6cd96e72e29cb4c1816eaf42f884d5b5e1bacf920d3b169e9e",
+      "lines": 4
+    },
+    "backend/Dockerfile.professional": {
+      "sha256": "ec6cdeb649ecca5ac6571fda1f1bd0c18d85b14e06165512c3cc3c7c85f3472e",
+      "lines": 11
+    },
+    "backend/Dockerfile.dev32": {
+      "sha256": "79557a19936ee80085cb27fcdb7b5a242c4affc165830455045f1f3458f55d41",
+      "lines": 4
+    },
+    "backend/Dockerfile.dev311": {
+      "sha256": "2beb2efc3e944bb2a2e445a9572e204a1690ee221ffa069c8c333981fe482cc1",
+      "lines": 11
+    },
+    "deploy/phase311-release.overlay.yaml": {
+      "sha256": "9dda49976d31c003706fbeaa879c4d825ab102ba473d80bd8a9ccdbd8186d4a7",
+      "lines": 16
+    },
+    "deploy/phase33-production.proposed.yaml": {
+      "sha256": "b6a7a97be9c36d195e83c82bc0cdbe293eb98acd4af78b84e654dca2a7bdeab3",
+      "lines": 31
+    },
+    "deploy/phase311-dev.compose.yaml": {
+      "sha256": "a2031d65c9b4afe78eae8d84451e934c67d2f736347fbf17887f3517cf192de6",
+      "lines": 75
+    },
+    "deploy/social.slax.com.br.conf": {
+      "sha256": "a4dfac193be98cf20445db73d17e214f564a69eb3b78e4f6420457b7713c7e0f",
+      "lines": 26
+    },
+    "deploy/social.slax.com.br.http.conf": {
+      "sha256": "9b9116fc71a6e6a9bb092610e93cb84d6f747cb08f96de4d759431e6832acdd8",
+      "lines": 9
+    },
+    "deploy/phase32-dev.compose.yaml": {
+      "sha256": "32176c1d8200e0e0e899aeb2df252566bc41803a078c54e810bff4008f586501",
+      "lines": 92
+    },
+    "deploy/init-db.sh": {
+      "sha256": "19dda8444eb5bdf785b807a7dba7f0080e980f96806fd13b53b3f88089a4f2c1",
+      "lines": 8
+    },
+    "deploy/phase35-isolated.compose.yaml": {
+      "sha256": "b3cfcd293c1cf35482b654b3533d7c253b20240e5f10f1835e5eee2ecce1bf0d",
+      "lines": 21
+    },
+    "deploy/phase34-analysis.compose.yaml": {
+      "sha256": "25bc4b584b48bab7187afa623aa6a0be5878f4057af3fda410f75ce0bbd87b7d",
+      "lines": 32
+    },
+    "scripts/monitor-phase311.py": {
+      "sha256": "a43e783e74536473e00602f5da6be5a2f4db05543c7f84caa98ab6ac31e91a28",
+      "lines": 79
+    },
+    "scripts/verify-phase311-pg.py": {
+      "sha256": "a3e570dfb76e80a1a85ad41b2b32a4766bd171259f5e64b49c0a459d9998c682",
+      "lines": 467
+    },
+    "scripts/validate-phase34-environment.py": {
+      "sha256": "b28f9f6a87c3a1f5baf1c2ac052dfbbcee1574264391d517d09052f0dcc4ca82",
+      "lines": 274
+    },
+    "scripts/verify-phase31-migration.py": {
+      "sha256": "2c360594c955d93c5af6711669271d3ac21041dd9ea4228caccda93474da0ad9",
+      "lines": 45
+    },
+    "scripts/backup-verify-phase3.sh": {
+      "sha256": "55bbeb67889ba0eb786541f304764e273332b2c1e0ac2871bc164715f3f0b590",
+      "lines": 24
+    },
+    "scripts/verify-phase3-restored.py": {
+      "sha256": "47af361756e1dc857bea219fd237b49b4957bf0a3297bf7830980265caf2666d",
+      "lines": 222
+    },
+    "scripts/verify-real-media.py": {
+      "sha256": "c0b7af342ba388f23bcf3d49124520cf26124650b728878f3aa4aa0cf76df3f6",
+      "lines": 108
+    },
+    "scripts/verify-phase32-rollback.py": {
+      "sha256": "0d9731689a3f0cb580ca5ad18b8531e5a927d7244c3ae317d8bbfecdee8d2e80",
+      "lines": 55
+    },
+    "scripts/backup.sh": {
+      "sha256": "76327ce59a5f90876048765337aa2e0cad21b01c1ca35420391ca538239f4acb",
+      "lines": 10
+    },
+    "scripts/verify-db.py": {
+      "sha256": "ffeae74f6482299b9b899edbed52a678cf1debf91a94106e8c6d07d403133063",
+      "lines": 35
+    },
+    "scripts/verify-phase3-recovery.py": {
+      "sha256": "a7237f9b2820780a03927add8a06b197aa6af11bb8475dc8811e19af623bd81c",
+      "lines": 64
+    },
+    "scripts/init-secrets.py": {
+      "sha256": "85dab0df7130a99c9477620c33f0251666b6c9273a1fe25adb22931dcce7718c",
+      "lines": 26
+    },
+    "scripts/ingest-national33.py": {
+      "sha256": "37abaececf304c9ea46233d24e2005e31cb68aed52ecc8a7bb4df6fb7668da9b",
+      "lines": 52
+    },
+    "scripts/verify-phase33-media.py": {
+      "sha256": "820bc3c9e99d637588546023106621f9c58538003e095e0670220cfa4163834a",
+      "lines": 155
+    },
+    "scripts/verify-phase32-media.py": {
+      "sha256": "9e2f7a79c37c34529867ea9acef6bd992057c6ac0f6fb3dc9ded719fa87d161b",
+      "lines": 126
+    },
+    "scripts/fetch-sample.py": {
+      "sha256": "be3a65358d5e5831b6f5b365e1b57ed1920e4d10c205e7fe9ac2c12e57d11b9f",
+      "lines": 98
+    },
+    "scripts/demo-production35.py": {
+      "sha256": "69a1d9221b47993253dc4528c9b76f4714ae93b2fa8023c422fc539dcdfdbc91",
+      "lines": 101
+    },
+    "scripts/verify-phase3-infra.py": {
+      "sha256": "4a180244fad732a8d01d8896b1613f38ec3685149f2a8881ef7345ca37fa464e",
+      "lines": 57
+    },
+    "scripts/verify-phase33-pg.py": {
+      "sha256": "a236bc3988b3d3a3bf63f9bc53c0833b86c1a5be5e7ebaaf5e780907b13ff765",
+      "lines": 197
+    },
+    "scripts/validate-phase34-postgres.py": {
+      "sha256": "20bad4726d4fe9fd8a5d928ffe38fce7d8d1618927ee549071c6e44d99193377",
+      "lines": 178
+    },
+    "scripts/serve-test.py": {
+      "sha256": "6a21288509d948aed67271f8d9300bde800b133eed8f0e7857e4d207d59165c6",
+      "lines": 149
+    },
+    "scripts/monitor-phase3.py": {
+      "sha256": "9499b398b550d77382f42df21e6163755c8c587627f92b99a02bd0febf9ff594",
+      "lines": 46
+    },
+    "scripts/monitor-phase32.py": {
+      "sha256": "d931b1e8ca46a42586e8668fd662d9544e0ba6d77e6f06c19cea9c7389affdc7",
+      "lines": 79
+    },
+    "scripts/prepare-pilot33.py": {
+      "sha256": "a9ed47b8c46e0eaee578e1cc340fb623a8a5250dc06e949e8910c07d0add48c5",
+      "lines": 117
+    },
+    "scripts/verify-phase2.py": {
+      "sha256": "e0c987cf0d17cf162b4c07175c56cbe17b580b67e9e9b6431edb76bccfb452ca",
+      "lines": 76
+    },
+    "scripts/prepare-pilot32.py": {
+      "sha256": "18a15b0d22a8ef0b67e09db47c8d3d55ebeabb82697f82ce253b91438bc1e776",
+      "lines": 86
+    },
+    "scripts/analyze-phase34.py": {
+      "sha256": "5d2c96cc687617b2bdbca484ef933af97db08d82aad601ba7738cc080d64e08f",
+      "lines": 93
+    },
+    "scripts/verify-phase32-pg.py": {
+      "sha256": "76790b3c4293ef9a80b869a9c4356ed0c37410db1372424415bcd9768bbe0ce9",
+      "lines": 267
+    },
+    "frontend/package-lock.json": {
+      "sha256": "1a1f7ebe6fe6cbb35d957d532a82138bf3694c022a397503cf865724f40bfa77",
+      "lines": 1943
+    },
+    "backend/tests/test_instagram_technical34.py": {
+      "sha256": "519dcb669fb639cf227166fae7b8644469f301a9395664001c2d240c935551c3",
+      "lines": 710
+    },
+    "backend/tests/test_foundation.py": {
+      "sha256": "def00f11e639178d686f3cd4850bd088507eb9e1ed41d20e12e5eea42c310ab6",
+      "lines": 127
+    },
+    "backend/tests/test_intelligence.py": {
+      "sha256": "ae5f0d286b3a2cad6adda6240e6b1238c879912502c4ae4c3babebcc1a758d44",
+      "lines": 313
+    },
+    "backend/tests/test_instagram34.py": {
+      "sha256": "427986eec8c3f87d0c23e383e7d5d99ffaf75dccb435e3e8a00cbeb714398ffe",
+      "lines": 189
+    },
+    "backend/tests/test_studio.py": {
+      "sha256": "ef881da233b62340b728edfd16d9e4d8a1786407b804f336fe7f6068883d3af0",
+      "lines": 524
+    },
+    "backend/tests/test_platform33.py": {
+      "sha256": "73cc33c7153e618cf45a0015979571c128754c0dfff2fd74f74101ad22dfc10d",
+      "lines": 351
+    },
+    "backend/tests/test_audiovisual.py": {
+      "sha256": "7c1b79b93bf53c8ecbcb397e6fc55c8a6da0d280082b9b7e244ae75bec14d603",
+      "lines": 400
+    },
+    "backend/tests/test_production35.py": {
+      "sha256": "052f28c68ac43d3c13103a9bf25d9f84bc32bfec9a8ee79c74ab7fe1ae37894f",
+      "lines": 486
+    },
+    "backend/tests/test_editorial34.py": {
+      "sha256": "7398261709ff98384be007483afa18033583eb869cfa042e452925b5ebd5b42a",
+      "lines": 174
+    },
+    "backend/tests/test_professional33.py": {
+      "sha256": "78da628550e3d79485775bf013092fac2ba6a7bf0595cfcb2923788b8c976d61",
+      "lines": 751
+    },
+    "backend/tests/test_editorial_engines.py": {
+      "sha256": "f408c12b69bd28fc14b3fb9c479e6e239ecc60ca582077a4f4aa763533b1ab32",
+      "lines": 526
+    },
+    "backend/tests/test_editorial_selection.py": {
+      "sha256": "2827e375a226b9d0d30f38fb2a5ea5148d59edc678ee94bd8f2e75903a89c0cf",
+      "lines": 103
+    },
+    "backend/tests/conftest.py": {
+      "sha256": "d6e5468257968c0c4fc2a932c0a8e0b8604bc6b3992c9dc21c0c2ddb42e4a2a3",
+      "lines": 47
+    },
+    "backend/tests/test_generation32.py": {
+      "sha256": "44a033f11efa720a03cd15fbb18e0c70abbed9ddea3c28dc49cc0e0d4fb24768",
+      "lines": 488
+    },
+    "backend/Dockerfile": {
+      "sha256": "86f13cd7064ea6f289ea6b7c08473fe49035bff1a285948e581a62debb3be3f9",
+      "lines": 9
+    },
+    "backend/Dockerfile.studio": {
+      "sha256": "439917ec45a870277183cb215908c19262468ebf16a90e02a3fa775af9b8fbfa",
+      "lines": 5
+    },
+    "frontend/src/GenerationPanel.tsx": {
+      "sha256": "c4b99d6bf4975d750599b1f3345b60d4f0fc2b06715e53b3360e0bb85f489bae",
+      "lines": 39
+    },
+    "frontend/src/InstagramTechnical.tsx": {
+      "sha256": "e88d016c1631b9cce35e1db6881da8e25af23e889fff837c7a1e3f95b0502cea",
+      "lines": 29
+    },
+    "frontend/src/InstagramPreparation.tsx": {
+      "sha256": "8ffd59c6322bc5675b57e91321f3901b04048959a0bd0d7279e56298164fb97c",
+      "lines": 16
+    },
+    "frontend/src/SceneWorkshop.tsx": {
+      "sha256": "ddd279121051a628070eb442731ad51fad10016c2755930f0acd8c7456cc8bbf",
+      "lines": 98
+    },
+    "frontend/src/api.ts": {
+      "sha256": "19d08b9c4536a4d59ecc232b6934da80d3eb876947a8a5ae0dc4c44c8cdb3760",
+      "lines": 23
+    },
+    "frontend/src/Radar.tsx": {
+      "sha256": "e1644873d1b5453987f7c7ae6c9b48f74a58eb98fcba43d6bf145501d2a6295d",
+      "lines": 61
+    },
+    "frontend/src/Studio.tsx": {
+      "sha256": "7efed4b6b718636e34997924f22cd4918975ca428e14a30d1bd54a8ebe426f65",
+      "lines": 59
+    },
+    "frontend/src/PlatformHub.tsx": {
+      "sha256": "4f6f763fc9d1126dda69201724e0882167306ea7319347ceac91a8d13ebb8154",
+      "lines": 72
+    },
+    "frontend/src/styles.css": {
+      "sha256": "844b8e9716989372090d088cdc81be87d5105bc8686024c2c82554d7d2ae103e",
+      "lines": 50
+    },
+    "frontend/src/Production35.tsx": {
+      "sha256": "82c01e795b95716ef06175e631483bd71d1d3ddafcf2d7dbe9ecadc255081890",
+      "lines": 19
+    },
+    "frontend/src/main.tsx": {
+      "sha256": "d33f67209a3d89447ccd38dc297d2fb6e8abe1dfece24023e79344f7bc448301",
+      "lines": 116
+    },
+    "frontend/vite.config.ts": {
+      "sha256": "4e1292281d501994852a9f4a2ddb71881b1aaeba1158930493087c38332e4a8f",
+      "lines": 4
+    },
+    "frontend/nginx.conf": {
+      "sha256": "d08e17eb78914ffdab122594be01681902b461e2b5ea756520c17c1ec8a56176",
+      "lines": 32
+    },
+    "frontend/playwright.config.ts": {
+      "sha256": "d4037d41e8aacb98587521a0456216de74940ceb02315c1980ace7dcc962a3d1",
+      "lines": 10
+    },
+    "frontend/tsconfig.json": {
+      "sha256": "160ce32b73b3fd1dfe953c3c516f21cddfc3cbd13deeb0f6f1bae83564f70155",
+      "lines": 9
+    },
+    "frontend/package.json": {
+      "sha256": "d7e153d181bb8a9067350d97b18100dfd4dcf9f77189d0ebf37236d08676ef8a",
+      "lines": 24
+    },
+    "backend/migrations/versions/005_editorial_editorial_orchestration_and_simulated_.py": {
+      "sha256": "bbe35af867c97915caae2fde8bbec56d37556c33de5203e5f82354f6f086d8d8",
+      "lines": 55
+    },
+    "backend/migrations/versions/009_production35_isolated_production_engine.py": {
+      "sha256": "3ff6d91950596287aa4c6ac38a85dfe961ee4ed1659e4438fff8243d3a0598f1",
+      "lines": 52
+    },
+    "backend/migrations/versions/002_intelligence_intelligence.py": {
+      "sha256": "53e71b5a1d045d523b5d9ddf7fe3d1bfee97038c57e74fb57f193f5a6b0fc47c",
+      "lines": 135
+    },
+    "backend/migrations/versions/006_generation_generation.py": {
+      "sha256": "fd2f706c3fdfad8b5d4aae7b62eefff9a1f5c4d9ea59b5fbca54129d03f9915c",
+      "lines": 66
+    },
+    "backend/migrations/versions/003_studio_studio.py": {
+      "sha256": "8560ef71edff55a55a24ccd2529d6474ca0378c2f9e541b9578512c1955f5642",
+      "lines": 94
+    },
+    "backend/migrations/versions/004_audiovisual_audiovisual_preparation.py": {
+      "sha256": "9af1b94ea6ea490b19ca293cfaa770047dbe958d8748c7990db41106b0579aa8",
+      "lines": 66
+    },
+    "backend/migrations/versions/007_platform.py": {
+      "sha256": "c85c80731b9d3606209d02390233d663cf9cdc1b96c3a07bdf4200045ecf838c",
+      "lines": 362
+    },
+    "backend/migrations/env.py": {
+      "sha256": "a1eeb2ace6a188f6da60b4ff9db50e86a4c5b79afc33a9373c87dd95c73c3c31",
+      "lines": 18
+    },
+    "backend/migrations/versions/001_foundation.py": {
+      "sha256": "a99535d7e4f7f9edfb5f4615b573acb53faf93ec94e458d90adb1fe4b2013dcd",
+      "lines": 60
+    },
+    "backend/migrations/versions/008_instagram_editorial_instagram_editorial_mock_only.py": {
+      "sha256": "18e19644ef21f6e9f46e5958ef67eca5feef0d8b0ed911d287f75c8fc634023d",
+      "lines": 119
+    },
+    "backend/app/db.py": {
+      "sha256": "7853f9f47671af7b9bb7b083afd8654ea63198d0d3b174274614123e89a3cc4d",
+      "lines": 20
+    },
+    "backend/app/worker.py": {
+      "sha256": "47c2f7bbb3d0ccb8cf5b4a29df785fd5ecb6a37e42cdddac902c722e3a9b1953",
+      "lines": 55
+    },
+    "backend/app/production35/router.py": {
+      "sha256": "aa3f93fb7a93deb75ff6aade27118b1ada4d056145fe04174eae5c2bce5501f2",
+      "lines": 228
+    },
+    "backend/app/production35/errors.py": {
+      "sha256": "78fab723338f957e6e03db8108e90e89078548fcd1e409c429b7196499bfc34b",
+      "lines": 5
+    },
+    "backend/app/production35/scripts.py": {
+      "sha256": "2deab9ff6b8d61f4d91399498ffd66d7d8f1d3f8ab19ea9e0201621394078827",
+      "lines": 173
+    },
+    "backend/app/production35/contracts.py": {
+      "sha256": "0d49ee4b664afd72d9428b1fb919d10951caa3a80bb1e97137ab303eecf357a4",
+      "lines": 46
+    },
+    "backend/app/production35/providers.py": {
+      "sha256": "0795b6981109c4aa2a5e2977401cabee5c129dfa19f16094b07bfb9f06d20eb8",
+      "lines": 36
+    },
+    "backend/app/production35/__init__.py": {
+      "sha256": "ed1ba10d75c7a6e6c4d02b6131d2b31b2eff086cf56bdd86414c8bd075d1e7f1",
+      "lines": 1
+    },
+    "backend/app/production35/render.py": {
+      "sha256": "0315d856c7eba70486d907d190b56a770c1b9c18ddfd8077c31a1b7800d40ae2",
+      "lines": 447
+    },
+    "backend/app/production35/models.py": {
+      "sha256": "bf29a8f2a16ca173b642dde5d412c4ef34eeb4b6c1627482e029eb4c3c096519",
+      "lines": 46
+    },
+    "backend/app/production35/service.py": {
+      "sha256": "0d08b86ba9e837a770f29e66f040724764106362a07b6680370540ecb863b0fe",
+      "lines": 480
+    },
+    "backend/app/professional/router.py": {
+      "sha256": "f1ae877e6dd98e441185c417e93b8468b60b0454ca1241f7bf4e2ce0ed17d42e",
+      "lines": 634
+    },
+    "backend/app/professional/storage.py": {
+      "sha256": "3900355c81e9de84fe53649b8f27b660d86b4f19a6d54d0b5779c28b4c252399",
+      "lines": 128
+    },
+    "backend/app/professional/clients.py": {
+      "sha256": "fef97d002875022452a94b3ad6a54bf85a58cdbb985cff8dd7baa506f2628962",
+      "lines": 314
+    },
+    "backend/app/professional/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lines": 0
+    },
+    "backend/app/professional/render.py": {
+      "sha256": "e41535fe92f3448eae57fefa962d7922eea52053fedfa3117792c07e437dba6e",
+      "lines": 181
+    },
+    "backend/app/professional/models.py": {
+      "sha256": "f9172701ebebf02b31db4714366ac8bbdbf84f78bf7f51f0bad4eb4e4cd449b5",
+      "lines": 134
+    },
+    "backend/app/professional/tasks.py": {
+      "sha256": "7d5c32d7b06df405fb568e1d0e5413850b0b39664bb2c2ea0e12ea1415691ad6",
+      "lines": 140
+    },
+    "backend/app/professional/execution.py": {
+      "sha256": "bc9c963ccca1b282e0967ed637dec7683b7efb4e959c871252a46fe52d67f47e",
+      "lines": 254
+    },
+    "backend/app/professional/finance.py": {
+      "sha256": "b46304caa4d7c2e834edce18ee0281a55f78a1c2af30c7f1736bf0f3199b9db9",
+      "lines": 207
+    },
+    "backend/app/studio/router.py": {
+      "sha256": "d4124abc4776f0f8a85ac61cfc404c5f5b43f0c62acc99313dad784005f90d23",
+      "lines": 319
+    },
+    "backend/app/studio/schemas.py": {
+      "sha256": "eb4d545353ac621ccba777cd9c65d0df1b35976c2b94c77b3d9d02771ebce092",
+      "lines": 48
+    },
+    "backend/app/studio/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lines": 0
+    },
+    "backend/app/studio/ai.py": {
+      "sha256": "f7eb7ec6cec1de7e8605df27a4724e952f79d347d0cb46aa82b98d18394e6b7d",
+      "lines": 139
+    },
+    "backend/app/studio/render.py": {
+      "sha256": "501e4d27df6e5036db910ddedbeceae4f5061682591f5192aef526dbe7baba62",
+      "lines": 441
+    },
+    "backend/app/studio/models.py": {
+      "sha256": "5ca69d5fa47c213e5f418f9fce33dfff5404515d9dda428732a5e752418f087a",
+      "lines": 81
+    },
+    "backend/app/studio/tasks.py": {
+      "sha256": "e761a3a80f4068e923dc057faceb9704543cbf4734b55c21b4bfcac6a9472c24",
+      "lines": 189
+    },
+    "backend/app/studio/service.py": {
+      "sha256": "3d71941dc45241eff43a2daf79cb2fe19971b9b55aa71fc758a21210c709382c",
+      "lines": 139
+    },
+    "frontend/tests/production35.spec.ts": {
+      "sha256": "0f014bfb2c2397b4c70bcc2059526e31eba93991940120071caeec4db27e1c1c",
+      "lines": 38
+    },
+    "frontend/tests/instagram34.spec.ts": {
+      "sha256": "43d3be53caff0358a6462fee5e1d45e04babb590c9698dbdde29983f8f947f8e",
+      "lines": 38
+    },
+    "frontend/tests/platform.spec.ts": {
+      "sha256": "f60dcd842442bcbd2f861aacb1627c707a8b5a048f5c8e412ba41132b3d884ba",
+      "lines": 77
+    },
+    "frontend/tests/editorial.spec.ts": {
+      "sha256": "6202a84103ab17623da7f836cbb95386cd4f6e0407bf83da686b133e0505c160",
+      "lines": 136
+    },
+    "frontend/Dockerfile": {
+      "sha256": "d0bb62681df0129d9c82948ce6db8b7f99efd0644a5f5f96d80c6b48d7b965e3",
+      "lines": 10
+    },
+    "backend/app/config.py": {
+      "sha256": "4e5b5a2666d627cbdaccb8b95e105be1536dd2dd6396c468620f9d79ab7c2a58",
+      "lines": 73
+    },
+    "backend/app/instagram/preparation.py": {
+      "sha256": "7a6c3f1130edee1d1883ae84ae79bad390d1fff5b9bb40d5b313fa39785c9019",
+      "lines": 188
+    },
+    "backend/app/instagram/router.py": {
+      "sha256": "47e337e59c6a6859caf420e29fd150332f0c5c7851cd789cd4dd09712deb5b4b",
+      "lines": 29
+    },
+    "backend/app/instagram/vault.py": {
+      "sha256": "389bd0e4618c4b2364639c53b1be792fc112ce79a3e2a9b63863a2c3e95a0439",
+      "lines": 59
+    },
+    "backend/app/instagram/reels.py": {
+      "sha256": "80a67fd3f7232da47fb11fef5ececf355053af763b53f10f10685dd03dabfbe5",
+      "lines": 216
+    },
+    "backend/app/instagram/api.py": {
+      "sha256": "8c1d18d651627f4e914e8647aa59026848c9bee0cd13b21e730a5e79b07865bb",
+      "lines": 212
+    },
+    "backend/app/instagram/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lines": 0
+    },
+    "backend/app/instagram/provider.py": {
+      "sha256": "8e691b028fa0480fc3b38bf2e437f0a197aa522f79668fbb36ecf6084822d289",
+      "lines": 261
+    },
+    "backend/app/instagram/models.py": {
+      "sha256": "7d7dec680cf6e01459de9a2c45d3207dd15a596ce9ada6c855bcbc956b84b1c1",
+      "lines": 52
+    },
+    "backend/app/instagram/service.py": {
+      "sha256": "3f4576269b51e70192c4b4249053c12e63d703ad38458ad555124f944cad2250",
+      "lines": 312
+    },
+    "backend/app/main.py": {
+      "sha256": "418e66f9aaf18933f20366cb05b64cd4a84e38026ba25a44c22e4f106e85c6c1",
+      "lines": 328
+    },
+    "backend/app/scheduler.py": {
+      "sha256": "9242f429ac18f52e748dbf29ad553b9d67eadcd970326d935178ea756283e5f7",
+      "lines": 8
+    },
+    "backend/app/schemas.py": {
+      "sha256": "f46c1dd4f16c7af375e75e32baa2aba7c86bdddfdd0512061ac13c006e0fc86f",
+      "lines": 58
+    },
+    "backend/app/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lines": 0
+    },
+    "backend/app/security.py": {
+      "sha256": "723e109b50e3366b26a927c0d32e2a3e2cfd0a80b4d8e104e2f59325e7e947de",
+      "lines": 64
+    },
+    "backend/app/models.py": {
+      "sha256": "2348d223012fbad84a7d77b1666c22fa61163d9a3d2ca8db5f1008091e2a2117",
+      "lines": 71
+    },
+    "backend/app/platform/router.py": {
+      "sha256": "3fc8eb132158c3b18b29350ce5809c3f226597d009d9e84542a39de2c73ccae2",
+      "lines": 787
+    },
+    "backend/app/platform/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lines": 0
+    },
+    "backend/app/platform/models.py": {
+      "sha256": "dbdb1dde334207c90342fa65c0408eb67fbf3a6ebcc08e18efb2c5ba3ed5961c",
+      "lines": 126
+    },
+    "backend/app/platform/service.py": {
+      "sha256": "873b45519c5914314024242d98d2df5393628241376106e06a8f0ecd332db475",
+      "lines": 103
+    },
+    "backend/app/editorial/router.py": {
+      "sha256": "7d35bbee988172d6d9af0b66705994dbe392698fb2425743d025d4716aa88585",
+      "lines": 46
+    },
+    "backend/app/editorial/__init__.py": {
+      "sha256": "00ee9c980ed965c54bb06516f2b3852c34f068fae2a6a8541fb20644323b30df",
+      "lines": 1
+    },
+    "backend/app/editorial/models.py": {
+      "sha256": "a32da5b7143c2321a92bc0dcbdadc16ecdc570d0248cb77fcf7fca2f5c413ecb",
+      "lines": 19
+    },
+    "backend/app/editorial/tasks.py": {
+      "sha256": "a9992539ba594c2cddf3503db88b25620318fa37da0c36d5c55beacec27ec8ee",
+      "lines": 20
+    },
+    "backend/app/editorial/service.py": {
+      "sha256": "67c66ccc96b0b600a4e7c535ec4063495b99f963b20e89e84e3635e6ad39d835",
+      "lines": 219
+    },
+    "backend/app/intelligence/router.py": {
+      "sha256": "552a549bc081761002c40fefaf93045c2a18e5d88d7d1fce52a5080d0f93eaaa",
+      "lines": 423
+    },
+    "backend/app/intelligence/qwen.py": {
+      "sha256": "61ff9f4cd06ec6df6848908cba84165ec393c6caf0e152dc27ae2e297a63bc40",
+      "lines": 80
+    },
+    "backend/app/intelligence/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lines": 0
+    },
+    "backend/app/intelligence/bridge.py": {
+      "sha256": "ce6aa42838bd7a23fac9f848ce5e3a09d5b6d89ce3c33bb545d3de1097e9050d",
+      "lines": 66
+    },
+    "backend/app/intelligence/feeds.py": {
+      "sha256": "d7714ab23f28a8684cf159b4067f961f9902634d398df96cda8cbc91c74917d3",
+      "lines": 248
+    },
+    "backend/app/intelligence/models.py": {
+      "sha256": "60e093961740cd290430a560e2de277f6299869c6e727d0d7db4f18c1bacd599",
+      "lines": 97
+    },
+    "backend/app/intelligence/tasks.py": {
+      "sha256": "ca85cd50aa9666cbba26c48983476592639570b6838ca5951ff9420787d92efd",
+      "lines": 167
+    },
+    "backend/app/intelligence/service.py": {
+      "sha256": "33fabfa3df2fed7ed1c6f52185ab5035963915e796c71f2ee4ae40dbbb46900f",
+      "lines": 347
+    },
+    "backend/app/intelligence/fetch.py": {
+      "sha256": "5ffff4c311a075190eb716e333d6412c664f7fda40641ddad331ef5afacc849a",
+      "lines": 123
+    },
+    "backend/app/audiovisual/adapters.py": {
+      "sha256": "e2943fe5f48232944dd287ce05744e7f17b281fa867615a0b1bbad1477d8fbce",
+      "lines": 237
+    },
+    "backend/app/audiovisual/journalism.py": {
+      "sha256": "d6cb53952982b30d9386b523ef43c41c6f00d6d1c031d71c2db92979f271640b",
+      "lines": 97
+    },
+    "backend/app/audiovisual/manager.py": {
+      "sha256": "0169134b1d42565a9cc6a0cddd3292d40665c41d520914a7e367109d32504cb5",
+      "lines": 59
+    },
+    "backend/app/audiovisual/compositor.py": {
+      "sha256": "a475a5195c7724d84ee2b309fdff3f76ac58be418be93710bf5dc2a2ab676d0b",
+      "lines": 542
+    },
+    "backend/app/audiovisual/quality.py": {
+      "sha256": "6419491c7b9130c97b9e243b8cecb5c430f34e2b727a6468be5cdc8beb67f46a",
+      "lines": 56
+    },
+    "backend/app/audiovisual/performance.py": {
+      "sha256": "fb22a4ab2ca620ffbedc051f761798becb4a609e8cbdbaff1976f232857da3a8",
+      "lines": 56
+    },
+    "backend/app/audiovisual/router.py": {
+      "sha256": "e3601d88470f8621f2ded3f6fb4af04bb59ad53ed9cfc63d67c40d9844a09d5e",
+      "lines": 815
+    },
+    "backend/app/audiovisual/storyboard.py": {
+      "sha256": "348b642436d3ed5f0d797464420cea8173d9b879f6cbaf8fb42e291b7aab1215",
+      "lines": 167
+    },
+    "backend/app/audiovisual/planning.py": {
+      "sha256": "8280273582333c3ea3428564524276b1f9fd7421754336792e6594b1c520c90c",
+      "lines": 88
+    },
+    "backend/app/audiovisual/contracts.py": {
+      "sha256": "d8b98405af9b65e8963d7a747ce170c61002f54157eef3eb5dc00944f8a321ff",
+      "lines": 179
+    },
+    "backend/app/audiovisual/costs.py": {
+      "sha256": "d09c44b3720ae4833a58237834992f063a8cc0be33709ad9c0e0351471cea057",
+      "lines": 51
+    },
+    "backend/app/audiovisual/retention.py": {
+      "sha256": "6b595319c2f22965d6d57c664548bb89af06dc222c658be9be5d15242378d3a8",
+      "lines": 88
+    },
+    "backend/app/audiovisual/orchestrator.py": {
+      "sha256": "1dc547a6487627d4238968c49118e288c1238438af37993d269604fc87f04bce",
+      "lines": 81
+    },
+    "backend/app/audiovisual/pipeline.py": {
+      "sha256": "34c0e0fecf65a1d64123606598fe37cd61ea628396529372422b1bd72f98e9e6",
+      "lines": 40
+    },
+    "backend/app/audiovisual/providers.py": {
+      "sha256": "229da8b34579e4ae7e5c71b5c88e1123d64c053f37db4fad84f2dedcb0c71b68",
+      "lines": 240
+    },
+    "backend/app/audiovisual/templates.py": {
+      "sha256": "f2a77d97ea3495a91920572c7652fa4be871f0cfd61ba840d979f55e30f4b08a",
+      "lines": 91
+    },
+    "backend/app/audiovisual/__init__.py": {
+      "sha256": "d7bc9435ce77edf33581315262151bd8c058d7c6d916524ea5f713b95ad5f6ac",
+      "lines": 1
+    },
+    "backend/app/audiovisual/qwen_adapter.py": {
+      "sha256": "5d3ca893c55cebdebff3af3152d4c5e8f71a7ddb0c576e4046394a20dce748ec",
+      "lines": 152
+    },
+    "backend/app/audiovisual/budget.py": {
+      "sha256": "fb6fe156bdfa1e636ae88b44e5206fb945bb4504f56b85891bd44f4fc6e62115",
+      "lines": 195
+    },
+    "backend/app/audiovisual/engines.py": {
+      "sha256": "3946eb71d450398236e742f6511c4caf7f2fc535c70174733b6428e096713892",
+      "lines": 137
+    },
+    "backend/app/audiovisual/memory.py": {
+      "sha256": "991b76e76984ca61262d5564c8d5f4dc1bb7a4c3e6c0a9470053163b66913bb5",
+      "lines": 66
+    },
+    "backend/app/audiovisual/models.py": {
+      "sha256": "fc1ad7eb0ac89fcca5978aca097d4003d2564dc2dbcd378270381944422be045",
+      "lines": 129
+    },
+    "backend/app/audiovisual/generation.py": {
+      "sha256": "fa604fa3b2ff0a4791d4276c58916d38def3f71d5d70a356c99e656af3d1f0b5",
+      "lines": 154
+    },
+    "backend/app/audiovisual/tasks.py": {
+      "sha256": "a54d820772d71333765c616c017ca24c0f18325eeb7e200a20cab87fa2909481",
+      "lines": 239
+    }
+  },
+  "source_files_read": 175,
+  "source_lines_read": 26407,
+  "routes": [
+    {
+      "path": "backend/app/production35/router.py",
+      "handler": "status",
+      "method": "get",
+      "route": "/status"
+    },
+    {
+      "path": "backend/app/production35/router.py",
+      "handler": "scripts",
+      "method": "get",
+      "route": "/scripts"
+    },
+    {
+      "path": "backend/app/production35/router.py",
+      "handler": "script",
+      "method": "post",
+      "route": "/scripts"
+    },
+    {
+      "path": "backend/app/production35/router.py",
+      "handler": "demo",
+      "method": "post",
+      "route": "/demos"
+    },
+    {
+      "path": "backend/app/production35/router.py",
+      "handler": "render",
+      "method": "post",
+      "route": "/renders"
+    },
+    {
+      "path": "backend/app/production35/router.py",
+      "handler": "jobs",
+      "method": "get",
+      "route": "/jobs"
+    },
+    {
+      "path": "backend/app/production35/router.py",
+      "handler": "cancel",
+      "method": "post",
+      "route": "/jobs/{identifier}/cancel"
+    },
+    {
+      "path": "backend/app/production35/router.py",
+      "handler": "recover",
+      "method": "post",
+      "route": "/jobs/{identifier}/recover"
+    },
+    {
+      "path": "backend/app/production35/router.py",
+      "handler": "preview",
+      "method": "get",
+      "route": "/jobs/{identifier}/preview"
+    },
+    {
+      "path": "backend/app/production35/router.py",
+      "handler": "review",
+      "method": "post",
+      "route": "/jobs/{identifier}/review"
+    },
+    {
+      "path": "backend/app/professional/router.py",
+      "handler": "status",
+      "method": "get",
+      "route": "/status"
+    },
+    {
+      "path": "backend/app/professional/router.py",
+      "handler": "grants",
+      "method": "get",
+      "route": "/grants"
+    },
+    {
+      "path": "backend/app/professional/router.py",
+      "handler": "grant_create",
+      "method": "post",
+      "route": "/grants"
+    },
+    {
+      "path": "backend/app/professional/router.py",
+      "handler": "authorize",
+      "method": "post",
+      "route": "/grants/{identifier}/authorize"
+    },
+    {
+      "path": "backend/app/professional/router.py",
+      "handler": "revoke",
+      "method": "post",
+      "route": "/grants/{identifier}/revoke"
+    },
+    {
+      "path": "backend/app/professional/router.py",
+      "handler": "license_record",
+      "method": "post",
+      "route": "/licenses"
+    },
+    {
+      "path": "backend/app/professional/router.py",
+      "handler": "operations",
+      "method": "get",
+      "route": "/operations"
+    },
+    {
+      "path": "backend/app/professional/router.py",
+      "handler": "submit",
+      "method": "post",
+      "route": "/grants/{identifier}/operations"
+    },
+    {
+      "path": "backend/app/professional/router.py",
+      "handler": "poll",
+      "method": "post",
+      "route": "/operations/{identifier}/poll"
+    },
+    {
+      "path": "backend/app/professional/router.py",
+      "handler": "cancel",
+      "method": "post",
+      "route": "/operations/{identifier}/cancel"
+    },
+    {
+      "path": "backend/app/professional/router.py",
+      "handler": "billing",
+      "method": "post",
+      "route": "/operations/{identifier}/reconcile"
+    },
+    {
+      "path": "backend/app/professional/router.py",
+      "handler": "render",
+      "method": "post",
+      "route": "/render"
+    },
+    {
+      "path": "backend/app/professional/router.py",
+      "handler": "renders",
+      "method": "get",
+      "route": "/renders"
+    },
+    {
+      "path": "backend/app/professional/router.py",
+      "handler": "cancel_render",
+      "method": "post",
+      "route": "/renders/{identifier}/cancel"
+    },
+    {
+      "path": "backend/app/professional/router.py",
+      "handler": "versions",
+      "method": "get",
+      "route": "/versions"
+    },
+    {
+      "path": "backend/app/professional/router.py",
+      "handler": "preview",
+      "method": "get",
+      "route": "/versions/{identifier}/preview"
+    },
+    {
+      "path": "backend/app/professional/router.py",
+      "handler": "review",
+      "method": "post",
+      "route": "/versions/{identifier}/review"
+    },
+    {
+      "path": "backend/app/professional/router.py",
+      "handler": "dossiers",
+      "method": "get",
+      "route": "/dossiers"
+    },
+    {
+      "path": "backend/app/professional/router.py",
+      "handler": "dossier",
+      "method": "get",
+      "route": "/dossiers/{identifier}"
+    },
+    {
+      "path": "backend/app/professional/router.py",
+      "handler": "account_limits",
+      "method": "post",
+      "route": "/account/limits"
+    },
+    {
+      "path": "backend/app/professional/router.py",
+      "handler": "recover_render",
+      "method": "post",
+      "route": "/renders/{identifier}/recover"
+    },
+    {
+      "path": "backend/app/studio/router.py",
+      "handler": "productions",
+      "method": "get",
+      "route": "/productions"
+    },
+    {
+      "path": "backend/app/studio/router.py",
+      "handler": "create",
+      "method": "post",
+      "route": "/productions"
+    },
+    {
+      "path": "backend/app/studio/router.py",
+      "handler": "detail",
+      "method": "get",
+      "route": "/productions/{production_id}"
+    },
+    {
+      "path": "backend/app/studio/router.py",
+      "handler": "script",
+      "method": "post",
+      "route": "/productions/{production_id}/script"
+    },
+    {
+      "path": "backend/app/studio/router.py",
+      "handler": "edit",
+      "method": "put",
+      "route": "/productions/{production_id}/script"
+    },
+    {
+      "path": "backend/app/studio/router.py",
+      "handler": "process",
+      "method": "post",
+      "route": "/productions/{production_id}/{operation}"
+    },
+    {
+      "path": "backend/app/studio/router.py",
+      "handler": "decision",
+      "method": "post",
+      "route": "/productions/{production_id}/decision/{action}"
+    },
+    {
+      "path": "backend/app/studio/router.py",
+      "handler": "file",
+      "method": "get",
+      "route": "/files/{job_id}/{kind}"
+    },
+    {
+      "path": "backend/app/instagram/router.py",
+      "handler": "status",
+      "method": "get",
+      "route": "/preparation"
+    },
+    {
+      "path": "backend/app/instagram/router.py",
+      "handler": "publication_preflight",
+      "method": "get",
+      "route": "/publications/{identifier}/preflight"
+    },
+    {
+      "path": "backend/app/instagram/api.py",
+      "handler": "status",
+      "method": "get",
+      "route": "/connection"
+    },
+    {
+      "path": "backend/app/instagram/api.py",
+      "handler": "start",
+      "method": "post",
+      "route": "/oauth/start"
+    },
+    {
+      "path": "backend/app/instagram/api.py",
+      "handler": "mock_authorize",
+      "method": "get",
+      "route": "/mock/authorize"
+    },
+    {
+      "path": "backend/app/instagram/api.py",
+      "handler": "callback",
+      "method": "get",
+      "route": "/oauth/callback"
+    },
+    {
+      "path": "backend/app/instagram/api.py",
+      "handler": "refresh",
+      "method": "post",
+      "route": "/refresh"
+    },
+    {
+      "path": "backend/app/instagram/api.py",
+      "handler": "disconnect",
+      "method": "post",
+      "route": "/disconnect"
+    },
+    {
+      "path": "backend/app/instagram/api.py",
+      "handler": "radar",
+      "method": "get",
+      "route": "/radar"
+    },
+    {
+      "path": "backend/app/instagram/api.py",
+      "handler": "history",
+      "method": "get",
+      "route": "/reels"
+    },
+    {
+      "path": "backend/app/instagram/api.py",
+      "handler": "prepare",
+      "method": "post",
+      "route": "/reels"
+    },
+    {
+      "path": "backend/app/instagram/api.py",
+      "handler": "action",
+      "method": "post",
+      "route": "/reels/{identifier}/action"
+    },
+    {
+      "path": "backend/app/instagram/api.py",
+      "handler": "suggestions",
+      "method": "post",
+      "route": "/assets/{identifier}/suggestions"
+    },
+    {
+      "path": "backend/app/main.py",
+      "handler": "live",
+      "method": "get",
+      "route": "/api/health/live"
+    },
+    {
+      "path": "backend/app/main.py",
+      "handler": "ready",
+      "method": "get",
+      "route": "/api/health/ready"
+    },
+    {
+      "path": "backend/app/main.py",
+      "handler": "bootstrap_status",
+      "method": "get",
+      "route": "/api/auth/bootstrap"
+    },
+    {
+      "path": "backend/app/main.py",
+      "handler": "bootstrap",
+      "method": "post",
+      "route": "/api/auth/bootstrap"
+    },
+    {
+      "path": "backend/app/main.py",
+      "handler": "login",
+      "method": "post",
+      "route": "/api/auth/login"
+    },
+    {
+      "path": "backend/app/main.py",
+      "handler": "me",
+      "method": "get",
+      "route": "/api/auth/me"
+    },
+    {
+      "path": "backend/app/main.py",
+      "handler": "logout",
+      "method": "post",
+      "route": "/api/auth/logout"
+    },
+    {
+      "path": "backend/app/main.py",
+      "handler": "change_password",
+      "method": "post",
+      "route": "/api/auth/password"
+    },
+    {
+      "path": "backend/app/main.py",
+      "handler": "dashboard",
+      "method": "get",
+      "route": "/api/dashboard"
+    },
+    {
+      "path": "backend/app/main.py",
+      "handler": "briefs",
+      "method": "get",
+      "route": "/api/briefs"
+    },
+    {
+      "path": "backend/app/main.py",
+      "handler": "create_brief",
+      "method": "post",
+      "route": "/api/briefs"
+    },
+    {
+      "path": "backend/app/main.py",
+      "handler": "edit_brief",
+      "method": "put",
+      "route": "/api/briefs/{brief_id}"
+    },
+    {
+      "path": "backend/app/main.py",
+      "handler": "review_brief",
+      "method": "post",
+      "route": "/api/briefs/{brief_id}/review"
+    },
+    {
+      "path": "backend/app/main.py",
+      "handler": "get_settings",
+      "method": "get",
+      "route": "/api/settings"
+    },
+    {
+      "path": "backend/app/main.py",
+      "handler": "update_settings",
+      "method": "put",
+      "route": "/api/settings"
+    },
+    {
+      "path": "backend/app/main.py",
+      "handler": "users",
+      "method": "get",
+      "route": "/api/users"
+    },
+    {
+      "path": "backend/app/main.py",
+      "handler": "create_user",
+      "method": "post",
+      "route": "/api/users"
+    },
+    {
+      "path": "backend/app/main.py",
+      "handler": "events",
+      "method": "get",
+      "route": "/api/audit"
+    },
+    {
+      "path": "backend/app/platform/router.py",
+      "handler": "assets",
+      "method": "get",
+      "route": "/assets"
+    },
+    {
+      "path": "backend/app/platform/router.py",
+      "handler": "external",
+      "method": "post",
+      "route": "/assets/external"
+    },
+    {
+      "path": "backend/app/platform/router.py",
+      "handler": "metrics",
+      "method": "post",
+      "route": "/assets/{identifier}/metrics"
+    },
+    {
+      "path": "backend/app/platform/router.py",
+      "handler": "profiles",
+      "method": "get",
+      "route": "/profiles"
+    },
+    {
+      "path": "backend/app/platform/router.py",
+      "handler": "profile",
+      "method": "post",
+      "route": "/profiles"
+    },
+    {
+      "path": "backend/app/platform/router.py",
+      "handler": "upload",
+      "method": "post",
+      "route": "/assets/upload"
+    },
+    {
+      "path": "backend/app/platform/router.py",
+      "handler": "asset_file",
+      "method": "get",
+      "route": "/assets/{identifier}/file"
+    },
+    {
+      "path": "backend/app/platform/router.py",
+      "handler": "rights",
+      "method": "post",
+      "route": "/assets/{identifier}/rights"
+    },
+    {
+      "path": "backend/app/platform/router.py",
+      "handler": "rights_decision",
+      "method": "post",
+      "route": "/rights/{identifier}/decision"
+    },
+    {
+      "path": "backend/app/platform/router.py",
+      "handler": "queue",
+      "method": "get",
+      "route": "/queue"
+    },
+    {
+      "path": "backend/app/platform/router.py",
+      "handler": "queue_create",
+      "method": "post",
+      "route": "/queue"
+    },
+    {
+      "path": "backend/app/platform/router.py",
+      "handler": "control",
+      "method": "post",
+      "route": "/queue/control"
+    },
+    {
+      "path": "backend/app/platform/router.py",
+      "handler": "queue_edit",
+      "method": "post",
+      "route": "/queue/{identifier}"
+    },
+    {
+      "path": "backend/app/platform/router.py",
+      "handler": "connections",
+      "method": "get",
+      "route": "/connections"
+    },
+    {
+      "path": "backend/app/platform/router.py",
+      "handler": "connection",
+      "method": "post",
+      "route": "/connections/{platform}/{action}"
+    },
+    {
+      "path": "backend/app/platform/router.py",
+      "handler": "publications",
+      "method": "get",
+      "route": "/publications"
+    },
+    {
+      "path": "backend/app/platform/router.py",
+      "handler": "publication_create",
+      "method": "post",
+      "route": "/publications"
+    },
+    {
+      "path": "backend/app/platform/router.py",
+      "handler": "publication_action",
+      "method": "post",
+      "route": "/publications/{identifier}/action"
+    },
+    {
+      "path": "backend/app/platform/router.py",
+      "handler": "metadata_edit",
+      "method": "post",
+      "route": "/assets/{identifier}/metadata"
+    },
+    {
+      "path": "backend/app/platform/router.py",
+      "handler": "rights_history",
+      "method": "get",
+      "route": "/assets/{identifier}/rights"
+    },
+    {
+      "path": "backend/app/editorial/router.py",
+      "handler": "status",
+      "method": "get",
+      "route": "/status"
+    },
+    {
+      "path": "backend/app/editorial/router.py",
+      "handler": "prioritize",
+      "method": "post",
+      "route": "/prioritize"
+    },
+    {
+      "path": "backend/app/editorial/router.py",
+      "handler": "tick",
+      "method": "post",
+      "route": "/tick"
+    },
+    {
+      "path": "backend/app/intelligence/router.py",
+      "handler": "sources",
+      "method": "get",
+      "route": "/sources"
+    },
+    {
+      "path": "backend/app/intelligence/router.py",
+      "handler": "create_source",
+      "method": "post",
+      "route": "/sources"
+    },
+    {
+      "path": "backend/app/intelligence/router.py",
+      "handler": "toggle_source",
+      "method": "patch",
+      "route": "/sources/{source_id}"
+    },
+    {
+      "path": "backend/app/intelligence/router.py",
+      "handler": "trends",
+      "method": "get",
+      "route": "/trends"
+    },
+    {
+      "path": "backend/app/intelligence/router.py",
+      "handler": "detail",
+      "method": "get",
+      "route": "/trends/{trend_id}"
+    },
+    {
+      "path": "backend/app/intelligence/router.py",
+      "handler": "collect",
+      "method": "post",
+      "route": "/collect"
+    },
+    {
+      "path": "backend/app/intelligence/router.py",
+      "handler": "analyze",
+      "method": "post",
+      "route": "/trends/{trend_id}/analyze"
+    },
+    {
+      "path": "backend/app/intelligence/router.py",
+      "handler": "jobs",
+      "method": "get",
+      "route": "/jobs"
+    },
+    {
+      "path": "backend/app/intelligence/router.py",
+      "handler": "job",
+      "method": "get",
+      "route": "/jobs/{job_id}"
+    },
+    {
+      "path": "backend/app/intelligence/router.py",
+      "handler": "history",
+      "method": "get",
+      "route": "/analyses"
+    },
+    {
+      "path": "backend/app/intelligence/router.py",
+      "handler": "verify",
+      "method": "post",
+      "route": "/trends/{trend_id}/verification"
+    },
+    {
+      "path": "backend/app/intelligence/router.py",
+      "handler": "to_brief",
+      "method": "post",
+      "route": "/trends/{trend_id}/convert"
+    },
+    {
+      "path": "backend/app/intelligence/router.py",
+      "handler": "taxonomy",
+      "method": "get",
+      "route": "/taxonomy/regions"
+    },
+    {
+      "path": "backend/app/audiovisual/router.py",
+      "handler": "capabilities",
+      "method": "get",
+      "route": "/capabilities"
+    },
+    {
+      "path": "backend/app/audiovisual/router.py",
+      "handler": "plans",
+      "method": "get",
+      "route": "/productions/{production_id}/plans"
+    },
+    {
+      "path": "backend/app/audiovisual/router.py",
+      "handler": "create",
+      "method": "post",
+      "route": "/productions/{production_id}/plans"
+    },
+    {
+      "path": "backend/app/audiovisual/router.py",
+      "handler": "edit",
+      "method": "put",
+      "route": "/plans/{plan_id}"
+    },
+    {
+      "path": "backend/app/audiovisual/router.py",
+      "handler": "simulate_plan",
+      "method": "post",
+      "route": "/plans/{plan_id}/simulate"
+    },
+    {
+      "path": "backend/app/audiovisual/router.py",
+      "handler": "regenerate_scene",
+      "method": "post",
+      "route": "/plans/{plan_id}/scenes/{scene_id}/regenerate"
+    },
+    {
+      "path": "backend/app/audiovisual/router.py",
+      "handler": "templates",
+      "method": "get",
+      "route": "/templates"
+    },
+    {
+      "path": "backend/app/audiovisual/router.py",
+      "handler": "editorial_memory",
+      "method": "get",
+      "route": "/productions/{production_id}/memory"
+    },
+    {
+      "path": "backend/app/audiovisual/router.py",
+      "handler": "cancel_run",
+      "method": "post",
+      "route": "/runs/{run_id}/cancel"
+    },
+    {
+      "path": "backend/app/audiovisual/router.py",
+      "handler": "review_plan",
+      "method": "post",
+      "route": "/runs/{run_id}/review"
+    },
+    {
+      "path": "backend/app/audiovisual/router.py",
+      "handler": "observability",
+      "method": "get",
+      "route": "/observability"
+    },
+    {
+      "path": "backend/app/audiovisual/router.py",
+      "handler": "generation_providers",
+      "method": "get",
+      "route": "/generation/providers"
+    },
+    {
+      "path": "backend/app/audiovisual/router.py",
+      "handler": "storyboard",
+      "method": "get",
+      "route": "/plans/{plan_id}/storyboard"
+    },
+    {
+      "path": "backend/app/audiovisual/router.py",
+      "handler": "generation_consent",
+      "method": "post",
+      "route": "/plans/{plan_id}/generation-consent"
+    },
+    {
+      "path": "backend/app/audiovisual/router.py",
+      "handler": "generation_run",
+      "method": "post",
+      "route": "/plans/{plan_id}/generation"
+    },
+    {
+      "path": "backend/app/audiovisual/router.py",
+      "handler": "generation_preview",
+      "method": "get",
+      "route": "/runs/{run_id}/preview"
+    }
+  ],
+  "model_tables": [
+    {
+      "path": "backend/app/production35/models.py",
+      "table": "av35_script_versions"
+    },
+    {
+      "path": "backend/app/production35/models.py",
+      "table": "av35_demo_jobs"
+    },
+    {
+      "path": "backend/app/professional/models.py",
+      "table": "pro_budget_account"
+    },
+    {
+      "path": "backend/app/professional/models.py",
+      "table": "pro_spending_periods"
+    },
+    {
+      "path": "backend/app/professional/models.py",
+      "table": "pro_financial_grants"
+    },
+    {
+      "path": "backend/app/professional/models.py",
+      "table": "pro_paid_operations"
+    },
+    {
+      "path": "backend/app/professional/models.py",
+      "table": "pro_video_versions"
+    },
+    {
+      "path": "backend/app/professional/models.py",
+      "table": "pro_video_reviews"
+    },
+    {
+      "path": "backend/app/professional/models.py",
+      "table": "pro_provider_licenses"
+    },
+    {
+      "path": "backend/app/professional/models.py",
+      "table": "pro_render_jobs"
+    },
+    {
+      "path": "backend/app/studio/models.py",
+      "table": "video_productions"
+    },
+    {
+      "path": "backend/app/studio/models.py",
+      "table": "video_scripts"
+    },
+    {
+      "path": "backend/app/studio/models.py",
+      "table": "video_jobs"
+    },
+    {
+      "path": "backend/app/studio/models.py",
+      "table": "video_decisions"
+    },
+    {
+      "path": "backend/app/instagram/models.py",
+      "table": "instagram_accounts"
+    },
+    {
+      "path": "backend/app/instagram/models.py",
+      "table": "instagram_oauth_attempts"
+    },
+    {
+      "path": "backend/app/instagram/models.py",
+      "table": "instagram_reel_operations"
+    },
+    {
+      "path": "backend/app/models.py",
+      "table": "users"
+    },
+    {
+      "path": "backend/app/models.py",
+      "table": "sessions"
+    },
+    {
+      "path": "backend/app/models.py",
+      "table": "editorial_settings"
+    },
+    {
+      "path": "backend/app/models.py",
+      "table": "briefs"
+    },
+    {
+      "path": "backend/app/models.py",
+      "table": "audit_events"
+    },
+    {
+      "path": "backend/app/platform/models.py",
+      "table": "platform_assets"
+    },
+    {
+      "path": "backend/app/platform/models.py",
+      "table": "platform_rights_records"
+    },
+    {
+      "path": "backend/app/platform/models.py",
+      "table": "platform_metric_snapshots"
+    },
+    {
+      "path": "backend/app/platform/models.py",
+      "table": "platform_monitored_profiles"
+    },
+    {
+      "path": "backend/app/platform/models.py",
+      "table": "platform_queue_control"
+    },
+    {
+      "path": "backend/app/platform/models.py",
+      "table": "platform_queue_items"
+    },
+    {
+      "path": "backend/app/platform/models.py",
+      "table": "platform_publications"
+    },
+    {
+      "path": "backend/app/editorial/models.py",
+      "table": "editorial_dispatches"
+    },
+    {
+      "path": "backend/app/intelligence/models.py",
+      "table": "radar_sources"
+    },
+    {
+      "path": "backend/app/intelligence/models.py",
+      "table": "radar_trends"
+    },
+    {
+      "path": "backend/app/intelligence/models.py",
+      "table": "radar_articles"
+    },
+    {
+      "path": "backend/app/intelligence/models.py",
+      "table": "research_jobs"
+    },
+    {
+      "path": "backend/app/intelligence/models.py",
+      "table": "radar_analyses"
+    },
+    {
+      "path": "backend/app/intelligence/models.py",
+      "table": "radar_verification_reviews"
+    },
+    {
+      "path": "backend/app/audiovisual/models.py",
+      "table": "av_scene_plans"
+    },
+    {
+      "path": "backend/app/audiovisual/models.py",
+      "table": "av_simulation_runs"
+    },
+    {
+      "path": "backend/app/audiovisual/models.py",
+      "table": "av_provider_usage"
+    },
+    {
+      "path": "backend/app/audiovisual/models.py",
+      "table": "av_simulation_budget_days"
+    },
+    {
+      "path": "backend/app/audiovisual/models.py",
+      "table": "av_simulation_reservations"
+    },
+    {
+      "path": "backend/app/audiovisual/models.py",
+      "table": "av_editorial_plan_reviews"
+    },
+    {
+      "path": "backend/app/audiovisual/models.py",
+      "table": "av_simulation_budget_months"
+    },
+    {
+      "path": "backend/app/audiovisual/models.py",
+      "table": "av_generation_consents"
+    },
+    {
+      "path": "backend/app/audiovisual/models.py",
+      "table": "av_scene_artifacts"
+    }
+  ],
+  "scheduled_tasks": [
+    {
+      "path": "backend/app/worker.py",
+      "schedule": "celery.conf.beat_schedule['studio-maintenance']"
+    },
+    {
+      "path": "backend/app/worker.py",
+      "schedule": "celery.conf.beat_schedule['audiovisual-maintenance']"
+    },
+    {
+      "path": "backend/app/worker.py",
+      "schedule": "celery.conf.beat_schedule['editorial-local-planning']"
+    },
+    {
+      "path": "backend/app/worker.py",
+      "schedule": "celery.conf.beat_schedule['production35-isolated-recovery']"
+    }
+  ],
+  "syntax_errors": []
+}

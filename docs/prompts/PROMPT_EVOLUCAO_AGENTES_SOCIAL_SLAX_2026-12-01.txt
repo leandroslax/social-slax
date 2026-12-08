@@ -1,0 +1,51 @@
+PROJETO: SOCIAL SLAX / R4DAR
+ETAPA: IA REAL, DESCOBERTA DE VÍDEOS E REPUBLICAÇÃO AUTORIZADA
+
+OBJETIVO
+Evoluir a plataforma existente para que agentes especializados realizem a maior parte da pesquisa, triagem, análise e preparação editorial. Reutilizar autenticação, isolamento entre ambientes, banco, filas, auditoria, upload e FFmpeg. Não confundir nomes de agentes com inferências reais: cada etapa deve identificar ferramenta, modelo, resultado e limitações.
+
+FLUXO PRINCIPAL
+1. O usuário informa temas, região, idioma, período e plataformas.
+2. O agente de descoberta consulta somente mecanismos e APIs permitidos e apresenta links dos candidatos encontrados. Não baixa os vídeos. O início deve priorizar YouTube, cujo adaptador oficial já existe.
+3. O agente de seleção analisa adequação temática e justifica a seleção com os dados realmente disponíveis. Ordenação por visualizações/período deve respeitar a API. Não inventar audiência, velocidade de crescimento ou ranking global de viralidade. Métricas derivadas bloqueadas por políticas não podem ser calculadas.
+4. O agente de evidências registra origem, autor, URL, data de consulta e lacunas; compara referências quando possível e sinaliza alegações e contradições. Sua análise não confirma direitos nem garante veracidade.
+5. O usuário busca a autorização de uso, obtém o arquivo por meio autorizado e faz upload. A plataforma registra a evidência e a revisão humana da permissão, incluindo escopo, plataforma, prazo e permissão para adicionar marca quando aplicáveis.
+6. O agente de direitos valida a completude e compatibilidade do registro e bloqueia exportação/publicação se a autorização estiver ausente, vencida ou revogada. A IA pode explicar pendências, mas não conceder direitos ou se passar pelo titular.
+7. O agente de marca aciona FFmpeg no modo SOMENTE MARCA SOCIAL SLAX. Preservar enquadramento, sequência, duração e conteúdo de áudio; não cortar, ampliar, acelerar, reenquadrar ou inserir textos adicionais nesse modo. Reencodificação técnica e ajuste mínimo para dimensões pares devem ser declarados. Não remover marcas ou créditos originais. A posição da marca nova precisa ser revisada para não cobrir créditos.
+8. O agente de qualidade verifica o arquivo real, reprodução, codecs, áudio, duração, dimensão, marca e erros. Distinguir validações automáticas de aspectos que exigem assistir à prévia.
+9. O usuário revisa e aprova a versão específica. Apenas então o coordenador pode preparar exportação ou um pedido de publicação. Publicação real exige conexão oficial e autorização explícita; permanece desabilitada enquanto não homologada.
+
+VÍDEOS NOVOS PELA CONVERSA
+Manter também o caminho de criação original: mensagem e links → referências permitidas → propostas de roteiro → comparação → aplicação explícita como rascunho → plano de cenas → materiais/voz/provedores autorizados → prévia → aprovação humana. Não afirmar que áudio, imagem, vídeo ou sincronização foram gerados quando só houver planejamento. Referência não concede licença para usar o vídeo original.
+
+AGENTES NECESSÁRIOS
+- Descoberta: ferramentas oficiais, busca limitada e deduplicação.
+- Seleção editorial: IA real para relevância e justificativa; sem métricas inventadas.
+- Evidências: análise de fontes e identificação de lacunas, com revisão humana.
+- Roteiro e ajustes: IA real para propostas de conteúdo original, sem publicar nem aplicar silenciosamente.
+- Direitos: regras determinísticas e evidência humana; IA apenas auxilia na compreensão.
+- Marca: FFmpeg e identidade Social SLAX, sem necessidade de modelo generativo.
+- Qualidade: testes de mídia e revisão editorial, distinguindo ferramenta e modelo.
+- Coordenação: histórico, idempotência, cancelamento/recuperação, aprovações e controles de custo.
+
+PROVEDORES DE IA
+Identificar em leitura como a OpenAI foi conectada no OpenCode. Login de assinatura e chave de API não são equivalentes. Não copiar tokens de outra aplicação nem presumir licença de uso ou cobrança. Integrar por um mecanismo oficialmente suportado para o produto. Preparar o adaptador OpenAI, mas não efetuar chamadas pagas sem autorização específica e orçamento. O Qwen existente pode ser usado dentro da autorização e dos limites já concedidos; não carregar outro modelo ou duplicar inferências. Os agentes podem compartilhar o mesmo modelo, com execução sequencial e limites de contexto, timeout e concorrência.
+
+CONTROLES OBRIGATÓRIOS
+- Respeitar APIs, permissões, limites e termos; não realizar scraping não autorizado ou download automático de vídeos de terceiros.
+- Preservar o isolamento entre contas e a colaboração somente no ambiente compartilhado autorizado.
+- Proteger credenciais, URLs externas, upload e armazenamento; manter defesa contra SSRF, arquivos inválidos e comandos não confiáveis.
+- Sem publicação automática, despesas externas, instalação de novos modelos ou mudanças críticas de infraestrutura sem autorização específica.
+- Não apresentar vídeo de terceiros como criação original. Marca própria não transfere autoria e não garante monetização.
+- Não interromper Qwen, OpenJarvis, Nginx ou outros projetos durante testes e implantação.
+
+EXECUÇÃO E ENTREGA
+Inspecionar o estado atual antes de sobrescrever arquivos. Implementar e testar primeiro em ambiente isolado, usando mídia sintética própria. Realizar backup e verificar restauração antes de deploy. Registrar testes de API, permissões, isolamento, frontend desktop/mobile e FFmpeg real. Manter README e relatório atualizados com arquivos, endpoints, modelos, tokens conhecidos, custos efetivos, recursos observados e bloqueios.
+
+Classificar cada etapa como implementada e testada, implementada sem homologação real, simulada ou bloqueada. Não declarar conclusão integral enquanto descoberta ao vivo, IA, processamento real ou publicação ainda dependerem de configuração ou testes.
+
+ESTADO COMPROVADO NO INÍCIO DESTA CONTINUIDADE
+Produção consultada em 01/12: API 0.5.1 e health checks HTTP 200. O candidato local de vídeo por conversa teve 492 testes backend aprovados e 15 Playwright aprovados; não foi implantado. O novo modo somente marca está em desenvolvimento, com teste real pendente em ambiente com FFmpeg. Autenticação AWS válida na consulta atual. Nenhuma busca real nova, download de terceiros, chamada paga ou publicação foi realizada nesta continuidade.
+
+ATUALIZAÇÃO DE VALIDAÇÃO
+O usuário confirmou login ChatGPT no OpenCode. O servidor OpenCode local exige autenticação da sua API (HTTP 401); não há pareamento de serviço concluído. Adaptador oficial de texto preparado e testado com mocks, sem copiar tokens de login. O teste real de marca d’água com FFmpeg passou em container isolado na EC2, com vídeo sintético próprio e preservação de dimensões, duração e áudio. Isso não equivale à ativação produtiva.

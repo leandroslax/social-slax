@@ -1,0 +1,632 @@
+{
+  "checks": [
+    {
+      "name": "synthetic_rss_ingested_a",
+      "passed": true
+    },
+    {
+      "name": "synthetic_rss_ingested_b",
+      "passed": true
+    },
+    {
+      "name": "synthetic_admin_login",
+      "passed": true
+    },
+    {
+      "name": "radar_sources_urls_visible",
+      "passed": true
+    },
+    {
+      "name": "unreviewed_sources_block_script",
+      "passed": true
+    },
+    {
+      "name": "synthetic_source_review_rehearsal",
+      "passed": true
+    },
+    {
+      "name": "script_four_tones_informativo",
+      "passed": true
+    },
+    {
+      "name": "source_trace_informativo",
+      "passed": true
+    },
+    {
+      "name": "claim_types_informativo",
+      "passed": true
+    },
+    {
+      "name": "script_four_tones_investigativo",
+      "passed": true
+    },
+    {
+      "name": "source_trace_investigativo",
+      "passed": true
+    },
+    {
+      "name": "claim_types_investigativo",
+      "passed": true
+    },
+    {
+      "name": "script_four_tones_explicativo",
+      "passed": true
+    },
+    {
+      "name": "source_trace_explicativo",
+      "passed": true
+    },
+    {
+      "name": "claim_types_explicativo",
+      "passed": true
+    },
+    {
+      "name": "script_four_tones_entretenimento",
+      "passed": true
+    },
+    {
+      "name": "source_trace_entretenimento",
+      "passed": true
+    },
+    {
+      "name": "claim_types_entretenimento",
+      "passed": true
+    },
+    {
+      "name": "invented_claim_rejected",
+      "passed": true
+    },
+    {
+      "name": "allegation_cannot_be_relabelled_fact",
+      "passed": true
+    },
+    {
+      "name": "render_blocked_before_versioned_script_review",
+      "passed": true
+    },
+    {
+      "name": "versioned_synthetic_script_review_recorded",
+      "passed": true
+    },
+    {
+      "name": "local_tts_consent_separately_required",
+      "passed": true
+    },
+    {
+      "name": "authorized_render_enqueued",
+      "passed": true
+    },
+    {
+      "name": "real_grounded_synthetic_render_complete",
+      "passed": true
+    },
+    {
+      "name": "authenticated_preview",
+      "passed": true
+    },
+    {
+      "name": "no_automatic_approval_or_publication",
+      "passed": true
+    },
+    {
+      "name": "vertical_h264_aac",
+      "passed": true
+    },
+    {
+      "name": "duration_and_full_decode",
+      "passed": true
+    },
+    {
+      "name": "srt_ass_cue_counts",
+      "passed": true
+    },
+    {
+      "name": "caption_cues_within_video",
+      "passed": true
+    },
+    {
+      "name": "ass_vertical_canvas",
+      "passed": true
+    },
+    {
+      "name": "approval_requires_watched_ack",
+      "passed": true
+    },
+    {
+      "name": "approval_requires_current_digest",
+      "passed": true
+    },
+    {
+      "name": "anonymous_preview_denied",
+      "passed": true
+    },
+    {
+      "name": "changed_evidence_blocks_new_script",
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "synthetic_only": true,
+  "not_actual_news": true,
+  "provider": "editorial-deterministic",
+  "qwen_real_calls": 0,
+  "paid_calls": 0,
+  "sources": [
+    {
+      "id": "c01530de-72a8-49b5-8c74-7d8d87aac887",
+      "url": "https://a.example.invalid/article",
+      "source": "SYNTHETIC SOURCE a"
+    }
+  ],
+  "scripts": [
+    {
+      "id": "f3e00f76-97df-46b3-b06f-7ad4a86d95e3",
+      "tone": "informativo",
+      "content": {
+        "title": "[SINTÉTICO] Florianópolis testa gráficos em laboratório",
+        "caption": "[SINTÉTICO] Florianópolis testa gráficos em laboratório — proposta para revisão humana.",
+        "hashtags": [
+          "#SocialSLAX",
+          "#Informacao"
+        ],
+        "tone": "informativo",
+        "duration": 30,
+        "sections": [
+          {
+            "role": "hook",
+            "text": "Confira o que as fontes registram.",
+            "evidence_ids": []
+          },
+          {
+            "role": "development",
+            "text": "A fonte registra: Esta simulação utiliza apenas gráficos originais.",
+            "kind": "fact",
+            "claim_id": "f",
+            "evidence_ids": [
+              "c01530de-72a8-49b5-8c74-7d8d87aac887"
+            ]
+          },
+          {
+            "role": "development",
+            "text": "Alegação atribuída à fonte, não conclusão: A equipe alega que o protótipo ainda precisa de revisão.",
+            "kind": "allegation",
+            "claim_id": "a",
+            "evidence_ids": [
+              "c01530de-72a8-49b5-8c74-7d8d87aac887"
+            ]
+          },
+          {
+            "role": "development",
+            "text": "Opinião atribuída à fonte: Na opinião da equipe, a apresentação facilita a compreensão.",
+            "kind": "opinion",
+            "claim_id": "o",
+            "evidence_ids": [
+              "c01530de-72a8-49b5-8c74-7d8d87aac887"
+            ]
+          },
+          {
+            "role": "closing",
+            "text": "Consulte as fontes e os limites desta informação.",
+            "evidence_ids": []
+          }
+        ],
+        "sources": [
+          {
+            "id": "c01530de-72a8-49b5-8c74-7d8d87aac887",
+            "url": "https://a.example.invalid/article",
+            "source": "SYNTHETIC SOURCE a"
+          }
+        ],
+        "claims": [
+          {
+            "id": "f",
+            "text": "Esta simulação utiliza apenas gráficos originais.",
+            "kind": "fact",
+            "evidence_id": "c01530de-72a8-49b5-8c74-7d8d87aac887"
+          },
+          {
+            "id": "a",
+            "text": "A equipe alega que o protótipo ainda precisa de revisão.",
+            "kind": "allegation",
+            "evidence_id": "c01530de-72a8-49b5-8c74-7d8d87aac887"
+          },
+          {
+            "id": "o",
+            "text": "Na opinião da equipe, a apresentação facilita a compreensão.",
+            "kind": "opinion",
+            "evidence_id": "c01530de-72a8-49b5-8c74-7d8d87aac887"
+          }
+        ],
+        "synthetic": false,
+        "grounding": "editor_supplied_exact_spans",
+        "human_review_required": true,
+        "semantic_truth_guaranteed": false,
+        "paid_calls": 0,
+        "publish_enabled": false,
+        "provider_metrics": {
+          "provider": "editorial-deterministic",
+          "real_inference": false
+        }
+      }
+    },
+    {
+      "id": "231b9f41-a390-4182-81a5-6038238c5095",
+      "tone": "investigativo",
+      "content": {
+        "title": "[SINTÉTICO] Florianópolis testa gráficos em laboratório",
+        "caption": "[SINTÉTICO] Florianópolis testa gráficos em laboratório — proposta para revisão humana.",
+        "hashtags": [
+          "#SocialSLAX",
+          "#Informacao"
+        ],
+        "tone": "investigativo",
+        "duration": 30,
+        "sections": [
+          {
+            "role": "hook",
+            "text": "O que as evidências permitem afirmar?",
+            "evidence_ids": []
+          },
+          {
+            "role": "development",
+            "text": "A fonte registra: Esta simulação utiliza apenas gráficos originais.",
+            "kind": "fact",
+            "claim_id": "f",
+            "evidence_ids": [
+              "c01530de-72a8-49b5-8c74-7d8d87aac887"
+            ]
+          },
+          {
+            "role": "development",
+            "text": "Alegação atribuída à fonte, não conclusão: A equipe alega que o protótipo ainda precisa de revisão.",
+            "kind": "allegation",
+            "claim_id": "a",
+            "evidence_ids": [
+              "c01530de-72a8-49b5-8c74-7d8d87aac887"
+            ]
+          },
+          {
+            "role": "development",
+            "text": "Opinião atribuída à fonte: Na opinião da equipe, a apresentação facilita a compreensão.",
+            "kind": "opinion",
+            "claim_id": "o",
+            "evidence_ids": [
+              "c01530de-72a8-49b5-8c74-7d8d87aac887"
+            ]
+          },
+          {
+            "role": "closing",
+            "text": "Consulte as fontes e os limites desta informação.",
+            "evidence_ids": []
+          }
+        ],
+        "sources": [
+          {
+            "id": "c01530de-72a8-49b5-8c74-7d8d87aac887",
+            "url": "https://a.example.invalid/article",
+            "source": "SYNTHETIC SOURCE a"
+          }
+        ],
+        "claims": [
+          {
+            "id": "f",
+            "text": "Esta simulação utiliza apenas gráficos originais.",
+            "kind": "fact",
+            "evidence_id": "c01530de-72a8-49b5-8c74-7d8d87aac887"
+          },
+          {
+            "id": "a",
+            "text": "A equipe alega que o protótipo ainda precisa de revisão.",
+            "kind": "allegation",
+            "evidence_id": "c01530de-72a8-49b5-8c74-7d8d87aac887"
+          },
+          {
+            "id": "o",
+            "text": "Na opinião da equipe, a apresentação facilita a compreensão.",
+            "kind": "opinion",
+            "evidence_id": "c01530de-72a8-49b5-8c74-7d8d87aac887"
+          }
+        ],
+        "synthetic": false,
+        "grounding": "editor_supplied_exact_spans",
+        "human_review_required": true,
+        "semantic_truth_guaranteed": false,
+        "paid_calls": 0,
+        "publish_enabled": false,
+        "provider_metrics": {
+          "provider": "editorial-deterministic",
+          "real_inference": false
+        }
+      }
+    },
+    {
+      "id": "2d67dd18-34b4-4de2-9438-e3fdf74b4452",
+      "tone": "explicativo",
+      "content": {
+        "title": "[SINTÉTICO] Florianópolis testa gráficos em laboratório",
+        "caption": "[SINTÉTICO] Florianópolis testa gráficos em laboratório — proposta para revisão humana.",
+        "hashtags": [
+          "#SocialSLAX",
+          "#Informacao"
+        ],
+        "tone": "explicativo",
+        "duration": 30,
+        "sections": [
+          {
+            "role": "hook",
+            "text": "Entenda o assunto a partir das fontes.",
+            "evidence_ids": []
+          },
+          {
+            "role": "development",
+            "text": "A fonte registra: Esta simulação utiliza apenas gráficos originais.",
+            "kind": "fact",
+            "claim_id": "f",
+            "evidence_ids": [
+              "c01530de-72a8-49b5-8c74-7d8d87aac887"
+            ]
+          },
+          {
+            "role": "development",
+            "text": "Alegação atribuída à fonte, não conclusão: A equipe alega que o protótipo ainda precisa de revisão.",
+            "kind": "allegation",
+            "claim_id": "a",
+            "evidence_ids": [
+              "c01530de-72a8-49b5-8c74-7d8d87aac887"
+            ]
+          },
+          {
+            "role": "development",
+            "text": "Opinião atribuída à fonte: Na opinião da equipe, a apresentação facilita a compreensão.",
+            "kind": "opinion",
+            "claim_id": "o",
+            "evidence_ids": [
+              "c01530de-72a8-49b5-8c74-7d8d87aac887"
+            ]
+          },
+          {
+            "role": "closing",
+            "text": "Consulte as fontes e os limites desta informação.",
+            "evidence_ids": []
+          }
+        ],
+        "sources": [
+          {
+            "id": "c01530de-72a8-49b5-8c74-7d8d87aac887",
+            "url": "https://a.example.invalid/article",
+            "source": "SYNTHETIC SOURCE a"
+          }
+        ],
+        "claims": [
+          {
+            "id": "f",
+            "text": "Esta simulação utiliza apenas gráficos originais.",
+            "kind": "fact",
+            "evidence_id": "c01530de-72a8-49b5-8c74-7d8d87aac887"
+          },
+          {
+            "id": "a",
+            "text": "A equipe alega que o protótipo ainda precisa de revisão.",
+            "kind": "allegation",
+            "evidence_id": "c01530de-72a8-49b5-8c74-7d8d87aac887"
+          },
+          {
+            "id": "o",
+            "text": "Na opinião da equipe, a apresentação facilita a compreensão.",
+            "kind": "opinion",
+            "evidence_id": "c01530de-72a8-49b5-8c74-7d8d87aac887"
+          }
+        ],
+        "synthetic": false,
+        "grounding": "editor_supplied_exact_spans",
+        "human_review_required": true,
+        "semantic_truth_guaranteed": false,
+        "paid_calls": 0,
+        "publish_enabled": false,
+        "provider_metrics": {
+          "provider": "editorial-deterministic",
+          "real_inference": false
+        }
+      }
+    },
+    {
+      "id": "fb6f9540-100f-4b1e-abca-534d8575309b",
+      "tone": "entretenimento",
+      "content": {
+        "title": "[SINTÉTICO] Florianópolis testa gráficos em laboratório",
+        "caption": "[SINTÉTICO] Florianópolis testa gráficos em laboratório — proposta para revisão humana.",
+        "hashtags": [
+          "#SocialSLAX",
+          "#Informacao"
+        ],
+        "tone": "entretenimento",
+        "duration": 30,
+        "sections": [
+          {
+            "role": "hook",
+            "text": "Uma pausa para entender este assunto.",
+            "evidence_ids": []
+          },
+          {
+            "role": "development",
+            "text": "A fonte registra: Esta simulação utiliza apenas gráficos originais.",
+            "kind": "fact",
+            "claim_id": "f",
+            "evidence_ids": [
+              "c01530de-72a8-49b5-8c74-7d8d87aac887"
+            ]
+          },
+          {
+            "role": "development",
+            "text": "Alegação atribuída à fonte, não conclusão: A equipe alega que o protótipo ainda precisa de revisão.",
+            "kind": "allegation",
+            "claim_id": "a",
+            "evidence_ids": [
+              "c01530de-72a8-49b5-8c74-7d8d87aac887"
+            ]
+          },
+          {
+            "role": "development",
+            "text": "Opinião atribuída à fonte: Na opinião da equipe, a apresentação facilita a compreensão.",
+            "kind": "opinion",
+            "claim_id": "o",
+            "evidence_ids": [
+              "c01530de-72a8-49b5-8c74-7d8d87aac887"
+            ]
+          },
+          {
+            "role": "closing",
+            "text": "Consulte as fontes e os limites desta informação.",
+            "evidence_ids": []
+          }
+        ],
+        "sources": [
+          {
+            "id": "c01530de-72a8-49b5-8c74-7d8d87aac887",
+            "url": "https://a.example.invalid/article",
+            "source": "SYNTHETIC SOURCE a"
+          }
+        ],
+        "claims": [
+          {
+            "id": "f",
+            "text": "Esta simulação utiliza apenas gráficos originais.",
+            "kind": "fact",
+            "evidence_id": "c01530de-72a8-49b5-8c74-7d8d87aac887"
+          },
+          {
+            "id": "a",
+            "text": "A equipe alega que o protótipo ainda precisa de revisão.",
+            "kind": "allegation",
+            "evidence_id": "c01530de-72a8-49b5-8c74-7d8d87aac887"
+          },
+          {
+            "id": "o",
+            "text": "Na opinião da equipe, a apresentação facilita a compreensão.",
+            "kind": "opinion",
+            "evidence_id": "c01530de-72a8-49b5-8c74-7d8d87aac887"
+          }
+        ],
+        "synthetic": false,
+        "grounding": "editor_supplied_exact_spans",
+        "human_review_required": true,
+        "semantic_truth_guaranteed": false,
+        "paid_calls": 0,
+        "publish_enabled": false,
+        "provider_metrics": {
+          "provider": "editorial-deterministic",
+          "real_inference": false
+        }
+      }
+    }
+  ],
+  "job_id": "f50d1743-16e6-4534-9ed5-2237f210bae2",
+  "video_file": "/Users/leandrosantos/Documents/ChatGPT/Social/private/phase37/editorial-4282b276/media/f50d1743-16e6-4534-9ed5-2237f210bae2/preview.mp4",
+  "output": {
+    "file": "f50d1743-16e6-4534-9ed5-2237f210bae2/preview.mp4",
+    "sha256": "bb2884623bcbc593863cb1523d1b3a1c339f8af6ec6ef42f25c775b14ff1aabc",
+    "bytes": 3135635,
+    "quality": {
+      "width": 1080,
+      "height": 1920,
+      "duration": 30.001333,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "fps": 24.0,
+      "full_decode_validated": true
+    },
+    "caption_timing": "proportional_groups_within_measured_segment_speech_not_word_alignment",
+    "pacing": {
+      "measured_speech_seconds": 24.30508,
+      "tempo": 0.8101693333333333,
+      "artificial_padding_seconds": 0,
+      "scene_lengths": [
+        3.0258785406178466,
+        6.36327343913289,
+        8.91406858154756,
+        7.635816051623776,
+        4.060963387077928
+      ]
+    },
+    "cues": [
+      {
+        "start": 0.0,
+        "end": 3.026,
+        "text": "Uma pausa para entender este assunto."
+      },
+      {
+        "start": 3.026,
+        "end": 6.208,
+        "text": "A fonte registra: Esta simulação utiliza"
+      },
+      {
+        "start": 6.208,
+        "end": 9.389,
+        "text": "apenas gráficos originais."
+      },
+      {
+        "start": 9.389,
+        "end": 12.361,
+        "text": "Alegação atribuída à fonte, não conclusão:"
+      },
+      {
+        "start": 12.361,
+        "end": 15.332,
+        "text": "A equipe alega que o protótipo"
+      },
+      {
+        "start": 15.332,
+        "end": 18.303,
+        "text": "ainda precisa de revisão."
+      },
+      {
+        "start": 18.303,
+        "end": 20.848,
+        "text": "Opinião atribuída à fonte: Na opinião"
+      },
+      {
+        "start": 20.848,
+        "end": 23.394,
+        "text": "da equipe, a apresentação facilita a"
+      },
+      {
+        "start": 23.394,
+        "end": 25.939,
+        "text": "compreensão."
+      },
+      {
+        "start": 25.939,
+        "end": 27.97,
+        "text": "Consulte as fontes e os limites"
+      },
+      {
+        "start": 27.97,
+        "end": 30.0,
+        "text": "desta informação."
+      }
+    ],
+    "tts": "macos-say",
+    "soundtrack": "none",
+    "rights": "original_synthetic_demo_only",
+    "synthetic_media": true,
+    "synthetic_script": false,
+    "demo_only": true,
+    "real_video_file_created": true,
+    "human_approval": false,
+    "publish_enabled": false,
+    "paid_calls": 0,
+    "processing_ms": 13755
+  },
+  "pre_render_review": {
+    "separate_pre_render_script_approval_enforced": true,
+    "scope": "explicit synthetic review fixture only; video remains unapproved"
+  },
+  "resources": {
+    "elapsed_total_seconds": 14.02,
+    "render_seconds": 13.755,
+    "child_cpu_seconds": 13.78,
+    "max_child_rss_bytes": 151781376
+  },
+  "review_state": "awaiting_review",
+  "subtitle_alignment": "proportional groups within measured speech; not ASR/word alignment"
+}

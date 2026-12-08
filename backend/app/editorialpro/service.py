@@ -216,6 +216,16 @@ def research(db, job, checkpoint):
             cfg["languages"][0],
             cfg["regions"][0],
         )
+        min_views = int(options.get("min_views") or 0)
+        min_likes = int(options.get("min_likes") or 0)
+        result = sorted(
+            [
+                m for m in result
+                if (m["metrics"].get("views") or 0) >= min_views
+                and (m["metrics"].get("likes") or 0) >= min_likes
+            ],
+            key=lambda m: -(m["metrics"].get("views") or 0),
+        )
         for meta in result:
             checkpoint()
             if options.get("url") or scoring.matches(

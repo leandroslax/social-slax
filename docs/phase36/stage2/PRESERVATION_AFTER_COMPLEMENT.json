@@ -1,0 +1,462 @@
+{
+  "original_containers": 47,
+  "all_original_ids_starts_states_restarts_preserved": true,
+  "comparisons": [
+    {
+      "name": "/slax-social-dev32-worker-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": null,
+      "health_after": null
+    },
+    {
+      "name": "/slax-social-dev32-db-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": "unhealthy",
+      "health_after": "unhealthy"
+    },
+    {
+      "name": "/slax-social-dev32-redis-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": "unhealthy",
+      "health_after": "unhealthy"
+    },
+    {
+      "name": "/slax-social-worker-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": "healthy",
+      "health_after": "healthy"
+    },
+    {
+      "name": "/slax-social-web-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": "healthy",
+      "health_after": "healthy"
+    },
+    {
+      "name": "/slax-social-video-worker-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": "healthy",
+      "health_after": "healthy"
+    },
+    {
+      "name": "/slax-social-api-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": "healthy",
+      "health_after": "healthy"
+    },
+    {
+      "name": "/slax-social-scheduler-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": "healthy",
+      "health_after": "healthy"
+    },
+    {
+      "name": "/slax-social-qwen-bridge-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": "healthy",
+      "health_after": "healthy"
+    },
+    {
+      "name": "/slax-social-restore031-db-20261105",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": null,
+      "health_after": null
+    },
+    {
+      "name": "/slax-social-dev311-worker-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": null,
+      "health_after": null
+    },
+    {
+      "name": "/slax-social-dev311-db-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": "unhealthy",
+      "health_after": "unhealthy"
+    },
+    {
+      "name": "/slax-social-dev311-redis-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": "unhealthy",
+      "health_after": "unhealthy"
+    },
+    {
+      "name": "/slax-social-migrate-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": null,
+      "health_after": null
+    },
+    {
+      "name": "/slax-social-db-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": "healthy",
+      "health_after": "healthy"
+    },
+    {
+      "name": "/slax-social-redis-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": "healthy",
+      "health_after": "healthy"
+    },
+    {
+      "name": "/slax-operations-ui-dashboard-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": "healthy",
+      "health_after": "healthy"
+    },
+    {
+      "name": "/slax-prospective-research-observer-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": "healthy",
+      "health_after": "healthy"
+    },
+    {
+      "name": "/smartpms-api",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": null,
+      "health_after": null
+    },
+    {
+      "name": "/slax-paper-objective-watchdog-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": null,
+      "health_after": null
+    },
+    {
+      "name": "/slax-paper-observation-watchdog-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": null,
+      "health_after": null
+    },
+    {
+      "name": "/slax-operations-ui-data-exporter-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": null,
+      "health_after": null
+    },
+    {
+      "name": "/slax-paper-objective-objective-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": "unhealthy",
+      "health_after": "unhealthy"
+    },
+    {
+      "name": "/slax-paper-observation-paper-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": "unhealthy",
+      "health_after": "unhealthy"
+    },
+    {
+      "name": "/slax-quantum-trading-freqtrade-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": "healthy",
+      "health_after": "healthy"
+    },
+    {
+      "name": "/slax-analytics-airflow-triggerer-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": "healthy",
+      "health_after": "healthy"
+    },
+    {
+      "name": "/slax-analytics-airflow-scheduler-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": "healthy",
+      "health_after": "healthy"
+    },
+    {
+      "name": "/slax-analytics-airflow-apiserver-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": "healthy",
+      "health_after": "healthy"
+    },
+    {
+      "name": "/slax-analytics-airflow-dag-processor-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": "healthy",
+      "health_after": "healthy"
+    },
+    {
+      "name": "/slax-analytics-airflow-init-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": null,
+      "health_after": null
+    },
+    {
+      "name": "/slax-analytics-postgres-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": "healthy",
+      "health_after": "healthy"
+    },
+    {
+      "name": "/robin-app-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": null,
+      "health_after": null
+    },
+    {
+      "name": "/robin-db-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": "healthy",
+      "health_after": "healthy"
+    },
+    {
+      "name": "/robin-ollama-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": null,
+      "health_after": null
+    },
+    {
+      "name": "/gitea-gitea-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": null,
+      "health_after": null
+    },
+    {
+      "name": "/vaultwarden-vaultwarden-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": "healthy",
+      "health_after": "healthy"
+    },
+    {
+      "name": "/slax-remote-access-backend-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": null,
+      "health_after": null
+    },
+    {
+      "name": "/slax-remote-access-db-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": null,
+      "health_after": null
+    },
+    {
+      "name": "/polymarket-brasil-dashboard-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": null,
+      "health_after": null
+    },
+    {
+      "name": "/polymarket-brasil-collector-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": null,
+      "health_after": null
+    },
+    {
+      "name": "/polymarket-brasil-db-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": "unhealthy",
+      "health_after": "unhealthy"
+    },
+    {
+      "name": "/slax-quantum-ai",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": null,
+      "health_after": null
+    },
+    {
+      "name": "/zabbix-recovery-zabbix-server-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": null,
+      "health_after": null
+    },
+    {
+      "name": "/zabbix-recovery-grafana-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": null,
+      "health_after": null
+    },
+    {
+      "name": "/zabbix-recovery-zabbix-web-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": "healthy",
+      "health_after": "healthy"
+    },
+    {
+      "name": "/zabbix-recovery-postgres-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": "healthy",
+      "health_after": "healthy"
+    },
+    {
+      "name": "/open-webui",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true,
+      "health_before": "unhealthy",
+      "health_after": "unhealthy"
+    }
+  ],
+  "running_final": 29,
+  "all_seven_owned_test_containers_stopped": true,
+  "shared_host_units": {
+    "nginx": {
+      "active": "active",
+      "same_pid_start_restarts": true
+    },
+    "qwen-server": {
+      "active": "active",
+      "same_pid_start_restarts": true
+    },
+    "openjarvis": {
+      "active": "active",
+      "same_pid_start_restarts": true
+    }
+  },
+  "nginx_config_hashes_preserved": true,
+  "health": {
+    "social": {
+      "http_status": 200,
+      "version": "0.3.1"
+    },
+    "ready": {
+      "http_status": 200
+    },
+    "qwen": {
+      "http_status": 200
+    },
+    "openjarvis": {
+      "http_status": 200
+    }
+  },
+  "production_schema_read_only": "BEGIN\n005_editorial\nCOMMIT"
+}

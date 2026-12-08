@@ -1,0 +1,338 @@
+{
+  "validator_exit_code": 1,
+  "validation": {
+    "checks": [
+      {
+        "name": "005_to010_all_original_columns_preserved",
+        "passed": true,
+        "detail": {
+          "tables": 21
+        }
+      },
+      {
+        "name": "010_to011_all_original_columns_preserved",
+        "passed": true,
+        "detail": {
+          "tables": 48
+        }
+      },
+      {
+        "name": "schema011",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "final_metadata_no_drift",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "all_pg_foreign_keys_validated",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "010_rows_received_safe_lease_defaults",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "four_distinct_keys_same_pauta_one_run",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "real_celery_health",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "prefork_collection_crash_injected",
+        "passed": true,
+        "detail": {
+          "exception_type": "WorkerLostError"
+        }
+      },
+      {
+        "name": "crash_preserved_research_and_lease",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "redelivery_before_expiry_not_claimed",
+        "passed": true,
+        "detail": null
+      }
+    ],
+    "elapsed_seconds": 11.058733150945045
+  },
+  "failure_tail": "/usr/local/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n  from starlette.testclient import TestClient as TestClient  # noqa\nTraceback (most recent call last):\n  File \"/workspace/scripts/validate-phase38-isolated.py\", line 317, in <module>\n    ok(\n  File \"/workspace/scripts/validate-phase38-isolated.py\", line 33, in ok\n    assert value, name\n           ^^^^^\nAssertionError: crash_recovery_reaches_script_review\n",
+  "error": "Isolated validation failed; preserved partial checks",
+  "own_containers_after": [
+    {
+      "name": "/slax-social-hom38-745c93ef-db",
+      "id": "29cb5d2ce28440c729c8450f51bb5821e399ed1de907acf9173c21f7ccc73659",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "state": "exited",
+      "oom": false,
+      "restarts": 0,
+      "started_at": "2026-11-06T18:50:37.859738439Z",
+      "ports": {}
+    },
+    {
+      "name": "/slax-social-hom38-745c93ef-redis",
+      "id": "75940b578ddc8f008b5958c7d44bf92eff0857c1e9c9d4dad1153a137d85dc55",
+      "image_id": "sha256:8da19c7399dca900c6822a1cf30f9d2285585e2c4b457ff4095b0f4500054d3f",
+      "state": "exited",
+      "oom": false,
+      "restarts": 0,
+      "started_at": "2026-11-06T18:50:37.977506616Z",
+      "ports": {}
+    },
+    {
+      "name": "/slax-social-hom38-745c93ef-tools",
+      "id": "6d22f2cd9d80d7af4b3a613b3c609691c56c0fca7fbdfe5dacf4c75301e10e3a",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "state": "exited",
+      "oom": false,
+      "restarts": 0,
+      "started_at": "2026-11-06T18:47:31.066755923Z",
+      "ports": {}
+    },
+    {
+      "name": "/slax-social-hom38-745c93ef-worker-a",
+      "id": "3f55b1e790be4c5a496987c234f8ee6682bb07c2c1dbdab732f7a456f7d3cee2",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "state": "exited",
+      "oom": false,
+      "restarts": 0,
+      "started_at": "2026-11-06T18:50:38.475461461Z",
+      "ports": {}
+    },
+    {
+      "name": "/slax-social-hom38-745c93ef-worker-b",
+      "id": "c096bf6cc0037890f1f9c94ad77c3a87ae92599a732eb1cbddf119ab2de5318d",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "state": "exited",
+      "oom": false,
+      "restarts": 0,
+      "started_at": "2026-11-06T18:50:38.607690171Z",
+      "ports": {}
+    },
+    {
+      "name": "/slax-social-hom38-745c93ef-tools-attempt2",
+      "id": "c32f6916041f6ef673bebe756f4f603a499892a680d20be676d2c8d7ee30ec94",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "state": "exited",
+      "oom": false,
+      "restarts": 0,
+      "started_at": "2026-11-06T18:50:38.337146672Z",
+      "ports": {}
+    }
+  ],
+  "monitor": {
+    "samples": 3,
+    "remote_path": "/opt/slax-social/private/development/slax-social-hom38-745c93ef/results/monitor-attempt2.json",
+    "sha256": "ba0f0d1683f2713d52f63f58bc659e705e280c9cd7d04d07e8a6006dc625f3db",
+    "min_host_memory_available": 12462817280,
+    "max_host_cpu_busy_percent": 24.51,
+    "max_host_load1": 0.95947265625,
+    "first": [
+      {
+        "at": 1793991039.8293521,
+        "mem_available": 12741672960,
+        "load": [
+          0.77734375,
+          1.04248046875,
+          1.01025390625
+        ],
+        "cpu_busy_percent": 24.51,
+        "swap": {
+          "SwapTotal": 17179860992,
+          "SwapFree": 6846361600
+        },
+        "vm_swap_counters": {
+          "pswpin": 27014839,
+          "pswpout": 32426002
+        },
+        "containers": [
+          {
+            "BlockIO": "57.3kB / 225kB",
+            "CPUPerc": "0.02%",
+            "Container": "slax-social-hom38-745c93ef-db",
+            "ID": "29cb5d2ce284",
+            "MemPerc": "4.79%",
+            "MemUsage": "18.38MiB / 384MiB",
+            "Name": "slax-social-hom38-745c93ef-db",
+            "NetIO": "1.24kB / 126B",
+            "PIDs": "6"
+          },
+          {
+            "BlockIO": "12.3kB / 0B",
+            "CPUPerc": "0.42%",
+            "Container": "slax-social-hom38-745c93ef-redis",
+            "ID": "75940b578ddc",
+            "MemPerc": "2.52%",
+            "MemUsage": "3.23MiB / 128MiB",
+            "Name": "slax-social-hom38-745c93ef-redis",
+            "NetIO": "1.09kB / 126B",
+            "PIDs": "6"
+          },
+          {
+            "BlockIO": "0B / 0B",
+            "CPUPerc": "0.00%",
+            "Container": "slax-social-hom38-745c93ef-tools",
+            "ID": "6d22f2cd9d80",
+            "MemPerc": "0.00%",
+            "MemUsage": "0B / 0B",
+            "Name": "slax-social-hom38-745c93ef-tools",
+            "NetIO": "0B / 0B",
+            "PIDs": "0"
+          },
+          {
+            "BlockIO": "98.3kB / 0B",
+            "CPUPerc": "50.51%",
+            "Container": "slax-social-hom38-745c93ef-worker-a",
+            "ID": "3f55b1e790be",
+            "MemPerc": "11.34%",
+            "MemUsage": "58.04MiB / 512MiB",
+            "Name": "slax-social-hom38-745c93ef-worker-a",
+            "NetIO": "804B / 126B",
+            "PIDs": "1"
+          },
+          {
+            "BlockIO": "0B / 0B",
+            "CPUPerc": "50.70%",
+            "Container": "slax-social-hom38-745c93ef-worker-b",
+            "ID": "c096bf6cc003",
+            "MemPerc": "14.54%",
+            "MemUsage": "74.45MiB / 512MiB",
+            "Name": "slax-social-hom38-745c93ef-worker-b",
+            "NetIO": "852B / 126B",
+            "PIDs": "1"
+          },
+          {
+            "BlockIO": "0B / 0B",
+            "CPUPerc": "51.21%",
+            "Container": "slax-social-hom38-745c93ef-tools-attempt2",
+            "ID": "c32f6916041f",
+            "MemPerc": "17.27%",
+            "MemUsage": "88.4MiB / 512MiB",
+            "Name": "slax-social-hom38-745c93ef-tools-attempt2",
+            "NetIO": "936B / 126B",
+            "PIDs": "3"
+          }
+        ]
+      }
+    ],
+    "last": [
+      {
+        "at": 1793991047.8984778,
+        "mem_available": 12462817280,
+        "load": [
+          0.95947265625,
+          1.07373046875,
+          1.0205078125
+        ],
+        "cpu_busy_percent": 16.1,
+        "swap": {
+          "SwapTotal": 17179860992,
+          "SwapFree": 6846361600
+        },
+        "vm_swap_counters": {
+          "pswpin": 27014839,
+          "pswpout": 32426002
+        },
+        "containers": [
+          {
+            "BlockIO": "57.3kB / 225kB",
+            "CPUPerc": "1.59%",
+            "Container": "slax-social-hom38-745c93ef-db",
+            "ID": "29cb5d2ce284",
+            "MemPerc": "7.19%",
+            "MemUsage": "27.61MiB / 384MiB",
+            "Name": "slax-social-hom38-745c93ef-db",
+            "NetIO": "265kB / 142kB",
+            "PIDs": "8"
+          },
+          {
+            "BlockIO": "20.5kB / 0B",
+            "CPUPerc": "0.42%",
+            "Container": "slax-social-hom38-745c93ef-redis",
+            "ID": "75940b578ddc",
+            "MemPerc": "3.30%",
+            "MemUsage": "4.223MiB / 128MiB",
+            "Name": "slax-social-hom38-745c93ef-redis",
+            "NetIO": "36.8kB / 24.8kB",
+            "PIDs": "6"
+          },
+          {
+            "BlockIO": "0B / 0B",
+            "CPUPerc": "0.00%",
+            "Container": "slax-social-hom38-745c93ef-tools",
+            "ID": "6d22f2cd9d80",
+            "MemPerc": "0.00%",
+            "MemUsage": "0B / 0B",
+            "Name": "slax-social-hom38-745c93ef-tools",
+            "NetIO": "0B / 0B",
+            "PIDs": "0"
+          },
+          {
+            "BlockIO": "381kB / 0B",
+            "CPUPerc": "0.11%",
+            "Container": "slax-social-hom38-745c93ef-worker-a",
+            "ID": "3f55b1e790be",
+            "MemPerc": "19.45%",
+            "MemUsage": "99.56MiB / 512MiB",
+            "Name": "slax-social-hom38-745c93ef-worker-a",
+            "NetIO": "13.5kB / 18.2kB",
+            "PIDs": "2"
+          },
+          {
+            "BlockIO": "0B / 0B",
+            "CPUPerc": "0.07%",
+            "Container": "slax-social-hom38-745c93ef-worker-b",
+            "ID": "c096bf6cc003",
+            "MemPerc": "19.68%",
+            "MemUsage": "100.8MiB / 512MiB",
+            "Name": "slax-social-hom38-745c93ef-worker-b",
+            "NetIO": "13.2kB / 17.6kB",
+            "PIDs": "2"
+          },
+          {
+            "BlockIO": "0B / 4.1kB",
+            "CPUPerc": "49.72%",
+            "Container": "slax-social-hom38-745c93ef-tools-attempt2",
+            "ID": "c32f6916041f",
+            "MemPerc": "17.20%",
+            "MemUsage": "88.06MiB / 512MiB",
+            "Name": "slax-social-hom38-745c93ef-tools-attempt2",
+            "NetIO": "143kB / 263kB",
+            "PIDs": "2"
+          }
+        ]
+      }
+    ]
+  },
+  "namespace": "slax-social-hom38-745c93ef",
+  "root": "/opt/slax-social/private/development/slax-social-hom38-745c93ef",
+  "elapsed_seconds": 23.99,
+  "capacity_aborts": [],
+  "actions": [],
+  "host_memory_available_after": 12922716160,
+  "host_disk_after": {
+    "total": 310911414272,
+    "used": 168388616192,
+    "free": 142506020864
+  },
+  "limits": {
+    "db": "384MiB/0.5CPU",
+    "redis": "128MiB/0.25CPU",
+    "tools": "512MiB/0.5CPU",
+    "workers_each": "512MiB/0.5CPU",
+    "beat": "128MiB/0.1CPU"
+  },
+  "paid_calls": 0,
+  "real_inference_calls": 0,
+  "real_publications": 0
+}

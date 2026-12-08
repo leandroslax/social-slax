@@ -1,0 +1,813 @@
+{
+  "folder": "/Users/leandrosantos/Documents/ChatGPT/Social/private/phase38/media-9e68a647",
+  "results": [
+    {
+      "file": "a42f14b2-d3ad-46bd-89d1-a52f46304a40/preview.mp4",
+      "design_version": "news38-v1",
+      "design_scenes": [
+        {
+          "layout": "news38-v1",
+          "section": 0,
+          "role": "hook",
+          "kind": null,
+          "duration": 2.4707742677479563,
+          "cards": 1,
+          "max_card_seconds": 2.4707742677479563,
+          "safe_text_box": {
+            "left": 72,
+            "right": 1008,
+            "top": 92,
+            "bottom": 1628
+          },
+          "motion": "discrete_text_cards_and_subtle_marker",
+          "source_usage": "original_graphics_no_external_media"
+        },
+        {
+          "layout": "news38-v1",
+          "section": 1,
+          "role": "development",
+          "kind": "fact",
+          "duration": 8.851504045298459,
+          "cards": 2,
+          "max_card_seconds": 4.425752022649229,
+          "safe_text_box": {
+            "left": 72,
+            "right": 1008,
+            "top": 92,
+            "bottom": 1628
+          },
+          "motion": "discrete_text_cards_and_subtle_marker",
+          "source_usage": "original_graphics_no_external_media"
+        },
+        {
+          "layout": "news38-v1",
+          "section": 2,
+          "role": "closing",
+          "kind": null,
+          "duration": 3.6777216869535834,
+          "cards": 1,
+          "max_card_seconds": 3.6777216869535834,
+          "safe_text_box": {
+            "left": 72,
+            "right": 1008,
+            "top": 92,
+            "bottom": 1628
+          },
+          "motion": "discrete_text_cards_and_subtle_marker",
+          "source_usage": "original_graphics_no_external_media"
+        }
+      ],
+      "perceptual_quality_accepted": false,
+      "sha256": "0decebc39c9480739c66acbc5ba90b8a0246d43fba31ff0769e1b37b430940b6",
+      "bytes": 1376557,
+      "quality": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 15.012667,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "fps": 24.0,
+        "full_decode_validated": true
+      },
+      "caption_timing": "proportional_groups_within_measured_segment_speech_not_word_alignment",
+      "pacing": {
+        "measured_speech_seconds": 13.418911000000001,
+        "tempo": 0.8945940666666667,
+        "artificial_padding_seconds": 0,
+        "scene_lengths": [
+          2.4707742677479563,
+          8.851504045298459,
+          3.6777216869535834
+        ]
+      },
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.471,
+          "text": "Confira o que as fontes registram."
+        },
+        {
+          "start": 2.471,
+          "end": 6.264,
+          "text": "A fonte registra: Esta demonstração utiliza"
+        },
+        {
+          "start": 6.264,
+          "end": 10.058,
+          "text": "apenas formas gráficas originais e narração"
+        },
+        {
+          "start": 10.058,
+          "end": 11.322,
+          "text": "sintética autorizada."
+        },
+        {
+          "start": 11.322,
+          "end": 14.081,
+          "text": "Consulte as fontes e os limites"
+        },
+        {
+          "start": 14.081,
+          "end": 15.0,
+          "text": "desta informação."
+        }
+      ],
+      "tts": "macos-say",
+      "soundtrack": "none",
+      "rights": "original_synthetic_demo_only",
+      "synthetic_media": true,
+      "synthetic_script": true,
+      "demo_only": true,
+      "real_video_file_created": true,
+      "human_approval": false,
+      "publish_enabled": false,
+      "paid_calls": 0,
+      "processing_ms": 7661,
+      "elapsed_seconds": 7.662,
+      "requested_seconds": 15,
+      "path": "/Users/leandrosantos/Documents/ChatGPT/Social/private/phase38/media-9e68a647/a42f14b2-d3ad-46bd-89d1-a52f46304a40/preview.mp4",
+      "human_review_status": "pending",
+      "user_cpu_seconds": 8.139057,
+      "system_cpu_seconds": 0.357159,
+      "largest_child_max_rss_bytes": 143507456
+    },
+    {
+      "file": "edcd0f30-60ba-4698-9a15-7b806002b6b2/preview.mp4",
+      "design_version": "news38-v1",
+      "design_scenes": [
+        {
+          "layout": "news38-v1",
+          "section": 0,
+          "role": "hook",
+          "kind": null,
+          "duration": 2.193610212354458,
+          "cards": 1,
+          "max_card_seconds": 2.193610212354458,
+          "safe_text_box": {
+            "left": 72,
+            "right": 1008,
+            "top": 92,
+            "bottom": 1628
+          },
+          "motion": "discrete_text_cards_and_subtle_marker",
+          "source_usage": "original_graphics_no_external_media"
+        },
+        {
+          "layout": "news38-v1",
+          "section": 1,
+          "role": "development",
+          "kind": null,
+          "duration": 12.845434012956785,
+          "cards": 3,
+          "max_card_seconds": 4.281811337652262,
+          "safe_text_box": {
+            "left": 72,
+            "right": 1008,
+            "top": 92,
+            "bottom": 1628
+          },
+          "motion": "discrete_text_cards_and_subtle_marker",
+          "source_usage": "original_graphics_no_external_media"
+        },
+        {
+          "layout": "news38-v1",
+          "section": 2,
+          "role": "development",
+          "kind": null,
+          "duration": 11.695789888833822,
+          "cards": 3,
+          "max_card_seconds": 3.898596629611274,
+          "safe_text_box": {
+            "left": 72,
+            "right": 1008,
+            "top": 92,
+            "bottom": 1628
+          },
+          "motion": "discrete_text_cards_and_subtle_marker",
+          "source_usage": "original_graphics_no_external_media"
+        },
+        {
+          "layout": "news38-v1",
+          "section": 3,
+          "role": "closing",
+          "kind": null,
+          "duration": 3.2651658858549397,
+          "cards": 1,
+          "max_card_seconds": 3.2651658858549397,
+          "safe_text_box": {
+            "left": 72,
+            "right": 1008,
+            "top": 92,
+            "bottom": 1628
+          },
+          "motion": "discrete_text_cards_and_subtle_marker",
+          "source_usage": "original_graphics_no_external_media"
+        }
+      ],
+      "perceptual_quality_accepted": false,
+      "sha256": "64724ec855ccbb309ad691793dada4498406452e0faf2458f362a6e636475896",
+      "bytes": 2443553,
+      "quality": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 30.004333,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "fps": 24.0,
+        "full_decode_validated": true
+      },
+      "caption_timing": "proportional_groups_within_measured_segment_speech_not_word_alignment",
+      "pacing": {
+        "measured_speech_seconds": 30.228797999999998,
+        "tempo": 1.0076265999999998,
+        "artificial_padding_seconds": 0,
+        "scene_lengths": [
+          2.193610212354458,
+          12.845434012956785,
+          11.695789888833822,
+          3.2651658858549397
+        ]
+      },
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.194,
+          "text": "Confira o que as fontes registram."
+        },
+        {
+          "start": 2.194,
+          "end": 4.946,
+          "text": "Este é um ensaio técnico, sem"
+        },
+        {
+          "start": 4.946,
+          "end": 7.699,
+          "text": "notícia real. As cenas utilizam cores"
+        },
+        {
+          "start": 7.699,
+          "end": 10.451,
+          "text": "e formas originais. A voz em"
+        },
+        {
+          "start": 10.451,
+          "end": 13.204,
+          "text": "português brasileiro foi criada localmente com"
+        },
+        {
+          "start": 13.204,
+          "end": 15.039,
+          "text": "autorização para esta demonstração."
+        },
+        {
+          "start": 15.039,
+          "end": 17.545,
+          "text": "As legendas acompanham grupos de palavras"
+        },
+        {
+          "start": 17.545,
+          "end": 20.052,
+          "text": "dentro do tempo medido da fala."
+        },
+        {
+          "start": 20.052,
+          "end": 22.558,
+          "text": "A revisão humana deve conferir clareza,"
+        },
+        {
+          "start": 22.558,
+          "end": 25.064,
+          "text": "pronúncia e ritmo antes de aprovar"
+        },
+        {
+          "start": 25.064,
+          "end": 26.735,
+          "text": "qualquer uso do material."
+        },
+        {
+          "start": 26.735,
+          "end": 29.184,
+          "text": "Consulte as fontes e os limites"
+        },
+        {
+          "start": 29.184,
+          "end": 30.0,
+          "text": "desta informação."
+        }
+      ],
+      "tts": "macos-say",
+      "soundtrack": "none",
+      "rights": "original_synthetic_demo_only",
+      "synthetic_media": true,
+      "synthetic_script": true,
+      "demo_only": true,
+      "real_video_file_created": true,
+      "human_approval": false,
+      "publish_enabled": false,
+      "paid_calls": 0,
+      "processing_ms": 12666,
+      "elapsed_seconds": 12.666,
+      "requested_seconds": 30,
+      "path": "/Users/leandrosantos/Documents/ChatGPT/Social/private/phase38/media-9e68a647/edcd0f30-60ba-4698-9a15-7b806002b6b2/preview.mp4",
+      "human_review_status": "pending",
+      "user_cpu_seconds": 15.489091,
+      "system_cpu_seconds": 0.468565,
+      "largest_child_max_rss_bytes": 154763264
+    },
+    {
+      "file": "69c9b018-7f72-4b5c-aaf4-1630ead56226/preview.mp4",
+      "design_version": "news38-v1",
+      "design_scenes": [
+        {
+          "layout": "news38-v1",
+          "section": 0,
+          "role": "hook",
+          "kind": null,
+          "duration": 2.278825335237645,
+          "cards": 1,
+          "max_card_seconds": 2.278825335237645,
+          "safe_text_box": {
+            "left": 72,
+            "right": 1008,
+            "top": 92,
+            "bottom": 1628
+          },
+          "motion": "discrete_text_cards_and_subtle_marker",
+          "source_usage": "original_graphics_no_external_media"
+        },
+        {
+          "layout": "news38-v1",
+          "section": 1,
+          "role": "development",
+          "kind": null,
+          "duration": 13.344440277486843,
+          "cards": 3,
+          "max_card_seconds": 4.448146759162281,
+          "safe_text_box": {
+            "left": 72,
+            "right": 1008,
+            "top": 92,
+            "bottom": 1628
+          },
+          "motion": "discrete_text_cards_and_subtle_marker",
+          "source_usage": "original_graphics_no_external_media"
+        },
+        {
+          "layout": "news38-v1",
+          "section": 2,
+          "role": "development",
+          "kind": null,
+          "duration": 12.150135955869667,
+          "cards": 3,
+          "max_card_seconds": 4.050045318623222,
+          "safe_text_box": {
+            "left": 72,
+            "right": 1008,
+            "top": 92,
+            "bottom": 1628
+          },
+          "motion": "discrete_text_cards_and_subtle_marker",
+          "source_usage": "original_graphics_no_external_media"
+        },
+        {
+          "layout": "news38-v1",
+          "section": 3,
+          "role": "development",
+          "kind": null,
+          "duration": 13.834590725326851,
+          "cards": 4,
+          "max_card_seconds": 3.458647681331713,
+          "safe_text_box": {
+            "left": 72,
+            "right": 1008,
+            "top": 92,
+            "bottom": 1628
+          },
+          "motion": "discrete_text_cards_and_subtle_marker",
+          "source_usage": "original_graphics_no_external_media"
+        },
+        {
+          "layout": "news38-v1",
+          "section": 4,
+          "role": "closing",
+          "kind": null,
+          "duration": 3.3920077060789966,
+          "cards": 1,
+          "max_card_seconds": 3.3920077060789966,
+          "safe_text_box": {
+            "left": 72,
+            "right": 1008,
+            "top": 92,
+            "bottom": 1628
+          },
+          "motion": "discrete_text_cards_and_subtle_marker",
+          "source_usage": "original_graphics_no_external_media"
+        }
+      ],
+      "perceptual_quality_accepted": false,
+      "sha256": "e1714574bb993d1073312daf3a98b292328b21407e667ec00e91397332807cca",
+      "bytes": 3391962,
+      "quality": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 45.007,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "fps": 24.0,
+        "full_decode_validated": true
+      },
+      "caption_timing": "proportional_groups_within_measured_segment_speech_not_word_alignment",
+      "pacing": {
+        "measured_speech_seconds": 43.647619,
+        "tempo": 0.9699470888888888,
+        "artificial_padding_seconds": 0,
+        "scene_lengths": [
+          2.278825335237645,
+          13.344440277486843,
+          12.150135955869667,
+          13.834590725326851,
+          3.3920077060789966
+        ]
+      },
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.279,
+          "text": "Confira o que as fontes registram."
+        },
+        {
+          "start": 2.279,
+          "end": 5.138,
+          "text": "Este é um ensaio técnico, sem"
+        },
+        {
+          "start": 5.138,
+          "end": 7.998,
+          "text": "notícia real. As cenas utilizam cores"
+        },
+        {
+          "start": 7.998,
+          "end": 10.857,
+          "text": "e formas originais. A voz em"
+        },
+        {
+          "start": 10.857,
+          "end": 13.717,
+          "text": "português brasileiro foi criada localmente com"
+        },
+        {
+          "start": 13.717,
+          "end": 15.623,
+          "text": "autorização para esta demonstração."
+        },
+        {
+          "start": 15.623,
+          "end": 18.227,
+          "text": "As legendas acompanham grupos de palavras"
+        },
+        {
+          "start": 18.227,
+          "end": 20.83,
+          "text": "dentro do tempo medido da fala."
+        },
+        {
+          "start": 20.83,
+          "end": 23.434,
+          "text": "A revisão humana deve conferir clareza,"
+        },
+        {
+          "start": 23.434,
+          "end": 26.038,
+          "text": "pronúncia e ritmo antes de aprovar"
+        },
+        {
+          "start": 26.038,
+          "end": 27.773,
+          "text": "qualquer uso do material."
+        },
+        {
+          "start": 27.773,
+          "end": 30.966,
+          "text": "Nenhuma publicação externa ocorre neste teste."
+        },
+        {
+          "start": 30.966,
+          "end": 34.159,
+          "text": "Aprovar um roteiro não autoriza publicar"
+        },
+        {
+          "start": 34.159,
+          "end": 37.351,
+          "text": "um vídeo. Fontes, direitos e decisões"
+        },
+        {
+          "start": 37.351,
+          "end": 40.544,
+          "text": "precisam continuar válidos durante todo o"
+        },
+        {
+          "start": 40.544,
+          "end": 41.608,
+          "text": "fluxo editorial."
+        },
+        {
+          "start": 41.608,
+          "end": 44.152,
+          "text": "Consulte as fontes e os limites"
+        },
+        {
+          "start": 44.152,
+          "end": 45.0,
+          "text": "desta informação."
+        }
+      ],
+      "tts": "macos-say",
+      "soundtrack": "none",
+      "rights": "original_synthetic_demo_only",
+      "synthetic_media": true,
+      "synthetic_script": true,
+      "demo_only": true,
+      "real_video_file_created": true,
+      "human_approval": false,
+      "publish_enabled": false,
+      "paid_calls": 0,
+      "processing_ms": 18881,
+      "elapsed_seconds": 18.881,
+      "requested_seconds": 45,
+      "path": "/Users/leandrosantos/Documents/ChatGPT/Social/private/phase38/media-9e68a647/69c9b018-7f72-4b5c-aaf4-1630ead56226/preview.mp4",
+      "human_review_status": "pending",
+      "user_cpu_seconds": 24.165862999999998,
+      "system_cpu_seconds": 0.7059559999999999,
+      "largest_child_max_rss_bytes": 154763264
+    },
+    {
+      "file": "2e84d58b-f36b-4cbd-bff0-0a790022c1a0/preview.mp4",
+      "design_version": "news38-v1",
+      "design_scenes": [
+        {
+          "layout": "news38-v1",
+          "section": 0,
+          "role": "hook",
+          "kind": null,
+          "duration": 2.3560614169458436,
+          "cards": 1,
+          "max_card_seconds": 2.3560614169458436,
+          "safe_text_box": {
+            "left": 72,
+            "right": 1008,
+            "top": 92,
+            "bottom": 1628
+          },
+          "motion": "discrete_text_cards_and_subtle_marker",
+          "source_usage": "original_graphics_no_external_media"
+        },
+        {
+          "layout": "news38-v1",
+          "section": 1,
+          "role": "development",
+          "kind": null,
+          "duration": 13.79672254049524,
+          "cards": 4,
+          "max_card_seconds": 3.44918063512381,
+          "safe_text_box": {
+            "left": 72,
+            "right": 1008,
+            "top": 92,
+            "bottom": 1628
+          },
+          "motion": "discrete_text_cards_and_subtle_marker",
+          "source_usage": "original_graphics_no_external_media"
+        },
+        {
+          "layout": "news38-v1",
+          "section": 2,
+          "role": "development",
+          "kind": null,
+          "duration": 12.561939738696843,
+          "cards": 3,
+          "max_card_seconds": 4.187313246232281,
+          "safe_text_box": {
+            "left": 72,
+            "right": 1008,
+            "top": 92,
+            "bottom": 1628
+          },
+          "motion": "discrete_text_cards_and_subtle_marker",
+          "source_usage": "original_graphics_no_external_media"
+        },
+        {
+          "layout": "news38-v1",
+          "section": 3,
+          "role": "development",
+          "kind": null,
+          "duration": 14.303485626194451,
+          "cards": 4,
+          "max_card_seconds": 3.575871406548613,
+          "safe_text_box": {
+            "left": 72,
+            "right": 1008,
+            "top": 92,
+            "bottom": 1628
+          },
+          "motion": "discrete_text_cards_and_subtle_marker",
+          "source_usage": "original_graphics_no_external_media"
+        },
+        {
+          "layout": "news38-v1",
+          "section": 4,
+          "role": "development",
+          "kind": null,
+          "duration": 13.474817870801637,
+          "cards": 3,
+          "max_card_seconds": 4.491605956933879,
+          "safe_text_box": {
+            "left": 72,
+            "right": 1008,
+            "top": 92,
+            "bottom": 1628
+          },
+          "motion": "discrete_text_cards_and_subtle_marker",
+          "source_usage": "original_graphics_no_external_media"
+        },
+        {
+          "layout": "news38-v1",
+          "section": 5,
+          "role": "closing",
+          "kind": null,
+          "duration": 3.506972806865993,
+          "cards": 1,
+          "max_card_seconds": 3.506972806865993,
+          "safe_text_box": {
+            "left": 72,
+            "right": 1008,
+            "top": 92,
+            "bottom": 1628
+          },
+          "motion": "discrete_text_cards_and_subtle_marker",
+          "source_usage": "original_graphics_no_external_media"
+        }
+      ],
+      "perceptual_quality_accepted": false,
+      "sha256": "b7098f25eca1ef51e2f9b2b9a854594c95efa9a909e4cce45966c496dd49afa7",
+      "bytes": 4493518,
+      "quality": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 60.010667,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "fps": 23.98332175121612,
+        "full_decode_validated": true
+      },
+      "caption_timing": "proportional_groups_within_measured_segment_speech_not_word_alignment",
+      "pacing": {
+        "measured_speech_seconds": 56.289024999999995,
+        "tempo": 0.9381504166666665,
+        "artificial_padding_seconds": 0,
+        "scene_lengths": [
+          2.3560614169458436,
+          13.79672254049524,
+          12.561939738696843,
+          14.303485626194451,
+          13.474817870801637,
+          3.506972806865993
+        ]
+      },
+      "cues": [
+        {
+          "start": 0.0,
+          "end": 2.356,
+          "text": "Confira o que as fontes registram."
+        },
+        {
+          "start": 2.356,
+          "end": 5.313,
+          "text": "Este é um ensaio técnico, sem"
+        },
+        {
+          "start": 5.313,
+          "end": 8.269,
+          "text": "notícia real. As cenas utilizam cores"
+        },
+        {
+          "start": 8.269,
+          "end": 11.225,
+          "text": "e formas originais. A voz em"
+        },
+        {
+          "start": 11.225,
+          "end": 14.182,
+          "text": "português brasileiro foi criada localmente com"
+        },
+        {
+          "start": 14.182,
+          "end": 16.153,
+          "text": "autorização para esta demonstração."
+        },
+        {
+          "start": 16.153,
+          "end": 18.845,
+          "text": "As legendas acompanham grupos de palavras"
+        },
+        {
+          "start": 18.845,
+          "end": 21.536,
+          "text": "dentro do tempo medido da fala."
+        },
+        {
+          "start": 21.536,
+          "end": 24.228,
+          "text": "A revisão humana deve conferir clareza,"
+        },
+        {
+          "start": 24.228,
+          "end": 26.92,
+          "text": "pronúncia e ritmo antes de aprovar"
+        },
+        {
+          "start": 26.92,
+          "end": 28.715,
+          "text": "qualquer uso do material."
+        },
+        {
+          "start": 28.715,
+          "end": 32.016,
+          "text": "Nenhuma publicação externa ocorre neste teste."
+        },
+        {
+          "start": 32.016,
+          "end": 35.316,
+          "text": "Aprovar um roteiro não autoriza publicar"
+        },
+        {
+          "start": 35.316,
+          "end": 38.617,
+          "text": "um vídeo. Fontes, direitos e decisões"
+        },
+        {
+          "start": 38.617,
+          "end": 41.918,
+          "text": "precisam continuar válidos durante todo o"
+        },
+        {
+          "start": 41.918,
+          "end": 43.018,
+          "text": "fluxo editorial."
+        },
+        {
+          "start": 43.018,
+          "end": 46.128,
+          "text": "O arquivo vertical permite testar reprodução"
+        },
+        {
+          "start": 46.128,
+          "end": 49.237,
+          "text": "e download autenticado. Esta amostra não"
+        },
+        {
+          "start": 49.237,
+          "end": 52.347,
+          "text": "representa uma reportagem e não oferece"
+        },
+        {
+          "start": 52.347,
+          "end": 55.457,
+          "text": "evidência de veracidade sobre acontecimentos do"
+        },
+        {
+          "start": 55.457,
+          "end": 56.493,
+          "text": "mundo real."
+        },
+        {
+          "start": 56.493,
+          "end": 59.123,
+          "text": "Consulte as fontes e os limites"
+        },
+        {
+          "start": 59.123,
+          "end": 60.0,
+          "text": "desta informação."
+        }
+      ],
+      "tts": "macos-say",
+      "soundtrack": "none",
+      "rights": "original_synthetic_demo_only",
+      "synthetic_media": true,
+      "synthetic_script": true,
+      "demo_only": true,
+      "real_video_file_created": true,
+      "human_approval": false,
+      "publish_enabled": false,
+      "paid_calls": 0,
+      "processing_ms": 27303,
+      "elapsed_seconds": 27.304,
+      "requested_seconds": 60,
+      "path": "/Users/leandrosantos/Documents/ChatGPT/Social/private/phase38/media-9e68a647/2e84d58b-f36b-4cbd-bff0-0a790022c1a0/preview.mp4",
+      "human_review_status": "pending",
+      "user_cpu_seconds": 34.122659,
+      "system_cpu_seconds": 1.068627,
+      "largest_child_max_rss_bytes": 154763264
+    }
+  ]
+}

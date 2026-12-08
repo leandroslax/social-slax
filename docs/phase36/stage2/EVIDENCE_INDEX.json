@@ -1,0 +1,50 @@
+{
+  "generated_at_utc": "2026-11-06T15:22:22.305138+00:00",
+  "scope": "phase36 stage2 isolated homologation; no production deployment",
+  "candidate": "0.3.5-dev",
+  "candidate_schema": "009_production35",
+  "production": "0.3.1/005_editorial",
+  "implementation_files_unchanged": 196,
+  "helper_hashes": {
+    "scripts/phase36_tasks.py": "fe891ee7a5b046903a8975bff2486e739b3ba7d373f9b672df0e9577129cd3bd",
+    "scripts/validate-phase36-integration.py": "6cde6eb9bfb7733e9c8175f492528b04553ff2a739adc995291fd14e6e57305f",
+    "scripts/validate-phase36-legacy-migration.py": "d1db4f5a8ca9383d695822f0901c726186ed87222999b28919f08ca0fd93f2dd"
+  },
+  "documents": {
+    "README.md": "a8d3ba006391add33c2691d32cf17511c600afd342619dfc34a1457eae52d38e",
+    "ROADMAP.md": "2988ccc9d4707345c9fa565a372e36ec7c6434f762af9505cf60a796682a61ae",
+    "docs/RELATORIO_PROJETO.md": "af306b1111dbd033d52d749d1eced42b4ac1c67f4ab8ed9512a4f172849fbe84",
+    "docs/phase36/DATABASE_QUEUE_VALIDATION.md": "41ab7155b4444e060e5a0c96838801c3f0c8207ea69ddcc37585641cd8833ec7"
+  },
+  "artifacts": {
+    "docs/phase36/stage2/FIXTURE_ISSUES.json": "addc76b81d6179abcd2197b97eae99bdceda581e13bf6ac75dc2c693f00bfb33",
+    "docs/phase36/stage2/LEGACY_MIGRATION_AND_FINAL.json": "df51593289825cc06f4e9cd1d7bf59736a655e5d5676e92b9ed2952e36b923b9",
+    "docs/phase36/stage2/PRESERVATION.json": "18fa4507db8ec43b685a596a2c919de9e0ce7e35fbdca320f6e05cc119d51e96",
+    "docs/phase36/stage2/PRESERVATION_AFTER_COMPLEMENT.json": "dd184a4e90190f94b76f6203dd41c86b3687cac62bb25b8f60fd22a7eab6d5e2",
+    "docs/phase36/stage2/SOURCE_HASHES.json": "94214d0ed68d78bd6c34aa23d22d1723159b1198d490e0e0b58397eeb734aed8",
+    "docs/phase36/stage2/SOURCE_INTEGRITY.json": "fda6ed4df7da09bf125d00f094a7102d0a491af224608bdc60b1d761f9f3478a",
+    "docs/phase36/stage2/TEST_SUMMARY.json": "ef1bc341aa71f05febfbfa92b8548f10e7681ca0e2d1232a89982498c6a3cf7a",
+    "docs/phase36/stage2/VALIDATION_EVIDENCE.json": "591876de3e0e53d3696e8651cd393dacae0d7161524760f09edd9cbf5e0ac8ce"
+  },
+  "final_assertions": {
+    "migration": 5,
+    "integration": 38,
+    "redis_outage_and_return": 3,
+    "all_passed": true
+  },
+  "additional_tests": {
+    "legacy_populated_tables": 17,
+    "legacy_preserved_rows": 19,
+    "backup_application_tables": 45,
+    "backup_application_rows": 94,
+    "media_restore_files": 39,
+    "cross_container_filesystem_lock": true
+  },
+  "fixture_failures_documented": 2,
+  "production_migrations": 0,
+  "production_containers_restarted_by_task": 0,
+  "paid_inference_calls": 0,
+  "test_containers_stopped": 7,
+  "data_and_backups_retained": true,
+  "next_stage_started": false
+}

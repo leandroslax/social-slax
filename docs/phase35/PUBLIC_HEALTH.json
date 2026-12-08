@@ -1,0 +1,25 @@
+{
+  "checked_at_utc": "2026-11-06T02:28:54.229895+00:00",
+  "checks": [
+    {
+      "path": "/api/health/live",
+      "http_status": 200,
+      "status": "ok",
+      "version": "0.3.1"
+    },
+    {
+      "path": "/api/health/ready",
+      "http_status": 200,
+      "status": "ok",
+      "version": null
+    },
+    {
+      "path": "/",
+      "http_status": 200
+    }
+  ],
+  "method": "public_https_read_only",
+  "internal_service_health_reverified": false,
+  "aws_session": "expired",
+  "production_changed_by_this_task": false
+}

@@ -1,0 +1,14 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "duration": 45.002667,
+  "error": null,
+  "played": true,
+  "mobile_viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "browser": "Chrome desktop headless; not physical mobile",
+  "source": "local file; API authentication tested separately",
+  "external_requests_allowed": false
+}

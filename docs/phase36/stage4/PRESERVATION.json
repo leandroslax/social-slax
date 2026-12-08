@@ -1,0 +1,391 @@
+{
+  "baseline_containers": 54,
+  "all_ids_starts_states_restarts_preserved": true,
+  "comparisons": [
+    {
+      "name": "/slax-social-hom36-c4b856bb-rich-tools",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-rich-db",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-worker-b",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-worker-a",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-tools",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-redis",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-db",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-social-dev32-worker-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-social-dev32-db-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-social-dev32-redis-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-social-worker-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-social-web-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-social-video-worker-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-social-api-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-social-scheduler-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-social-qwen-bridge-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-social-restore031-db-20261105",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-social-dev311-worker-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-social-dev311-db-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-social-dev311-redis-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-social-migrate-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-social-db-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-social-redis-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-operations-ui-dashboard-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-prospective-research-observer-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/smartpms-api",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-paper-objective-watchdog-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-paper-observation-watchdog-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-operations-ui-data-exporter-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-paper-objective-objective-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-paper-observation-paper-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-quantum-trading-freqtrade-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-analytics-airflow-triggerer-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-analytics-airflow-scheduler-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-analytics-airflow-apiserver-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-analytics-airflow-dag-processor-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-analytics-airflow-init-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-analytics-postgres-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/robin-app-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/robin-db-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/robin-ollama-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/gitea-gitea-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/vaultwarden-vaultwarden-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-remote-access-backend-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-remote-access-db-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/polymarket-brasil-dashboard-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/polymarket-brasil-collector-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/polymarket-brasil-db-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/slax-quantum-ai",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/zabbix-recovery-zabbix-server-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/zabbix-recovery-grafana-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/zabbix-recovery-zabbix-web-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/zabbix-recovery-postgres-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    },
+    {
+      "name": "/open-webui",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restarts": true
+    }
+  ],
+  "running": 29,
+  "host_units_preserved": {
+    "nginx": true,
+    "qwen-server": true,
+    "openjarvis": true
+  },
+  "nginx_hashes_preserved": true
+}

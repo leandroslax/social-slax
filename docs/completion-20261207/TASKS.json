@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-07",
+  "scope": "Social SLAX core operational completion",
+  "production_version_observed": "0.5.4",
+  "candidate_version": "0.5.4",
+  "tasks": [
+    {
+      "owner": "arquiteto Codex / perfil Factory",
+      "state": "done",
+      "deliverable": "Flow and configuration audit; real bugs distinguished from missing credentials"
+    },
+    {
+      "owner": "backend",
+      "state": "done",
+      "deliverable": "Rights revocation, authenticated real export, FFmpeg thread bounds, real upload validation, poster after fade and Studio brief import"
+    },
+    {
+      "owner": "engenharia-ia",
+      "state": "done",
+      "deliverable": "Alibaba adapter and nonrenewing budget controls; nonroot isolation"
+    },
+    {
+      "owner": "frontend",
+      "state": "done",
+      "deliverable": "Provider state, explicit Alibaba actions, polling, real download, manual/import workflow and clear validation errors"
+    },
+    {
+      "owner": "qa-seguranca",
+      "state": "done",
+      "deliverable": "Malformed config reproduced and fixed; egress conditional clarified by explicit provider action and disclosure"
+    },
+    {
+      "owner": "Factory native gerente->qa",
+      "state": "done_synthetic_only",
+      "deliverable": "Native delegation validated with generic synthetic criteria; no internal production findings sent"
+    },
+    {
+      "owner": "main",
+      "state": "done",
+      "deliverable": "Final full suites, isolated candidate canary, backup/rollback, controlled update and final report"
+    }
+  ],
+  "blocks": {
+    "old_database": "Access lost; do not fabricate recovered data",
+    "meta_and_social_publication": "Credentials and separate homologation missing; remain disabled",
+    "private_workspaces": "Not reprovisioned in Ohio; do not treat basic Team users as independent environments"
+  },
+  "approvals": {
+    "external_text_api_models": [
+      "qwen-flash",
+      "qwen3-coder-flash"
+    ],
+    "external_test_budget_usd": "1",
+    "operator_session": "15 minutes, read-only, audited and already revoked"
+  },
+  "secrets_in_report": false
+}

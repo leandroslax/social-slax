@@ -1,0 +1,7 @@
+{
+  "old_login_status": 401,
+  "new_login_status": 200,
+  "same_password_validated": true,
+  "private_workspace_preserved": true,
+  "logout_status": 204
+}

@@ -1,0 +1,63 @@
+{
+  "video_sha256": "251c3781edc142a3d71424e154939ab303be7cdf208b17912787b13afd9357dc",
+  "video_bytes": 3339700,
+  "srt_sha256": "39d81492a3f2620f84d40afa9f6210cd0b9dd02689cab86229aeb799e16dcba2",
+  "ass_sha256": "f4463b9737deb7fdd3ecf40ab4859d76eaa22481bfd09ac369b7ba1ea0306e76",
+  "cue_count": 11,
+  "max_srt_timing_error_seconds": 0.0,
+  "max_ass_timing_error_seconds": 0.005,
+  "audio_sample_rate": 48000,
+  "decoded_pcm_peak": 15187,
+  "decoded_pcm_rms": 3053,
+  "low_amplitude_window_fraction_below_minus40_dbfs": 0.469,
+  "original_tts_sections": [
+    {
+      "section": 0,
+      "measured_tts_seconds": 2.21034,
+      "tempo": 1,
+      "effective_spoken_seconds": 2.21034,
+      "allocated_seconds": 9,
+      "padding_seconds": 6.78966
+    },
+    {
+      "section": 1,
+      "measured_tts_seconds": 5.155329,
+      "tempo": 1,
+      "effective_spoken_seconds": 5.155329,
+      "allocated_seconds": 9,
+      "padding_seconds": 3.844671
+    },
+    {
+      "section": 2,
+      "measured_tts_seconds": 7.221905,
+      "tempo": 1,
+      "effective_spoken_seconds": 7.221905,
+      "allocated_seconds": 9,
+      "padding_seconds": 1.7780950000000004
+    },
+    {
+      "section": 3,
+      "measured_tts_seconds": 6.186304,
+      "tempo": 1,
+      "effective_spoken_seconds": 6.186304,
+      "allocated_seconds": 9,
+      "padding_seconds": 2.813696
+    },
+    {
+      "section": 4,
+      "measured_tts_seconds": 3.290068,
+      "tempo": 1,
+      "effective_spoken_seconds": 3.290068,
+      "allocated_seconds": 9,
+      "padding_seconds": 5.709932
+    }
+  ],
+  "measured_speech_total_seconds": 24.064,
+  "allocated_padding_total_seconds": 20.936,
+  "voice": "macOS Luciana pt_BR, preexisting",
+  "intelligibility_human_reviewed": false,
+  "word_level_alignment": false,
+  "frame": "/Users/leandrosantos/Documents/ChatGPT/Social/docs/phase36/stage3/editorial-frame.png",
+  "audio_preview": "/Users/leandrosantos/Documents/ChatGPT/Social/private/phase36-stage3/narration-preview.wav",
+  "voice_metadata_observed": "Luciana             pt_BR    # Ol\u00e1, meu nome \u00e9 Luciana."
+}

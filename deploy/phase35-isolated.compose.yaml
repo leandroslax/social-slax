@@ -1,0 +1,21 @@
+# Proposed isolated demo runner ONLY. Never use the production compose project.
+name: slax-social-demo35
+services:
+  demo:
+    image: slax-social-development:phase32
+    working_dir: /workspace
+    command: [python, scripts/demo-production35.py, --duration, '15', --key, isolated35-demo15, --authorize-local-tts, --tts, espeak]
+    environment:
+      PYTHONPATH: /workspace/private/python34:/workspace/backend
+      PRO_PAID_ENABLED: 'false'
+      AV_QWEN_ENABLED: 'false'
+      AV_QWEN_REAL_AUTHORIZED: 'false'
+    volumes: ['..:/workspace']
+    network_mode: none
+    cpus: 1.0
+    mem_limit: 1536m
+    pids_limit: 128
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    tmpfs: ['/tmp:size=128m,mode=1777']

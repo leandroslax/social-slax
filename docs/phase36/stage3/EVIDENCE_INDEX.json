@@ -1,0 +1,43 @@
+{
+  "generated_at_utc": "2026-11-06T15:42:35.929206+00:00",
+  "scope": "phase36 stage3 validation only; no inference authorization or deployment",
+  "candidate": "0.3.5-dev",
+  "application_source_files_unchanged": 196,
+  "new_helper": {
+    "path": "scripts/validate-phase36-editorial.py",
+    "sha256": "16c5cc17f21796b18240b8a35cdced8d35aa9078f82f3321357533410278658e"
+  },
+  "documents": {
+    "README.md": "77e74acba3354c622e23bf25fb0ca83ee8714e7da9c0f9a80d1640de7f26d8f4",
+    "ROADMAP.md": "0e5dd3560a6781cb0b84770867560e3a56d4b91fedf7359275fef6a80e74681a",
+    "docs/RELATORIO_PROJETO.md": "36fb5bff305d1669378a3f0dbc1044e25c967dadd1aced21b9ec14d0ac83a270",
+    "docs/phase36/INTEGRATION_EDITORIAL_VALIDATION.md": "3091a25b201015f1c82a20d8008afcd6783e80789a923996c7f3b7daffe33031"
+  },
+  "artifacts": {
+    "docs/phase36/stage3/BACKEND_TEST_RESULTS.json": "5cdb5d3a8f97cf25d8604e6fb64c15ce2691fcfd1e9e3e977a2d121162f7ced1",
+    "docs/phase36/stage3/BROWSER_PLAYBACK.json": "41b00710815f591941c64d0334a0771e3386755a768efbabf5270fbe6384345f",
+    "docs/phase36/stage3/EDITORIAL_FLOW.json": "da02f6ced37151f51950b1f99d89e1a8d4bf7a73671e52a0dbcb1c468e7c758c",
+    "docs/phase36/stage3/GAPS.json": "ce48fe2d250f4e9a7f4c3d674671f3ed0326969ca4b4bf340bed41b1c2c7599c",
+    "docs/phase36/stage3/INFRA_FINAL_READONLY.json": "46ac5c7a2f10cf4406bf887534b45d0736b13f4dcfc0e4b33170f3c448dfb8b9",
+    "docs/phase36/stage3/MEDIA_QC.json": "d34cb70194e1194871197c0dd816e3421876bff40f9685896f347ec82249b169",
+    "docs/phase36/stage3/META_DOCUMENTATION_REVIEW.json": "1071ca45cd7306d100eacc1db4713e16ed9e2f210e46491718392b213d7520f7",
+    "docs/phase36/stage3/PRESERVATION.json": "3d79543cae6d24dd87d061ac435ad4be5acaff77cae1a96ce1a001b19b9c4ed0",
+    "docs/phase36/stage3/QWEN_CONTROLLED_TEST_PLAN.json": "cf74990480de79efb291d8e8f8df503778691bd2a97cd23770fe3355c3bba3cb",
+    "docs/phase36/stage3/QWEN_READONLY.json": "13a5e6f21c3b54ec21bc7e571534ef73a472ae6bd1e4231488906c8bfd62a907",
+    "docs/phase36/stage3/RESOURCE_DISK.json": "cc356953ec753cc14f6f1723da43cd27b264987510cb213e64d62c2c3cfd599b",
+    "docs/phase36/stage3/browser-preview-mobile.png": "3fc995884aec3f777c4d815e06db23756836a83a5b03e84463c08a3b3c45a28d",
+    "docs/phase36/stage3/editorial-frame.png": "cce73f67d22a9859d7f6bda1eee2946ac18b5722d5416ecc268bdf1e1ccd561f"
+  },
+  "backend_cases_passed": 272,
+  "new_flow_checks_passed": 34,
+  "real_qwen_inference_calls": 0,
+  "paid_api_calls": 0,
+  "real_publications": 0,
+  "actual_video_human_approved": false,
+  "real_meta_transport_homologated": false,
+  "pre_render_script_approval_implemented": false,
+  "uncertain_reconciliation_implemented": false,
+  "professional_quality_approved": false,
+  "production_deployed": false,
+  "next_stage_started": false
+}

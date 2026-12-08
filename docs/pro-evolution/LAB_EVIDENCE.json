@@ -1,0 +1,289 @@
+{
+  "results": {
+    "synthetic_only": true,
+    "checks": [
+      "legacy_user_preserved",
+      "ten_additive_tables",
+      "authenticated_login",
+      "existing_logo_upload",
+      "speech_fits_slot",
+      "existing_ingestion_reused",
+      "known_synthetic_transcript_linked",
+      "three_targets_suggested",
+      "render_queued_15",
+      "single_attempt_15",
+      "real_engine_15",
+      "private_inline_preview_15",
+      "approval_not_automatic_15",
+      "review_attestation_required_15",
+      "idempotency_15",
+      "render_queued_30",
+      "single_attempt_30",
+      "real_engine_30",
+      "private_inline_preview_30",
+      "approval_not_automatic_30",
+      "review_attestation_required_30",
+      "idempotency_30",
+      "render_queued_60",
+      "single_attempt_60",
+      "real_engine_60",
+      "private_inline_preview_60",
+      "approval_not_automatic_60",
+      "review_attestation_required_60",
+      "idempotency_60",
+      "signals_real",
+      "source_audio_detected",
+      "scenes_classified_as_technical",
+      "no_asr_inference",
+      "anonymous_media_denied"
+    ],
+    "passed": 34,
+    "migrations": {
+      "before_tables": 68,
+      "after_tables": 78,
+      "head": "019_professional_editorial",
+      "alembic_check": "clean"
+    },
+    "renders": [
+      {
+        "target": 15,
+        "job_id": "7f1fc2b4-56d7-430a-944d-235937a8b8f7",
+        "result": {
+          "engine": "ffmpeg-real",
+          "width": 1080,
+          "height": 1920,
+          "duration": 15.0,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "bytes": 2047302,
+          "sha256": "86283f0c5dc298539272a2c9de9ccd54e485e9730c734ea5e27faff29de2bdd4",
+          "preview": false,
+          "review": "pending",
+          "published": false,
+          "synthetic_audio_added": false,
+          "execution_ms": 8758,
+          "paid_calls": 0
+        },
+        "elapsed_seconds": 10.016,
+        "artifact_root": "/data/media/editorialpro/7f1fc2b4-56d7-430a-944d-235937a8b8f7"
+      },
+      {
+        "target": 30,
+        "job_id": "36e7333d-26e0-4769-a3ca-69fd4e7342e2",
+        "result": {
+          "engine": "ffmpeg-real",
+          "width": 1080,
+          "height": 1920,
+          "duration": 30.0,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "bytes": 4096772,
+          "sha256": "30818aee274b3e37620166317cdce806b2dd365a676de0f3d58a073778ba0986",
+          "preview": false,
+          "review": "pending",
+          "published": false,
+          "synthetic_audio_added": false,
+          "execution_ms": 16370,
+          "paid_calls": 0
+        },
+        "elapsed_seconds": 38.039,
+        "artifact_root": "/data/media/editorialpro/36e7333d-26e0-4769-a3ca-69fd4e7342e2"
+      },
+      {
+        "target": 60,
+        "job_id": "14003691-538d-4a27-af21-f18a9355910e",
+        "result": {
+          "engine": "ffmpeg-real",
+          "width": 1080,
+          "height": 1920,
+          "duration": 60.0,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "bytes": 8167872,
+          "sha256": "512163baf79848a6a87411787ad0961e082b0431b38c3ba9dc6e224b4c35a5af",
+          "preview": false,
+          "review": "pending",
+          "published": false,
+          "synthetic_audio_added": false,
+          "execution_ms": 32805,
+          "paid_calls": 0
+        },
+        "elapsed_seconds": 34.036,
+        "artifact_root": "/data/media/editorialpro/14003691-538d-4a27-af21-f18a9355910e"
+      }
+    ],
+    "signals": {
+      "duration": 70.0,
+      "width": 640,
+      "height": 360,
+      "audio_present": true,
+      "analyzed_seconds": 70.0,
+      "partial": false,
+      "engine": "ffmpeg-signals",
+      "semantic_understanding": false,
+      "diarization": "unavailable",
+      "silences": [
+        5.001146,
+        10.001146,
+        15.001146,
+        20.001146,
+        25.001146,
+        30.001146,
+        35.001146,
+        40.001146,
+        45.001146,
+        50.001146,
+        55.001146,
+        60.001146,
+        65.001146,
+        70.016
+      ],
+      "scenes": [],
+      "audio_extracted": true,
+      "execution_ms": 1676,
+      "paid_calls": 0
+    },
+    "speech": {
+      "engine": "espeak-pt-br",
+      "sentence_known_before_generation": true,
+      "duration_seconds": 4.256916,
+      "asr_performed": false,
+      "word_alignment_homologated": false
+    },
+    "elapsed_seconds": 95.418,
+    "paid_calls": 0,
+    "external_publications": 0,
+    "qwen_calls": 0,
+    "model_downloads": 0,
+    "human_approval": "pending"
+  },
+  "start": {
+    "network": "slax-pro-lab-20261118-internal",
+    "containers": [
+      "slax-pro-lab-20261118-pg",
+      "slax-pro-lab-20261118-redis",
+      "slax-pro-lab-20261118-worker-a",
+      "slax-pro-lab-20261118-worker-b",
+      "slax-pro-lab-20261118-runner"
+    ],
+    "source_sha256": "33c0b61c5ed5be9128994852f8f81a3846d23aee9519fb7d6f09e783e796b93c",
+    "production_services_changed": false,
+    "public_ports": 0,
+    "model_downloads": 0,
+    "max_render_concurrency": 1
+  },
+  "resource_samples": [
+    {
+      "at_utc": "2026-11-18T23:10:23.279408+00:00",
+      "containers": [
+        {
+          "BlockIO": "127kB / 59.1MB",
+          "CPUPerc": "0.07%",
+          "Container": "slax-pro-lab-20261118-pg",
+          "ID": "f3d28a7e4f37",
+          "MemPerc": "9.77%",
+          "MemUsage": "37.53MiB / 384MiB",
+          "Name": "slax-pro-lab-20261118-pg",
+          "NetIO": "431kB / 593kB",
+          "PIDs": "9"
+        },
+        {
+          "BlockIO": "24.6kB / 0B",
+          "CPUPerc": "0.36%",
+          "Container": "slax-pro-lab-20261118-redis",
+          "ID": "a2f5679f5dae",
+          "MemPerc": "3.08%",
+          "MemUsage": "3.938MiB / 128MiB",
+          "Name": "slax-pro-lab-20261118-redis",
+          "NetIO": "97.6kB / 40.4kB",
+          "PIDs": "6"
+        },
+        {
+          "BlockIO": "5.43MB / 1.34MB",
+          "CPUPerc": "0.05%",
+          "Container": "slax-pro-lab-20261118-worker-a",
+          "ID": "066d4cf885c7",
+          "MemPerc": "32.12%",
+          "MemUsage": "123.3MiB / 384MiB",
+          "Name": "slax-pro-lab-20261118-worker-a",
+          "NetIO": "111kB / 96.2kB",
+          "PIDs": "2"
+        },
+        {
+          "BlockIO": "0B / 0B",
+          "CPUPerc": "0.03%",
+          "Container": "slax-pro-lab-20261118-worker-b",
+          "ID": "769e2543b68b",
+          "MemPerc": "30.38%",
+          "MemUsage": "116.7MiB / 384MiB",
+          "Name": "slax-pro-lab-20261118-worker-b",
+          "NetIO": "17.4kB / 34.5kB",
+          "PIDs": "2"
+        },
+        {
+          "BlockIO": "75.4MB / 11.2MB",
+          "CPUPerc": "0.00%",
+          "Container": "slax-pro-lab-20261118-runner",
+          "ID": "17de5b73964c",
+          "MemPerc": "34.54%",
+          "MemUsage": "176.8MiB / 512MiB",
+          "Name": "slax-pro-lab-20261118-runner",
+          "NetIO": "507kB / 394kB",
+          "PIDs": "1"
+        }
+      ]
+    },
+    {
+      "at_utc": "2026-11-18T23:13:34.879710+00:00",
+      "containers": [
+        {
+          "BlockIO": "127kB / 62MB",
+          "CPUPerc": "0.00%",
+          "Container": "slax-pro-lab-20261118-pg",
+          "ID": "f3d28a7e4f37",
+          "MemPerc": "8.98%",
+          "MemUsage": "34.48MiB / 384MiB",
+          "Name": "slax-pro-lab-20261118-pg",
+          "NetIO": "714kB / 1.15MB",
+          "PIDs": "8"
+        },
+        {
+          "BlockIO": "24.6kB / 0B",
+          "CPUPerc": "0.38%",
+          "Container": "slax-pro-lab-20261118-redis",
+          "ID": "a2f5679f5dae",
+          "MemPerc": "3.06%",
+          "MemUsage": "3.922MiB / 128MiB",
+          "Name": "slax-pro-lab-20261118-redis",
+          "NetIO": "455kB / 171kB",
+          "PIDs": "6"
+        },
+        {
+          "BlockIO": "5.43MB / 3.39MB",
+          "CPUPerc": "0.04%",
+          "Container": "slax-pro-lab-20261118-worker-a",
+          "ID": "066d4cf885c7",
+          "MemPerc": "32.13%",
+          "MemUsage": "123.4MiB / 384MiB",
+          "Name": "slax-pro-lab-20261118-worker-a",
+          "NetIO": "155kB / 228kB",
+          "PIDs": "2"
+        },
+        {
+          "BlockIO": "102kB / 22.7MB",
+          "CPUPerc": "0.12%",
+          "Container": "slax-pro-lab-20261118-worker-b",
+          "ID": "769e2543b68b",
+          "MemPerc": "31.50%",
+          "MemUsage": "121MiB / 384MiB",
+          "Name": "slax-pro-lab-20261118-worker-b",
+          "NetIO": "522kB / 442kB",
+          "PIDs": "2"
+        }
+      ]
+    }
+  ],
+  "disk_bytes": 27816590,
+  "synthetic_backup_restored": true,
+  "artifact_host": "192.168.208.6"
+}

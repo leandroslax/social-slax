@@ -1,0 +1,58 @@
+{
+  "results": [
+    {
+      "path": "/Users/leandrosantos/Documents/ChatGPT/Social/private/phase38/media-9e68a647/a42f14b2-d3ad-46bd-89d1-a52f46304a40/preview.mp4",
+      "sha256": "0decebc39c9480739c66acbc5ba90b8a0246d43fba31ff0769e1b37b430940b6",
+      "subtitle_cues": 6,
+      "srt_max_error_seconds": 0.0,
+      "ass_max_error_seconds": 0.004,
+      "pcm_peak": 14578,
+      "pcm_rms": 4129,
+      "low_amplitude_200ms_fraction_below_minus40dbfs": 0.026,
+      "artificial_padding_planned_seconds": 0,
+      "human_listening_accepted": false,
+      "word_alignment": false
+    },
+    {
+      "path": "/Users/leandrosantos/Documents/ChatGPT/Social/private/phase38/media-9e68a647/edcd0f30-60ba-4698-9a15-7b806002b6b2/preview.mp4",
+      "sha256": "64724ec855ccbb309ad691793dada4498406452e0faf2458f362a6e636475896",
+      "subtitle_cues": 13,
+      "srt_max_error_seconds": 0.0,
+      "ass_max_error_seconds": 0.005,
+      "pcm_peak": 15717,
+      "pcm_rms": 4215,
+      "low_amplitude_200ms_fraction_below_minus40dbfs": 0.013,
+      "artificial_padding_planned_seconds": 0,
+      "human_listening_accepted": false,
+      "word_alignment": false
+    },
+    {
+      "path": "/Users/leandrosantos/Documents/ChatGPT/Social/private/phase38/media-9e68a647/69c9b018-7f72-4b5c-aaf4-1630ead56226/preview.mp4",
+      "sha256": "e1714574bb993d1073312daf3a98b292328b21407e667ec00e91397332807cca",
+      "subtitle_cues": 18,
+      "srt_max_error_seconds": 0.0,
+      "ass_max_error_seconds": 0.004,
+      "pcm_peak": 16147,
+      "pcm_rms": 4237,
+      "low_amplitude_200ms_fraction_below_minus40dbfs": 0.022,
+      "artificial_padding_planned_seconds": 0,
+      "human_listening_accepted": false,
+      "word_alignment": false
+    },
+    {
+      "path": "/Users/leandrosantos/Documents/ChatGPT/Social/private/phase38/media-9e68a647/2e84d58b-f36b-4cbd-bff0-0a790022c1a0/preview.mp4",
+      "sha256": "b7098f25eca1ef51e2f9b2b9a854594c95efa9a909e4cce45966c496dd49afa7",
+      "subtitle_cues": 23,
+      "srt_max_error_seconds": 0.0,
+      "ass_max_error_seconds": 0.005,
+      "pcm_peak": 15942,
+      "pcm_rms": 4277,
+      "low_amplitude_200ms_fraction_below_minus40dbfs": 0.02,
+      "artificial_padding_planned_seconds": 0,
+      "human_listening_accepted": false,
+      "word_alignment": false
+    }
+  ],
+  "frame": "/Users/leandrosantos/Documents/ChatGPT/Social/docs/phase38/news38-frame.png",
+  "note": "Amplitude windows are not a perceptual quality score. Caption alignment is proportional, not ASR."
+}

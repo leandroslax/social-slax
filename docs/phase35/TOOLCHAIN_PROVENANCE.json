@@ -1,0 +1,20 @@
+{
+  "ffprobe_url": "https://www.osxexperts.net/ffprobe902arm.zip",
+  "binary_sha256": "e9d3ad989b11d1ff4e3b0d140df170a6b38f194f83ac77f0e05a127a0f3a0ae4",
+  "scope": "educational_synthetic_demo_only",
+  "installed_globally": false,
+  "ffmpeg": {
+    "distribution": "imageio-ffmpeg",
+    "package_version": "0.6.0",
+    "binary_version": "7.1",
+    "binary_sha256": "6d175a4743ca50256e89a8cdd731100f9cee33bd79aeea46894d209410dc6617",
+    "installed_globally": false
+  },
+  "tts": {
+    "provider": "macOS say",
+    "voice": "Luciana",
+    "locale": "pt_BR",
+    "preexisting_system_voice": true,
+    "new_model_installed": false
+  }
+}

@@ -1,0 +1,18 @@
+[
+    {
+        "InstanceId": "i-0dce308878f46f79d",
+        "State": "running",
+        "InstanceType": "m6i.2xlarge",
+        "ImageId": "ami-025d99823a4caad37",
+        "LaunchTime": "2026-10-26T11:00:21+00:00",
+        "AvailabilityZone": "us-east-1a",
+        "VpcId": "vpc-07d70a5861e11e908",
+        "SecurityGroups": [
+            "sg-06d2c117f167b5d84"
+        ],
+        "RootDeviceName": "/dev/sda1",
+        "Volumes": [
+            "vol-0bce7616bc725310b"
+        ]
+    }
+]

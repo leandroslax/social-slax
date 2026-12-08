@@ -1,0 +1,26 @@
+{
+  "checked_date": "2026-11-06",
+  "sources": [
+    {
+      "url": "https://developers.facebook.com/docs/instagram-platform/instagram-api-with-instagram-login/business-login/",
+      "result": "HTTP429; no bypass attempted"
+    },
+    {
+      "url": "https://developers.facebook.com/docs/instagram-platform/instagram-api-with-instagram-login/content-publishing/",
+      "result": "not accessible via browser tool"
+    },
+    {
+      "url": "https://www.postman.com/meta/instagram/documentation/6yqw8pt/instagram-api",
+      "result": "official Meta collection readable; scope families separated; Reels examples in Facebook Login section, insufficient to homologate Instagram Login transport"
+    }
+  ],
+  "full_live_contract_verified": false,
+  "minimum_scopes_candidate": [
+    "instagram_business_basic",
+    "instagram_business_content_publish"
+  ],
+  "extra_messages_comments_scopes_requested": false,
+  "live_version_homologated": null,
+  "real_meta_credentials_read": false,
+  "external_write_calls": 0
+}

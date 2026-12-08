@@ -1,0 +1,75 @@
+name: slax-social-dev311
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: slax_development
+      POSTGRES_DB: slax_development
+      POSTGRES_PASSWORD_FILE: /run/secrets/dev_pg
+    secrets: [dev_pg]
+    volumes: [dev_pg_data:/var/lib/postgresql/data]
+    networks: [isolated]
+    mem_limit: 256m
+    cpus: 0.25
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U slax_development -d slax_development']
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  redis:
+    image: redis:7.4-alpine
+    command: [redis-server, --maxmemory, 48mb, --maxmemory-policy, noeviction]
+    networks: [isolated]
+    mem_limit: 96m
+    cpus: 0.15
+    healthcheck:
+      test: [CMD, redis-cli, ping]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  tools:
+    image: slax-social-development:phase311
+    build:
+      context: ..
+      dockerfile: backend/Dockerfile.dev311
+    working_dir: /workspace/backend
+    environment:
+      ENVIRONMENT: test
+      PYTHONPATH: /workspace/backend
+      SLAX_TEST_PYTHON: python
+      XDG_CONFIG_HOME: /tmp/slax-chromium-config
+      XDG_CACHE_HOME: /tmp/slax-chromium-cache
+      DATABASE_URL: ${DEV_DATABASE_URL:?Isolated dev URL required}
+      REDIS_URL: redis://redis:6379/0
+      ORIGIN: http://testserver
+      MEDIA_ROOT: /tmp/simulated-media
+      AV_QWEN_ENABLED: 'false'
+      AV_QWEN_REAL_AUTHORIZED: 'false'
+      PLAYWRIGHT_CHROMIUM_EXECUTABLE: /usr/bin/chromium
+    volumes: ['..:/workspace']
+    networks: [isolated]
+    mem_limit: 1536m
+    cpus: 1.0
+    pids_limit: 512
+    shm_size: 256m
+    security_opt: [no-new-privileges:true]
+    cap_drop: [ALL]
+    read_only: true
+    tmpfs: ['/tmp:size=256m,mode=1777']
+  worker:
+    extends: tools
+    command: [celery, -A, app.worker.celery, worker, --loglevel=warning, --concurrency=1, --queues=slax-social, --without-gossip, --without-mingle]
+    mem_limit: 384m
+    cpus: 0.5
+    pids_limit: 80
+    depends_on:
+      db: {condition: service_healthy}
+      redis: {condition: service_healthy}
+networks:
+  isolated:
+    internal: true
+volumes:
+  dev_pg_data:
+secrets:
+  dev_pg:
+    file: ../../dev-secrets/postgres_password

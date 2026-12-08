@@ -87,3 +87,10 @@ celery.task(name='slax.publishing.execute',acks_late=True,reject_on_worker_lost=
 if settings().accounts_enabled:
     from .accounts18.dispatch import WorkspaceDispatcher
     celery = WorkspaceDispatcher(celery)
+
+
+from .publishing.scheduler import run_scheduled as publishing_scheduled
+celery.task(name='slax.publishing.scheduled')(publishing_scheduled)
+celery.conf.beat_schedule['publishing-scheduled']={'task':'slax.publishing.scheduled','schedule':60.0}
+from .longcuts.tasks import render as longcuts_render  # noqa: E402
+celery.task(name='slax.longcuts.render', acks_late=True, soft_time_limit=3000, time_limit=3600)(longcuts_render)

@@ -1,0 +1,22 @@
+{
+  "version": "0.5.0-dev",
+  "job_id": "371c73b0-79a3-4383-b45b-60c50c8a3502",
+  "result": {
+    "engine": "ffmpeg-real",
+    "width": 1080,
+    "height": 1920,
+    "duration": 15.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "bytes": 2047302,
+    "sha256": "86283f0c5dc298539272a2c9de9ccd54e485e9730c734ea5e27faff29de2bdd4",
+    "preview": false,
+    "review": "pending",
+    "published": false,
+    "synthetic_audio_added": false,
+    "execution_ms": 8683,
+    "paid_calls": 0
+  },
+  "elapsed_seconds": 8.691,
+  "production_affected": false
+}

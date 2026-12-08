@@ -1,0 +1,11 @@
+# Isolated development image only; never replaces a production tag.
+FROM slax-social-api:0.3.0
+USER root
+RUN apt-get update && apt-get install -y --no-install-recommends nodejs npm chromium && rm -rf /var/lib/apt/lists/*
+COPY backend/requirements.txt backend/requirements-dev.txt /tmp/dev-requirements/
+RUN pip install -r /tmp/dev-requirements/requirements-dev.txt
+COPY frontend/package.json frontend/package-lock.json /opt/frontend-deps/
+RUN cd /opt/frontend-deps && npm ci && chown -R 10001:10001 /opt/frontend-deps
+ENV PLAYWRIGHT_CHROMIUM_EXECUTABLE=/usr/bin/chromium OMP_NUM_THREADS=1
+WORKDIR /workspace/backend
+USER slax

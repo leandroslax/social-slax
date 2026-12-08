@@ -1,0 +1,40 @@
+{
+  "synthetic_content_only": true,
+  "calls_attempted": 2,
+  "results": [
+    {
+      "passed": true,
+      "proposal_present": true,
+      "metrics": {
+        "provider": "alibaba",
+        "model": "qwen-flash",
+        "external_cost_verified": false,
+        "estimated_cost_micro_usd": 50,
+        "prompt_tokens": 464,
+        "completion_tokens": 67
+      },
+      "applied": false
+    },
+    {
+      "passed": true,
+      "proposal_present": true,
+      "metrics": {
+        "provider": "alibaba",
+        "model": "qwen-flash",
+        "external_cost_verified": false,
+        "estimated_cost_micro_usd": 54,
+        "prompt_tokens": 460,
+        "completion_tokens": 77
+      },
+      "applied": false
+    }
+  ],
+  "seconds": 2.967,
+  "status_after": {
+    "alibaba_configured": true,
+    "alibaba_authorized": true,
+    "alibaba_available": true,
+    "budget_remaining_micro_usd": 4896
+  },
+  "published": false
+}

@@ -1,0 +1,38 @@
+{
+  "at_utc": "2026-11-07T19:59:32.334335+00:00",
+  "dump": "/opt/slax-social/private/backups/slax-social-20261105T111130Z.dump",
+  "dump_schema_before": "003_studio",
+  "note": "O dump disponível é de 05/11 e antecede a migration 005; por isso o ensaio cobre 003→014, o que inclui 005→014.",
+  "container": "postgres:17-alpine isolado, rede slax-iso44-net, sem porta publicada",
+  "before": {
+    "tables": 16,
+    "users": 1,
+    "briefs": 0,
+    "articles": 55,
+    "trends": 51,
+    "research_jobs": 9,
+    "video_jobs": 8,
+    "audit_events": 34
+  },
+  "after": {
+    "tables": 53,
+    "users": 1,
+    "briefs": 0,
+    "articles": 55,
+    "trends": 51,
+    "research_jobs": 9,
+    "video_jobs": 8,
+    "audit_events": 34
+  },
+  "migration": {
+    "rc": 0,
+    "version_after": "014_videoapi44_cost_review"
+  },
+  "alembic_check": "No new upgrade operations detected.",
+  "cleanup": "containers e rede removidos",
+  "limits": [
+    "não é o estado atual da produção (005 com 163 artigos)",
+    "não testa grants/roles de produção",
+    "não substitui ensaio de restore com dados atuais"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "web_image": "slax-social-web:0.5.5-og1",
+  "api_version": "0.5.5",
+  "updated_services": [
+    "web"
+  ],
+  "image_url": "https://social.slax.com.br/social-slax-preview-v1.png",
+  "image_bytes": 336353,
+  "image_dimensions": [
+    580,
+    599
+  ],
+  "image_reencoded": false,
+  "image_sha256": "e824ecab0189cc748211979c7293edccc3054c92929a2c639e9667abd13e7c25",
+  "metadata_available_without_javascript": true,
+  "health": "healthy",
+  "backend_or_database_changed": false,
+  "shared_nginx_changed": false,
+  "rollback_compose": "/opt/slax-social/private/link-preview-20261207/compose.before.json",
+  "source_hashes": {
+    "frontend/index.html": "564572d84c21490611683c01d9a22ab6fb77800afac2106e6f10f34b9e8c7518",
+    "frontend/dist/index.html": "a2cd75b3cb1165c61399de9aa15c9427bb7a8bc5372da945b571a1621143df70",
+    "frontend/public/social-slax-preview-v1.png": "e824ecab0189cc748211979c7293edccc3054c92929a2c639e9667abd13e7c25",
+    "frontend/dist/social-slax-preview-v1.png": "e824ecab0189cc748211979c7293edccc3054c92929a2c639e9667abd13e7c25",
+    "frontend/public/favicon.svg": "31b2b5c8474a18e1ef435a00712f7ab0f619aa7d03dea57c0c70fa2caba3754f"
+  }
+}

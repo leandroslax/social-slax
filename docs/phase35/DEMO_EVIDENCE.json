@@ -1,0 +1,139 @@
+{
+  "artifacts": [
+    {
+      "seconds": 15,
+      "job_id": "acb264ba-9cda-43ae-b7f9-c8a526bf722a",
+      "file": "/Users/leandrosantos/Documents/ChatGPT/Social/private/phase35/media/acb264ba-9cda-43ae-b7f9-c8a526bf722a/preview.mp4",
+      "sha256": "b35faaeaffbf60c39077d6d418848deff0d1f3d38bd2e044e98db1070c61930d",
+      "quality": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 15.013333,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "fps": 24.0,
+        "full_decode_validated": true
+      },
+      "bytes": 1686084,
+      "observed": {
+        "elapsed_seconds": 12.97,
+        "child_cpu_seconds": 14.08,
+        "child_max_rss_raw": 139001856,
+        "rss_unit": "bytes",
+        "paid_calls": 0
+      },
+      "human_approval": false,
+      "paid_calls": 0,
+      "published": false,
+      "audio_qc": {
+        "rms_normalized": 0.102413,
+        "clipping_fraction": 0.0,
+        "human_auditory_review": false
+      }
+    },
+    {
+      "seconds": 30,
+      "job_id": "f5c67009-88fb-4b0c-ae78-e00a340c3b73",
+      "file": "/Users/leandrosantos/Documents/ChatGPT/Social/private/phase35/media/f5c67009-88fb-4b0c-ae78-e00a340c3b73/preview.mp4",
+      "sha256": "8f7a1509f5682958290e7d719ab04924138ea7b772d80bab6c291bb8981d3279",
+      "quality": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 30.005333,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "fps": 24.0,
+        "full_decode_validated": true
+      },
+      "bytes": 1827442,
+      "observed": {
+        "elapsed_seconds": 14.85,
+        "child_cpu_seconds": 19.98,
+        "child_max_rss_raw": 135741440,
+        "rss_unit": "bytes",
+        "paid_calls": 0
+      },
+      "human_approval": false,
+      "paid_calls": 0,
+      "published": false,
+      "audio_qc": {
+        "rms_normalized": 0.082516,
+        "clipping_fraction": 0.0,
+        "human_auditory_review": false
+      }
+    },
+    {
+      "seconds": 45,
+      "job_id": "184d7454-6c7e-45fc-af6c-6e0f78160b5c",
+      "file": "/Users/leandrosantos/Documents/ChatGPT/Social/private/phase35/media/184d7454-6c7e-45fc-af6c-6e0f78160b5c/preview.mp4",
+      "sha256": "7e41367ad56634a864836842609a8fe04852d260408bb22c2d90a10a03eede1e",
+      "quality": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 45.018667,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "fps": 24.0,
+        "full_decode_validated": true
+      },
+      "bytes": 3039440,
+      "observed": {
+        "elapsed_seconds": 24.38,
+        "child_cpu_seconds": 33.02,
+        "child_max_rss_raw": 131629056,
+        "rss_unit": "bytes",
+        "paid_calls": 0
+      },
+      "human_approval": false,
+      "paid_calls": 0,
+      "published": false,
+      "audio_qc": {
+        "rms_normalized": 0.067291,
+        "clipping_fraction": 0.0,
+        "human_auditory_review": false
+      }
+    },
+    {
+      "seconds": 60,
+      "job_id": "799bd883-84ab-452c-8231-4ca1f9e0b2ca",
+      "file": "/Users/leandrosantos/Documents/ChatGPT/Social/private/phase35/media/799bd883-84ab-452c-8231-4ca1f9e0b2ca/preview.mp4",
+      "sha256": "976743f5d7b893150281ef64d6fa204d9ba389c24d0ac6f3e182ab9636dd8a79",
+      "quality": {
+        "width": 1080,
+        "height": 1920,
+        "duration": 60.010667,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "fps": 24.0,
+        "full_decode_validated": true
+      },
+      "bytes": 2756880,
+      "observed": {
+        "elapsed_seconds": 26.45,
+        "child_cpu_seconds": 37.99,
+        "child_max_rss_raw": 133758976,
+        "rss_unit": "bytes",
+        "paid_calls": 0
+      },
+      "human_approval": false,
+      "paid_calls": 0,
+      "published": false,
+      "audio_qc": {
+        "rms_normalized": 0.05832,
+        "clipping_fraction": 0.0,
+        "human_auditory_review": false
+      }
+    }
+  ],
+  "corrupt_copy_rejected": true,
+  "audio_check": {
+    "rms_normalized": 0.10241298826010597,
+    "clipping_fraction": 0.0,
+    "auditory_human_review_performed": false,
+    "all_four_files_non_silent_without_detected_pcm_clipping": true
+  },
+  "rendering_location": "isolated_local_mac",
+  "qwen_real_inference": false,
+  "third_party_media_used": false,
+  "production_changed": false
+}

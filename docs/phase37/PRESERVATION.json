@@ -1,0 +1,102 @@
+{
+  "before_at": "2026-11-06T17:08:44.722123+00:00",
+  "after_at": "2026-11-06T17:42:58.525062+00:00",
+  "baseline_container_count": 54,
+  "current_container_count": 59,
+  "current_running": 29,
+  "baseline_differences": [],
+  "nginx_hashes_unchanged": true,
+  "shared_units_unchanged": true,
+  "production_manifest_compared": 113,
+  "production_hash_differences": [],
+  "new_own_test_containers": [
+    {
+      "name": "/slax-social-hom37-6f012caa-final-tools",
+      "id": "335e2d0466ceb9831cb8209d1d55fd0cb9055ada0ecc083a3437fb8df39ae780",
+      "image": "slax-social-development:phase32",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "project": null,
+      "service": null,
+      "test_run": null,
+      "state": "exited",
+      "health": null,
+      "started_at": "2026-11-06T17:41:41.304279353Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/slax-social-hom37-6f012caa-worker",
+      "id": "94ece5c67426441b0e490d40180ef1af8891c83117fa8f4ac28a50bede98ce39",
+      "image": "slax-social-development:phase32",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "project": null,
+      "service": null,
+      "test_run": null,
+      "state": "exited",
+      "health": null,
+      "started_at": "2026-11-06T17:33:31.261057431Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/slax-social-hom37-6f012caa-tools",
+      "id": "317aedbb1499796046ff3904a04ea5cddebeb51103cae113c95b09fc0987146a",
+      "image": "slax-social-development:phase32",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "project": null,
+      "service": null,
+      "test_run": null,
+      "state": "exited",
+      "health": null,
+      "started_at": "2026-11-06T17:33:31.067530977Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/slax-social-hom37-6f012caa-redis",
+      "id": "d8ead15568aae13e7eab9aad762e5e76b5e5b82edf14625a3721a98e9fc6510c",
+      "image": "redis:7.4-alpine",
+      "image_id": "sha256:8da19c7399dca900c6822a1cf30f9d2285585e2c4b457ff4095b0f4500054d3f",
+      "project": null,
+      "service": null,
+      "test_run": null,
+      "state": "exited",
+      "health": null,
+      "started_at": "2026-11-06T17:33:28.65835968Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/slax-social-hom37-6f012caa-db",
+      "id": "afa6a77b5be777f9a0fd2a8377e11c8bb00923563c7b16736ff9e677408f4165",
+      "image": "postgres:17-alpine",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "project": null,
+      "service": null,
+      "test_run": null,
+      "state": "exited",
+      "health": null,
+      "started_at": "2026-11-06T17:41:39.970557915Z",
+      "restarts": 0,
+      "ports": {}
+    }
+  ],
+  "production_health": {
+    "web": {
+      "http_status": 200
+    },
+    "live": {
+      "http_status": 200,
+      "version": "0.3.1"
+    },
+    "ready": {
+      "http_status": 200
+    },
+    "qwen": {
+      "http_status": 200
+    },
+    "openjarvis": {
+      "http_status": 200
+    }
+  }
+}

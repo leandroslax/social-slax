@@ -1,0 +1,32 @@
+{
+  "backend": {
+    "passed": 270,
+    "skipped": 2,
+    "new_cases": 9,
+    "log": "private/editorial35/backend-final.log"
+  },
+  "frontend_build": "passed",
+  "ruff": "passed",
+  "playwright": {
+    "passed": 5,
+    "scope": "Chrome desktop and mobile viewport; synthetic local data"
+  },
+  "migration": {
+    "engine": "SQLite disposable",
+    "schema": "009_production35",
+    "tables": 46,
+    "drift": false,
+    "new_migration": false
+  },
+  "resources": {
+    "backend_wall_seconds": 40.03,
+    "user_cpu_seconds": 41.26,
+    "system_cpu_seconds": 13.44,
+    "peak_rss": null,
+    "peak_rss_reason": "macOS time sysctl blocked",
+    "ec2_measured": false
+  },
+  "paid_calls": 0,
+  "actual_publications": 0,
+  "production_changed": false
+}

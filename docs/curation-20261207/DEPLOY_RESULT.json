@@ -1,0 +1,20 @@
+{
+  "previous_version": "0.5.4",
+  "deployed_version": "0.5.5",
+  "updated_services": [
+    "api",
+    "web"
+  ],
+  "health": {
+    "api": "healthy",
+    "web": "healthy"
+  },
+  "source_files_verified": 264,
+  "schema_changed": false,
+  "new_migrations": 0,
+  "new_ports": 0,
+  "paid_calls": 0,
+  "automatic_discovery_enabled": false,
+  "social_publication_enabled": false,
+  "rollback_available": true
+}

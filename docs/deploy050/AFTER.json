@@ -1,0 +1,2094 @@
+{
+  "at_utc": "2026-11-19T01:19:36.973319+00:00",
+  "containers": [
+    {
+      "name": "/slax-social-web-1",
+      "id": "7cc6f451d88c9a5a069a57f643ece5edef4fcbb996de3693ec4b062165bb7e77",
+      "image": "slax-social-web:0.5.0",
+      "image_id": "sha256:087c6e93db31ce5712ebd37bfe9f062c62e3d7063fc44131b7fa7630345d106b",
+      "project": "slax-social",
+      "service": "web",
+      "state": "running",
+      "started_at": "2026-11-19T01:12:29.447501438Z",
+      "restarts": 0,
+      "health": "healthy",
+      "ports": {
+        "8080/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18120"
+          }
+        ]
+      },
+      "memory_limit": 100663296,
+      "flags": {},
+      "mounts": []
+    },
+    {
+      "name": "/slax-social-api-1",
+      "id": "97799d5928099a31685fcffab0baaa16f85221925e685eb24b9b6f394f775bb6",
+      "image": "slax-social-api:0.5.0",
+      "image_id": "sha256:516863ddc4cc3a6c77104d9a680522725bfcbe32c0282a445577cbdf905f6b8a",
+      "project": "slax-social",
+      "service": "api",
+      "state": "running",
+      "started_at": "2026-11-19T01:12:08.814633688Z",
+      "restarts": 0,
+      "health": "healthy",
+      "ports": {
+        "8000/tcp": null
+      },
+      "memory_limit": 536870912,
+      "flags": {
+        "AV_QWEN_ENABLED": "false",
+        "ENVIRONMENT": "production",
+        "INSTAGRAM_MODE": "disabled",
+        "AV_QWEN_REAL_AUTHORIZED": "false",
+        "PRO_PAID_ENABLED": "false",
+        "ORIGIN": "https://social.slax.com.br"
+      },
+      "mounts": [
+        {
+          "source": "/var/lib/docker/volumes/slax-social_media_data/_data",
+          "destination": "/data/media",
+          "rw": true,
+          "type": "volume"
+        },
+        {
+          "source": "/var/lib/docker/volumes/accounts18_shared_live_media/_data",
+          "destination": "/data/workspaces/541777bd-4794-4bf1-ba7a-595035569847",
+          "rw": true,
+          "type": "volume"
+        },
+        {
+          "source": "/var/lib/docker/volumes/accounts18_raphael_live_media/_data",
+          "destination": "/data/workspaces/dde36b4e-e829-4ed7-ab5f-b56552a3c17c",
+          "rw": true,
+          "type": "volume"
+        },
+        {
+          "source": "/opt/slax-social/secrets/app_password",
+          "destination": "/run/secrets/app_password",
+          "rw": false,
+          "type": "bind"
+        },
+        {
+          "source": "/opt/slax-social/secrets/bootstrap_token",
+          "destination": "/run/secrets/bootstrap_token",
+          "rw": false,
+          "type": "bind"
+        },
+        {
+          "source": "/opt/slax-social/private/accounts18-20261118/secrets/shared-live",
+          "destination": "/run/secrets/accounts18/541777bd-4794-4bf1-ba7a-595035569847",
+          "rw": false,
+          "type": "bind"
+        },
+        {
+          "source": "/opt/slax-social/private/accounts18-20261118/secrets/raphael-live",
+          "destination": "/run/secrets/accounts18/dde36b4e-e829-4ed7-ab5f-b56552a3c17c",
+          "rw": false,
+          "type": "bind"
+        }
+      ]
+    },
+    {
+      "name": "/slax-social-video-worker-1",
+      "id": "bd117c8cf5ff5bf1de4180e4f4efbc3e7fe2e0e2b006b0c6f328a575c452be5a",
+      "image": "slax-social-studio:0.5.0",
+      "image_id": "sha256:516863ddc4cc3a6c77104d9a680522725bfcbe32c0282a445577cbdf905f6b8a",
+      "project": "slax-social",
+      "service": "video-worker",
+      "state": "running",
+      "started_at": "2026-11-19T01:12:09.240728104Z",
+      "restarts": 0,
+      "health": "healthy",
+      "ports": {
+        "8000/tcp": null
+      },
+      "memory_limit": 1073741824,
+      "flags": {
+        "INSTAGRAM_MODE": "disabled",
+        "ORIGIN": "https://social.slax.com.br",
+        "AV_QWEN_ENABLED": "false",
+        "AV_QWEN_REAL_AUTHORIZED": "false",
+        "PRO_PAID_ENABLED": "false",
+        "ENVIRONMENT": "production"
+      },
+      "mounts": [
+        {
+          "source": "/var/lib/docker/volumes/slax-social_media_data/_data",
+          "destination": "/data/media",
+          "rw": true,
+          "type": "volume"
+        },
+        {
+          "source": "/opt/slax-social/secrets/app_password",
+          "destination": "/run/secrets/app_password",
+          "rw": false,
+          "type": "bind"
+        },
+        {
+          "source": "/opt/slax-social/secrets/bootstrap_token",
+          "destination": "/run/secrets/bootstrap_token",
+          "rw": false,
+          "type": "bind"
+        }
+      ]
+    },
+    {
+      "name": "/slax-social-worker-1",
+      "id": "e2771ee24395fbf3583101952529c3bd099979731c41cc11e2ad87f22acf9adb",
+      "image": "slax-social-api:0.5.0",
+      "image_id": "sha256:516863ddc4cc3a6c77104d9a680522725bfcbe32c0282a445577cbdf905f6b8a",
+      "project": "slax-social",
+      "service": "worker",
+      "state": "running",
+      "started_at": "2026-11-19T01:12:09.11128782Z",
+      "restarts": 0,
+      "health": "healthy",
+      "ports": {
+        "8000/tcp": null
+      },
+      "memory_limit": 402653184,
+      "flags": {
+        "ORIGIN": "https://social.slax.com.br",
+        "ENVIRONMENT": "production",
+        "PRO_PAID_ENABLED": "false",
+        "AV_QWEN_ENABLED": "false",
+        "INSTAGRAM_MODE": "disabled",
+        "AV_QWEN_REAL_AUTHORIZED": "false"
+      },
+      "mounts": [
+        {
+          "source": "/var/lib/docker/volumes/slax-social_qwen_socket/_data",
+          "destination": "/run/qwen",
+          "rw": false,
+          "type": "volume"
+        },
+        {
+          "source": "/opt/slax-social/secrets/app_password",
+          "destination": "/run/secrets/app_password",
+          "rw": false,
+          "type": "bind"
+        },
+        {
+          "source": "/opt/slax-social/secrets/bootstrap_token",
+          "destination": "/run/secrets/bootstrap_token",
+          "rw": false,
+          "type": "bind"
+        }
+      ]
+    },
+    {
+      "name": "/slax-social-scheduler-1",
+      "id": "71745cbb4c445f79bbed1d20258aeca099204a93c2768f4824e96742de078be2",
+      "image": "slax-social-api:0.5.0",
+      "image_id": "sha256:516863ddc4cc3a6c77104d9a680522725bfcbe32c0282a445577cbdf905f6b8a",
+      "project": "slax-social",
+      "service": "scheduler",
+      "state": "running",
+      "started_at": "2026-11-19T01:12:08.944623402Z",
+      "restarts": 0,
+      "health": "healthy",
+      "ports": {
+        "8000/tcp": null
+      },
+      "memory_limit": 201326592,
+      "flags": {
+        "PRO_PAID_ENABLED": "false",
+        "AV_QWEN_REAL_AUTHORIZED": "false",
+        "ORIGIN": "https://social.slax.com.br",
+        "ENVIRONMENT": "production",
+        "AV_QWEN_ENABLED": "false",
+        "INSTAGRAM_MODE": "disabled"
+      },
+      "mounts": [
+        {
+          "source": "/opt/slax-social/secrets/app_password",
+          "destination": "/run/secrets/app_password",
+          "rw": false,
+          "type": "bind"
+        },
+        {
+          "source": "/opt/slax-social/secrets/bootstrap_token",
+          "destination": "/run/secrets/bootstrap_token",
+          "rw": false,
+          "type": "bind"
+        }
+      ]
+    },
+    {
+      "name": "/accounts18-raphael-live-worker",
+      "id": "bf89ed6da328abe98714e6149fa879a4e7b62c77013fdbaeacd7496f43607a8d",
+      "image": "slax-social-api:0.5.0",
+      "image_id": "sha256:516863ddc4cc3a6c77104d9a680522725bfcbe32c0282a445577cbdf905f6b8a",
+      "project": null,
+      "service": null,
+      "state": "running",
+      "started_at": "2026-11-19T01:12:05.472746591Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {
+        "8000/tcp": null
+      },
+      "memory_limit": 268435456
+    },
+    {
+      "name": "/accounts18-raphael-live-video",
+      "id": "925d43960ab191e3b31655a45c93e4f921a2c4c67779f7773f1e1ec5e5677fc9",
+      "image": "slax-social-studio:0.5.0",
+      "image_id": "sha256:516863ddc4cc3a6c77104d9a680522725bfcbe32c0282a445577cbdf905f6b8a",
+      "project": null,
+      "service": null,
+      "state": "running",
+      "started_at": "2026-11-19T01:12:05.289450332Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {
+        "8000/tcp": null
+      },
+      "memory_limit": 536870912
+    },
+    {
+      "name": "/accounts18-raphael-live-scheduler",
+      "id": "8dbe579e8acfd34da7b6418142319ce57ba440c67c0fb046ba9662b07e23ee09",
+      "image": "slax-social-api:0.5.0",
+      "image_id": "sha256:516863ddc4cc3a6c77104d9a680522725bfcbe32c0282a445577cbdf905f6b8a",
+      "project": null,
+      "service": null,
+      "state": "running",
+      "started_at": "2026-11-19T01:12:04.937434895Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {
+        "8000/tcp": null
+      },
+      "memory_limit": 134217728
+    },
+    {
+      "name": "/accounts18-shared-live-worker",
+      "id": "a6f5d6806ca1e5427ba48abcd752f42df82c80e02cfc792ba9a7217ac7371cae",
+      "image": "slax-social-api:0.5.0",
+      "image_id": "sha256:516863ddc4cc3a6c77104d9a680522725bfcbe32c0282a445577cbdf905f6b8a",
+      "project": null,
+      "service": null,
+      "state": "running",
+      "started_at": "2026-11-19T01:12:04.750393223Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {
+        "8000/tcp": null
+      },
+      "memory_limit": 268435456
+    },
+    {
+      "name": "/accounts18-shared-live-video",
+      "id": "0f74fae69562d49a7f1e678fba8a5ed9e7a0cea07e4d89f206c2fe6380fac615",
+      "image": "slax-social-studio:0.5.0",
+      "image_id": "sha256:516863ddc4cc3a6c77104d9a680522725bfcbe32c0282a445577cbdf905f6b8a",
+      "project": null,
+      "service": null,
+      "state": "running",
+      "started_at": "2026-11-19T01:12:04.575137038Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {
+        "8000/tcp": null
+      },
+      "memory_limit": 536870912
+    },
+    {
+      "name": "/accounts18-shared-live-scheduler",
+      "id": "32f741a42859c5de043b6d18e4a73be6140f426e857fe1c8462a00eaa026b18e",
+      "image": "slax-social-api:0.5.0",
+      "image_id": "sha256:516863ddc4cc3a6c77104d9a680522725bfcbe32c0282a445577cbdf905f6b8a",
+      "project": null,
+      "service": null,
+      "state": "running",
+      "started_at": "2026-11-19T01:12:04.271906878Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {
+        "8000/tcp": null
+      },
+      "memory_limit": 134217728
+    },
+    {
+      "name": "/slax-deploy050-verify-canary",
+      "id": "dd5de1279299c8394f7ca6545500df56acc6330c556d7a376e505ee8114ac132",
+      "image": "slax-social-api:0.5.0",
+      "image_id": "sha256:516863ddc4cc3a6c77104d9a680522725bfcbe32c0282a445577cbdf905f6b8a",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-19T01:05:08.185121136Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 536870912
+    },
+    {
+      "name": "/slax-deploy050-verify-redis",
+      "id": "404a434bb59d6b2d3afd17f555bf26d9de978f6152a5fb17b6eed8b90e434875",
+      "image": "redis:7.4-alpine",
+      "image_id": "sha256:8da19c7399dca900c6822a1cf30f9d2285585e2c4b457ff4095b0f4500054d3f",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-19T01:05:07.847448582Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 100663296
+    },
+    {
+      "name": "/slax-deploy050-verify-pg",
+      "id": "311dd52ccdc1a5c4545aff3b57c54caa5baffeb8e780910ea0517e68e6e581b8",
+      "image": "postgres:17-alpine",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-19T00:57:47.919743186Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 402653184
+    },
+    {
+      "name": "/slax-pro-lab-20261118-finalcheck",
+      "id": "17e00c70030129c863948cd144e0921aa4aa295aa854c4c16ebc5a48e6db0056",
+      "image": "slax-social-studio:0.4.4-rc1",
+      "image_id": "sha256:ff3a6d8d4f50ab0b378ea0220c48c14b3d2b62f48dcba81a75fe210af9e806cf",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-18T23:24:33.865519837Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 536870912
+    },
+    {
+      "name": "/slax-pro-lab-20261118-artifacts",
+      "id": "3d4291ffed23e8c896da64046904d394a831600905ff48c0013cf29fa9cea3e9",
+      "image": "slax-social-studio:0.4.4-rc1",
+      "image_id": "sha256:ff3a6d8d4f50ab0b378ea0220c48c14b3d2b62f48dcba81a75fe210af9e806cf",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-18T23:14:44.810693535Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 100663296
+    },
+    {
+      "name": "/slax-pro-lab-20261118-runner",
+      "id": "17de5b73964c86e84c5d0760984ec3a0fca00d51e25ae2dd3329d02288cf0156",
+      "image": "slax-social-studio:0.4.4-rc1",
+      "image_id": "sha256:ff3a6d8d4f50ab0b378ea0220c48c14b3d2b62f48dcba81a75fe210af9e806cf",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-18T23:09:50.944809162Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 536870912
+    },
+    {
+      "name": "/slax-pro-lab-20261118-worker-b",
+      "id": "769e2543b68b71280a55be7bbb890add36b5701616982475747d21fdf761199e",
+      "image": "slax-social-studio:0.4.4-rc1",
+      "image_id": "sha256:ff3a6d8d4f50ab0b378ea0220c48c14b3d2b62f48dcba81a75fe210af9e806cf",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-18T23:09:50.775568447Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 402653184
+    },
+    {
+      "name": "/slax-pro-lab-20261118-worker-a",
+      "id": "066d4cf885c7e71380192b1947dba18007bc2f2cc3bbdb62045d86633ca28f71",
+      "image": "slax-social-studio:0.4.4-rc1",
+      "image_id": "sha256:ff3a6d8d4f50ab0b378ea0220c48c14b3d2b62f48dcba81a75fe210af9e806cf",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-18T23:09:50.598815466Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 402653184
+    },
+    {
+      "name": "/slax-pro-lab-20261118-redis",
+      "id": "a2f5679f5dae866cc85a222804ec75626dacb4465d63db8180827815dd0a6e78",
+      "image": "redis:7.4-alpine",
+      "image_id": "sha256:8da19c7399dca900c6822a1cf30f9d2285585e2c4b457ff4095b0f4500054d3f",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-18T23:09:46.583084015Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 134217728
+    },
+    {
+      "name": "/slax-pro-lab-20261118-pg",
+      "id": "f3d28a7e4f37e93da56f3067e585c7eb324eecedbfc5562e96e555ba059de3c0",
+      "image": "postgres:17-alpine",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-18T23:09:46.38991645Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 402653184
+    },
+    {
+      "name": "/accounts18-shared-live-scheduler-pre050",
+      "id": "c763e3bbf88c3e2952f895a322afeb7f3d4e599829ca57c1949ae5c355178e51",
+      "image": "slax-social-api:0.4.4-rc1",
+      "image_id": "sha256:f7a93b6648131eaa1c62d06de38b50a053fb3756d23bebe836740cc7942202b2",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-18T22:01:36.763619135Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 134217728
+    },
+    {
+      "name": "/accounts18-shared-live-video-pre050",
+      "id": "792a5b15367a762f950038ae6c5d88bb69c3f53017f72a36d2d08b460b2fe962",
+      "image": "slax-social-studio:0.4.4-rc1",
+      "image_id": "sha256:ff3a6d8d4f50ab0b378ea0220c48c14b3d2b62f48dcba81a75fe210af9e806cf",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-18T22:01:36.625589134Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 536870912
+    },
+    {
+      "name": "/accounts18-shared-live-worker-pre050",
+      "id": "4b7daab68e67620c73f1844dd183307547c290e17767c6e32db357a7547dd2ef",
+      "image": "slax-social-api:0.4.4-rc1",
+      "image_id": "sha256:f7a93b6648131eaa1c62d06de38b50a053fb3756d23bebe836740cc7942202b2",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-18T22:01:36.47125913Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 268435456
+    },
+    {
+      "name": "/accounts18-raphael-live-scheduler-pre050",
+      "id": "6948393225cd05539ed74bc77de0c3cd1117132fc8bfe2e2853d7cfb140acfb5",
+      "image": "slax-social-api:0.4.4-rc1",
+      "image_id": "sha256:f7a93b6648131eaa1c62d06de38b50a053fb3756d23bebe836740cc7942202b2",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-18T22:01:36.254705663Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 134217728
+    },
+    {
+      "name": "/accounts18-raphael-live-video-pre050",
+      "id": "77652c78b7ba7c7345c394745d6f830e2f6cbd38f02a7064cb9a97e302c986dc",
+      "image": "slax-social-studio:0.4.4-rc1",
+      "image_id": "sha256:ff3a6d8d4f50ab0b378ea0220c48c14b3d2b62f48dcba81a75fe210af9e806cf",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-18T22:01:36.13975999Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 536870912
+    },
+    {
+      "name": "/accounts18-raphael-live-worker-pre050",
+      "id": "2a2024fe4db6aff303a6448392b216c97ed188d6a2134aa12d85e0c499c56ea3",
+      "image": "slax-social-api:0.4.4-rc1",
+      "image_id": "sha256:f7a93b6648131eaa1c62d06de38b50a053fb3756d23bebe836740cc7942202b2",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-18T22:01:36.007377433Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 268435456
+    },
+    {
+      "name": "/accounts18-shared-live-scheduler-preflight-original",
+      "id": "1a5a4a1735a4791dd14c37c6d07048907ca9f16c361da5dced37b9e940b64b6d",
+      "image": "slax-social-api:0.4.4-rc1",
+      "image_id": "sha256:f7a93b6648131eaa1c62d06de38b50a053fb3756d23bebe836740cc7942202b2",
+      "project": null,
+      "service": null,
+      "state": "created",
+      "started_at": "0001-01-01T00:00:00Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 134217728
+    },
+    {
+      "name": "/accounts18-shared-live-video-preflight-original",
+      "id": "111a7c6e02372f050bae9f88b48f88e528a256fd0b0181c38ac067facf16cb51",
+      "image": "slax-social-studio:0.4.4-rc1",
+      "image_id": "sha256:ff3a6d8d4f50ab0b378ea0220c48c14b3d2b62f48dcba81a75fe210af9e806cf",
+      "project": null,
+      "service": null,
+      "state": "created",
+      "started_at": "0001-01-01T00:00:00Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 536870912
+    },
+    {
+      "name": "/accounts18-shared-live-worker-preflight-original",
+      "id": "48dc0a2ac2c639c083617288f9c49e29b971998f55a125b05e150b362578f742",
+      "image": "slax-social-api:0.4.4-rc1",
+      "image_id": "sha256:f7a93b6648131eaa1c62d06de38b50a053fb3756d23bebe836740cc7942202b2",
+      "project": null,
+      "service": null,
+      "state": "created",
+      "started_at": "0001-01-01T00:00:00Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 268435456
+    },
+    {
+      "name": "/accounts18-shared-live-redis",
+      "id": "a10bbcf5d6286e5bf8ccec176892084442724750fbd87c4e85fc8973f8c4f887",
+      "image": "redis:7.4-alpine",
+      "image_id": "sha256:8da19c7399dca900c6822a1cf30f9d2285585e2c4b457ff4095b0f4500054d3f",
+      "project": null,
+      "service": null,
+      "state": "running",
+      "started_at": "2026-11-18T21:59:40.438107045Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {
+        "6379/tcp": null
+      },
+      "memory_limit": 134217728
+    },
+    {
+      "name": "/accounts18-raphael-live-scheduler-preflight-original",
+      "id": "05bea1de733e963f7af7bc2c5246553955f02dbb61570f5d28356dfbcbc9e73a",
+      "image": "slax-social-api:0.4.4-rc1",
+      "image_id": "sha256:f7a93b6648131eaa1c62d06de38b50a053fb3756d23bebe836740cc7942202b2",
+      "project": null,
+      "service": null,
+      "state": "created",
+      "started_at": "0001-01-01T00:00:00Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 134217728
+    },
+    {
+      "name": "/accounts18-raphael-live-video-preflight-original",
+      "id": "4a55e67984f747008ec13b87ab833d0a0775f854cbec23b90431a0229c409c73",
+      "image": "slax-social-studio:0.4.4-rc1",
+      "image_id": "sha256:ff3a6d8d4f50ab0b378ea0220c48c14b3d2b62f48dcba81a75fe210af9e806cf",
+      "project": null,
+      "service": null,
+      "state": "created",
+      "started_at": "0001-01-01T00:00:00Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 536870912
+    },
+    {
+      "name": "/accounts18-raphael-live-worker-preflight-original",
+      "id": "e87ae26f511f473d54c808018d10781d69a5a82e0c0d0a73d3f7178146086763",
+      "image": "slax-social-api:0.4.4-rc1",
+      "image_id": "sha256:f7a93b6648131eaa1c62d06de38b50a053fb3756d23bebe836740cc7942202b2",
+      "project": null,
+      "service": null,
+      "state": "created",
+      "started_at": "0001-01-01T00:00:00Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 268435456
+    },
+    {
+      "name": "/accounts18-raphael-live-redis",
+      "id": "abc93e96d07e163f7174fed8d420de9a198fcb90d2fdff34f58ab3bc6d435030",
+      "image": "redis:7.4-alpine",
+      "image_id": "sha256:8da19c7399dca900c6822a1cf30f9d2285585e2c4b457ff4095b0f4500054d3f",
+      "project": null,
+      "service": null,
+      "state": "running",
+      "started_at": "2026-11-18T21:59:36.67224895Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {
+        "6379/tcp": null
+      },
+      "memory_limit": 134217728
+    },
+    {
+      "name": "/accounts18-stage-api",
+      "id": "f000a873339837ddc96a05b7aa08eb682dbc95103ad9f92d3a9a29fa53c7bd44",
+      "image": "slax-social-api:0.4.4-rc1",
+      "image_id": "sha256:f7a93b6648131eaa1c62d06de38b50a053fb3756d23bebe836740cc7942202b2",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-18T21:53:49.325263416Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 536870912
+    },
+    {
+      "name": "/accounts18-db",
+      "id": "8aa889ae973619a624b0442784a4272af49b5dbae7ffb5e4212b24f0aea7e8aa",
+      "image": "postgres:17-alpine",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "project": null,
+      "service": null,
+      "state": "running",
+      "started_at": "2026-11-18T21:53:37.186612334Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {
+        "5432/tcp": null
+      },
+      "memory_limit": 536870912
+    },
+    {
+      "name": "/accounts18-stage-redis",
+      "id": "399244974bfae3da789dbaf4a89d043a5706856a0fde6950853802be2cff6e18",
+      "image": "redis:7.4-alpine",
+      "image_id": "sha256:8da19c7399dca900c6822a1cf30f9d2285585e2c4b457ff4095b0f4500054d3f",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-18T21:57:22.44625349Z",
+      "restarts": 12,
+      "health": null,
+      "ports": {},
+      "memory_limit": 134217728
+    },
+    {
+      "name": "/accounts18-shared-redis",
+      "id": "8d40e14a9ac91d7297f5f8e6e5bcf0a971a39acae54c8a27a53875c63a77e52a",
+      "image": "redis:7.4-alpine",
+      "image_id": "sha256:8da19c7399dca900c6822a1cf30f9d2285585e2c4b457ff4095b0f4500054d3f",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-18T21:57:22.555215472Z",
+      "restarts": 12,
+      "health": null,
+      "ports": {},
+      "memory_limit": 134217728
+    },
+    {
+      "name": "/accounts18-raphael-redis",
+      "id": "cfbbc7f22f7ff3b5f6c4dd9c71071133e0388532a4379bd0324fd767dc36287e",
+      "image": "redis:7.4-alpine",
+      "image_id": "sha256:8da19c7399dca900c6822a1cf30f9d2285585e2c4b457ff4095b0f4500054d3f",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-18T21:57:22.206115622Z",
+      "restarts": 12,
+      "health": null,
+      "ports": {},
+      "memory_limit": 134217728
+    },
+    {
+      "name": "/slax-remote-access-frontend-1",
+      "id": "5507457caa705ab8e3cb094ff71bace2bce74efb8c88e16e4082f0275f5c7381",
+      "image": "slax-remote-access-frontend",
+      "image_id": "sha256:9c12563fa389caa3afba97ed78fbdf9eb43c1a64e2162529c861e7049c882c88",
+      "project": "slax-remote-access",
+      "service": "frontend",
+      "state": "running",
+      "started_at": "2026-11-12T12:29:58.57442221Z",
+      "restarts": 0,
+      "health": "healthy",
+      "ports": {
+        "80/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "3000"
+          }
+        ]
+      },
+      "memory_limit": 0
+    },
+    {
+      "name": "/slax-remote-access-backend-1",
+      "id": "12742d494b96541cead584dd4ddbda2d37e43d76c4d49af303c254ece32b67a8",
+      "image": "slax-remote-access-backend",
+      "image_id": "sha256:b2b3c4c597e63de6b58e4bf943cd926fc7a035ed0f517ff0b0b90c456541a5b5",
+      "project": "slax-remote-access",
+      "service": "backend",
+      "state": "running",
+      "started_at": "2026-11-12T12:05:23.549869367Z",
+      "restarts": 0,
+      "health": "healthy",
+      "ports": {
+        "8000/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18000"
+          }
+        ]
+      },
+      "memory_limit": 0
+    },
+    {
+      "name": "/slax-remote-access-guacd-1",
+      "id": "1d0c88ccbc9f5b02080aebe141eb64ede062884ed57ea605c6e5e4976b79269f",
+      "image": "guacamole/guacd:1.5.5",
+      "image_id": "sha256:38232cae271361ef53db46faf5c49fe64049a1320a05b82c597425b69d6ce77e",
+      "project": "slax-remote-access",
+      "service": "guacd",
+      "state": "running",
+      "started_at": "2026-11-12T09:12:14.2291808Z",
+      "restarts": 0,
+      "health": "healthy",
+      "ports": {
+        "4822/tcp": null
+      },
+      "memory_limit": 0
+    },
+    {
+      "name": "/slax-remote-access-db-1",
+      "id": "263996250a01492db004619fd860bf0af8ba7c53e27733aa1fd152123a0998ca",
+      "image": "postgres:15",
+      "image_id": "sha256:baa22e6286bf832cb147b8bb5aa9d8bc999846d69c21d11bf63f58fbeed1fa48",
+      "project": "slax-remote-access",
+      "service": "db",
+      "state": "running",
+      "started_at": "2026-11-11T22:26:07.209766636Z",
+      "restarts": 0,
+      "health": "healthy",
+      "ports": {
+        "5432/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "5432"
+          }
+        ]
+      },
+      "memory_limit": 0
+    },
+    {
+      "name": "/slax-social-migrate-1",
+      "id": "bd836d4b4b6370563ac06d79ac28670ab118e38c98e1ceaacbf5cef795d825fa",
+      "image": "slax-social-api:0.4.3-rc2",
+      "image_id": "sha256:333f7741dc366562b3198d69447fd07bfa12ee9c654fc3db68b13b5b214e2ae2",
+      "project": "slax-social",
+      "service": "migrate",
+      "state": "exited",
+      "started_at": "2026-11-08T18:15:25.882701966Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 268435456,
+      "flags": {
+        "ENVIRONMENT": "production",
+        "ORIGIN": "https://social.slax.com.br",
+        "AV_QWEN_ENABLED": "false",
+        "AV_QWEN_REAL_AUTHORIZED": "false"
+      },
+      "mounts": [
+        {
+          "source": "/opt/slax-social/secrets/app_password",
+          "destination": "/run/secrets/app_password",
+          "rw": false,
+          "type": "bind"
+        },
+        {
+          "source": "/opt/slax-social/secrets/bootstrap_token",
+          "destination": "/run/secrets/bootstrap_token",
+          "rw": false,
+          "type": "bind"
+        }
+      ]
+    },
+    {
+      "name": "/slax-social-qwen-bridge-1",
+      "id": "3207e7b7aebc7f3d31d370ef5454902390809df61ab904b9fe076476aace8851",
+      "image": "slax-social-api:0.4.3-rc2",
+      "image_id": "sha256:333f7741dc366562b3198d69447fd07bfa12ee9c654fc3db68b13b5b214e2ae2",
+      "project": "slax-social",
+      "service": "qwen-bridge",
+      "state": "running",
+      "started_at": "2026-11-08T18:15:25.381249966Z",
+      "restarts": 0,
+      "health": "healthy",
+      "ports": {},
+      "memory_limit": 67108864,
+      "flags": {},
+      "mounts": [
+        {
+          "source": "/var/lib/docker/volumes/slax-social_qwen_socket/_data",
+          "destination": "/run/qwen",
+          "rw": true,
+          "type": "volume"
+        }
+      ]
+    },
+    {
+      "name": "/slax-social-hom38-ae7c419b-legacy-readonly",
+      "id": "7e86d8e9f5c41c36a718eceadba8f13029a04144f06963b9ff6ca53a87398a10",
+      "image": "slax-social-api:0.3.1",
+      "image_id": "sha256:12a3b2c308d4dcdce4b8d04f873ea50ab94a748e0bbd19f32e09a9f6db25f860",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-06T19:01:57.542810786Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 268435456
+    },
+    {
+      "name": "/slax-social-hom38-ae7c419b-beat",
+      "id": "fdc3a9f7c90f9f2cf6b327cbec5b1e15291a36d2965fa1fcdcdc8e3d099ac977",
+      "image": "slax-social-development:phase32",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-06T18:57:50.93609195Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 134217728
+    },
+    {
+      "name": "/slax-social-hom38-ae7c419b-worker-b",
+      "id": "f5a8351ba710875eae4cd64500f4c62cdba8c98199ff9c5d5e91fbc81a9b5553",
+      "image": "slax-social-development:phase32",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-06T18:55:48.60745838Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 536870912
+    },
+    {
+      "name": "/slax-social-hom38-ae7c419b-worker-a",
+      "id": "b07240f8cee1b192990e972531180b80ca149a15f1184fb3f3361f6e4465ab00",
+      "image": "slax-social-development:phase32",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-06T18:57:46.902334391Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 536870912
+    },
+    {
+      "name": "/slax-social-hom38-ae7c419b-tools",
+      "id": "56627656b2b9688c36c5048221981b922d83c31778e6c6fc4dfb9f0a5c2a85f8",
+      "image": "slax-social-development:phase32",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-06T18:55:48.263366493Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 536870912
+    },
+    {
+      "name": "/slax-social-hom38-ae7c419b-redis",
+      "id": "f4d6bfa94c77fb91c63ba368c9c41d926e086023f0b170f7fc68b20d0c1910a4",
+      "image": "redis:7.4-alpine",
+      "image_id": "sha256:8da19c7399dca900c6822a1cf30f9d2285585e2c4b457ff4095b0f4500054d3f",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-06T19:01:57.297301983Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 134217728
+    },
+    {
+      "name": "/slax-social-hom38-ae7c419b-db",
+      "id": "9f02df94a6337d531276bf63ca74b5b457ccaa6c1348d08cbdbf6f1e01121fad",
+      "image": "postgres:17-alpine",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-06T19:01:57.198669114Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 402653184
+    },
+    {
+      "name": "/slax-social-hom38-745c93ef-tools-attempt2",
+      "id": "c32f6916041f6ef673bebe756f4f603a499892a680d20be676d2c8d7ee30ec94",
+      "image": "slax-social-development:phase32",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-06T18:50:38.337146672Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 536870912
+    },
+    {
+      "name": "/slax-social-hom38-745c93ef-worker-b",
+      "id": "c096bf6cc0037890f1f9c94ad77c3a87ae92599a732eb1cbddf119ab2de5318d",
+      "image": "slax-social-development:phase32",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-06T18:50:38.607690171Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 536870912
+    },
+    {
+      "name": "/slax-social-hom38-745c93ef-worker-a",
+      "id": "3f55b1e790be4c5a496987c234f8ee6682bb07c2c1dbdab732f7a456f7d3cee2",
+      "image": "slax-social-development:phase32",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-06T18:50:38.475461461Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 536870912
+    },
+    {
+      "name": "/slax-social-hom38-745c93ef-tools",
+      "id": "6d22f2cd9d80d7af4b3a613b3c609691c56c0fca7fbdfe5dacf4c75301e10e3a",
+      "image": "slax-social-development:phase32",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-06T18:47:31.066755923Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 536870912
+    },
+    {
+      "name": "/slax-social-hom38-745c93ef-redis",
+      "id": "75940b578ddc8f008b5958c7d44bf92eff0857c1e9c9d4dad1153a137d85dc55",
+      "image": "redis:7.4-alpine",
+      "image_id": "sha256:8da19c7399dca900c6822a1cf30f9d2285585e2c4b457ff4095b0f4500054d3f",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-06T18:50:37.977506616Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 134217728
+    },
+    {
+      "name": "/slax-social-hom38-745c93ef-db",
+      "id": "29cb5d2ce28440c729c8450f51bb5821e399ed1de907acf9173c21f7ccc73659",
+      "image": "postgres:17-alpine",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-06T18:53:02.711914974Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 402653184
+    },
+    {
+      "name": "/slax-social-hom37-6f012caa-final-tools",
+      "id": "335e2d0466ceb9831cb8209d1d55fd0cb9055ada0ecc083a3437fb8df39ae780",
+      "image": "slax-social-development:phase32",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-06T17:41:41.304279353Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 536870912
+    },
+    {
+      "name": "/slax-social-hom37-6f012caa-worker",
+      "id": "94ece5c67426441b0e490d40180ef1af8891c83117fa8f4ac28a50bede98ce39",
+      "image": "slax-social-development:phase32",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-06T17:33:31.261057431Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 536870912
+    },
+    {
+      "name": "/slax-social-hom37-6f012caa-tools",
+      "id": "317aedbb1499796046ff3904a04ea5cddebeb51103cae113c95b09fc0987146a",
+      "image": "slax-social-development:phase32",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-06T17:33:31.067530977Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 536870912
+    },
+    {
+      "name": "/slax-social-hom37-6f012caa-redis",
+      "id": "d8ead15568aae13e7eab9aad762e5e76b5e5b82edf14625a3721a98e9fc6510c",
+      "image": "redis:7.4-alpine",
+      "image_id": "sha256:8da19c7399dca900c6822a1cf30f9d2285585e2c4b457ff4095b0f4500054d3f",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-06T17:33:28.65835968Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 134217728
+    },
+    {
+      "name": "/slax-social-hom37-6f012caa-db",
+      "id": "afa6a77b5be777f9a0fd2a8377e11c8bb00923563c7b16736ff9e677408f4165",
+      "image": "postgres:17-alpine",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-06T17:41:39.970557915Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 402653184
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-rich-tools",
+      "id": "3f7513f74ecbc5008783ab1e476f2eb194ba2be01094848e817ba39a32dc98d9",
+      "image": "slax-social-development:phase32",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-06T15:13:04.667119912Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 402653184
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-rich-db",
+      "id": "0c3dfefb825ab9de61d72dc105debdd53546653c1fc5df67ae0eb4b4df0d32e4",
+      "image": "postgres:17-alpine",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-06T15:13:03.64475369Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 268435456
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-worker-b",
+      "id": "6c9ae7263581aed67dd8c29cf7f5cb760bb336cb04c57bfb42ec0ccaf20185ea",
+      "image": "slax-social-development:phase32",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-06T14:51:21.56427208Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 402653184
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-worker-a",
+      "id": "27b8e7567b7e2dd5c42861524f25cef6b11d52a3816988067a732e26952ebeb0",
+      "image": "slax-social-development:phase32",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-06T14:51:21.377109234Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 402653184
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-tools",
+      "id": "bb9b771387021fac02d0ad5de3340d905520e8a1d990e9c74e775a766bbfd814",
+      "image": "slax-social-development:phase32",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-06T14:50:13.558486754Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 536870912
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-redis",
+      "id": "b5d656c02b88bc2911176e2c6387e9611a8ffb9f9a3f0784240595f57cb84d6e",
+      "image": "redis:7.4-alpine",
+      "image_id": "sha256:8da19c7399dca900c6822a1cf30f9d2285585e2c4b457ff4095b0f4500054d3f",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-06T14:58:13.417566295Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 134217728
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-db",
+      "id": "bbbf06f09457a39a14c0994edac3192b20bae5f8629557b0230d2699313ed955",
+      "image": "postgres:17-alpine",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-06T14:50:10.89087638Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 402653184
+    },
+    {
+      "name": "/slax-social-dev32-worker-1",
+      "id": "90850b9e5413bf5543a38a825462a4569b03cf3c5c159048d292b4111f2e6cd6",
+      "image": "slax-social-development:phase32",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "project": "slax-social-dev32",
+      "service": "worker",
+      "state": "exited",
+      "started_at": "2026-11-05T15:53:18.389797909Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 1073741824
+    },
+    {
+      "name": "/slax-social-dev32-db-1",
+      "id": "ec3f556c193631ced0268c5a4c87f2cf517300ad767673fc3e0e0928f9a04c57",
+      "image": "postgres:17-alpine",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "project": "slax-social-dev32",
+      "service": "db",
+      "state": "exited",
+      "started_at": "2026-11-05T17:40:07.359215334Z",
+      "restarts": 0,
+      "health": "unhealthy",
+      "ports": {},
+      "memory_limit": 268435456
+    },
+    {
+      "name": "/slax-social-dev32-redis-1",
+      "id": "fab176a91227f4ab562db68ceb95a0119056c29cf404d03f7a21b6d327f50987",
+      "image": "redis:7.4-alpine",
+      "image_id": "sha256:8da19c7399dca900c6822a1cf30f9d2285585e2c4b457ff4095b0f4500054d3f",
+      "project": "slax-social-dev32",
+      "service": "redis",
+      "state": "exited",
+      "started_at": "2026-11-05T17:40:07.193516127Z",
+      "restarts": 0,
+      "health": "unhealthy",
+      "ports": {},
+      "memory_limit": 100663296
+    },
+    {
+      "name": "/slax-social-restore031-db-20261105",
+      "id": "e8d48fa6eca20eefab09b2ad45a9456eb65bc687f048ce4fe94f83199ba7d753",
+      "image": "postgres:17-alpine",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-11-05T12:36:52.43918387Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 268435456
+    },
+    {
+      "name": "/slax-social-dev311-worker-1",
+      "id": "751e4ae16fd4e5fe9c138610756ac07a4212897157bae656ddc6cb431e19ca6b",
+      "image": "slax-social-development:phase311",
+      "image_id": "sha256:173579995a2d556301d6d5d8f59b41b792a36057d5b7df7eee44e5bdd73d8cf9",
+      "project": "slax-social-dev311",
+      "service": "worker",
+      "state": "exited",
+      "started_at": "2026-11-05T12:13:34.976386299Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 402653184
+    },
+    {
+      "name": "/slax-social-dev311-db-1",
+      "id": "56d85b97a5af1accf510b7fdde821c4818e8e1f48a6d059cb115f3e22cb49b89",
+      "image": "postgres:17-alpine",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "project": "slax-social-dev311",
+      "service": "db",
+      "state": "exited",
+      "started_at": "2026-11-05T11:16:19.017286104Z",
+      "restarts": 0,
+      "health": "unhealthy",
+      "ports": {},
+      "memory_limit": 268435456
+    },
+    {
+      "name": "/slax-social-dev311-redis-1",
+      "id": "237a40acb1861dc79028ac371209daf6273a453e9221cfebcb673cbef9922b37",
+      "image": "redis:7.4-alpine",
+      "image_id": "sha256:8da19c7399dca900c6822a1cf30f9d2285585e2c4b457ff4095b0f4500054d3f",
+      "project": "slax-social-dev311",
+      "service": "redis",
+      "state": "exited",
+      "started_at": "2026-11-05T11:16:18.847506699Z",
+      "restarts": 0,
+      "health": "unhealthy",
+      "ports": {},
+      "memory_limit": 100663296
+    },
+    {
+      "name": "/slax-social-db-1",
+      "id": "8eac4f64100ed6498a6b91f5de04c072ebaedc7ec45a3f63c3b8ffb650c0697f",
+      "image": "postgres:17-alpine",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "project": "slax-social",
+      "service": "db",
+      "state": "running",
+      "started_at": "2026-11-04T19:21:23.73088949Z",
+      "restarts": 0,
+      "health": "healthy",
+      "ports": {
+        "5432/tcp": null
+      },
+      "memory_limit": 536870912,
+      "flags": {},
+      "mounts": [
+        {
+          "source": "/opt/slax-social/deploy/init-db.sh",
+          "destination": "/docker-entrypoint-initdb.d/10-social.sh",
+          "rw": false,
+          "type": "bind"
+        },
+        {
+          "source": "/opt/slax-social/secrets/app_password",
+          "destination": "/run/secrets/app_password",
+          "rw": false,
+          "type": "bind"
+        },
+        {
+          "source": "/opt/slax-social/secrets/postgres_password",
+          "destination": "/run/secrets/postgres_password",
+          "rw": false,
+          "type": "bind"
+        },
+        {
+          "source": "/var/lib/docker/volumes/slax-social_postgres_data/_data",
+          "destination": "/var/lib/postgresql/data",
+          "rw": true,
+          "type": "volume"
+        }
+      ]
+    },
+    {
+      "name": "/slax-social-redis-1",
+      "id": "8d741d99396330740771fdec0b392a0c6089e2263a9e8ade29c1233561bb1349",
+      "image": "redis:7.4-alpine",
+      "image_id": "sha256:8da19c7399dca900c6822a1cf30f9d2285585e2c4b457ff4095b0f4500054d3f",
+      "project": "slax-social",
+      "service": "redis",
+      "state": "running",
+      "started_at": "2026-11-04T19:21:23.828619511Z",
+      "restarts": 0,
+      "health": "healthy",
+      "ports": {
+        "6379/tcp": null
+      },
+      "memory_limit": 167772160,
+      "flags": {},
+      "mounts": [
+        {
+          "source": "/var/lib/docker/volumes/slax-social_redis_data/_data",
+          "destination": "/data",
+          "rw": true,
+          "type": "volume"
+        }
+      ]
+    },
+    {
+      "name": "/slax-operations-ui-dashboard-1",
+      "id": "14b50d6479b410495b93ec70d2d20a4066d4631076472b101be3613fb8a7c962",
+      "image": "slax-openai-observer:session-prep",
+      "image_id": "sha256:4bd9e19ed7e635903da4d216e60447d37f1b377aa2a961668c26f1a0d471a519",
+      "project": "slax-operations-ui",
+      "service": "dashboard",
+      "state": "running",
+      "started_at": "2026-11-04T13:01:24.347759329Z",
+      "restarts": 0,
+      "health": "healthy",
+      "ports": {},
+      "memory_limit": 268435456
+    },
+    {
+      "name": "/slax-prospective-research-observer-1",
+      "id": "35cb312895fa2af5190c25b19edad4072fb732333219a166a481b8d0dc83d9d1",
+      "image": "slax-openai-observer:session-prep",
+      "image_id": "sha256:4bd9e19ed7e635903da4d216e60447d37f1b377aa2a961668c26f1a0d471a519",
+      "project": "slax-prospective-research",
+      "service": "observer",
+      "state": "exited",
+      "started_at": "2026-11-04T13:01:24.167547766Z",
+      "restarts": 0,
+      "health": "unhealthy",
+      "ports": {},
+      "memory_limit": 536870912
+    },
+    {
+      "name": "/smartpms-api",
+      "id": "5baecac433cf166e869bf502487481dbaa7806c27cc5ec10405b610b2dc0c3c2",
+      "image": "slax-analytics-api:20261030",
+      "image_id": "sha256:f8a4c406a60f55f488f25e3de9e95f29882d4a2367d8220fdb4880dfd914c7d2",
+      "project": "slax-analytics",
+      "service": "api",
+      "state": "running",
+      "started_at": "2026-11-02T16:44:24.459146245Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {
+        "8000/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18085"
+          }
+        ]
+      },
+      "memory_limit": 536870912
+    },
+    {
+      "name": "/slax-paper-objective-watchdog-1",
+      "id": "cb466003c0213f1474269607136f7d754a38a0c8bb430eded2a2e72e65728dd8",
+      "image": "slax-openai-observer:session-prep",
+      "image_id": "sha256:4bd9e19ed7e635903da4d216e60447d37f1b377aa2a961668c26f1a0d471a519",
+      "project": "slax-paper-objective",
+      "service": "watchdog",
+      "state": "exited",
+      "started_at": "2026-11-02T16:07:06.575862953Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 536870912
+    },
+    {
+      "name": "/slax-paper-observation-watchdog-1",
+      "id": "b57c5de831e171e0cfa37ff23856678d4dd0b73e67790d75d583ca95e317ef93",
+      "image": "slax-openai-observer:session-prep",
+      "image_id": "sha256:4bd9e19ed7e635903da4d216e60447d37f1b377aa2a961668c26f1a0d471a519",
+      "project": "slax-paper-observation",
+      "service": "watchdog",
+      "state": "exited",
+      "started_at": "2026-11-02T16:07:00.02153871Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 536870912
+    },
+    {
+      "name": "/slax-operations-ui-data-exporter-1",
+      "id": "1ca70f88b7b9707331191b0ea23346e28f515562dd51f831de660507bfc277f8",
+      "image": "slax-openai-observer:session-prep",
+      "image_id": "sha256:4bd9e19ed7e635903da4d216e60447d37f1b377aa2a961668c26f1a0d471a519",
+      "project": "slax-operations-ui",
+      "service": "data-exporter",
+      "state": "running",
+      "started_at": "2026-11-02T13:09:21.988332858Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 134217728
+    },
+    {
+      "name": "/slax-paper-objective-objective-1",
+      "id": "1ee2c00df5a100cf2fdddb568a3aea0e382af75df1bca446adc6ee69b2fbc207",
+      "image": "slax-openai-observer:session-prep",
+      "image_id": "sha256:4bd9e19ed7e635903da4d216e60447d37f1b377aa2a961668c26f1a0d471a519",
+      "project": "slax-paper-objective",
+      "service": "objective",
+      "state": "exited",
+      "started_at": "2026-11-02T16:07:00.345617098Z",
+      "restarts": 0,
+      "health": "unhealthy",
+      "ports": {},
+      "memory_limit": 536870912
+    },
+    {
+      "name": "/slax-paper-observation-paper-1",
+      "id": "f7c04517af7ab66bfdc6c1f8f6b0bdc8340b1139bbf874143a6ebcbd5a4994c2",
+      "image": "slax-openai-observer:session-prep",
+      "image_id": "sha256:4bd9e19ed7e635903da4d216e60447d37f1b377aa2a961668c26f1a0d471a519",
+      "project": "slax-paper-observation",
+      "service": "paper",
+      "state": "exited",
+      "started_at": "2026-11-02T16:06:53.846593603Z",
+      "restarts": 0,
+      "health": "unhealthy",
+      "ports": {},
+      "memory_limit": 536870912
+    },
+    {
+      "name": "/slax-quantum-trading-freqtrade-1",
+      "id": "7117deb974cb37be4fdfd00e43eea6fda435ced6afd667a279d21a9cc94551bb",
+      "image": "freqtradeorg/freqtrade@sha256:bd52747f04d0472ea326480e4800dbaf9dda0313b04e511fe518d04e108c817b",
+      "image_id": "sha256:bd52747f04d0472ea326480e4800dbaf9dda0313b04e511fe518d04e108c817b",
+      "project": "slax-quantum-trading",
+      "service": "freqtrade",
+      "state": "running",
+      "started_at": "2026-11-01T01:59:12.061755893Z",
+      "restarts": 0,
+      "health": "healthy",
+      "ports": {
+        "8080/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18089"
+          }
+        ]
+      },
+      "memory_limit": 2147483648
+    },
+    {
+      "name": "/slax-analytics-airflow-triggerer-1",
+      "id": "31a315e2d86aaa6c746378de3436efcbc469c5b806a94ac37e5b5da0ee7e0e41",
+      "image": "slax-analytics-airflow:3.3.0",
+      "image_id": "sha256:dc0ae735dcd297262a557d754bedfdd08a4514706e8a064c8addc132796d9ab7",
+      "project": "slax-analytics",
+      "service": "airflow-triggerer",
+      "state": "running",
+      "started_at": "2026-10-30T20:00:28.489355515Z",
+      "restarts": 0,
+      "health": "healthy",
+      "ports": {
+        "8080/tcp": null
+      },
+      "memory_limit": 402653184
+    },
+    {
+      "name": "/slax-analytics-airflow-scheduler-1",
+      "id": "a3ddaf83e404fcf4e369d69250794b39b38a4eb92ea5692d9450c969c5b4d92c",
+      "image": "slax-analytics-airflow:3.3.0",
+      "image_id": "sha256:dc0ae735dcd297262a557d754bedfdd08a4514706e8a064c8addc132796d9ab7",
+      "project": "slax-analytics",
+      "service": "airflow-scheduler",
+      "state": "running",
+      "started_at": "2026-10-30T17:11:05.575105086Z",
+      "restarts": 0,
+      "health": "healthy",
+      "ports": {
+        "8080/tcp": null
+      },
+      "memory_limit": 805306368
+    },
+    {
+      "name": "/slax-analytics-airflow-apiserver-1",
+      "id": "72e2b54f25b7c314c21e52718b2d7faabf0dd9de4aaae813beca85d5ec42e1ef",
+      "image": "slax-analytics-airflow:3.3.0",
+      "image_id": "sha256:dc0ae735dcd297262a557d754bedfdd08a4514706e8a064c8addc132796d9ab7",
+      "project": "slax-analytics",
+      "service": "airflow-apiserver",
+      "state": "running",
+      "started_at": "2026-10-30T15:56:06.399722556Z",
+      "restarts": 0,
+      "health": "healthy",
+      "ports": {
+        "8080/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18086"
+          }
+        ]
+      },
+      "memory_limit": 805306368
+    },
+    {
+      "name": "/slax-analytics-airflow-dag-processor-1",
+      "id": "27aff4302811f145842bd76803c180dd1b5df5c9612139980202124c6769a341",
+      "image": "slax-analytics-airflow:3.3.0",
+      "image_id": "sha256:dc0ae735dcd297262a557d754bedfdd08a4514706e8a064c8addc132796d9ab7",
+      "project": "slax-analytics",
+      "service": "airflow-dag-processor",
+      "state": "running",
+      "started_at": "2026-10-30T15:56:06.618257356Z",
+      "restarts": 0,
+      "health": "healthy",
+      "ports": {
+        "8080/tcp": null
+      },
+      "memory_limit": 805306368
+    },
+    {
+      "name": "/slax-analytics-airflow-init-1",
+      "id": "2e62bd409af822ec08049df7f8b38ff267ffcc8c00bd08e318a55bf57c701345",
+      "image": "slax-analytics-airflow:3.3.0",
+      "image_id": "sha256:dc0ae735dcd297262a557d754bedfdd08a4514706e8a064c8addc132796d9ab7",
+      "project": "slax-analytics",
+      "service": "airflow-init",
+      "state": "exited",
+      "started_at": "2026-10-30T17:10:49.945243272Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 1073741824
+    },
+    {
+      "name": "/slax-analytics-postgres-1",
+      "id": "4a024a33219d69105536a4457e4af0e91fa6b9ec2d151e9cce0d09274d58b84b",
+      "image": "postgres:17-alpine",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "project": "slax-analytics",
+      "service": "postgres",
+      "state": "running",
+      "started_at": "2026-10-30T15:37:00.929604084Z",
+      "restarts": 0,
+      "health": "healthy",
+      "ports": {
+        "5432/tcp": null
+      },
+      "memory_limit": 805306368
+    },
+    {
+      "name": "/robin-app-1",
+      "id": "2c2d4fcb9926c13141df327f518d0e47c181a7d11e87710c10c437ac41761a29",
+      "image": "robin-slax:1.1",
+      "image_id": "sha256:f206fad1db94f9d18754f8d1a88c703307820cf1963d73023728092211dea33d",
+      "project": "robin",
+      "service": "app",
+      "state": "running",
+      "started_at": "2026-10-30T14:19:48.569351959Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {
+        "8501/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18084"
+          }
+        ]
+      },
+      "memory_limit": 1073741824
+    },
+    {
+      "name": "/robin-db-1",
+      "id": "9d4c95599a706601564a5cba8d24fef2f531f74f0757b0ab4d16bd649a23504d",
+      "image": "postgres:16-alpine",
+      "image_id": "sha256:f4610795587492cd4fb887c2dc3de301b813278bb6f616992061141b5f15ac36",
+      "project": "robin",
+      "service": "db",
+      "state": "running",
+      "started_at": "2026-10-30T14:19:38.145464151Z",
+      "restarts": 0,
+      "health": "healthy",
+      "ports": {
+        "5432/tcp": null
+      },
+      "memory_limit": 402653184
+    },
+    {
+      "name": "/robin-ollama-1",
+      "id": "81542f657eed6a0fde4ee4494ebf965bb7695bcfdca693fe9f26039df8fb1bd6",
+      "image": "ollama/ollama:0.40.13",
+      "image_id": "sha256:b2f0122c476bc9fe7ce679d8bb4bd555351e25e2554eefb156f61cb0a89cf429",
+      "project": "robin",
+      "service": "ollama",
+      "state": "running",
+      "started_at": "2026-10-30T14:19:38.437688643Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {
+        "11434/tcp": null
+      },
+      "memory_limit": 3670016000
+    },
+    {
+      "name": "/gitea-gitea-1",
+      "id": "6aa0e3ce624d695f5ec38b94955311334a05b1edd8ae47694b9bc655635a3746",
+      "image": "docker.gitea.com/gitea:28.2.0",
+      "image_id": "sha256:30777c91280d973fa02be48b1ade735bd6859e8f6f7af3b4444d519437852504",
+      "project": "gitea",
+      "service": "gitea",
+      "state": "running",
+      "started_at": "2026-10-29T23:02:10.036114819Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {
+        "22/tcp": null,
+        "3000/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18083"
+          }
+        ]
+      },
+      "memory_limit": 0
+    },
+    {
+      "name": "/vaultwarden-vaultwarden-1",
+      "id": "f2c4747ae840e5c85421d1d140e6274d7b181ce6ae71bc3541501b32edd95b38",
+      "image": "vaultwarden/server@sha256:efb3cde962015fcc036b2ea625242248611943b27212ebf4392841fb30fad055",
+      "image_id": "sha256:efb3cde962015fcc036b2ea625242248611943b27212ebf4392841fb30fad055",
+      "project": "vaultwarden",
+      "service": "vaultwarden",
+      "state": "running",
+      "started_at": "2026-10-29T14:03:00.629124298Z",
+      "restarts": 0,
+      "health": "healthy",
+      "ports": {
+        "80/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18082"
+          }
+        ]
+      },
+      "memory_limit": 0
+    },
+    {
+      "name": "/polymarket-brasil-dashboard-1",
+      "id": "1d1a20b4b5d964255a7b46c24f9c8bd6200159e3df10adc125e86659924f9980",
+      "image": "polymarket-brasil-dashboard",
+      "image_id": "sha256:db25db8ba3ad3e000f8aa9badf20fc0768c9285ff2790a1df65e33941d840968",
+      "project": "polymarket-brasil",
+      "service": "dashboard",
+      "state": "exited",
+      "started_at": "2026-10-26T01:50:42.791489398Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 0
+    },
+    {
+      "name": "/polymarket-brasil-collector-1",
+      "id": "c32fabf2b1a4c627434c3927d09d8522bd897eb4e6a0b9af064f825c171e06de",
+      "image": "polymarket-brasil-collector",
+      "image_id": "sha256:457c1c8dd1bae863e5c8fd99df68bd51a13895359ed0b02304ce9515daff63fa",
+      "project": "polymarket-brasil",
+      "service": "collector",
+      "state": "exited",
+      "started_at": "2026-10-26T01:50:42.694772033Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 0
+    },
+    {
+      "name": "/polymarket-brasil-db-1",
+      "id": "79c2d001a9e4c75099383e0d237c7528f9bcc7f68e8b614b5eda0ed9c733b015",
+      "image": "postgres:16-alpine",
+      "image_id": "sha256:f4610795587492cd4fb887c2dc3de301b813278bb6f616992061141b5f15ac36",
+      "project": "polymarket-brasil",
+      "service": "db",
+      "state": "exited",
+      "started_at": "2026-10-26T01:50:42.565212218Z",
+      "restarts": 0,
+      "health": "unhealthy",
+      "ports": {},
+      "memory_limit": 0
+    },
+    {
+      "name": "/slax-quantum-ai",
+      "id": "d7b8c352057a8e7a726075dc1dcf2d7608ef727fcdc8c86c2c1c3437f5b06684",
+      "image": "freqtradeorg/freqtrade:stable_freqai",
+      "image_id": "sha256:e0ca51420b80357edcbec3970fd8a33ebebeacd53b914aed2735a9c14fe94535",
+      "project": "slax-quantum-ai",
+      "service": "freqtrade",
+      "state": "exited",
+      "started_at": "2026-10-18T19:30:49.289065533Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {},
+      "memory_limit": 6442450944
+    },
+    {
+      "name": "/zabbix-recovery-zabbix-server-1",
+      "id": "57206bf54445cab124a55a2ee1e4f5e5704ed9eb60f58c06ec24a3b5477e0d5e",
+      "image": "zabbix/zabbix-server-pgsql:ubuntu-7.0.29",
+      "image_id": "sha256:4d64e0c0082c0d3436d7a1a415c4348124d466c611219ce07ddf4a3786aba1a4",
+      "project": "zabbix-recovery",
+      "service": "zabbix-server",
+      "state": "running",
+      "started_at": "2026-10-26T11:04:38.458713612Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {
+        "10051/tcp": [
+          {
+            "HostIp": "10.203.0.93",
+            "HostPort": "10051"
+          }
+        ]
+      },
+      "memory_limit": 0
+    },
+    {
+      "name": "/zabbix-recovery-grafana-1",
+      "id": "9527a8b9b0ce3f405b361578ff854febb50a0a0c3d480857f9f514e9ce161980",
+      "image": "grafana/grafana:13.1.1",
+      "image_id": "sha256:7cb8c64c4d57a57e734073f3cc94620adb24a0acb929bd80ba9f14017e3a975b",
+      "project": "zabbix-recovery",
+      "service": "grafana",
+      "state": "running",
+      "started_at": "2026-10-26T11:04:38.519458265Z",
+      "restarts": 0,
+      "health": null,
+      "ports": {
+        "3000/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "13000"
+          }
+        ]
+      },
+      "memory_limit": 0
+    },
+    {
+      "name": "/zabbix-recovery-zabbix-web-1",
+      "id": "e923d4ab22bf48be77b23529c3274bc610dc1f12a44ec8283e966c05e674f0c6",
+      "image": "zabbix/zabbix-web-nginx-pgsql:ubuntu-7.0.29",
+      "image_id": "sha256:c1c452e20b8bbf48831e00bd2508f3fa0b5f6097717b4405cc61c1c962d9694c",
+      "project": "zabbix-recovery",
+      "service": "zabbix-web",
+      "state": "running",
+      "started_at": "2026-10-26T11:04:38.472472452Z",
+      "restarts": 0,
+      "health": "healthy",
+      "ports": {
+        "8080/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18081"
+          }
+        ],
+        "8443/tcp": null
+      },
+      "memory_limit": 0
+    },
+    {
+      "name": "/zabbix-recovery-postgres-1",
+      "id": "260ece1ce4fa768ff0b169aac537ada7eabf3f13649d26ad1982781418de7d33",
+      "image": "postgres:16.14",
+      "image_id": "sha256:95206741a5b214807675e14165369d05b93a9cf692223b616d07cca227e74b0b",
+      "project": "zabbix-recovery",
+      "service": "postgres",
+      "state": "running",
+      "started_at": "2026-10-26T11:04:38.51379145Z",
+      "restarts": 0,
+      "health": "healthy",
+      "ports": {
+        "5432/tcp": null
+      },
+      "memory_limit": 0
+    },
+    {
+      "name": "/open-webui",
+      "id": "a2098ffb56be0711c758dcdb6512366a5ec938e8d1dd3b3cf99acb8766d1f7f6",
+      "image": "ghcr.io/open-webui/open-webui:v0.11.1",
+      "image_id": "sha256:6bb1fbe8ab0a3e0456067f493044ffb66a30a65a34be47f6a5862176a370dd16",
+      "project": null,
+      "service": null,
+      "state": "exited",
+      "started_at": "2026-10-19T13:20:33.482568375Z",
+      "restarts": 0,
+      "health": "unhealthy",
+      "ports": {},
+      "memory_limit": 4294967296
+    }
+  ],
+  "health": {
+    "site": {
+      "status": 200,
+      "data": null
+    },
+    "live": {
+      "status": 200,
+      "data": {
+        "status": "ok",
+        "version": "0.5.0"
+      }
+    },
+    "ready": {
+      "status": 200,
+      "data": null
+    },
+    "qwen": {
+      "error": "URLError"
+    },
+    "openjarvis": {
+      "status": 200,
+      "data": null
+    }
+  },
+  "database": {
+    "exit_code": 0,
+    "stdout": "BEGIN\n{\"schema\" : \"019_professional_editorial\", \"users\" : 1, \"user_roles\" : { \"admin\" : 1 }, \"briefs\" : 1, \"articles\" : 611, \"tables\" : 78}\nCOMMIT",
+    "stderr": ""
+  },
+  "api_source_hashes": {
+    "backend/app/main.py": "bb5e9488cbc3698362ec0dc693a2378899ee4accb6eb201e4beaa3f13648c666",
+    "backend/app/scheduler.py": "9242f429ac18f52e748dbf29ad553b9d67eadcd970326d935178ea756283e5f7",
+    "backend/app/db.py": "0aae38c773b7b3f62a76f95974a4e5d400422758fd1005083f0708a00395df8a",
+    "backend/app/schemas.py": "f46c1dd4f16c7af375e75e32baa2aba7c86bdddfdd0512061ac13c006e0fc86f",
+    "backend/app/config.py": "e842facc415da0b9476fa6cc7719bc4224cb83d3712c42b00ba3f831bc97143b",
+    "backend/app/security.py": "e16450cfdd32b389453b22a2c7253c97135db415735cd50b5dae7da240f2a317",
+    "backend/app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/worker.py": "1fe5f3414e727eb099bd38d67a9d5caa149b7fef7aa58c410bf66a4c617755d4",
+    "backend/app/models.py": "2348d223012fbad84a7d77b1666c22fa61163d9a3d2ca8db5f1008091e2a2117",
+    "backend/app/youtube/service.py": "1ed38cb0267ba774553931ce00c3ef0371263cbd511fb507eff58ce107bc1003",
+    "backend/app/youtube/provider.py": "18671f8e498c2fbf26be3367fb2a6a02ea5399c749608499600b7848632eb174",
+    "backend/app/youtube/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/youtube/models.py": "3909feabd1aee0bb151602abc982146688c3913579d7ec913d1a68db2a018f6d",
+    "backend/app/youtube/router.py": "6d2fd44640db480bdc8dce926787b02236d35a377d712c28a0407eaac7d02b50",
+    "backend/app/youtube/errors.py": "de2a7fde716973f6e302cc2d4fb8b4c359ab94f0ac7e07f29a1c2c73c926d09e",
+    "backend/app/intelligence/qwen.py": "61ff9f4cd06ec6df6848908cba84165ec393c6caf0e152dc27ae2e297a63bc40",
+    "backend/app/intelligence/service.py": "33fabfa3df2fed7ed1c6f52185ab5035963915e796c71f2ee4ae40dbbb46900f",
+    "backend/app/intelligence/bridge.py": "ce6aa42838bd7a23fac9f848ce5e3a09d5b6d89ce3c33bb545d3de1097e9050d",
+    "backend/app/intelligence/feeds.py": "d7714ab23f28a8684cf159b4067f961f9902634d398df96cda8cbc91c74917d3",
+    "backend/app/intelligence/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/intelligence/tasks.py": "d0a5b34fc3584fcb475939069cb5b5960dd0e48ebfde8051327efa5d54cfda2a",
+    "backend/app/intelligence/fetch.py": "5ffff4c311a075190eb716e333d6412c664f7fda40641ddad331ef5afacc849a",
+    "backend/app/intelligence/models.py": "60e093961740cd290430a560e2de277f6299869c6e727d0d7db4f18c1bacd599",
+    "backend/app/intelligence/router.py": "0c1beca440858c2d81dfc4b25f188309f98d45c3baabfa197db7b69acd02be02",
+    "backend/app/production35/service.py": "e9caa7369b46a4660af0e1c88b94cdc08b645b4f9a94bfabad693ddc0be054e8",
+    "backend/app/production35/design38.py": "32e644f6a14b52f1e64f31205f91a56ac1ca2bb594d1b3bb2e479420251a6ca1",
+    "backend/app/production35/render.py": "b3982c639088ff7145056f84b38d2c1158ec72816a0987b4586f273dd58d679f",
+    "backend/app/production35/scripts.py": "2deab9ff6b8d61f4d91399498ffd66d7d8f1d3f8ab19ea9e0201621394078827",
+    "backend/app/production35/__init__.py": "ed1ba10d75c7a6e6c4d02b6131d2b31b2eff086cf56bdd86414c8bd075d1e7f1",
+    "backend/app/production35/models.py": "bf29a8f2a16ca173b642dde5d412c4ef34eeb4b6c1627482e029eb4c3c096519",
+    "backend/app/production35/contracts.py": "0d49ee4b664afd72d9428b1fb919d10951caa3a80bb1e97137ab303eecf357a4",
+    "backend/app/production35/router.py": "fbf15604eda1c68e1d4b9fa2dd1187af1eeca2c10854eb3150237e008ad03741",
+    "backend/app/production35/templates45.py": "a28a996bc3cb5219cf3fcbcbd4a68d9f50844a821dd21e33b2dade8841f04059",
+    "backend/app/production35/providers.py": "0795b6981109c4aa2a5e2977401cabee5c129dfa19f16094b07bfb9f06d20eb8",
+    "backend/app/production35/errors.py": "78fab723338f957e6e03db8108e90e89078548fcd1e409c429b7196499bfc34b",
+    "backend/app/audiovisual/quality.py": "6419491c7b9130c97b9e243b8cecb5c430f34e2b727a6468be5cdc8beb67f46a",
+    "backend/app/audiovisual/engines.py": "3946eb71d450398236e742f6511c4caf7f2fc535c70174733b6428e096713892",
+    "backend/app/audiovisual/retention.py": "6b595319c2f22965d6d57c664548bb89af06dc222c658be9be5d15242378d3a8",
+    "backend/app/audiovisual/compositor.py": "a475a5195c7724d84ee2b309fdff3f76ac58be418be93710bf5dc2a2ab676d0b",
+    "backend/app/audiovisual/costs.py": "d09c44b3720ae4833a58237834992f063a8cc0be33709ad9c0e0351471cea057",
+    "backend/app/audiovisual/budget.py": "fb6fe156bdfa1e636ae88b44e5206fb945bb4504f56b85891bd44f4fc6e62115",
+    "backend/app/audiovisual/manager.py": "0169134b1d42565a9cc6a0cddd3292d40665c41d520914a7e367109d32504cb5",
+    "backend/app/audiovisual/memory.py": "991b76e76984ca61262d5564c8d5f4dc1bb7a4c3e6c0a9470053163b66913bb5",
+    "backend/app/audiovisual/templates.py": "f2a77d97ea3495a91920572c7652fa4be871f0cfd61ba840d979f55e30f4b08a",
+    "backend/app/audiovisual/pipeline.py": "34c0e0fecf65a1d64123606598fe37cd61ea628396529372422b1bd72f98e9e6",
+    "backend/app/audiovisual/performance.py": "fb22a4ab2ca620ffbedc051f761798becb4a609e8cbdbaff1976f232857da3a8",
+    "backend/app/audiovisual/__init__.py": "d7bc9435ce77edf33581315262151bd8c058d7c6d916524ea5f713b95ad5f6ac",
+    "backend/app/audiovisual/journalism.py": "d6cb53952982b30d9386b523ef43c41c6f00d6d1c031d71c2db92979f271640b",
+    "backend/app/audiovisual/orchestrator.py": "1dc547a6487627d4238968c49118e288c1238438af37993d269604fc87f04bce",
+    "backend/app/audiovisual/tasks.py": "a54d820772d71333765c616c017ca24c0f18325eeb7e200a20cab87fa2909481",
+    "backend/app/audiovisual/adapters.py": "e2943fe5f48232944dd287ce05744e7f17b281fa867615a0b1bbad1477d8fbce",
+    "backend/app/audiovisual/models.py": "fc1ad7eb0ac89fcca5978aca097d4003d2564dc2dbcd378270381944422be045",
+    "backend/app/audiovisual/storyboard.py": "348b642436d3ed5f0d797464420cea8173d9b879f6cbaf8fb42e291b7aab1215",
+    "backend/app/audiovisual/contracts.py": "d8b98405af9b65e8963d7a747ce170c61002f54157eef3eb5dc00944f8a321ff",
+    "backend/app/audiovisual/router.py": "e3601d88470f8621f2ded3f6fb4af04bb59ad53ed9cfc63d67c40d9844a09d5e",
+    "backend/app/audiovisual/qwen_adapter.py": "5d3ca893c55cebdebff3af3152d4c5e8f71a7ddb0c576e4046394a20dce748ec",
+    "backend/app/audiovisual/providers.py": "229da8b34579e4ae7e5c71b5c88e1123d64c053f37db4fad84f2dedcb0c71b68",
+    "backend/app/audiovisual/generation.py": "fa604fa3b2ff0a4791d4276c58916d38def3f71d5d70a356c99e656af3d1f0b5",
+    "backend/app/audiovisual/planning.py": "8280273582333c3ea3428564524276b1f9fd7421754336792e6594b1c520c90c",
+    "backend/app/social/service.py": "e53002b2884f7a7d097a2291d9b94db82c7ee24b697107d8aa468358da7cc414",
+    "backend/app/social/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/social/models.py": "71f2116a8e8ed75e26a53adee6435dde497630ef538f293dc12f6682203c666c",
+    "backend/app/social/contracts.py": "26d25f6f22df25a4ecc8b71b80bf8ee36975550cf56a175a18143fc24a31fc95",
+    "backend/app/social/router.py": "12277a0c116e3b681c7d00969cefbdf5378ed7616b69dd8b36a2dcababebdefd",
+    "backend/app/social/providers.py": "07509398478f4fb476a1c8d7c8560c15a9daf10ab837d1151fe745e8d88b9f98",
+    "backend/app/social/errors.py": "c1e5e9aec371046b1a6cc73ea93472b89deb80550468940b1a68cff8618af363",
+    "backend/app/professional/clients.py": "fef97d002875022452a94b3ad6a54bf85a58cdbb985cff8dd7baa506f2628962",
+    "backend/app/professional/execution.py": "bc9c963ccca1b282e0967ed637dec7683b7efb4e959c871252a46fe52d67f47e",
+    "backend/app/professional/render.py": "e41535fe92f3448eae57fefa962d7922eea52053fedfa3117792c07e437dba6e",
+    "backend/app/professional/storage.py": "3900355c81e9de84fe53649b8f27b660d86b4f19a6d54d0b5779c28b4c252399",
+    "backend/app/professional/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/professional/tasks.py": "7d5c32d7b06df405fb568e1d0e5413850b0b39664bb2c2ea0e12ea1415691ad6",
+    "backend/app/professional/finance.py": "b46304caa4d7c2e834edce18ee0281a55f78a1c2af30c7f1736bf0f3199b9db9",
+    "backend/app/professional/models.py": "f9172701ebebf02b31db4714366ac8bbdbf84f78bf7f51f0bad4eb4e4cd449b5",
+    "backend/app/professional/router.py": "f1ae877e6dd98e441185c417e93b8468b60b0454ca1241f7bf4e2ce0ed17d42e",
+    "backend/app/flow41/service.py": "b6c7e09483244029b7e8d4549c0bb314418e9aecc5a39790cf34baaf336a6b06",
+    "backend/app/flow41/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/flow41/router.py": "3c53f4a655a8d9ab30e89b9b5da8954d9f6c45199b8e0087e1bbc30f40be4bf0",
+    "backend/app/automation37/service.py": "bfc24e490413f61a132dbd679da0a50b7596e57c7e8c1a807619ccfe08c20cd5",
+    "backend/app/automation37/execution38.py": "8ae1b3f992da03727a8e2da0a125ad8c73f017e6ed3448ee5fe9fac952de4e08",
+    "backend/app/automation37/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/automation37/gates.py": "22de8260862b9dc4ee90a85c2088e664aec059ddf02dbd7faf96cad50bf2326e",
+    "backend/app/automation37/models.py": "87018ad89030d7cfc641971dc45679cb1bfb03b429109ede4c5df8e54f95823a",
+    "backend/app/automation37/router.py": "94933732276402276e55619495b4c85737bdacb8b1ec2805f7ea54c314564f1c",
+    "backend/app/instagram/service.py": "3f4576269b51e70192c4b4249053c12e63d703ad38458ad555124f944cad2250",
+    "backend/app/instagram/preparation.py": "7a6c3f1130edee1d1883ae84ae79bad390d1fff5b9bb40d5b313fa39785c9019",
+    "backend/app/instagram/reels.py": "4d16123dfe63c5197aa57471f7975baa9532f4391c7bf0edc95b16ac8e701ea5",
+    "backend/app/instagram/provider.py": "8e691b028fa0480fc3b38bf2e437f0a197aa522f79668fbb36ecf6084822d289",
+    "backend/app/instagram/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/instagram/models.py": "7d7dec680cf6e01459de9a2c45d3207dd15a596ce9ada6c855bcbc956b84b1c1",
+    "backend/app/instagram/router.py": "47e337e59c6a6859caf420e29fd150332f0c5c7851cd789cd4dd09712deb5b4b",
+    "backend/app/instagram/api.py": "dc7033f870cfe109f077e0b795254e1ce260d290fa38d71d1f3b795797d37ebe",
+    "backend/app/instagram/vault.py": "389bd0e4618c4b2364639c53b1be792fc112ce79a3e2a9b63863a2c3e95a0439",
+    "backend/app/editorial/service.py": "67c66ccc96b0b600a4e7c535ec4063495b99f963b20e89e84e3635e6ad39d835",
+    "backend/app/editorial/__init__.py": "00ee9c980ed965c54bb06516f2b3852c34f068fae2a6a8541fb20644323b30df",
+    "backend/app/editorial/tasks.py": "a9992539ba594c2cddf3503db88b25620318fa37da0c36d5c55beacec27ec8ee",
+    "backend/app/editorial/models.py": "a32da5b7143c2321a92bc0dcbdadc16ecdc570d0248cb77fcf7fca2f5c413ecb",
+    "backend/app/editorial/router.py": "7d35bbee988172d6d9af0b66705994dbe392698fb2425743d025d4716aa88585",
+    "backend/app/platform/service.py": "ebbda04ef6e344bfbdc8a9178748aa4455e44a29b4bff8321768d742271e68eb",
+    "backend/app/platform/editorial_router.py": "1c0a542c06bf55026fe137424dec82a761b38aeb46377ce15ead1c1b8db422b1",
+    "backend/app/platform/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/platform/models.py": "03228cb563a62b2870212c915d7a149953f0697550e93d107f6e2709a3178f26",
+    "backend/app/platform/rights.py": "69ce95b2acdff8aa2a407df45d03016f553fe3141c92922f3bff863ed9a82107",
+    "backend/app/platform/router.py": "32088ae86fa9a90e9948eada0a36808d0594b580b460fa8ac394e7a5175a1806",
+    "backend/app/platform/editorial.py": "33c05b1367557cc0f51e3784292dcb5fa81734627331241085eed2e5abe1c28a",
+    "backend/app/reshare48/service.py": "44abe532538d81a123add128f41ab1cf75ef0ac800a328a8a972b89def564b14",
+    "backend/app/reshare48/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/reshare48/tasks.py": "7c85a44adb74211bc1929bc3c168a2860eb561305447be9fbf9f0d5996b507a3",
+    "backend/app/reshare48/models.py": "ca90dd11d221ccc847531f366b447c951fa0fca4b9c1cb7cd71b7327b7fa404d",
+    "backend/app/reshare48/router.py": "65f83ea473e28db5553c0991e4458c680ff6aa88ba792acfff11447a0df1d06f",
+    "backend/app/reshare48/errors.py": "89384192d49d442965a0727a3e90c67dfe6d9fdf0ebe4a2a87bd8a9447bd00fc",
+    "backend/app/viral47/service.py": "58f230414cde9a33081f1a9825f175afca8e247de75500f2e6512feb672774d0",
+    "backend/app/viral47/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/viral47/models.py": "a6cc6b01073fa80cc32664967ec3950aba4d73b65e9993e62fa211359ec75829",
+    "backend/app/viral47/router.py": "c54105533394c363cfe5a05ab13c1d414bf5e1a43915e85550adc7a570591fc4",
+    "backend/app/viral47/errors.py": "fda68d533795ddee0e922fb30d8ef5a4d4d5c4fef73bd991be86d0fcd3cb21bf",
+    "backend/app/studio/service.py": "3d71941dc45241eff43a2daf79cb2fe19971b9b55aa71fc758a21210c709382c",
+    "backend/app/studio/ai.py": "f7eb7ec6cec1de7e8605df27a4724e952f79d347d0cb46aa82b98d18394e6b7d",
+    "backend/app/studio/render.py": "501e4d27df6e5036db910ddedbeceae4f5061682591f5192aef526dbe7baba62",
+    "backend/app/studio/schemas.py": "eb4d545353ac621ccba777cd9c65d0df1b35976c2b94c77b3d9d02771ebce092",
+    "backend/app/studio/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/studio/tasks.py": "e761a3a80f4068e923dc057faceb9704543cbf4734b55c21b4bfcac6a9472c24",
+    "backend/app/studio/models.py": "5ca69d5fa47c213e5f418f9fce33dfff5404515d9dda428732a5e752418f087a",
+    "backend/app/studio/router.py": "d4124abc4776f0f8a85ac61cfc404c5f5b43f0c62acc99313dad784005f90d23",
+    "backend/app/videoapi/service.py": "0582b260d28168f6f177112555397c0df40d127b462fbab82b534bb1305d7e81",
+    "backend/app/videoapi/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/videoapi/models.py": "8704e3416a7c114af3f5b2692afcae890259fbf5193a9da91c3f651bcccba09f",
+    "backend/app/videoapi/contracts.py": "a6f4f1f8a785975f37ee9848b58258fc4700903d3544b4b7083c3a2a70ba4a77",
+    "backend/app/videoapi/router.py": "6b5ad223fa84cba5588caa6032b981f02166019acfd3ad8157e186d12b525b5b",
+    "backend/app/videoapi/providers.py": "1cd3bc2e717d52f4209bc523ecaedd3fe62c1fb78ea82c373910ffcec378d2f0",
+    "backend/app/videoapi/errors.py": "92e3c8567ca13a87e6fd0ab9b9f78c43180fb9f1383519a760326ab865d40cb8",
+    "backend/app/accounts18/service.py": "5c26dcd43be278a5ab3896608daee6c47273f94adf80b717a17b7f5bb95595a6",
+    "backend/app/accounts18/dispatch.py": "4a3046be5ca95ea61b4b6c4c10b728738cdec8dd23434fada4030fb577fec8b9",
+    "backend/app/accounts18/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/accounts18/models.py": "dc1d46926e00e89799aa047bda6500ed8d4bdb86559d36a0997ebea3347261d2",
+    "backend/app/accounts18/context.py": "16c6d9cc3a021dca4a2dc291eb6be7adc66790a82b64dd48010dae98bad7d991",
+    "backend/app/accounts18/router.py": "69142d5644d1204f97cd0f17144a7ae9d1feb5c3a0449a651a92c16092df40bd",
+    "backend/app/editorialpro/service.py": "d5fbaab876c56ca9421fe4ab36f124aa0d8bd98fb79674254e2aafc1a58bbf00",
+    "backend/app/editorialpro/asr.py": "1cc43cd7b1bb2180b6c864e883f496abeaaa04941fc18c8e079dc4525815f604",
+    "backend/app/editorialpro/scoring.py": "dc23be90d41578c1615ec896f0182b9c5963f1306e2a0aa1aaf658572b8a2903",
+    "backend/app/editorialpro/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/editorialpro/models.py": "4199fbe52c623e91018821225453e98a120c2ff69f4fc11914349e9b9f8e36f2",
+    "backend/app/editorialpro/media.py": "8d9e67b98d6d6598424b932416ddf2e9a18916d511748020ed0b3eceda9cd47d",
+    "backend/app/editorialpro/profiles.py": "90389cf41c34ea9125ec3b9d626f42d624fe10d1e7fede5ab7d59b1facd4f939",
+    "backend/app/editorialpro/contracts.py": "e7d89a8354417e02b56acf775aac3947b5a097c56ca6184601adf98b7bec62ef",
+    "backend/app/editorialpro/router.py": "8bc53e3dafcb99644e56517f4b794cec25001f944bd3d06b9062613a7883907e",
+    "backend/app/editorialpro/youtube.py": "4e71c8d0c62f794a2c720be79ca84cc0c3d098e9d7a4603b474147d9e48f9534"
+  },
+  "host": {
+    "memory": {
+      "MemTotal": 33084862464,
+      "MemAvailable": 25926754304,
+      "SwapTotal": 17179860992,
+      "SwapFree": 14761070592
+    },
+    "load": [
+      0.69384765625,
+      0.53125,
+      0.44921875
+    ],
+    "disk": {
+      "total": 310911414272,
+      "used": 182477058048,
+      "free": 128417579008
+    }
+  },
+  "units": {
+    "nginx": {
+      "exit_code": 0,
+      "stdout": "MainPID=3160877\nNRestarts=0\nActiveState=active\nActiveEnterTimestamp=Fri 2026-11-13 06:59:22 UTC",
+      "stderr": ""
+    },
+    "qwen-server": {
+      "exit_code": 0,
+      "stdout": "MainPID=0\nNRestarts=0\nActiveState=inactive\nActiveEnterTimestamp=Fri 2026-10-30 16:40:31 UTC",
+      "stderr": ""
+    },
+    "openjarvis": {
+      "exit_code": 0,
+      "stdout": "MainPID=3161008\nNRestarts=0\nActiveState=active\nActiveEnterTimestamp=Fri 2026-11-13 06:59:23 UTC",
+      "stderr": ""
+    }
+  },
+  "nginx_hashes": {
+    "/etc/nginx/nginx.conf": "48c6a4ec1e1fd28ccf968490f07e34a1d7f755793b2108a3ed8670b1ee2a0aa2",
+    "/etc/nginx/sites-enabled/monitoramento.slax.com.br": "07edcc12bfb464fe3de34675d43040691a27ac34f4af6560671b8f85863d535a",
+    "/etc/nginx/sites-enabled/analytics.slax.com.br": "ddfd1b469bb7f3aa708e6a7ff30044bd176781ecd22d7e7315ff1169b96c13cb",
+    "/etc/nginx/sites-enabled/music.slax.com.br": "a356c2244917102068c81f398e7555f100640068699e1c0b2d5d89c32f3eaf62",
+    "/etc/nginx/sites-enabled/ai.slax.com.br": "cd4ef17adf5dff7e7f8539c84ed3c25c9d1b1c9b0a60e61fd67c3a83490f9a29",
+    "/etc/nginx/sites-enabled/trade.slax.com.br": "f109870f37b4d4e392a99b3a16404b2dfc4c7ce86d633176ffe949ab56053052",
+    "/etc/nginx/sites-enabled/remote.slax.com.br": "f2ef8776475d69b86675a9b7f9c14bd0cca7433250cc3e501f098731c8357797",
+    "/etc/nginx/sites-enabled/gitea.slax.com.br": "81dcc08831104850374fc1341950d23e180e9b3e5b4d5e9aca4bd67096f0bfcb",
+    "/etc/nginx/sites-enabled/wallet.slax.com.br": "02967ccec5a5b071f757490b920e2374c968625497dff1cee674f2e683a30a24",
+    "/etc/nginx/sites-enabled/dark.slax.com.br": "f64c7ee55431e1e8d40f93ab3fc42a4ebe393be97ae8d8850a59b04404522d45",
+    "/etc/nginx/sites-enabled/social.slax.com.br": "f901a665900f5ee7423b25fee21a198146049ec8802eee7e56d4f3e66cb606da"
+  },
+  "scope": "read-only; no credentials or user identities exported"
+}

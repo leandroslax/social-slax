@@ -1,0 +1,48 @@
+{
+  "candidate": "0.5.0-dev",
+  "candidate_migration": "019_professional_editorial",
+  "production": "0.4.4-rc1 / 018_accounts_workspaces",
+  "phases": [
+    {
+      "phase": "A",
+      "status": "Parcialmente homologada",
+      "tested": "Assuntos, RSS indexado, filtros, pesos, deduplicação, URL e contratos oficiais YouTube; quota e retenção testadas.",
+      "pending": "Leitura YouTube real, credencial, revisão de termos/privacidade e permissões para métricas derivadas; semântica ainda lexical."
+    },
+    {
+      "phase": "B",
+      "status": "Parcialmente homologada",
+      "tested": "Arquivo autorizado por hash; transcrição manual/SRT; áudio, silêncio e mudanças de cena reais em laboratório.",
+      "pending": "ASR real, diarização, alinhamento palavra a palavra e análise semântica multimodal; modelos/provedor dependem de autorização."
+    },
+    {
+      "phase": "C",
+      "status": "Parcialmente homologada",
+      "tested": "Candidatos por frase, ajustes, cortes reais 15/30/60, ASS/SRT, normalização, decode e revisão/exportação bloqueados sem aprovação.",
+      "pending": "Qualidade editorial humana, smart tracking, acurácia semântica dos cortes, testes prolongados e perfis automáticos das demais redes."
+    },
+    {
+      "phase": "D",
+      "status": "Parcialmente homologada",
+      "tested": "Marca versionada, PNG validado, aplicação real de logotipo, CTA, enquadramento e editor desktop/mobile.",
+      "pending": "Editor NLE completo, comparação visual avançada, animações de abertura/encerramento, biblioteca de FX licenciados e voz definitiva; nem todos os campos preparados têm efeito de render."
+    },
+    {
+      "phase": "E",
+      "status": "Parcialmente homologada",
+      "tested": "Responsabilidades no mesmo worker, decisões, modos de política para pesquisa RSS, autorização com validade, pausa, cancelamento, retry, leases e idempotência.",
+      "pending": "Semiautonomia/autonomia de produção completa; testes de crash/recuperação prolongada e monitoramento de pico por job. Marketing atual é extrativo e não usa IA."
+    },
+    {
+      "phase": "F",
+      "status": "Bloqueada / não executada",
+      "tested": "Bloqueios de publicação e chamadas pagas preservados; integrações antigas continuam na situação anterior.",
+      "pending": "Credenciais, consentimentos, APIs reais, autorização de publicação/gasto e analytics autorizado; nenhuma publicação externa."
+    }
+  ],
+  "overall_complete": false,
+  "production_deploy_performed": false,
+  "paid_calls": 0,
+  "qwen_inferences": 0,
+  "external_publications": 0
+}

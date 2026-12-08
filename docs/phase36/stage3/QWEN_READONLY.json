@@ -1,0 +1,74 @@
+{
+  "at_utc": "2026-11-06T15:26:38.013010+00:00",
+  "systemd": {
+    "MainPID": "1654762",
+    "NRestarts": "0",
+    "MemoryCurrent": "18737393664",
+    "CPUQuotaPerSecUSec": "infinity",
+    "MemoryMax": "infinity",
+    "ActiveState": "active",
+    "SubState": "running",
+    "ActiveEnterTimestamp": "Fri 2026-10-30 16:40:31 UTC"
+  },
+  "allowed_command_options": {
+    "--host": "127.0.0.1",
+    "--port": "8080",
+    "--threads": "4",
+    "--ctx-size": "8192",
+    "--parallel": "1"
+  },
+  "model_basename": "Qwen3-Coder-30B-A3B-Instruct-Q4_K_M.gguf",
+  "model_metadata": [
+    {
+      "id_basename": "Qwen3-Coder-30B-A3B-Instruct-Q4_K_M.gguf",
+      "owned_by": "llamacpp"
+    }
+  ],
+  "endpoints": {
+    "/health": {
+      "http_status": 200
+    },
+    "/v1/models": {
+      "http_status": 200
+    },
+    "/props": {
+      "http_status": 200,
+      "allowed_settings": {
+        "n_predict": -1,
+        "temperature": 0.800000011920929,
+        "top_k": 40,
+        "top_p": 0.949999988079071
+      },
+      "total_slots": 1,
+      "model_path_basename": "Qwen3-Coder-30B-A3B-Instruct-Q4_K_M.gguf"
+    }
+  },
+  "socket": {
+    "st_uid": 10001,
+    "st_gid": 10001,
+    "type_is_socket": true,
+    "mode": "0o660",
+    "container_path": "/run/qwen/social.sock",
+    "host_path": "/var/lib/docker/volumes/slax-social_qwen_socket/_data/social.sock",
+    "get_health_http_status": 200
+  },
+  "resources": {
+    "rss_bytes": 18595905536,
+    "cpu_percent_of_one_core_2s": 0.0,
+    "host_memory": {
+      "MemAvailable": 13864255488,
+      "SwapTotal": 17179860992,
+      "SwapFree": 6739001344
+    },
+    "host_load": [
+      0.53271484375,
+      0.59228515625,
+      0.79150390625
+    ]
+  },
+  "inference_executed": false,
+  "methods_used": [
+    "GET"
+  ],
+  "new_model_loaded": false
+}

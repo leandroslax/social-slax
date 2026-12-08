@@ -41,15 +41,26 @@ def main(url, folder, proxy):
     options = {
         "proxy": proxy, "noplaylist": True, "playlist_items": "1",
         "allowed_extractors": ["Youtube", "Instagram", "TikTok", "TikTokVM"],
-        "format": "best[protocol=https][ext=mp4][height<=?1920][width<=?1920]/bestvideo[protocol=https][ext=mp4][height<=1920][width<=1920]+bestaudio[protocol=https][ext=m4a]",
+        "format": "bv*[ext=mp4][height<=1920]+ba[ext=m4a]/b[ext=mp4][height<=1920]/bv*+ba/b",
         "merge_output_format": "mp4", "postprocessor_args": {"merger+ffmpeg_i": ["-protocol_whitelist", "file,pipe", "-threads", "1"], "merger+ffmpeg_o": ["-threads", "1"]},
         "outtmpl": str(folder / "video.%(ext)s"), "restrictfilenames": True,
         "max_filesize": LIMIT, "match_filter": match, "progress_hooks": [progress],
         "socket_timeout": 10, "retries": 0, "fragment_retries": 0, "extractor_retries": 0,
         "concurrent_fragment_downloads": 1, "geo_bypass": False,
         "logger": Silent(), "quiet": True, "no_warnings": True,
-        "cachedir": False, "js_runtimes": {}, "remote_components": set(),
+        "extractor_args": {"youtubepot-bgutilhttp": {"base_url": ["http://pot-provider:4416"]}},
+        "cachedir": False,
         "writethumbnail": False, "writeinfojson": False, "writesubtitles": False,
+    }
+    try:
+        _src = Path("/run/secrets/ytdlp/cookies.txt")
+        if _src.is_file() and _src.stat().st_size > 10:
+            _dst = folder / "cookies.txt"
+            _dst.write_bytes(_src.read_bytes())
+            options["cookiefile"] = str(_dst)
+    except OSError:
+        pass
+    options = {
     }
     result = {}
     try:

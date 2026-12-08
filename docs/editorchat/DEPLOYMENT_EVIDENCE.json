@@ -1,0 +1,201 @@
+{
+  "backup-result.json": {
+    "backup_completed": true,
+    "database_restores_verified": [
+      "slax_social",
+      "accounts18_raphael_live",
+      "accounts18_shared_live"
+    ],
+    "baseline": {
+      "slax_social": {
+        "schema": "019_professional_editorial",
+        "users": 1,
+        "briefs": 1,
+        "articles": 707,
+        "tables": 78
+      },
+      "accounts18_raphael_live": {
+        "schema": "019_professional_editorial",
+        "users": 1,
+        "briefs": 1,
+        "articles": 128,
+        "tables": 78
+      },
+      "accounts18_shared_live": {
+        "schema": "019_professional_editorial",
+        "users": 1,
+        "briefs": 0,
+        "articles": 128,
+        "tables": 78
+      }
+    },
+    "media_volumes_restored": 3,
+    "configuration_and_keys_backed_up": true,
+    "production_changed": false
+  },
+  "activation-result.json": {
+    "deployed": true,
+    "before": "0.5.0",
+    "after": "0.5.1",
+    "migration": "020_editor_conversations",
+    "databases": 3,
+    "updated_services": [
+      "api",
+      "web"
+    ],
+    "other_containers_preserved": 115,
+    "paid_calls": 0,
+    "publications": 0,
+    "rollback_available": true
+  },
+  "business_data_preserved": {
+    "slax_social": {
+      "users": true,
+      "briefs": true,
+      "account18_identities": true,
+      "account18_workspaces": true,
+      "account18_memberships": true
+    },
+    "accounts18_raphael_live": {
+      "users": true,
+      "briefs": true
+    },
+    "accounts18_shared_live": {
+      "users": true,
+      "briefs": true
+    }
+  },
+  "worker_ping": {
+    "slax-social-worker-1": {
+      "responding_workers": 2
+    },
+    "accounts18-raphael-live-worker": {
+      "responding_workers": 2
+    },
+    "accounts18-shared-live-worker": {
+      "responding_workers": 2
+    }
+  },
+  "original_unrelated_containers_unchanged": 107,
+  "log_checks": {
+    "/slax-social-api-1": {
+      "traceback_count": 0,
+      "unregistered_task_count": 0
+    },
+    "/slax-social-web-1": {
+      "traceback_count": 0,
+      "unregistered_task_count": 0
+    }
+  },
+  "application_resource_snapshot": [
+    {
+      "BlockIO": "5.87MB / 0B",
+      "CPUPerc": "0.11%",
+      "Container": "slax-social-api-1",
+      "ID": "605003f94c37",
+      "MemPerc": "18.34%",
+      "MemUsage": "93.93MiB / 512MiB",
+      "Name": "slax-social-api-1",
+      "NetIO": "1.73MB / 431kB",
+      "PIDs": "5"
+    },
+    {
+      "BlockIO": "246kB / 0B",
+      "CPUPerc": "0.00%",
+      "Container": "slax-social-web-1",
+      "ID": "bc02b02446ca",
+      "MemPerc": "8.06%",
+      "MemUsage": "7.738MiB / 96MiB",
+      "Name": "slax-social-web-1",
+      "NetIO": "120kB / 1.09MB",
+      "PIDs": "9"
+    }
+  ],
+  "temporary_verification_services_stopped": true,
+  "host": {
+    "memory_available_bytes": 15501176832,
+    "disk_free_bytes": 126686621696,
+    "load": [
+      0.6103515625,
+      0.56005859375,
+      0.9619140625
+    ]
+  },
+  "qwen": "NRestarts=0\nMemoryCurrent=14614315008\nCPUQuotaPerSecUSec=2s\nMemoryMax=21474836480\nActiveState=active\n",
+  "resources_sampled": [
+    {
+      "time": 1795216722.2097964,
+      "meminfo": "               total        used        free      shared  buff/cache   available\nMem:     33084862464 17328422912   699265024   184770560 15727337472 15756439552\nSwap:    17179860992  8528674816  8651186176\n",
+      "qwen": "NRestarts=0\nMemoryCurrent=14502027264\nCPUUsageNSec=204883758000\nTasksCurrent=15\nCPUQuotaPerSecUSec=2s\nMemoryMax=21474836480\nActiveState=active\n",
+      "load": "0.72 0.46 1.04 2/1670 2596030\n",
+      "disk": "Filesystem        1B-blocks         Used    Available Use% Mounted on\n/dev/root      310911414272 184145973248 126748663808  60% /\n"
+    },
+    {
+      "time": 1795216727.2210934,
+      "meminfo": "               total        used        free      shared  buff/cache   available\nMem:     33084862464 17299722240   727457792   184754176 15727820800 15785140224\nSwap:    17179860992  8528658432  8651202560\n",
+      "qwen": "NRestarts=0\nMemoryCurrent=14502027264\nCPUUsageNSec=204883866000\nTasksCurrent=15\nCPUQuotaPerSecUSec=2s\nMemoryMax=21474836480\nActiveState=active\n",
+      "load": "0.67 0.45 1.04 2/1651 2596212\n",
+      "disk": "Filesystem        1B-blocks         Used    Available Use% Mounted on\n/dev/root      310911414272 184146010112 126748626944  60% /\n"
+    },
+    {
+      "time": 1795216732.230111,
+      "meminfo": "               total        used        free      shared  buff/cache   available\nMem:     33084862464 17390903296   636268544   184758272 15727828992 15693959168\nSwap:    17179860992  8528658432  8651202560\n",
+      "qwen": "NRestarts=0\nMemoryCurrent=14502027264\nCPUUsageNSec=204883969000\nTasksCurrent=15\nCPUQuotaPerSecUSec=2s\nMemoryMax=21474836480\nActiveState=active\n",
+      "load": "0.69 0.46 1.04 2/1653 2596354\n",
+      "disk": "Filesystem        1B-blocks         Used    Available Use% Mounted on\n/dev/root      310911414272 184146010112 126748626944  60% /\n"
+    }
+  ],
+  "production_validation": {
+    "version": "0.5.1",
+    "foreign_conversations_denied": 6,
+    "anonymous_denied": true,
+    "temporary_sessions_revoked": true,
+    "synthetic_conversations_created": 3,
+    "applied_proposals": 0,
+    "paid_calls": 0,
+    "publications": 0,
+    "real_qwen": {
+      "http_status": 200,
+      "elapsed_seconds": 16.027,
+      "engine": "qwen",
+      "metrics": {
+        "prompt_tokens": 385,
+        "completion_tokens": 56
+      },
+      "proposal_title": "Texto para revisão",
+      "not_applied": true
+    },
+    "workspaces": [
+      {
+        "kind": "private",
+        "brief_count": 1,
+        "gta_approved": true,
+        "authenticated_https": true,
+        "csrf_blocked": true,
+        "create_local_proposal": true,
+        "not_applied": true,
+        "paid_and_publication_disabled": true
+      },
+      {
+        "kind": "private",
+        "brief_count": 1,
+        "gta_approved": true,
+        "authenticated_https": true,
+        "csrf_blocked": true,
+        "create_local_proposal": true,
+        "not_applied": true,
+        "paid_and_publication_disabled": true
+      },
+      {
+        "kind": "shared",
+        "brief_count": 0,
+        "gta_approved": false,
+        "authenticated_https": true,
+        "csrf_blocked": true,
+        "create_local_proposal": true,
+        "not_applied": true,
+        "paid_and_publication_disabled": true
+      }
+    ]
+  }
+}

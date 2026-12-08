@@ -1,0 +1,149 @@
+{
+  "at_utc": "2026-11-07T18:04:11.113318+00:00",
+  "candidate": "0.4.0-rc1",
+  "schema": "013_social40_connections",
+  "gates": [
+    {
+      "id": "A01",
+      "criterion": "Regressão automatizada",
+      "status": "PASS",
+      "evidence": "362 passed, 2 skipped (ffmpeg), 0 failed"
+    },
+    {
+      "id": "A02",
+      "criterion": "Ensaios isolados e preservação",
+      "status": "PASS",
+      "evidence": "50 checks EC2 06/11 + validação 4.2 local"
+    },
+    {
+      "id": "A03",
+      "criterion": "Aprovação pré-render versionada",
+      "status": "PASS",
+      "evidence": "automation37 + gates"
+    },
+    {
+      "id": "A04",
+      "criterion": "Gate editorial com fontes/direitos",
+      "status": "PASS",
+      "evidence": "binding e invalidação testados"
+    },
+    {
+      "id": "A05",
+      "criterion": "Aceite humano audiovisual",
+      "status": "PENDING",
+      "evidence": "checklist criado; nenhuma escuta registrada"
+    },
+    {
+      "id": "A06",
+      "criterion": "Meta real",
+      "status": "BLOCKED",
+      "evidence": "app/credenciais/documentação pendentes"
+    },
+    {
+      "id": "A07",
+      "criterion": "Qwen real",
+      "status": "BLOCKED",
+      "evidence": "sem autorização específica"
+    },
+    {
+      "id": "A08",
+      "criterion": "Imagens de release",
+      "status": "NOT TESTED",
+      "evidence": "daemon Docker local indisponível"
+    },
+    {
+      "id": "A09",
+      "criterion": "Backup/restore representativo",
+      "status": "NOT TESTED",
+      "evidence": "apenas round-trip SQLite 53 tabelas"
+    },
+    {
+      "id": "A10",
+      "criterion": "Capacidade/HA sob pico",
+      "status": "NOT TESTED",
+      "evidence": "sem ensaio noturno/HA"
+    },
+    {
+      "id": "A11",
+      "criterion": "Operação e RPO/RTO",
+      "status": "PENDING",
+      "evidence": "proposta documentada, sem aceite"
+    },
+    {
+      "id": "A12",
+      "criterion": "Autorização de mudança",
+      "status": "PENDING",
+      "evidence": "nenhum deploy autorizado"
+    },
+    {
+      "id": "A13",
+      "criterion": "Provedores de vídeo reais",
+      "status": "BLOCKED",
+      "evidence": "documentação, credenciais e orçamento pendentes"
+    },
+    {
+      "id": "A14",
+      "criterion": "Publicação social real",
+      "status": "BLOCKED",
+      "evidence": "OAuth/transporte oficiais não homologados"
+    },
+    {
+      "id": "A15",
+      "criterion": "Vínculo pipeline 13–17",
+      "status": "PARTIAL",
+      "evidence": "Run37 → redes/recibo ainda sem FK"
+    },
+    {
+      "id": "A16",
+      "criterion": "Métricas reais por rede",
+      "status": "BLOCKED",
+      "evidence": "dependem de API autorizada"
+    }
+  ],
+  "classification": {
+    "implementado_e_testado": [
+      "radar e verificação de fontes",
+      "briefs e aprovação",
+      "roteiros e render local sintético",
+      "duas aprovações + invalidação",
+      "agendamento e simulação de entrega",
+      "abstração de provedores de vídeo (simulada)",
+      "conexões sociais (mock) e publicação simulada",
+      "pipeline de 17 passos (leitura)",
+      "backup/restore sintético e migração 005→013"
+    ],
+    "implementado_com_mocks": [
+      "provedores de vídeo",
+      "OAuth e publicação social",
+      "reconciliação de recibo"
+    ],
+    "pendente_de_credenciais": [
+      "Meta/Instagram",
+      "TikTok",
+      "YouTube",
+      "X",
+      "Veo/Runway"
+    ],
+    "pendente_de_aprovacao_externa": [
+      "orçamento de APIs pagas",
+      "revisão de app Meta",
+      "janela de deploy"
+    ],
+    "pendente_de_aceite_humano": [
+      "qualidade de voz/ritmo/legendas",
+      "identidade visual"
+    ],
+    "nao_implementado": [
+      "publicação real",
+      "download/validação de mídia externa",
+      "webhooks oficiais"
+    ],
+    "bloqueado_para_producao": [
+      "deploy",
+      "migration produtiva",
+      "publicação",
+      "gastos"
+    ]
+  },
+  "verdict": "GO CONDICIONAL para homologação; NO-GO para operação integral em produção"
+}

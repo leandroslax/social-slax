@@ -1,0 +1,271 @@
+{
+  "baseline": {
+    "containers": 23,
+    "preserved": 23,
+    "healthy": 14,
+    "without_healthcheck": 9
+  },
+  "shared_services": {
+    "nginx": {
+      "MainPID": "2383149",
+      "ActiveState": "active",
+      "ActiveEnterTimestamp": "Wed 2026-11-04 06:42:26 UTC"
+    },
+    "qwen-server": {
+      "MainPID": "1654762",
+      "ActiveState": "active",
+      "ActiveEnterTimestamp": "Fri 2026-10-30 16:40:31 UTC"
+    }
+  },
+  "media": [
+    {
+      "job_id": "32eaf1cf-2fe7-49ed-a858-e36043969db8",
+      "duration": 30.0,
+      "width": 1080,
+      "height": 1920,
+      "fps": "15/1",
+      "decode": "passed",
+      "caption_segments": 11,
+      "captions_cover_narration": true,
+      "caption_timing": "contiguous_within_duration",
+      "wav_seconds": 30.0,
+      "audio_peak_dbfs": -1.74,
+      "audio_rms_dbfs": -20.99,
+      "clipped_samples": 0,
+      "sha256": "575670a07ad42ed775f28cd8f26507633fbcab341006753ddcb10c6294db6101",
+      "artifact_bytes": 4393164
+    },
+    {
+      "job_id": "2bb41e01-c444-4a08-aa8e-d1cf87cd961a",
+      "duration": 60.0,
+      "width": 1080,
+      "height": 1920,
+      "fps": "15/1",
+      "decode": "passed",
+      "caption_segments": 11,
+      "captions_cover_narration": true,
+      "caption_timing": "contiguous_within_duration",
+      "wav_seconds": 60.0,
+      "audio_peak_dbfs": -1.6,
+      "audio_rms_dbfs": -20.8,
+      "clipped_samples": 0,
+      "sha256": "a92f6116d26d352a8c93a7d24d861ec4eb08862b25497c6f913c3dc4eb9adb95",
+      "artifact_bytes": 8026194
+    },
+    {
+      "job_id": "5a06fd30-ba0f-47a1-a357-1ee5279ff5fb",
+      "duration": 45.0,
+      "width": 1080,
+      "height": 1920,
+      "fps": "15/1",
+      "decode": "passed",
+      "caption_segments": 11,
+      "captions_cover_narration": true,
+      "caption_timing": "contiguous_within_duration",
+      "wav_seconds": 45.0,
+      "audio_peak_dbfs": -1.55,
+      "audio_rms_dbfs": -20.84,
+      "clipped_samples": 0,
+      "sha256": "38f420838f32bf77902bcad1e36228be6cfa31a8b9d5b5c9f7a8e8e31470c9da",
+      "artifact_bytes": 6201357
+    }
+  ],
+  "resources": {
+    "samples": 569,
+    "container_peak_cpu_percent_1s": 106.69,
+    "container_peak_memory_bytes": 318308352,
+    "host_max_load1": 3.33642578125,
+    "host_min_available_kib": 11284120,
+    "host_swap_used_min_kib": 8675312,
+    "host_swap_used_max_kib": 8676856,
+    "disk_free_min_bytes": 148163760128
+  },
+  "restore": {
+    "database_backup": "private/backups/slax-social-20261104T214456Z.dump",
+    "media_backup": "private/backups/slax-social-media-20261104T214456Z.tar.gz",
+    "restored_database": "slax_social_phase3_restorecheck_20261104_214456",
+    "restored_volume": "slax-social-phase3-restorecheck-20261104-214456"
+  },
+  "date": "2026-11-04",
+  "local_tests": {
+    "python_api_passed": 57,
+    "playwright_integrated_tests_passed": 1,
+    "browser_fixture_seconds": 15.8,
+    "ruff": "passed",
+    "vite_build": "passed"
+  },
+  "qwen_diagnostic_reproduction": {
+    "rule": "schema",
+    "field": "narration",
+    "type": "value_error",
+    "narration_words": 56,
+    "minimum_words": 60,
+    "prompt_tokens": 413,
+    "completion_tokens": 285,
+    "inference_ms": 25778,
+    "original_response_retained": false
+  },
+  "qwen_success": {
+    "model": "Qwen3-Coder-30B-A3B-Instruct-Q4_K_M.gguf",
+    "prompt_tokens": 585,
+    "completion_tokens": 348,
+    "inference_ms": 49925,
+    "narration_words": 71
+  },
+  "production_id": "8c3d70fa-602e-4e86-8dde-94078bcdb65d",
+  "final_render": {
+    "id": "694de041-4c9e-4306-910a-33afd1f8916a",
+    "kind": "render",
+    "state": "succeeded",
+    "attempts": 1,
+    "error": null,
+    "metrics": {
+      "tts": "espeak-ng:pt-br",
+      "duration_seconds": 45,
+      "caption_segments": 11,
+      "rights": "Original procedural graphics and optional original mathematical tone. No third-party media.",
+      "verified_at_render": false,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "size_bytes": 2174339,
+      "processing_ms": 11982,
+      "child_cpu_seconds": 11.919,
+      "peak_child_rss_kib": 121824,
+      "sampled_peak_child_rss_kib": 122424,
+      "peak_child_cpu_percent": 119.6,
+      "measurement_interval_ms": 100,
+      "artifact_bytes": 6505343
+    },
+    "created_at": "2026-11-04T21:49:33.837333+00:00",
+    "finished_at": "2026-11-04T21:49:46.012535+00:00",
+    "available_files": [
+      "audio",
+      "subtitles",
+      "captions",
+      "video",
+      "poster",
+      "manifest"
+    ],
+    "script_id": "f02b5b07-72a1-4180-8771-a53d6fb3fc22"
+  },
+  "human_review": "pending_user",
+  "phase4": "not_started",
+  "real_browser": [
+    {
+      "duration": 30,
+      "job_id": "32eaf1cf-2fe7-49ed-a858-e36043969db8",
+      "width": 1080,
+      "height": 1920,
+      "download_bytes": 1502160,
+      "sha256": "575670a07ad42ed775f28cd8f26507633fbcab341006753ddcb10c6294db6101",
+      "range": 206,
+      "unauthenticated": 401,
+      "playback": "advanced_and_reached_end"
+    },
+    {
+      "duration": 60,
+      "job_id": "2bb41e01-c444-4a08-aa8e-d1cf87cd961a",
+      "width": 1080,
+      "height": 1920,
+      "download_bytes": 2255192,
+      "sha256": "a92f6116d26d352a8c93a7d24d861ec4eb08862b25497c6f913c3dc4eb9adb95",
+      "range": 206,
+      "unauthenticated": 401,
+      "playback": "advanced_and_reached_end"
+    },
+    {
+      "duration": 45,
+      "job_id": "5a06fd30-ba0f-47a1-a357-1ee5279ff5fb",
+      "width": 1080,
+      "height": 1920,
+      "download_bytes": 1870355,
+      "sha256": "38f420838f32bf77902bcad1e36228be6cfa31a8b9d5b5c9f7a8e8e31470c9da",
+      "range": 206,
+      "unauthenticated": 401,
+      "playback": "advanced_and_reached_end"
+    },
+    {
+      "duration": 45,
+      "job_id": "694de041-4c9e-4306-910a-33afd1f8916a",
+      "width": 1080,
+      "height": 1920,
+      "download_bytes": 2174339,
+      "sha256": "ec3fdf1ed46638c9a9bb7086a3f4e64161aa910db6d6eaae4b79444e6b4ef69c",
+      "range": 206,
+      "unauthenticated": 401,
+      "playback": "advanced_and_reached_end"
+    }
+  ],
+  "final_recovery": {
+    "database_backup": "private/backups/slax-social-20261104T215222Z.dump",
+    "media_backup": "private/backups/slax-social-media-20261104T215222Z.tar.gz",
+    "restored_database": "slax_social_phase3_restorecheck_20261104_215222",
+    "restored_volume": "slax-social-phase3-restorecheck-20261104-215222",
+    "files": 28,
+    "bytes": 29450759,
+    "all_sha256_identical": true,
+    "isolated_api": "passed_with_rollback"
+  },
+  "final_media_validation": {
+    "job_id": "694de041-4c9e-4306-910a-33afd1f8916a",
+    "duration": 45,
+    "fps": 24,
+    "decode": "passed",
+    "caption_segments": 11,
+    "wav_seconds": 45,
+    "audio_peak_dbfs": -1.55,
+    "audio_rms_dbfs": -20.84,
+    "clipped_samples": 0,
+    "artifact_bytes": 6505343,
+    "sha256": "ec3fdf1ed46638c9a9bb7086a3f4e64161aa910db6d6eaae4b79444e6b4ef69c"
+  },
+  "source_sync": {
+    "source_files": 87,
+    "source_mismatches": [],
+    "runtime_app_files_per_service": {
+      "api": 26,
+      "worker": 26,
+      "scheduler": 26,
+      "qwen-bridge": 26,
+      "video-worker": 26
+    },
+    "web_proxy_config_matches": true,
+    "excluded": [
+      "credentials/private data/backups",
+      "dependencies/builds/caches",
+      "browser PNG screenshots"
+    ]
+  },
+  "final_health": {
+    "api": "healthy",
+    "db": "healthy",
+    "qwen-bridge": "healthy",
+    "redis": "healthy",
+    "scheduler": "healthy",
+    "video-worker": "healthy",
+    "web": "healthy",
+    "worker": "healthy"
+  },
+  "production": {
+    "state": "REVISAO",
+    "decisions": 0,
+    "scripts": 5,
+    "jobs": 8,
+    "users": 1,
+    "briefs": 0,
+    "migration": "003_studio",
+    "video_path": "artifacts/8c3d70fa-602e-4e86-8dde-94078bcdb65d/f02b5b07-72a1-4180-8771-a53d6fb3fc22/694de041-4c9e-4306-910a-33afd1f8916a/video.mp4"
+  },
+  "disk_final": {
+    "artifact_files": 28,
+    "artifact_bytes": 29450759,
+    "temporary_files": 211,
+    "temporary_bytes": 46063541,
+    "total_media_bytes": 75514300
+  },
+  "source_archive": "private/releases/phase3-validated-source-20261104T215920Z.tar.gz",
+  "used_validation_session": "revoked"
+}

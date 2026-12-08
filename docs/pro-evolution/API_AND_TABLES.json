@@ -1,0 +1,266 @@
+{
+  "candidate_version": "0.5.0-dev",
+  "routes": [
+    {
+      "path": "/api/pro/status",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/pro/topics",
+      "methods": [
+        "GET",
+        "POST"
+      ]
+    },
+    {
+      "path": "/api/pro/topics/{identifier}",
+      "methods": [
+        "PUT"
+      ]
+    },
+    {
+      "path": "/api/pro/topics/{identifier}/research",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/api/pro/topics/{identifier}/discoveries",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/pro/discoveries/{identifier}",
+      "methods": [
+        "DELETE"
+      ]
+    },
+    {
+      "path": "/api/pro/brands",
+      "methods": [
+        "GET",
+        "POST"
+      ]
+    },
+    {
+      "path": "/api/pro/brands/{identifier}",
+      "methods": [
+        "PUT"
+      ]
+    },
+    {
+      "path": "/api/pro/brands/{identifier}/versions",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/pro/brands/{identifier}/logo",
+      "methods": [
+        "GET",
+        "POST"
+      ]
+    },
+    {
+      "path": "/api/pro/sources/{identifier}/transcript",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/api/pro/sources/{identifier}/analyze",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/api/pro/transcripts/{identifier}/clips",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/api/pro/clips",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/pro/clips/{identifier}/render",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/api/pro/jobs",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/pro/jobs/{identifier}/{action}",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/api/pro/jobs/{identifier}/media",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/pro/decisions",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/pro/brands/{identifier}/policy",
+      "methods": [
+        "GET",
+        "PUT"
+      ]
+    },
+    {
+      "path": "/api/pro/sources/{identifier}/transcribe",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "path": "/api/pro/clips/{identifier}/metadata",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "path": "/api/pro/sources/{identifier}/media",
+      "methods": [
+        "GET"
+      ]
+    }
+  ],
+  "new_tables": [
+    {
+      "name": "pro_topics",
+      "columns": [
+        "id",
+        "name",
+        "config",
+        "enabled",
+        "next_run",
+        "created_by",
+        "created_at"
+      ]
+    },
+    {
+      "name": "pro_discoveries",
+      "columns": [
+        "id",
+        "topic_id",
+        "provider",
+        "external_id",
+        "metadata_json",
+        "observed_at",
+        "expires_at"
+      ]
+    },
+    {
+      "name": "pro_observations",
+      "columns": [
+        "id",
+        "discovery_id",
+        "metrics",
+        "observed_at"
+      ]
+    },
+    {
+      "name": "pro_jobs",
+      "columns": [
+        "id",
+        "kind",
+        "key",
+        "state",
+        "payload",
+        "result",
+        "error",
+        "attempts",
+        "lease",
+        "search_calls",
+        "api_units",
+        "created_by",
+        "created_at",
+        "updated_at"
+      ]
+    },
+    {
+      "name": "pro_brands",
+      "columns": [
+        "id",
+        "name",
+        "revision",
+        "config",
+        "created_by"
+      ]
+    },
+    {
+      "name": "pro_brand_versions",
+      "columns": [
+        "id",
+        "brand_id",
+        "revision",
+        "config",
+        "created_at"
+      ]
+    },
+    {
+      "name": "pro_transcripts",
+      "columns": [
+        "id",
+        "source_id",
+        "source_hash",
+        "segments",
+        "provenance",
+        "created_by",
+        "created_at"
+      ]
+    },
+    {
+      "name": "pro_clips",
+      "columns": [
+        "id",
+        "transcript_id",
+        "start",
+        "end",
+        "score",
+        "text",
+        "created_at"
+      ]
+    },
+    {
+      "name": "pro_policies",
+      "columns": [
+        "brand_id",
+        "mode",
+        "authorization",
+        "paused",
+        "version"
+      ]
+    },
+    {
+      "name": "pro_decisions",
+      "columns": [
+        "id",
+        "job_id",
+        "agent",
+        "reason",
+        "evidence",
+        "created_at"
+      ]
+    }
+  ]
+}

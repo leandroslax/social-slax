@@ -25,6 +25,7 @@ class CandidateIn(Contract):
     audio_name: str = Field(default="", max_length=160)
     audio_creator: str = Field(default="", max_length=120)
     theme: str = Field(default="", max_length=80)
+    platform: Literal["instagram", "tiktok", "youtube", "facebook"] = "instagram"
     origin: Literal["own", "third_party"] = "third_party"
 
 
@@ -196,3 +197,35 @@ def import_discovery(identifier: str, user: User = Depends(roles("admin", "edito
     from .discovery import import_youtube
     row = import_youtube(db, user, identifier)
     return service.serialize(row) | {"analysis": service.score(db, row)}
+
+
+@router.get("/feed")
+def feed(user: User = Depends(roles("admin", "editor")), db: Session = Depends(database)):
+    rows = list(db.scalars(select(ViralCandidate).order_by(ViralCandidate.collected_at.desc()).limit(200)))
+    groups = {}
+    for row in rows:
+        analysis = service.score(db, row)
+        item = {
+            "id": row.id,
+            "platform": row.platform,
+            "url": row.url,
+            "author": row.author,
+            "caption": row.caption,
+            "theme": row.theme or "Geral",
+            "metrics": row.metrics,
+            "audio": {"name": row.audio_name, "creator": row.audio_creator},
+            "mode": row.mode,
+            "score": analysis["score"],
+            "band": analysis["band"],
+            "insufficient": analysis["insufficient"],
+        }
+        groups.setdefault(item["theme"], []).append(item)
+    categories = [
+        {"name": name, "items": sorted(items, key=lambda x: -(x["score"] or 0))}
+        for name, items in sorted(groups.items())
+    ]
+    return {
+        "categories": categories,
+        "total": len(rows),
+        "mode_note": "Catálogo MOCK/manual. Descoberta oficial por plataforma exige APIs autorizadas.",
+    }

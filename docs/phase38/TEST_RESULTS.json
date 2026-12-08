@@ -1,0 +1,128 @@
+{
+  "at_utc": "2026-11-07T17:19:19.609990+00:00",
+  "scope": "Mac local; sem deploy, sem migration produtiva, sem inferencia real, sem publicacao",
+  "environment": {
+    "os": "macOS (darwin)",
+    "python": "3.12.15",
+    "node": "v24.21.0",
+    "chrome": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "environment_var": "test (conftest)",
+    "database": "SQLite descartavel por teste",
+    "ffmpeg_no_path": true
+  },
+  "pytest": {
+    "command": "../.venv/bin/python -m pytest -q",
+    "exit_code": 0,
+    "passed": 317,
+    "skipped": 2,
+    "failed": 0,
+    "elapsed_seconds_pytest": 38.81,
+    "elapsed_seconds_wrapper": 40.13,
+    "cpu_user_seconds": 46.22,
+    "cpu_sys_seconds": 13.27,
+    "skips": [
+      {
+        "test": "tests/test_instagram_technical34.py::test_real_synthetic_upload_probe_preview_and_reel_contract",
+        "reason": "ffmpeg ausente no PATH local; a validacao obrigatoria roda no tools da EC2"
+      }
+    ],
+    "before_fix": {
+      "passed": 297,
+      "failed": 20,
+      "skipped": 2,
+      "root_cause": "fixtures usavam datetime(2026,11,6) fixo; run.day passa a ser a data real, entao advance caia em review_window_expired_regenerate",
+      "proved_by": "execucao controlada: run.day=2026-11-07 e advance(2026-11-06 02:00) => blocked",
+      "failed_modules": [
+        "tests/test_automation37.py (15)",
+        "tests/test_stability38.py (5)"
+      ]
+    },
+    "fix": "clock() deriva o dia de flow.now() em America/Sao_Paulo; teste de dia vencido usa hoje+1"
+  },
+  "playwright": {
+    "command": "npx playwright test",
+    "exit_code": 0,
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0,
+    "elapsed_seconds": 47.0,
+    "workers": 1,
+    "tests": [
+      {
+        "file": "tests/editorial.spec.ts",
+        "seconds": 18.9
+      },
+      {
+        "file": "tests/instagram34.spec.ts",
+        "seconds": 2.4
+      },
+      {
+        "file": "tests/platform.spec.ts",
+        "seconds": 2.9
+      },
+      {
+        "file": "tests/production35.spec.ts",
+        "seconds": 1.4
+      },
+      {
+        "file": "tests/rights35.spec.ts",
+        "seconds": 2.5
+      },
+      {
+        "file": "tests/zz_automation37.spec.ts",
+        "seconds": 2.0
+      }
+    ],
+    "flakiness_history": {
+      "observed_failures": 1,
+      "detail": "primeira execucao completa falhou em editorial.spec.ts: timeline com 6 cenas em vez de 8; passou isolada e nas duas execucoes completas seguintes",
+      "root_cause": "scene_count enviado ao plano podia vir do estado anterior do React",
+      "fix": "frontend/src/SceneWorkshop.tsx usa countRef no payload"
+    }
+  },
+  "typescript_vite": {
+    "command": "npm run build (tsc -b && vite build)",
+    "exit_code": 0,
+    "modules": 1640,
+    "elapsed_seconds": 1.21,
+    "js_kb": 364.82,
+    "js_gzip_kb": 106.05,
+    "css_kb": 39.62,
+    "css_gzip_kb": 9.42
+  },
+  "isolated_ec2_2026_11_06": {
+    "reference": "docs/phase38/ISOLATED_VALIDATION.json",
+    "checks_passed": 50,
+    "elapsed_seconds": 296.38,
+    "validator_exit_code": 0,
+    "renders": {
+      "concluidos_news38_v1": 3,
+      "cancelado_no_ensaio_de_fencing": 1,
+      "estados": [
+        "awaiting_review",
+        "rejected",
+        "cancelled",
+        "awaiting_review"
+      ]
+    },
+    "backup_tables": 49,
+    "backup_bytes": 137439,
+    "media_restore_files": 131,
+    "media_restore_all_match": true,
+    "paid_calls": 0,
+    "real_inference_calls": 0,
+    "real_publications": 0,
+    "note": "execucao anterior aos ajustes locais de teste/UI; nao foi repetida na EC2"
+  },
+  "raw_logs_private": [
+    "private/phase38/final-local/pytest.log",
+    "private/phase38/final-local/playwright-last-run.json"
+  ],
+  "nao_executado": [
+    "ensaio noturno prolongado de Beat/coleta",
+    "falha total de host/broker/disco (HA)",
+    "restore com dados representativos e rollback 0.3.1<->011",
+    "Meta real, Qwen real, provedores pagos",
+    "aceite humano de audio/video"
+  ]
+}

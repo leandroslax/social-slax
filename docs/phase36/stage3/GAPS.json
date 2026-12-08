@@ -1,0 +1,36 @@
+{
+  "independent_script_approval_before_render": {
+    "implemented": false,
+    "evidence": "EDITORIAL_FLOW.json pre_render_review_gap; API returned202 after source review and local TTS consent without separate script approval record",
+    "risk": "A proposed script can be rendered without a dedicated script sign-off; output remains demo-only and requires separate post-render review"
+  },
+  "uncertain_meta_reconciliation": {
+    "implemented": false,
+    "evidence": "test_reel_uncertain_post_not_retried passed; app/instagram/reels.py terminal-state guard returns uncertain unchanged",
+    "implemented_fallback": "No automatic resend/duplicate publication",
+    "missing": "Determine remote outcome and persist a verified reconciliation result; current transport is mock-only"
+  },
+  "professional_pacing": {
+    "validated": false,
+    "evidence": "MEDIA_QC.json measured24.064s speech,20.936s padding within45s",
+    "risk": "Fixed equal allocation per section causes long pauses; no naturalness/human quality approval"
+  },
+  "human_review": {
+    "real_video_approved": false,
+    "state": "awaiting_review",
+    "note": "Only synthetic rehearsal of source-review endpoint and negative approval tests executed"
+  },
+  "demo_review_scope": {
+    "evidence": "Static inspection of production35/router.py review handler; no positive approval of real artifact performed",
+    "implemented_checks": [
+      "artifact integrity",
+      "watched acknowledgment",
+      "current hash"
+    ],
+    "missing_from_this_handler": [
+      "fresh source verification",
+      "rights authorization"
+    ],
+    "scope": "Technical demo only; must not be promoted to editorial/publication authorization"
+  }
+}

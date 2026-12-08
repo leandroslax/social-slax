@@ -1,0 +1,300 @@
+{
+  "at_utc": "2026-11-05T12:17:17Z",
+  "baseline_count": 29,
+  "baseline_unchanged": true,
+  "baseline_checks": [
+    {
+      "name": "/slax-social-qwen-bridge-1",
+      "same_container": true,
+      "same_start": true,
+      "health": "healthy"
+    },
+    {
+      "name": "/slax-social-video-worker-1",
+      "same_container": true,
+      "same_start": true,
+      "health": "healthy"
+    },
+    {
+      "name": "/slax-social-worker-1",
+      "same_container": true,
+      "same_start": true,
+      "health": "healthy"
+    },
+    {
+      "name": "/slax-social-api-1",
+      "same_container": true,
+      "same_start": true,
+      "health": "healthy"
+    },
+    {
+      "name": "/slax-social-scheduler-1",
+      "same_container": true,
+      "same_start": true,
+      "health": "healthy"
+    },
+    {
+      "name": "/slax-social-web-1",
+      "same_container": true,
+      "same_start": true,
+      "health": "healthy"
+    },
+    {
+      "name": "/slax-social-db-1",
+      "same_container": true,
+      "same_start": true,
+      "health": "healthy"
+    },
+    {
+      "name": "/slax-social-redis-1",
+      "same_container": true,
+      "same_start": true,
+      "health": "healthy"
+    },
+    {
+      "name": "/slax-operations-ui-dashboard-1",
+      "same_container": true,
+      "same_start": true,
+      "health": "healthy"
+    },
+    {
+      "name": "/slax-prospective-research-observer-1",
+      "same_container": true,
+      "same_start": true,
+      "health": "healthy"
+    },
+    {
+      "name": "/smartpms-api",
+      "same_container": true,
+      "same_start": true,
+      "health": null
+    },
+    {
+      "name": "/slax-operations-ui-data-exporter-1",
+      "same_container": true,
+      "same_start": true,
+      "health": null
+    },
+    {
+      "name": "/slax-quantum-trading-freqtrade-1",
+      "same_container": true,
+      "same_start": true,
+      "health": "healthy"
+    },
+    {
+      "name": "/slax-analytics-airflow-triggerer-1",
+      "same_container": true,
+      "same_start": true,
+      "health": "healthy"
+    },
+    {
+      "name": "/slax-analytics-airflow-scheduler-1",
+      "same_container": true,
+      "same_start": true,
+      "health": "healthy"
+    },
+    {
+      "name": "/slax-analytics-airflow-apiserver-1",
+      "same_container": true,
+      "same_start": true,
+      "health": "healthy"
+    },
+    {
+      "name": "/slax-analytics-airflow-dag-processor-1",
+      "same_container": true,
+      "same_start": true,
+      "health": "healthy"
+    },
+    {
+      "name": "/slax-analytics-postgres-1",
+      "same_container": true,
+      "same_start": true,
+      "health": "healthy"
+    },
+    {
+      "name": "/robin-app-1",
+      "same_container": true,
+      "same_start": true,
+      "health": null
+    },
+    {
+      "name": "/robin-db-1",
+      "same_container": true,
+      "same_start": true,
+      "health": "healthy"
+    },
+    {
+      "name": "/robin-ollama-1",
+      "same_container": true,
+      "same_start": true,
+      "health": null
+    },
+    {
+      "name": "/gitea-gitea-1",
+      "same_container": true,
+      "same_start": true,
+      "health": null
+    },
+    {
+      "name": "/vaultwarden-vaultwarden-1",
+      "same_container": true,
+      "same_start": true,
+      "health": "healthy"
+    },
+    {
+      "name": "/slax-remote-access-backend-1",
+      "same_container": true,
+      "same_start": true,
+      "health": null
+    },
+    {
+      "name": "/slax-remote-access-db-1",
+      "same_container": true,
+      "same_start": true,
+      "health": null
+    },
+    {
+      "name": "/zabbix-recovery-zabbix-server-1",
+      "same_container": true,
+      "same_start": true,
+      "health": null
+    },
+    {
+      "name": "/zabbix-recovery-grafana-1",
+      "same_container": true,
+      "same_start": true,
+      "health": null
+    },
+    {
+      "name": "/zabbix-recovery-zabbix-web-1",
+      "same_container": true,
+      "same_start": true,
+      "health": "healthy"
+    },
+    {
+      "name": "/zabbix-recovery-postgres-1",
+      "same_container": true,
+      "same_start": true,
+      "health": "healthy"
+    }
+  ],
+  "social_services": [
+    {
+      "service": "qwen-bridge",
+      "image": "slax-social-api:0.3.0",
+      "health": "healthy"
+    },
+    {
+      "service": "video-worker",
+      "image": "slax-social-studio:0.3.0",
+      "health": "healthy"
+    },
+    {
+      "service": "worker",
+      "image": "slax-social-api:0.3.0",
+      "health": "healthy"
+    },
+    {
+      "service": "api",
+      "image": "slax-social-api:0.3.0",
+      "health": "healthy"
+    },
+    {
+      "service": "scheduler",
+      "image": "slax-social-api:0.3.0",
+      "health": "healthy"
+    },
+    {
+      "service": "web",
+      "image": "slax-social-web:0.3.0",
+      "health": "healthy"
+    },
+    {
+      "service": "db",
+      "image": "postgres:17-alpine",
+      "health": "healthy"
+    },
+    {
+      "service": "redis",
+      "image": "redis:7.4-alpine",
+      "health": "healthy"
+    }
+  ],
+  "production_schema": "003_studio",
+  "production_redis": "PONG",
+  "host_processes": {
+    "nginx": {
+      "baseline_pid": 2383149,
+      "same_pid_alive": true,
+      "comm": "nginx"
+    },
+    "qwen": {
+      "baseline_pid": 1654762,
+      "same_pid_alive": true,
+      "comm": "llama-server"
+    }
+  },
+  "metrics": {
+    "samples": 632,
+    "sampling_period_seconds": 2,
+    "window_seconds": 2496,
+    "max_load1": 1.69921875,
+    "min_available_memory_mib": 9835.9,
+    "min_disk_free_gib": 135.45,
+    "peak_isolated_combined_memory_mib": 950.6,
+    "peak_isolated_combined_cpu_percent": 104.56,
+    "services": {
+      "tools": {
+        "peak_cpu_percent": 103.74,
+        "peak_memory_mib": 761.2,
+        "peak_pids_observed": 205
+      },
+      "worker": {
+        "peak_cpu_percent": 50.48,
+        "peak_memory_mib": 114.2,
+        "peak_pids_observed": 2
+      },
+      "db": {
+        "peak_cpu_percent": 6.96,
+        "peak_memory_mib": 90.4,
+        "peak_pids_observed": 8
+      },
+      "redis": {
+        "peak_cpu_percent": 1.79,
+        "peak_memory_mib": 10.7,
+        "peak_pids_observed": 6
+      }
+    }
+  },
+  "pg_results": {
+    "daily_atomic_concurrency": {
+      "contenders": 10,
+      "accepted": 3,
+      "reserved_micro_usd": 90,
+      "released": true,
+      "verified_from_persisted_fixture_records": true
+    },
+    "video_atomic_concurrency": {
+      "contenders": 6,
+      "accepted": 3,
+      "reconciled_simulated_micro_usd": 60,
+      "verified_from_persisted_fixture_records": true
+    },
+    "migration": {
+      "from": "004_audiovisual",
+      "to": "005_editorial",
+      "existing_run_preserved": true,
+      "lease_version": 0
+    },
+    "postgres_redis_celery": {
+      "state": "simulated",
+      "trace_steps": 10,
+      "real_billed_micro_usd": 0,
+      "real_media_generated": false
+    },
+    "postgres_concurrent_cancellation": "terminal_state_preserved"
+  },
+  "backup_bytes": 73627,
+  "dev_workspace_bytes": 131847706,
+  "disk_free_gib_now": 135.45
+}

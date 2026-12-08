@@ -1,0 +1,46 @@
+{
+  "final_backups_restored": [
+    {
+      "database_kind": "control",
+      "restored_in_new_database": true,
+      "bytes": 474463,
+      "sha256": "efac9ab67de07272f325798f1762c1b2f2d8eb8b1c50f5ee499dc14d408a8ff7",
+      "counts": {
+        "schema": "018_accounts_workspaces",
+        "users": 1,
+        "tables": 68,
+        "identities": 2,
+        "workspaces": 3
+      }
+    },
+    {
+      "database_kind": "raphael",
+      "restored_in_new_database": true,
+      "bytes": 186211,
+      "sha256": "50c2ac5a85de23feae267ac030e657f7c2eddfb7b18c16c4721472f733a45976",
+      "counts": {
+        "schema": "018_accounts_workspaces",
+        "users": 1,
+        "tables": 68,
+        "identities": 0,
+        "workspaces": 0
+      }
+    },
+    {
+      "database_kind": "shared",
+      "restored_in_new_database": true,
+      "bytes": 185795,
+      "sha256": "7f4a30fab622b39ce705f259bba1e88691df5aa0f8b5a1b61405d18adbc73718",
+      "counts": {
+        "schema": "018_accounts_workspaces",
+        "users": 1,
+        "tables": 68,
+        "identities": 0,
+        "workspaces": 0
+      }
+    }
+  ],
+  "new_secrets_backed_up": true,
+  "production_restore_performed": false,
+  "no_databases_removed": true
+}

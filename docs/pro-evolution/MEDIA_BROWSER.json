@@ -1,0 +1,29 @@
+{
+  "real_generated_media": true,
+  "synthetic_original_content": true,
+  "samples": [
+    {
+      "target": 15,
+      "duration": 15,
+      "width": 1080,
+      "height": 1920,
+      "played": true
+    },
+    {
+      "target": 30,
+      "duration": 30,
+      "width": 1080,
+      "height": 1920,
+      "played": true
+    },
+    {
+      "target": 60,
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "played": true
+    }
+  ],
+  "page_errors": 0,
+  "human_approval": "pending"
+}

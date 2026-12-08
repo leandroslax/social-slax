@@ -1,0 +1,62 @@
+{
+  "pytest": {
+    "passed": 272,
+    "failed": 0,
+    "skipped": 0,
+    "framework_seconds": 36.63,
+    "metrics": {
+      "command": [
+        "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/bin/python",
+        "-m",
+        "pytest",
+        "backend/tests",
+        "-q",
+        "--junitxml=/Users/leandrosantos/Documents/ChatGPT/Social/private/phase36-stage4/backend.xml"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 38.8,
+      "user_cpu_seconds": 39.69,
+      "system_cpu_seconds": 13.2,
+      "largest_child_max_rss_bytes": 187580416,
+      "scope": "Local Mac process statistics; not EC2 or aggregate process-tree peak"
+    }
+  },
+  "playwright": {
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "flaky": 0,
+    "duration_seconds": 99.68,
+    "start_time": "2026-11-06T16:03:36.018Z",
+    "scope": "Chrome desktop/mobile viewports, synthetic local server; no production writes"
+  },
+  "typescript": {
+    "command": [
+      "node",
+      "node_modules/typescript/bin/tsc",
+      "-b"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 2.73,
+    "user_cpu_seconds": 3.47,
+    "system_cpu_seconds": 0.66,
+    "largest_child_max_rss_bytes": 322994176,
+    "scope": "Local Mac process statistics; not EC2 or aggregate process-tree peak"
+  },
+  "vite": {
+    "command": [
+      "node",
+      "node_modules/vite/bin/vite.js",
+      "build"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 2.35,
+    "user_cpu_seconds": 1.92,
+    "system_cpu_seconds": 0.82,
+    "largest_child_max_rss_bytes": 280690688,
+    "scope": "Local Mac process statistics; not EC2 or aggregate process-tree peak"
+  },
+  "paid_calls": 0,
+  "production_deployed": false,
+  "next_phase_started": false
+}

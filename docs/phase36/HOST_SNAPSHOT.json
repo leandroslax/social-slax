@@ -1,0 +1,172 @@
+{
+  "checked_at_utc": "2026-11-06T14:25:54.632835+00:00",
+  "read_only": true,
+  "host": {
+    "cpu_count": 8,
+    "load_average": [
+      0.32373046875,
+      0.40673828125,
+      0.443359375
+    ],
+    "cpu_busy_percent_2s": 5.4,
+    "cpu_iowait_percent_2s": 0.06,
+    "memory": {
+      "MemTotal": 33084862464,
+      "MemFree": 758149120,
+      "MemAvailable": 13019975680,
+      "SwapTotal": 17179860992,
+      "SwapFree": 6723645440,
+      "Dirty": 356352,
+      "Writeback": 0
+    },
+    "disk_root": {
+      "total": 310911414272,
+      "used": 167942451200,
+      "free": 142952185856
+    },
+    "uptime_seconds": 962731.02,
+    "kernel": "7.0.0-1014-aws"
+  },
+  "listeners": {
+    "exit_code": 0,
+    "stdout": "udp UNCONN 0      0         127.0.0.54:53    0.0.0.0:* users:((\"systemd-resolve\",pid=2383116,fd=16))                                                                                                                                                                                                                      \nudp UNCONN 0      0      127.0.0.53%lo:53    0.0.0.0:* users:((\"systemd-resolve\",pid=2383116,fd=14))                                                                                                                                                                                                                      \nudp UNCONN 0      0          127.0.0.1:323   0.0.0.0:* users:((\"chronyd\",pid=976,fd=5))                                                                                                                                                                                                                                   \nudp UNCONN 0      0              [::1]:323      [::]:* users:((\"chronyd\",pid=976,fd=6))                                                                                                                                                                                                                                   \ntcp LISTEN 0      4096         0.0.0.0:22    0.0.0.0:* users:((\"sshd\",pid=2383097,fd=3),(\"systemd\",pid=1,fd=355))                                                                                                                                                                                                         \ntcp LISTEN 0      511          0.0.0.0:80    0.0.0.0:* users:((\"nginx\",pid=3000729,fd=10),(\"nginx\",pid=3000728,fd=10),(\"nginx\",pid=3000727,fd=10),(\"nginx\",pid=3000726,fd=10),(\"nginx\",pid=3000725,fd=10),(\"nginx\",pid=3000724,fd=10),(\"nginx\",pid=3000723,fd=10),(\"nginx\",pid=3000722,fd=10),(\"nginx\",pid=2383149,fd=10))\ntcp LISTEN 0      2          127.0.0.1:3389  0.0.0.0:* users:((\"xrdp\",pid=988,fd=11))                                                                                                                                                                                                                                     \ntcp LISTEN 0      511          0.0.0.0:443   0.0.0.0:* users:((\"nginx\",pid=3000729,fd=9),(\"nginx\",pid=3000728,fd=9),(\"nginx\",pid=3000727,fd=9),(\"nginx\",pid=3000726,fd=9),(\"nginx\",pid=3000725,fd=9),(\"nginx\",pid=3000724,fd=9),(\"nginx\",pid=3000723,fd=9),(\"nginx\",pid=3000722,fd=9),(\"nginx\",pid=2383149,fd=9))         \ntcp LISTEN 0      512        127.0.0.1:49374 0.0.0.0:* users:((\"opencode\",pid=160043,fd=8))                                                                                                                                                                                                                               \ntcp LISTEN 0      4096       127.0.0.1:18000 0.0.0.0:* users:((\"docker-proxy\",pid=519053,fd=8))                                                                                                                                                                                                                           \ntcp LISTEN 0      4096       127.0.0.1:18120 0.0.0.0:* users:((\"docker-proxy\",pid=244072,fd=8))                                                                                                                                                                                                                           \ntcp LISTEN 0      4096       127.0.0.1:18081 0.0.0.0:* users:((\"docker-proxy\",pid=2111,fd=8))                                                                                                                                                                                                                             \ntcp LISTEN 0      4096       127.0.0.1:18083 0.0.0.0:* users:((\"docker-proxy\",pid=1346450,fd=8))                                                                                                                                                                                                                          \ntcp LISTEN 0      4096       127.0.0.1:18082 0.0.0.0:* users:((\"docker-proxy\",pid=1131441,fd=8))                                                                                                                                                                                                                          \ntcp LISTEN 0      4096       127.0.0.1:18085 0.0.0.0:* users:((\"docker-proxy\",pid=662512,fd=8))                                                                                                                                                                                                                           \ntcp LISTEN 0      4096       127.0.0.1:18084 0.0.0.0:* users:((\"docker-proxy\",pid=1557444,fd=8))                                                                                                                                                                                                                          \ntcp LISTEN 0      4096       127.0.0.1:18086 0.0.0.0:* users:((\"docker-proxy\",pid=1618549,fd=8))                                                                                                                                                                                                                          \ntcp LISTEN 0      4096       127.0.0.1:18089 0.0.0.0:* users:((\"docker-proxy\",pid=2972914,fd=8))                                                                                                                                                                                                                          \ntcp LISTEN 0      2048       127.0.0.1:18088 0.0.0.0:* users:((\"uvicorn\",pid=3678489,fd=13))                                                                                                                                                                                                                              \ntcp LISTEN 0      5          127.0.0.1:18090 0.0.0.0:* users:((\"python\",pid=2680061,fd=3))                                                                                                                                                                                                                                \ntcp LISTEN 0      2048       127.0.0.1:8000  0.0.0.0:* users:((\"jarvis\",pid=1280,fd=29))                                                                                                                                                                                                                                  \ntcp LISTEN 0      512        127.0.0.1:8080  0.0.0.0:* users:((\"llama-server\",pid=1654762,fd=3))                                                                                                                                                                                                                          \ntcp LISTEN 0      5          127.0.0.1:8082  0.0.0.0:* users:((\"python\",pid=941,fd=3))                                                                                                                                                                                                                                    \ntcp LISTEN 0      4096     10.203.0.93:10051 0.0.0.0:* users:((\"docker-proxy\",pid=2037,fd=8))                                                                                                                                                                                                                             \ntcp LISTEN 0      4096       127.0.0.1:5432  0.0.0.0:* users:((\"docker-proxy\",pid=516167,fd=8))                                                                                                                                                                                                                           \ntcp LISTEN 0      4096      127.0.0.54:53    0.0.0.0:* users:((\"systemd-resolve\",pid=2383116,fd=17))                                                                                                                                                                                                                      \ntcp LISTEN 0      511       172.28.0.1:18087 0.0.0.0:* users:((\"nginx\",pid=3000729,fd=7),(\"nginx\",pid=3000728,fd=7),(\"nginx\",pid=3000727,fd=7),(\"nginx\",pid=3000726,fd=7),(\"nginx\",pid=3000725,fd=7),(\"nginx\",pid=3000724,fd=7),(\"nginx\",pid=3000723,fd=7),(\"nginx\",pid=3000722,fd=7),(\"nginx\",pid=2383149,fd=7))         \ntcp LISTEN 0      4096       127.0.0.1:11434 0.0.0.0:* users:((\"ollama\",pid=1276,fd=4))                                                                                                                                                                                                                                   \ntcp LISTEN 0      4096   127.0.0.53%lo:53    0.0.0.0:* users:((\"systemd-resolve\",pid=2383116,fd=15))                                                                                                                                                                                                                      \ntcp LISTEN 0      4096       127.0.0.1:13000 0.0.0.0:* users:((\"docker-proxy\",pid=2084,fd=8))                                                                                                                                                                                                                             \ntcp LISTEN 0      128        127.0.0.1:45871 0.0.0.0:* users:((\"confighandler\",pid=703,fd=12))                                                                                                                                                                                                                            \ntcp LISTEN 0      4096            [::]:22       [::]:* users:((\"sshd\",pid=2383097,fd=4),(\"systemd\",pid=1,fd=356))                                                                                                                                                                                                         \ntcp LISTEN 0      511             [::]:80       [::]:* users:((\"nginx\",pid=3000729,fd=11),(\"nginx\",pid=3000728,fd=11),(\"nginx\",pid=3000727,fd=11),(\"nginx\",pid=3000726,fd=11),(\"nginx\",pid=3000725,fd=11),(\"nginx\",pid=3000724,fd=11),(\"nginx\",pid=3000723,fd=11),(\"nginx\",pid=3000722,fd=11),(\"nginx\",pid=2383149,fd=11))\ntcp LISTEN 0      511             [::]:443      [::]:* users:((\"nginx\",pid=3000729,fd=8),(\"nginx\",pid=3000728,fd=8),(\"nginx\",pid=3000727,fd=8),(\"nginx\",pid=3000726,fd=8),(\"nginx\",pid=3000725,fd=8),(\"nginx\",pid=3000724,fd=8),(\"nginx\",pid=3000723,fd=8),(\"nginx\",pid=3000722,fd=8),(\"nginx\",pid=2383149,fd=8))         \ntcp LISTEN 0      2              [::1]:3350     [::]:* users:((\"xrdp-sesman\",pid=955,fd=11))",
+    "stderr": ""
+  },
+  "filesystem_usage": {
+    "exit_code": 0,
+    "stdout": "Filesystem     Type  Size  Used Avail Use% Mounted on\n/dev/root      ext4  290G  157G  134G  55% /\n/dev/root      ext4  290G  157G  134G  55% /",
+    "stderr": ""
+  },
+  "swap": {
+    "exit_code": 0,
+    "stdout": "NAME                 TYPE       SIZE       USED PRIO UUID                                 LABEL\n/swap-analytics      file 8589930496 7247368192   -1 3da01836-75da-4a3d-92ef-9aea885665bf \n/swapfile-slax-music file 8589930496 3208847360   -1 5a9003a6-9322-4979-b849-b873875e4df7",
+    "stderr": ""
+  },
+  "vmstat": {
+    "exit_code": 0,
+    "stdout": "procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------\n r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu\n 0  0 10211148 650712 228352 12563244  112  134   677   454 7141    6 37  2 61  0  0  0\n 1  0 10211148 626684 228352 12563336    0    0     0   192 30618 50050 27  8 65  0  0  0\n 0  0 10211148 654064 228352 12563344    0    0     0   160 33200 50203 24  7 69  0  0  0",
+    "stderr": ""
+  },
+  "failed_units": {
+    "exit_code": 0,
+    "units": [
+      {
+        "name": "slax-quant-smoke.service",
+        "load": "loaded",
+        "active": "failed",
+        "sub": "failed"
+      },
+      {
+        "name": "systemd-networkd-wait-online.service",
+        "load": "loaded",
+        "active": "failed",
+        "sub": "failed"
+      }
+    ]
+  },
+  "systemd": {
+    "nginx": {
+      "exit_code": 0,
+      "stdout": "MainPID=2383149\nNRestarts=0\nMemoryCurrent=31100928\nCPUUsageNSec=52425519000\nActiveState=active\nSubState=running\nActiveEnterTimestamp=Wed 2026-11-04 06:42:26 UTC",
+      "stderr": ""
+    },
+    "qwen-server": {
+      "exit_code": 0,
+      "stdout": "MainPID=1654762\nNRestarts=0\nMemoryCurrent=18732363776\nCPUUsageNSec=1067007753421000\nActiveState=active\nSubState=running\nActiveEnterTimestamp=Fri 2026-10-30 16:40:31 UTC",
+      "stderr": ""
+    },
+    "openjarvis": {
+      "exit_code": 0,
+      "stdout": "MainPID=1280\nNRestarts=0\nMemoryCurrent=36888576\nCPUUsageNSec=1525257296000\nActiveState=active\nSubState=running\nActiveEnterTimestamp=Mon 2026-10-26 11:04:33 UTC",
+      "stderr": ""
+    }
+  },
+  "processes": {
+    "exit_code": 0,
+    "stdout": "PID COMMAND         %CPU %MEM   RSS\n1654762 llama-server     178 56.1 18155164\n   1921 grafana          1.1  3.3 1066788\n 564201 opencode        12.6  1.0 330868\n1618566 airflow api_ser  0.3  1.0 330116\n 160043 opencode         0.8  0.7 246880\n1813129 airflow          0.8  0.6 204692\n1680368 airflow          2.4  0.4 148604\n1598803 postgres         0.0  0.4 141568\n1598804 postgres         0.0  0.4 140212\n   2677 postgres         0.0  0.4 137416\n   2233 postgres         0.0  0.4 135828\n1346473 gitea            0.1  0.3 125000\n   2681 postgres         0.0  0.3 119260\n   2679 postgres         0.0  0.3 117016\n   2686 postgres         0.0  0.3 115476\n 243211 uvicorn          0.1  0.3 111036\n 243273 celery           0.0  0.3 103804\n 243143 celery           0.0  0.3 102964\n 244506 celery           0.0  0.3 102684\n1618657 airflow          0.8  0.3 100600\n 662466 uvicorn          0.1  0.3 99700\n3678489 uvicorn          0.1  0.2 96000\n2542396 celery           0.0  0.2 92004\n2615108 celery           0.0  0.2 91820\n   1275 dockerd          0.4  0.2 89712\n2679974 python           0.0  0.2 81736\n1557395 streamlit        0.3  0.2 80480\n2383077 systemd-journal  0.0  0.2 74196\n    951 containerd       0.2  0.1 61480\n2972928 freqtrade        0.1  0.1 48292",
+    "stderr": ""
+  },
+  "health": {
+    "social_live": {
+      "status": 200,
+      "body": {
+        "status": "ok",
+        "version": "0.3.1"
+      }
+    },
+    "social_ready": {
+      "status": 200,
+      "body": {
+        "status": "ok"
+      }
+    },
+    "qwen": {
+      "status": 200,
+      "body": {
+        "status": "ok"
+      }
+    },
+    "openjarvis": {
+      "status": 200
+    }
+  },
+  "postgresql": {
+    "exit_code": 0,
+    "stdout": "BEGIN\nSET\n{\"server_version\" : \"17.11\", \"database\" : \"slax_social\", \"migration\" : \"005_editorial\", \"database_bytes\" : 9729715, \"tables\" : [\"alembic_version\", \"audit_events\", \"av_editorial_plan_reviews\", \"av_provider_usage\", \"av_scene_plans\", \"av_simulation_budget_days\", \"av_simulation_reservations\", \"av_simulation_runs\", \"briefs\", \"editorial_settings\", \"radar_analyses\", \"radar_articles\", \"radar_sources\", \"radar_trends\", \"radar_verification_reviews\", \"research_jobs\", \"sessions\", \"users\", \"video_decisions\", \"video_jobs\", \"video_productions\", \"video_scripts\"]}\nCOMMIT",
+    "stderr": ""
+  },
+  "redis": {
+    "ping": {
+      "exit_code": 0,
+      "stdout": "PONG",
+      "stderr": ""
+    },
+    "info": {
+      "server": {
+        "exit_code": 0,
+        "stdout": "# Server\nredis_version:7.4.12\nredis_git_sha1:00000000\nredis_git_dirty:0\nredis_build_id:a3bb3c7b72c4210a\nredis_mode:standalone\nos:Linux 7.0.0-1014-aws x86_64\narch_bits:64\nmonotonic_clock:POSIX clock_gettime\nmultiplexing_api:epoll\natomicvar_api:c11-builtin\ngcc_version:14.2.0\nprocess_id:1\nprocess_supervised:no\nrun_id:fab660d1edb3003a8bdd18ca2a4f698259725b04\ntcp_port:6379\nserver_time_usec:1793975161631557\nuptime_in_seconds:155078\nuptime_in_days:1\nhz:10\nconfigured_hz:10\nlru_clock:15590265\nexecutable:/data/redis-server\nconfig_file:\nio_threads_active:0\nlistener0:name=tcp,bind=*,bind=-::*,port=6379",
+        "stderr": ""
+      },
+      "memory": {
+        "exit_code": 0,
+        "stdout": "# Memory\nused_memory:1915168\nused_memory_human:1.83M\nused_memory_rss:6918144\nused_memory_rss_human:6.60M\nused_memory_peak:2219552\nused_memory_peak_human:2.12M\nused_memory_peak_perc:86.29%\nused_memory_overhead:1084362\nused_memory_startup:948496\nused_memory_dataset:830806\nused_memory_dataset_perc:85.94%\nallocator_allocated:2747656\nallocator_active:3145728\nallocator_resident:7004160\nallocator_muzzy:0\ntotal_system_memory:33084862464\ntotal_system_memory_human:30.81G\nused_memory_lua:41984\nused_memory_vm_eval:41984\nused_memory_lua_human:41.00K\nused_memory_scripts_eval:320\nnumber_of_cached_scripts:1\nnumber_of_functions:0\nnumber_of_libraries:0\nused_memory_vm_functions:33792\nused_memory_vm_total:75776\nused_memory_vm_total_human:74.00K\nused_memory_functions:192\nused_memory_scripts:512\nused_memory_scripts_human:512B\nmaxmemory:100663296\nmaxmemory_human:96.00M\nmaxmemory_policy:noeviction\nallocator_frag_ratio:1.14\nallocator_frag_bytes:304376\nallocator_rss_ratio:2.23\nallocator_rss_bytes:3858432\nrss_overhead_ratio:0.99\nrss_overhead_bytes:-86016\nmem_fragmentation_ratio:3.69\nmem_fragmentation_bytes:5041392\nmem_not_counted_for_evict:1792\nmem_replication_backlog:0\nmem_total_replication_buffers:0\nmem_clients_slaves:0\nmem_clients_normal:130474\nmem_cluster_links:0\nmem_aof_buffer:1792\nmem_allocator:jemalloc-5.3.0\nmem_overhead_db_hashtable_rehashing:0\nactive_defrag_running:0\nlazyfree_pending_objects:0\nlazyfreed_objects:0",
+        "stderr": ""
+      },
+      "persistence": {
+        "exit_code": 0,
+        "stdout": "# Persistence\nloading:0\nasync_loading:0\ncurrent_cow_peak:0\ncurrent_cow_size:0\ncurrent_cow_size_age:0\ncurrent_fork_perc:0.00\ncurrent_save_keys_processed:0\ncurrent_save_keys_total:0\nrdb_changes_since_last_save:12\nrdb_bgsave_in_progress:0\nrdb_last_save_time:1793975076\nrdb_last_bgsave_status:ok\nrdb_last_bgsave_time_sec:0\nrdb_current_bgsave_time_sec:-1\nrdb_saves:310\nrdb_last_cow_size:778240\nrdb_last_load_keys_expired:0\nrdb_last_load_keys_loaded:0\naof_enabled:1\naof_rewrite_in_progress:0\naof_rewrite_scheduled:0\naof_last_rewrite_time_sec:-1\naof_current_rewrite_time_sec:-1\naof_last_bgrewrite_status:ok\naof_rewrites:0\naof_rewrites_consecutive_failures:0\naof_last_write_status:ok\naof_last_cow_size:0\nmodule_fork_in_progress:0\nmodule_fork_last_cow_size:0\naof_current_size:7216266\naof_base_size:0\naof_pending_rewrite:0\naof_buffer_length:0\naof_pending_bio_fsync:0\naof_delayed_fsync:0",
+        "stderr": ""
+      },
+      "replication": {
+        "exit_code": 0,
+        "stdout": "# Replication\nrole:master\nconnected_slaves:0\nmaster_failover_state:no-failover\nmaster_replid:9ce57b2136731d7b9096726c3c934850867110e7\nmaster_replid2:0000000000000000000000000000000000000000\nmaster_repl_offset:35698\nsecond_repl_offset:-1\nrepl_backlog_active:0\nrepl_backlog_size:1048576\nrepl_backlog_first_byte_offset:0\nrepl_backlog_histlen:0",
+        "stderr": ""
+      }
+    },
+    "queue_lengths": {
+      "slax-social": {
+        "exit_code": 0,
+        "stdout": "0",
+        "stderr": ""
+      },
+      "slax-video": {
+        "exit_code": 0,
+        "stdout": "0",
+        "stderr": ""
+      }
+    }
+  },
+  "nginx_config_hashes": {
+    "/etc/nginx/nginx.conf": "48c6a4ec1e1fd28ccf968490f07e34a1d7f755793b2108a3ed8670b1ee2a0aa2",
+    "/etc/nginx/sites-enabled/monitoramento.slax.com.br": "07edcc12bfb464fe3de34675d43040691a27ac34f4af6560671b8f85863d535a",
+    "/etc/nginx/sites-enabled/analytics.slax.com.br": "ddfd1b469bb7f3aa708e6a7ff30044bd176781ecd22d7e7315ff1169b96c13cb",
+    "/etc/nginx/sites-enabled/music.slax.com.br": "a356c2244917102068c81f398e7555f100640068699e1c0b2d5d89c32f3eaf62",
+    "/etc/nginx/sites-enabled/ai.slax.com.br": "cd4ef17adf5dff7e7f8539c84ed3c25c9d1b1c9b0a60e61fd67c3a83490f9a29",
+    "/etc/nginx/sites-enabled/trade.slax.com.br": "f109870f37b4d4e392a99b3a16404b2dfc4c7ce86d633176ffe949ab56053052",
+    "/etc/nginx/sites-enabled/gitea.slax.com.br": "81dcc08831104850374fc1341950d23e180e9b3e5b4d5e9aca4bd67096f0bfcb",
+    "/etc/nginx/sites-enabled/wallet.slax.com.br": "02967ccec5a5b071f757490b920e2374c968625497dff1cee674f2e683a30a24",
+    "/etc/nginx/sites-enabled/dark.slax.com.br": "f64c7ee55431e1e8d40f93ab3fc42a4ebe393be97ae8d8850a59b04404522d45",
+    "/etc/nginx/sites-enabled/social.slax.com.br": "a4dfac193be98cf20445db73d17e214f564a69eb3b78e4f6420457b7713c7e0f"
+  },
+  "collected_at_utc": "2026-11-06T14:26:02.187187+00:00"
+}

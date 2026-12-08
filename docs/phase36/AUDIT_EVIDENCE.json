@@ -1,0 +1,57 @@
+{
+  "generated_at_utc": "2026-11-06T14:34:07.734172+00:00",
+  "scope": "phase36 step1 read-only audit; no deployment",
+  "aws_profile": "slaxai",
+  "authentication": "valid root principal in expected account; no credentials stored here",
+  "instance_id": "i-0dce308878f46f79d",
+  "application_source_integrity": {
+    "manifest": "docs/phase35-final/FILES_AND_HASHES.json",
+    "checked": 196,
+    "matching": 196,
+    "implementation_modified_by_this_task": false
+  },
+  "documents_consulted_current_hashes": {
+    "README.md": "ef2ea717e2dc6018a6cdbbe51b0dee81bf1c442308cda0546de97293b1bf2d02",
+    "ROADMAP.md": "51fb72fb18ab10d54de6759cfbcf94dd07a9a5b96aab649410baf2dca9c31290",
+    "ARCHITECTURE.md": "c1b7699ffac971d119529b37192782803e59a7296d830ed32d00802de3d31973",
+    "DEPLOYMENT.md": "e3eb3e064e8d80a8c08aae94fee27749c40765959df7a64d836958ee08d5b173",
+    "docs/RELATORIO_FASE3_5_SOCIAL_SLAX.md": "4c2da7cd8e533bb42e77cf6becbb5551fd7de549305da388aa2c9d4097be5415",
+    "docs/RELATORIO_FASE3_5_PAINEL_DIREITOS.md": "cb09a4260d2cc88893a24db83334de5966aaadbc1ef2ac076202673a3dd149ce",
+    "docs/RELATORIO_FASE3_5_MOTOR_INICIAL.md": "5a7c6a337c5a0dde16105f88ea7090361cc2bcb8755b5c95529c19218c4488d7",
+    "docs/RELATORIO_SINCRONIZACAO_FASE3_4_SOCIAL_SLAX.md": "6c020fa485181534f6cf702be2536c5173bfe32043633db1e7dfbb5c4b1b467b",
+    "docs/RELATORIO_IMPLANTACAO_0_3_1.md": "c3be6373e67715c6da9da8d0797d9b851c7f8d99b250846651d6b1df2929b3f0",
+    "docs/MANIFESTO_IMPLANTACAO_0_3_1.json": "1e0a2bb0a2a1f3210c7ff6c5237f937a2fa56deeba88d45b76d16aa53abc4b14",
+    "docs/EVIDENCIAS_IMPLANTACAO_0_3_1.json": "c20282131d7df5e566b0718faad0ed3143b6c3d1c515c19f4c85a0df9b90b505",
+    "compose.yaml": "b5b0fb0d622c2030fa740c8a4cf0be9321926e607fc21fdcd0dbec89816064e8",
+    "backend/migrations/versions/009_production35_isolated_production_engine.py": "3ff6d91950596287aa4c6ac38a85dfe961ee4ed1659e4438fff8243d3a0598f1",
+    "deploy/phase35-isolated.compose.yaml": "b3cfcd293c1cf35482b654b3533d7c253b20240e5f10f1835e5eee2ecce1bf0d"
+  },
+  "artifacts": {
+    "docs/phase36/DEVELOPMENT33_HASHES.json": "948e453a63fbca8f788f38f3af99d61a2ac21fa8b9a5ee0f6a8d459770413b36",
+    "docs/phase36/DEVELOPMENT34_HASHES.json": "44c60c389d4b7030f83de48bd050ba6238501954516da134d9a798feac2070e4",
+    "docs/phase36/DEVELOPMENT35_HASHES.json": "1d412357ad99384a73076a9703abb0cd72882840bd083f2b184eb8798615bc96",
+    "docs/phase36/DOCKER_INVENTORY.md": "4d0df72f6340b5f1718ca957b3cd83ef42d49c5b34e90c83f555a1604ea25163",
+    "docs/phase36/DOCKER_SNAPSHOT.json": "eef5412eee3cc8232a55544a590a73cc2a6fcb269b36d67d58e597dcc319e99c",
+    "docs/phase36/EBS.json": "77957edc88e92791c5bd85fb2c67b5b2b670125c4d0e0c789cdca09caccf744d",
+    "docs/phase36/EC2_IDENTITY.json": "9d150d3bbb8cc108534b34a1a9fff659eb9a9e3849a68eef789ec825ceae30b2",
+    "docs/phase36/FINAL_SNAPSHOT.json": "67c4f1afee60f926c51a697eb9364ff2450c9f97ffc1abb7b847259ffd0e6e59",
+    "docs/phase36/HASH_COMPARISON.json": "79c57cb302369d5a40104ed165d9cfe5dbeaa8867272af871d4c01648453702a",
+    "docs/phase36/HOST_SNAPSHOT.json": "703917b20b711d8720cd9424c2347cb3179aea0ebd748f9e0a17577c61d9ab1e",
+    "docs/phase36/IMAGES_SNAPSHOT.json": "5b91185cba09b6291cc22f6e7eddbd25f4bdd50c7aeda628939972fcb6cad1a4",
+    "docs/phase36/INFRA_AUDIT.md": "e42cbb61e64e653b94948fb34249f06e76f8e2601f43d713914a389cbcb7a4ea",
+    "docs/phase36/PRESERVATION.json": "ed696ada3df7b6a80795828b2890722d9f8fdab4c8f36af3ab689e68c20ca537",
+    "docs/phase36/PRODUCTION_HASHES.json": "bebdfb1d126a587cdea9915ca7c5bf2c879491a27a2afa38278b5f10430fe2b9",
+    "docs/phase36/PUBLIC_HEALTH.json": "e06d11aa2403375212c589d17d191ce37a7f509331eefe867306d20f15b7e38f",
+    "docs/phase36/SECURITY_GROUPS.json": "25268ecd0482522c05d9cb5aeeb9d3c5ae13b5826c0074b9b84c534401eff085",
+    "docs/phase36/SSM_STATUS.json": "fd72be930164e5f2714759bce132e91c885795a090c3b2315e31f438529260cb"
+  },
+  "actions": {
+    "containers_restarted": 0,
+    "production_migrations": 0,
+    "remote_application_files_written": 0,
+    "nginx_reloads": 0,
+    "providers_invoked": 0,
+    "publications": 0
+  },
+  "known_transport_issue": "Initial SSM stdout cap truncation; replaced by fully decoded bounded responses; private failed attempts retained."
+}

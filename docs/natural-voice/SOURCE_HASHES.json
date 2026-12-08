@@ -1,0 +1,11 @@
+{
+  "backend/app/professional/voice.py": "3d66aea7e2e933c62c6bd7d88029cfd10ce7aa377a72a702c43ca0109ddf8cdf",
+  "backend/app/professional/clients.py": "f47e8715ef70dd3ae60a1acc75eadd7a1084cd73910d671ecdbc14307b9e8dfc",
+  "backend/app/professional/router.py": "9c3ba76a6324a182797dc60931b2fa2547407d3998969d59a19781967b86bb46",
+  "backend/app/editorchat/prompt_runtime.txt": "3e798c3828b8a6a4837c83d27b2ffb0cc6d2c7ec848c0fab05cc2e7c59488ad7",
+  "frontend/src/VoiceDirection.tsx": "085a15c636d384c63aefb6a5864d1ee4636a5e42c2343c6a93157e8a055d76d0",
+  "frontend/src/PlatformHub.tsx": "5fe41fb42717b02c70cd1d4dc3e06cb101b88999125e104d1b88e68efb587f44",
+  "backend/tests/test_voice_direction.py": "e167733fd2e9170d1e4e4826f612bfd0a7d569217111bf221d863a17a659e78d",
+  "frontend/tests/voice-direction.spec.ts": "9ade9ccb25d756287932504d3cdca4aced0ccf353322af60a1237d064ebcb0ec",
+  "scripts/configure-elevenlabs.py": "66b7d7f0485e20de58281f50645409fbb1daf6867cd89e0f0c241f0ffb652e18"
+}

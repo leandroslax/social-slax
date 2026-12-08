@@ -1,0 +1,18 @@
+{
+  "application_fixes": 0,
+  "fixture_issues": [
+    {
+      "name": "email_fixture_rejected",
+      "observed": "real_login_pg_redis assertion failed; reserved .test address rejected by EmailStr",
+      "correction": "synthetic example.com address; retry2 keys; previous log/checks/database rows preserved",
+      "final_retest_passed": true
+    },
+    {
+      "name": "legacy_fixture_argument_collision",
+      "observed": "TypeError: insert() got multiple values for argument 'name'",
+      "correction": "helper argument renamed table_name; verified no user fixtures inserted before retry; no data deleted",
+      "final_retest_passed": true
+    }
+  ],
+  "secondary_diagnostic": "Ubuntu apport hook could not stat SSM stdin script after the fixture exception; did not change a shared service. Original stderr retained privately."
+}

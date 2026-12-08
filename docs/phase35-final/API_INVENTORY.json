@@ -1,0 +1,407 @@
+{
+  "/api/platform/assets": {
+    "get": {
+      "operationId": "assets_api_platform_assets_get",
+      "responses": [
+        "200",
+        "422"
+      ]
+    }
+  },
+  "/api/platform/assets/external": {
+    "post": {
+      "operationId": "external_api_platform_assets_external_post",
+      "responses": [
+        "201",
+        "422"
+      ]
+    }
+  },
+  "/api/platform/assets/{identifier}/metrics": {
+    "post": {
+      "operationId": "metrics_api_platform_assets__identifier__metrics_post",
+      "responses": [
+        "201",
+        "422"
+      ]
+    }
+  },
+  "/api/platform/profiles": {
+    "get": {
+      "operationId": "profiles_api_platform_profiles_get",
+      "responses": [
+        "200"
+      ]
+    },
+    "post": {
+      "operationId": "profile_api_platform_profiles_post",
+      "responses": [
+        "201",
+        "422"
+      ]
+    }
+  },
+  "/api/platform/assets/upload": {
+    "post": {
+      "operationId": "upload_api_platform_assets_upload_post",
+      "responses": [
+        "201",
+        "422"
+      ]
+    }
+  },
+  "/api/platform/assets/{identifier}/file": {
+    "get": {
+      "operationId": "asset_file_api_platform_assets__identifier__file_get",
+      "responses": [
+        "200",
+        "422"
+      ]
+    }
+  },
+  "/api/platform/assets/{identifier}/rights": {
+    "post": {
+      "operationId": "rights_api_platform_assets__identifier__rights_post",
+      "responses": [
+        "201",
+        "422"
+      ]
+    },
+    "get": {
+      "operationId": "rights_history_api_platform_assets__identifier__rights_get",
+      "responses": [
+        "200",
+        "422"
+      ]
+    }
+  },
+  "/api/platform/rights/{identifier}/decision": {
+    "post": {
+      "operationId": "rights_decision_api_platform_rights__identifier__decision_post",
+      "responses": [
+        "200",
+        "422"
+      ]
+    }
+  },
+  "/api/platform/queue": {
+    "get": {
+      "operationId": "queue_api_platform_queue_get",
+      "responses": [
+        "200"
+      ]
+    },
+    "post": {
+      "operationId": "queue_create_api_platform_queue_post",
+      "responses": [
+        "201",
+        "422"
+      ]
+    }
+  },
+  "/api/platform/queue/control": {
+    "post": {
+      "operationId": "control_api_platform_queue_control_post",
+      "responses": [
+        "200",
+        "422"
+      ]
+    }
+  },
+  "/api/platform/queue/{identifier}": {
+    "post": {
+      "operationId": "queue_edit_api_platform_queue__identifier__post",
+      "responses": [
+        "200",
+        "422"
+      ]
+    }
+  },
+  "/api/platform/connections": {
+    "get": {
+      "operationId": "connections_api_platform_connections_get",
+      "responses": [
+        "200"
+      ]
+    }
+  },
+  "/api/platform/connections/{platform}/{action}": {
+    "post": {
+      "operationId": "connection_api_platform_connections__platform___action__post",
+      "responses": [
+        "200",
+        "422"
+      ]
+    }
+  },
+  "/api/platform/publications": {
+    "get": {
+      "operationId": "publications_api_platform_publications_get",
+      "responses": [
+        "200"
+      ]
+    },
+    "post": {
+      "operationId": "publication_create_api_platform_publications_post",
+      "responses": [
+        "201",
+        "422"
+      ]
+    }
+  },
+  "/api/platform/publications/{identifier}/action": {
+    "post": {
+      "operationId": "publication_action_api_platform_publications__identifier__action_post",
+      "responses": [
+        "200",
+        "422"
+      ]
+    }
+  },
+  "/api/platform/assets/{identifier}/metadata": {
+    "post": {
+      "operationId": "metadata_edit_api_platform_assets__identifier__metadata_post",
+      "responses": [
+        "200",
+        "422"
+      ]
+    }
+  },
+  "/api/platform/assets/{identifier}/source": {
+    "post": {
+      "operationId": "source_context_api_platform_assets__identifier__source_post",
+      "responses": [
+        "200",
+        "422"
+      ]
+    }
+  },
+  "/api/instagram/preparation": {
+    "get": {
+      "operationId": "status_api_instagram_preparation_get",
+      "responses": [
+        "200"
+      ]
+    }
+  },
+  "/api/instagram/publications/{identifier}/preflight": {
+    "get": {
+      "operationId": "publication_preflight_api_instagram_publications__identifier__preflight_get",
+      "responses": [
+        "200",
+        "422"
+      ]
+    }
+  },
+  "/api/instagram/connection": {
+    "get": {
+      "operationId": "status_api_instagram_connection_get",
+      "responses": [
+        "200"
+      ]
+    }
+  },
+  "/api/instagram/oauth/start": {
+    "post": {
+      "operationId": "start_api_instagram_oauth_start_post",
+      "responses": [
+        "200"
+      ]
+    }
+  },
+  "/api/instagram/mock/authorize": {
+    "get": {
+      "operationId": "mock_authorize_api_instagram_mock_authorize_get",
+      "responses": [
+        "200",
+        "422"
+      ]
+    }
+  },
+  "/api/instagram/oauth/callback": {
+    "get": {
+      "operationId": "callback_api_instagram_oauth_callback_get",
+      "responses": [
+        "200",
+        "422"
+      ]
+    }
+  },
+  "/api/instagram/refresh": {
+    "post": {
+      "operationId": "refresh_api_instagram_refresh_post",
+      "responses": [
+        "200"
+      ]
+    }
+  },
+  "/api/instagram/disconnect": {
+    "post": {
+      "operationId": "disconnect_api_instagram_disconnect_post",
+      "responses": [
+        "200"
+      ]
+    }
+  },
+  "/api/instagram/radar": {
+    "get": {
+      "operationId": "radar_api_instagram_radar_get",
+      "responses": [
+        "200"
+      ]
+    }
+  },
+  "/api/instagram/reels": {
+    "get": {
+      "operationId": "history_api_instagram_reels_get",
+      "responses": [
+        "200"
+      ]
+    },
+    "post": {
+      "operationId": "prepare_api_instagram_reels_post",
+      "responses": [
+        "200",
+        "422"
+      ]
+    }
+  },
+  "/api/instagram/reels/{identifier}/action": {
+    "post": {
+      "operationId": "action_api_instagram_reels__identifier__action_post",
+      "responses": [
+        "200",
+        "422"
+      ]
+    }
+  },
+  "/api/instagram/assets/{identifier}/suggestions": {
+    "post": {
+      "operationId": "suggestions_api_instagram_assets__identifier__suggestions_post",
+      "responses": [
+        "200",
+        "422"
+      ]
+    }
+  },
+  "/api/production35/status": {
+    "get": {
+      "operationId": "status_api_production35_status_get",
+      "responses": [
+        "200"
+      ]
+    }
+  },
+  "/api/production35/scripts": {
+    "get": {
+      "operationId": "scripts_api_production35_scripts_get",
+      "responses": [
+        "200"
+      ]
+    },
+    "post": {
+      "operationId": "script_api_production35_scripts_post",
+      "responses": [
+        "201",
+        "422"
+      ]
+    }
+  },
+  "/api/production35/demos": {
+    "post": {
+      "operationId": "demo_api_production35_demos_post",
+      "responses": [
+        "202",
+        "422"
+      ]
+    }
+  },
+  "/api/production35/renders": {
+    "post": {
+      "operationId": "render_api_production35_renders_post",
+      "responses": [
+        "202",
+        "422"
+      ]
+    }
+  },
+  "/api/production35/jobs": {
+    "get": {
+      "operationId": "jobs_api_production35_jobs_get",
+      "responses": [
+        "200"
+      ]
+    }
+  },
+  "/api/production35/jobs/{identifier}/cancel": {
+    "post": {
+      "operationId": "cancel_api_production35_jobs__identifier__cancel_post",
+      "responses": [
+        "200",
+        "422"
+      ]
+    }
+  },
+  "/api/production35/jobs/{identifier}/recover": {
+    "post": {
+      "operationId": "recover_api_production35_jobs__identifier__recover_post",
+      "responses": [
+        "200",
+        "422"
+      ]
+    }
+  },
+  "/api/production35/jobs/{identifier}/preview": {
+    "get": {
+      "operationId": "preview_api_production35_jobs__identifier__preview_get",
+      "responses": [
+        "200",
+        "422"
+      ]
+    }
+  },
+  "/api/production35/jobs/{identifier}/review": {
+    "post": {
+      "operationId": "review_api_production35_jobs__identifier__review_post",
+      "responses": [
+        "200",
+        "422"
+      ]
+    }
+  },
+  "/api/editorial35/overview": {
+    "get": {
+      "operationId": "overview_api_editorial35_overview_get",
+      "responses": [
+        "200"
+      ]
+    }
+  },
+  "/api/editorial35/assets/{identifier}": {
+    "get": {
+      "operationId": "state_api_editorial35_assets__identifier__get",
+      "responses": [
+        "200",
+        "422"
+      ]
+    }
+  },
+  "/api/editorial35/assets/{identifier}/decision": {
+    "post": {
+      "operationId": "decision_api_editorial35_assets__identifier__decision_post",
+      "responses": [
+        "200",
+        "422"
+      ]
+    }
+  },
+  "/api/editorial35/assets/{identifier}/suggestions": {
+    "post": {
+      "operationId": "suggestions_api_editorial35_assets__identifier__suggestions_post",
+      "responses": [
+        "200",
+        "422"
+      ]
+    }
+  }
+}

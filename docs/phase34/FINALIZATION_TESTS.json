@@ -1,0 +1,38 @@
+{
+  "checked_at_utc": "2026-11-06T02:03:37.672549+00:00",
+  "backend": {
+    "passed": 233,
+    "skipped": 2,
+    "failed": 0,
+    "seconds": 70.02,
+    "skip_reason": "ffmpeg_unavailable_locally"
+  },
+  "sqlite_migrations": {
+    "passed": true,
+    "head": "008_instagram_editorial",
+    "tables": 44,
+    "preserved_settings": true,
+    "drift": false
+  },
+  "postgres_repeated": false,
+  "frontend_build_passed": true,
+  "vite_seconds": 4.5,
+  "playwright_full_attempt": {
+    "passed": 2,
+    "failed": 1,
+    "failing_test": "editorial.spec.ts",
+    "failure": "revision_3_not_visible_after_scene_regeneration"
+  },
+  "playwright_affected_retest": {
+    "passed": 1,
+    "seconds": 23.8,
+    "total_seconds": 52.7,
+    "root_cause_confirmed": false,
+    "code_modified": false
+  },
+  "local_hashes_matching": 173,
+  "remote_hashes_verified": false,
+  "aws_expired": true,
+  "production_changed": false,
+  "block2_started": false
+}

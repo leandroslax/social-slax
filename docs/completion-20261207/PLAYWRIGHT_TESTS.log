@@ -1,0 +1,47 @@
+[1A[2K[2m[WebServer] [22mINFO:     Started server process [60459]
+
+[1A[2K[2m[WebServer] [22mINFO:     Waiting for application startup.
+
+[1A[2K[2m[WebServer] [22mINFO:     Application startup complete.
+
+[1A[2K[2m[WebServer] [22mINFO:     Uvicorn running on http://127.0.0.1:18120 (Press CTRL+C to quit)
+
+[1A[2K[2m[WebServer] [22m(node:60497) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[2m[WebServer] [22m(Use `node --trace-warnings ...` to show where the warning was created)
+
+
+Running 24 tests using 1 worker
+
+[1A[2K(node:60499) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+
+[1A[2K(node:60499) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+
+[1A[2K[1/24] tests/alibaba-completion.spec.ts:105:1 › Alibaba escolhido para conversa, equipe e novo vídeo; propostas escapadas e não aplicadas
+[1A[2K[2/24] tests/alibaba-completion.spec.ts:157:1 › saldo esgotado bloqueia engine escolhido sem trocar para outro provedor
+[1A[2K[3/24] tests/alibaba-completion.spec.ts:189:1 › Alibaba indisponível não escolhe OpenCode disponível automaticamente
+[1A[2K[4/24] tests/editorial.spec.ts:2:1 › primeiro acesso, pauta, aprovação, configurações e sessão
+[1A[2K[5/24] tests/frontend-completion.spec.ts:51:1 › Qwen indisponível mantém roteiro manual; pauta importa só campos sem salvar
+[1A[2K[6/24] tests/frontend-completion.spec.ts:109:35 › polling conclui e exportação real oferece download
+[1A[2K[7/24] tests/frontend-completion.spec.ts:109:35 › polling conclui e exportação simulada é identificada
+[1A[2K[8/24] tests/frontend-completion.spec.ts:185:1 › pauta409 preserva edição e erros422 descrevem campos sem ecoar entradas
+[1A[2K[9/24] tests/frontend-completion.spec.ts:239:1 › upload traduz erro controlado de mídia sem expor o payload
+[1A[2K[10/24] tests/instagram34.spec.ts:2:1 › Instagram simulado, fila local e estados mobile sem envio externo
+[1A[2K[11/24] tests/login-visual.spec.ts:2:1 › login com arte fornecida: desktop e mobile sem sobreposição
+[1A[2K[12/24] tests/platform.spec.ts:2:1 › plataforma privada: terceiros, direitos, custos e publicação bloqueada
+[1A[2K[13/24] tests/production35.spec.ts:2:1 › motor35: limites, autorização local e apresentação desktop/mobile
+[1A[2K[14/24] tests/rights35.spec.ts:2:1 › direitos vinculados: revisão humana, revogação e origem preservada
+[1A[2K[15/24] tests/zz_automation37.spec.ts:2:1 › automação38: criar, revisar, rejeitar, pausar e regenerar desktop/mobile
+[1A[2K[16/24] tests/zzz_social40.spec.ts:2:1 › redes sociais 4.0: conexão simulada, publicação mock e desconexão
+[1A[2K[17/24] tests/zzzz_youtube46.spec.ts:2:1 › R4DAR / YouTube: conexão simulada, preparo e envio mock
+[1A[2K[18/24] tests/zzzzz_viral47.spec.ts:2:1 › radar de virais: dataset MOCK, score, recomendações e bloqueio de direitos
+[1A[2K[19/24] tests/zzzzzz_reshare48.spec.ts:4:1 › recompartilhamento: importar, adaptar 9:16, aprovar e exportar
+[1A[2K[20/24] tests/zzzzzzz_accounts18.spec.ts:2:1 › ambientes: seleção, convite, permissões e responsividade (contratos simulados)
+[1A[2K[21/24] tests/zzzzzzzz_professional.spec.ts:4:1 › evolução profissional: assunto, YouTube bloqueado, marca, SRT, cortes e mobile
+[1A[2K[22/24] tests/zzzzzzzzz_editorchat.spec.ts:2:1 › editor conversacional: proposta, comparação, aplicação explícita, histórico e mobile
+[1A[2K[23/24] tests/zzzzzzzzzz_videochat.spec.ts:2:1 › novo vídeo pela conversa: links bloqueados, trecho, roteiro, cenas e revisão
+[1A[2K[24/24] tests/zzzzzzzzzzz_editor_agents.spec.ts:2:1 › equipe editorial: contratos MOCK sequenciais sem aplicação automática
+[1A[2K  24 passed (1.5m)

@@ -1,0 +1,1398 @@
+{
+  "total_passed": 272,
+  "total_cases": 272,
+  "suites": {
+    "tests.test_audiovisual": [
+      {
+        "name": "test_plan_reuses_script_and_versions_without_altering_legacy",
+        "seconds": "1.123",
+        "passed": true
+      },
+      {
+        "name": "test_mock_pipeline_is_explicit_and_does_not_make_media",
+        "seconds": "0.378",
+        "passed": true
+      },
+      {
+        "name": "test_quality_blocks_text_only_and_unverified_sources",
+        "seconds": "0.352",
+        "passed": true
+      },
+      {
+        "name": "test_provider_fallback_retries_and_hard_phase_gate",
+        "seconds": "0.162",
+        "passed": true
+      },
+      {
+        "name": "test_budget_and_unverified_cost_scenarios",
+        "seconds": "0.161",
+        "passed": true
+      },
+      {
+        "name": "test_durable_mock_job_and_idempotency",
+        "seconds": "0.379",
+        "passed": true
+      },
+      {
+        "name": "test_auth_rbac_csrf_and_stale_plan",
+        "seconds": "0.351",
+        "passed": true
+      },
+      {
+        "name": "test_scene_contract_rejects_invalid_hook_and_voice",
+        "seconds": "0.486",
+        "passed": true
+      },
+      {
+        "name": "test_provider_exception_is_sanitized",
+        "seconds": "0.086",
+        "passed": true
+      },
+      {
+        "name": "test_queue_failure_is_visible_without_changing_legacy",
+        "seconds": "0.326",
+        "passed": true
+      },
+      {
+        "name": "test_modes_and_resolution_are_declarative",
+        "seconds": "0.418",
+        "passed": true
+      },
+      {
+        "name": "test_scene_regeneration_is_versioned_without_real_generation",
+        "seconds": "0.339",
+        "passed": true
+      },
+      {
+        "name": "test_interrupted_run_expires_and_can_be_requested_again",
+        "seconds": "0.490",
+        "passed": true
+      },
+      {
+        "name": "test_environment_cannot_enable_real_calls",
+        "seconds": "0.701",
+        "passed": true
+      },
+      {
+        "name": "test_media_reference_and_rights_cannot_be_forged",
+        "seconds": "0.325",
+        "passed": true
+      },
+      {
+        "name": "test_orphan_cleanup_preserves_plans_and_can_recover",
+        "seconds": "0.554",
+        "passed": true
+      }
+    ],
+    "tests.test_editorial34": [
+      {
+        "name": "test_daily_limit_idempotency_and_cost_gate",
+        "seconds": "0.309",
+        "passed": true
+      },
+      {
+        "name": "test_single_lease_and_expiration_recovery",
+        "seconds": "0.310",
+        "passed": true
+      },
+      {
+        "name": "test_pause_cancel_resume_and_stale_worker",
+        "seconds": "0.350",
+        "passed": true
+      },
+      {
+        "name": "test_schedule_reorder_and_global_pause",
+        "seconds": "0.294",
+        "passed": true
+      },
+      {
+        "name": "test_disabled_in_production_and_authorization",
+        "seconds": "0.265",
+        "passed": true
+      },
+      {
+        "name": "test_auto_prioritize_diversifies_without_hiding_politics",
+        "seconds": "0.362",
+        "passed": true
+      }
+    ],
+    "tests.test_editorial_engines": [
+      {
+        "name": "test_all_templates_styles_and_configured_counts",
+        "seconds": "0.247",
+        "passed": true
+      },
+      {
+        "name": "test_template_engine_preserves_narration_and_evidence",
+        "seconds": "0.384",
+        "passed": true
+      },
+      {
+        "name": "test_retention_explains_score_and_penalizes_repetition",
+        "seconds": "0.266",
+        "passed": true
+      },
+      {
+        "name": "test_journalism_numbers_opinions_staleness_contradictions",
+        "seconds": "0.271",
+        "passed": true
+      },
+      {
+        "name": "test_memory_recognizes_repeat_related_and_changed_evidence",
+        "seconds": "0.516",
+        "passed": true
+      },
+      {
+        "name": "test_simulated_budget_reserve_idempotence_and_cancel_release",
+        "seconds": "0.462",
+        "passed": true
+      },
+      {
+        "name": "test_reconciliation_is_atomic_idempotent_and_bounds_consumption",
+        "seconds": "0.491",
+        "passed": true
+      },
+      {
+        "name": "test_cancel_during_work_never_overwrites_terminal_state",
+        "seconds": "0.861",
+        "passed": true
+      },
+      {
+        "name": "test_trace_observability_and_explicit_editorial_review",
+        "seconds": "0.534",
+        "passed": true
+      },
+      {
+        "name": "test_provider_selection_uses_observed_capacity_and_latency",
+        "seconds": "0.195",
+        "passed": true
+      },
+      {
+        "name": "test_qwen_disabled_and_mock_injection_contract",
+        "seconds": "0.295",
+        "passed": true
+      },
+      {
+        "name": "test_qwen_invalid_output_opens_circuit_without_leaking",
+        "seconds": "0.170",
+        "passed": true
+      },
+      {
+        "name": "test_future_metrics_link_and_no_invented_defaults",
+        "seconds": "0.344",
+        "passed": true
+      },
+      {
+        "name": "test_failure_trace_preserves_stage_without_exception_payload",
+        "seconds": "0.388",
+        "passed": true
+      },
+      {
+        "name": "test_qwen_rejects_unknown_evidence_and_caps_context",
+        "seconds": "0.138",
+        "passed": true
+      },
+      {
+        "name": "test_journalism_flags_possible_numeric_conflict_without_truth_verdict",
+        "seconds": "0.444",
+        "passed": true
+      },
+      {
+        "name": "test_editorial_ready_is_explicit_does_not_approve_video_and_respects_rbac",
+        "seconds": "0.618",
+        "passed": true
+      }
+    ],
+    "tests.test_editorial_selection": [
+      {
+        "name": "test_top_one_preserved_with_no_hidden_or_rescored_items",
+        "seconds": "0.137",
+        "passed": true
+      },
+      {
+        "name": "test_topic_cues_are_not_partisan_preferences[Deputados debatem elei\\xe7\\xf5es no Congresso Nacional-Pol\\xedtica]",
+        "seconds": "0.117",
+        "passed": true
+      },
+      {
+        "name": "test_topic_cues_are_not_partisan_preferences[Campeonato de futebol tem nova rodada-Futebol]",
+        "seconds": "0.076",
+        "passed": true
+      },
+      {
+        "name": "test_topic_cues_are_not_partisan_preferences[Atletas de skate chegam a Florian\\xf3polis-Skate]",
+        "seconds": "0.122",
+        "passed": true
+      },
+      {
+        "name": "test_topic_cues_are_not_partisan_preferences[UFSC apresenta concerto da orquestra-Cultura]",
+        "seconds": "0.178",
+        "passed": true
+      },
+      {
+        "name": "test_topic_cues_are_not_partisan_preferences[Governo amplia atendimento no hospital municipal-Sa\\xfade]",
+        "seconds": "0.096",
+        "passed": true
+      },
+      {
+        "name": "test_topic_cues_are_not_partisan_preferences[Pesquisa cient\\xedfica apresenta resultados-Ci\\xeancia]",
+        "seconds": "0.109",
+        "passed": true
+      },
+      {
+        "name": "test_diversity_api_and_category_filter_preserve_history",
+        "seconds": "0.657",
+        "passed": true
+      },
+      {
+        "name": "test_only_one_category_falls_back_without_inventing_news",
+        "seconds": "0.137",
+        "passed": true
+      }
+    ],
+    "tests.test_foundation": [
+      {
+        "name": "test_authentication_and_single_use_bootstrap",
+        "seconds": "1.164",
+        "passed": true
+      },
+      {
+        "name": "test_csrf_and_unauthenticated_access",
+        "seconds": "0.343",
+        "passed": true
+      },
+      {
+        "name": "test_editorial_workflow_and_stale_update",
+        "seconds": "0.543",
+        "passed": true
+      },
+      {
+        "name": "test_sources_are_required_and_urls_validated",
+        "seconds": "0.265",
+        "passed": true
+      },
+      {
+        "name": "test_rbac",
+        "seconds": "0.539",
+        "passed": true
+      },
+      {
+        "name": "test_password_change_revokes_other_sessions",
+        "seconds": "0.279",
+        "passed": true
+      },
+      {
+        "name": "test_rate_limit_and_fail_closed",
+        "seconds": "0.725",
+        "passed": true
+      },
+      {
+        "name": "test_expired_sessions",
+        "seconds": "0.120",
+        "passed": true
+      },
+      {
+        "name": "test_production_cookie_flags",
+        "seconds": "0.157",
+        "passed": true
+      },
+      {
+        "name": "test_settings_and_paid_automation_locked",
+        "seconds": "0.132",
+        "passed": true
+      }
+    ],
+    "tests.test_generation32": [
+      {
+        "name": "test_four_durations_storyboards[15]",
+        "seconds": "0.590",
+        "passed": true
+      },
+      {
+        "name": "test_four_durations_storyboards[30]",
+        "seconds": "0.165",
+        "passed": true
+      },
+      {
+        "name": "test_four_durations_storyboards[45]",
+        "seconds": "0.178",
+        "passed": true
+      },
+      {
+        "name": "test_four_durations_storyboards[60]",
+        "seconds": "0.418",
+        "passed": true
+      },
+      {
+        "name": "test_documented_provider_status_no_fabricated_availability",
+        "seconds": "0.198",
+        "passed": true
+      },
+      {
+        "name": "test_live_transports_always_blocked[openai-image-image]",
+        "seconds": "0.101",
+        "passed": true
+      },
+      {
+        "name": "test_live_transports_always_blocked[openai-voice-voice]",
+        "seconds": "0.079",
+        "passed": true
+      },
+      {
+        "name": "test_live_transports_always_blocked[runway-video-video]",
+        "seconds": "0.069",
+        "passed": true
+      },
+      {
+        "name": "test_live_transports_always_blocked[elevenlabs-voice-voice]",
+        "seconds": "0.110",
+        "passed": true
+      },
+      {
+        "name": "test_openai_image_and_voice_http_codecs_mocked",
+        "seconds": "0.255",
+        "passed": true
+      },
+      {
+        "name": "test_runway_async_poll_backoff_cancel_and_untrusted_url",
+        "seconds": "0.258",
+        "passed": true
+      },
+      {
+        "name": "test_submission_timeout_not_retried_and_circuit_opens",
+        "seconds": "0.152",
+        "passed": true
+      },
+      {
+        "name": "test_elevenlabs_alignment_and_invalid_timing",
+        "seconds": "0.092",
+        "passed": true
+      },
+      {
+        "name": "test_mock_generation_requires_human_consent_and_is_idempotent",
+        "seconds": "1.699",
+        "passed": true
+      },
+      {
+        "name": "test_scene_cache_reuses_unchanged_scenes_across_revisions",
+        "seconds": "1.742",
+        "passed": true
+      },
+      {
+        "name": "test_generation_cancellation_prevents_work_and_releases_budget",
+        "seconds": "0.705",
+        "passed": true
+      },
+      {
+        "name": "test_monthly_budget_atomic_reconcile_and_zero_guard",
+        "seconds": "0.196",
+        "passed": true
+      },
+      {
+        "name": "test_local_renderer_gate_and_file_path_rights_checks",
+        "seconds": "0.124",
+        "passed": true
+      },
+      {
+        "name": "test_caption_timing_sanitizes_ass_and_fits_scene",
+        "seconds": "0.154",
+        "passed": true
+      },
+      {
+        "name": "test_local_endpoints_cannot_enable_paid_calls_or_fake_consent",
+        "seconds": "0.151",
+        "passed": true
+      },
+      {
+        "name": "test_invalid_provider_json_is_sanitized",
+        "seconds": "0.080",
+        "passed": true
+      },
+      {
+        "name": "test_new_consent_endpoints_preserve_reader_permissions",
+        "seconds": "0.140",
+        "passed": true
+      },
+      {
+        "name": "test_production_environment_never_renders_fixture_even_when_flag_true",
+        "seconds": "0.145",
+        "passed": true
+      },
+      {
+        "name": "test_cancellation_terminates_only_the_owned_render_process",
+        "seconds": "0.607",
+        "passed": true
+      },
+      {
+        "name": "test_generation_recovers_completed_scene_after_failure",
+        "seconds": "0.224",
+        "passed": true
+      }
+    ],
+    "tests.test_instagram34": [
+      {
+        "name": "test_preparation_reports_owner_context_not_verified_account",
+        "seconds": "0.142",
+        "passed": true
+      },
+      {
+        "name": "test_no_network_even_if_credentials_or_flags_appear",
+        "seconds": "0.150",
+        "passed": true
+      },
+      {
+        "name": "test_instagram_is_only_initial_integration_without_erasing_other_networks",
+        "seconds": "0.118",
+        "passed": true
+      },
+      {
+        "name": "test_preflight_never_grants_external_execution",
+        "seconds": "0.184",
+        "passed": true
+      },
+      {
+        "name": "test_stale_approval_and_rights_block_preflight",
+        "seconds": "0.126",
+        "passed": true
+      },
+      {
+        "name": "test_unknown_or_outside_local_media_profile_is_not_ready[None]",
+        "seconds": "0.124",
+        "passed": true
+      },
+      {
+        "name": "test_unknown_or_outside_local_media_profile_is_not_ready[True]",
+        "seconds": "0.128",
+        "passed": true
+      },
+      {
+        "name": "test_unknown_or_outside_local_media_profile_is_not_ready[2]",
+        "seconds": "0.127",
+        "passed": true
+      },
+      {
+        "name": "test_unknown_or_outside_local_media_profile_is_not_ready[61]",
+        "seconds": "0.139",
+        "passed": true
+      },
+      {
+        "name": "test_other_platform_not_promoted_to_instagram",
+        "seconds": "0.133",
+        "passed": true
+      },
+      {
+        "name": "test_authentication_and_callback_remain_blocked",
+        "seconds": "0.242",
+        "passed": true
+      },
+      {
+        "name": "test_minimum_permission_proposal_does_not_request_messages",
+        "seconds": "0.255",
+        "passed": true
+      }
+    ],
+    "tests.test_instagram_technical34": [
+      {
+        "name": "test_vault_authenticated_binding_rotation_and_key_permissions",
+        "seconds": "0.522",
+        "passed": true
+      },
+      {
+        "name": "test_real_transport_and_production_mock_blocked",
+        "seconds": "0.855",
+        "passed": true
+      },
+      {
+        "name": "test_oauth_state_cookie_replay_csrf_and_secret_absence",
+        "seconds": "0.166",
+        "passed": true
+      },
+      {
+        "name": "test_oauth_failures[expired_state]",
+        "seconds": "0.117",
+        "passed": true
+      },
+      {
+        "name": "test_oauth_failures[missing_cookie]",
+        "seconds": "0.109",
+        "passed": true
+      },
+      {
+        "name": "test_oauth_failures[expired_session]",
+        "seconds": "0.113",
+        "passed": true
+      },
+      {
+        "name": "test_oauth_failures[inactive_user]",
+        "seconds": "0.141",
+        "passed": true
+      },
+      {
+        "name": "test_oauth_failures[denied]",
+        "seconds": "0.120",
+        "passed": true
+      },
+      {
+        "name": "test_refresh_expiration_and_disconnect",
+        "seconds": "0.180",
+        "passed": true
+      },
+      {
+        "name": "test_meta_errors_redacted_and_no_retry[401-body0-authentication_failed]",
+        "seconds": "0.097",
+        "passed": true
+      },
+      {
+        "name": "test_meta_errors_redacted_and_no_retry[403-body1-permissions_denied]",
+        "seconds": "0.097",
+        "passed": true
+      },
+      {
+        "name": "test_meta_errors_redacted_and_no_retry[429-body2-rate_limited]",
+        "seconds": "0.098",
+        "passed": true
+      },
+      {
+        "name": "test_meta_errors_redacted_and_no_retry[503-body3-provider_rejected]",
+        "seconds": "0.136",
+        "passed": true
+      },
+      {
+        "name": "test_contract_methods_scopes_and_paths",
+        "seconds": "0.154",
+        "passed": true
+      },
+      {
+        "name": "test_bad_token_contract_rejected[body0]",
+        "seconds": "0.111",
+        "passed": true
+      },
+      {
+        "name": "test_bad_token_contract_rejected[body1]",
+        "seconds": "0.143",
+        "passed": true
+      },
+      {
+        "name": "test_bad_token_contract_rejected[body2]",
+        "seconds": "0.133",
+        "passed": true
+      },
+      {
+        "name": "test_bad_token_contract_rejected[body3]",
+        "seconds": "0.133",
+        "passed": true
+      },
+      {
+        "name": "test_reels_complete_mock_idempotent_explicit_and_rights_recheck",
+        "seconds": "0.244",
+        "passed": true
+      },
+      {
+        "name": "test_reels_preconditions[unapproved]",
+        "seconds": "0.175",
+        "passed": true
+      },
+      {
+        "name": "test_reels_preconditions[altered_file]",
+        "seconds": "0.167",
+        "passed": true
+      },
+      {
+        "name": "test_reels_preconditions[expired_rights]",
+        "seconds": "0.186",
+        "passed": true
+      },
+      {
+        "name": "test_reels_preconditions[changed_caption]",
+        "seconds": "0.180",
+        "passed": true
+      },
+      {
+        "name": "test_reels_preconditions[bad_audio]",
+        "seconds": "0.162",
+        "passed": true
+      },
+      {
+        "name": "test_reels_preconditions[oversize_caption]",
+        "seconds": "0.144",
+        "passed": true
+      },
+      {
+        "name": "test_reels_preconditions[changed_account]",
+        "seconds": "0.170",
+        "passed": true
+      },
+      {
+        "name": "test_reels_preconditions[bad_proof]",
+        "seconds": "0.170",
+        "passed": true
+      },
+      {
+        "name": "test_reel_uncertain_post_not_retried",
+        "seconds": "0.200",
+        "passed": true
+      },
+      {
+        "name": "test_callback_and_publication_roles",
+        "seconds": "0.197",
+        "passed": true
+      },
+      {
+        "name": "test_new_start_invalidates_old_state_and_disconnect_pending_flow",
+        "seconds": "0.178",
+        "passed": true
+      },
+      {
+        "name": "test_refresh_auth_failure_invalidates_credential",
+        "seconds": "0.185",
+        "passed": true
+      },
+      {
+        "name": "test_mock_suggestions_do_not_edit_or_spend",
+        "seconds": "0.191",
+        "passed": true
+      },
+      {
+        "name": "test_reel_cancel_and_file_probe_error",
+        "seconds": "0.213",
+        "passed": true
+      },
+      {
+        "name": "test_real_synthetic_upload_probe_preview_and_reel_contract[mp4]",
+        "seconds": "3.622",
+        "passed": true
+      },
+      {
+        "name": "test_real_synthetic_upload_probe_preview_and_reel_contract[mov]",
+        "seconds": "1.326",
+        "passed": true
+      },
+      {
+        "name": "test_permission_revocation_rechecked_before_reel",
+        "seconds": "0.238",
+        "passed": true
+      },
+      {
+        "name": "test_oauth_disconnect_during_provider_call_cannot_reconnect",
+        "seconds": "0.261",
+        "passed": true
+      },
+      {
+        "name": "test_role_revoked_during_callback_does_not_store_token",
+        "seconds": "0.185",
+        "passed": true
+      }
+    ],
+    "tests.test_intelligence": [
+      {
+        "name": "test_rss_atom_dates_and_html",
+        "seconds": "0.081",
+        "passed": true
+      },
+      {
+        "name": "test_ssrf_url_rejected[http://example.com/feed]",
+        "seconds": "0.091",
+        "passed": true
+      },
+      {
+        "name": "test_ssrf_url_rejected[https://127.0.0.1/x]",
+        "seconds": "0.082",
+        "passed": true
+      },
+      {
+        "name": "test_ssrf_url_rejected[https://[::1]/x]",
+        "seconds": "0.072",
+        "passed": true
+      },
+      {
+        "name": "test_ssrf_url_rejected[https://169.254.169.254/latest/meta-data]",
+        "seconds": "0.067",
+        "passed": true
+      },
+      {
+        "name": "test_ssrf_url_rejected[https://user:password@example.com/rss]",
+        "seconds": "0.064",
+        "passed": true
+      },
+      {
+        "name": "test_ssrf_url_rejected[https://example.com:8080/rss]",
+        "seconds": "0.080",
+        "passed": true
+      },
+      {
+        "name": "test_ssrf_url_rejected[https://service.local/rss]",
+        "seconds": "0.079",
+        "passed": true
+      },
+      {
+        "name": "test_ssrf_url_rejected[https://localhost/rss]",
+        "seconds": "0.064",
+        "passed": true
+      },
+      {
+        "name": "test_ssrf_url_rejected[https://example.com/feed#fragment]",
+        "seconds": "0.063",
+        "passed": true
+      },
+      {
+        "name": "test_private_dns_rejected[127.0.0.1]",
+        "seconds": "0.069",
+        "passed": true
+      },
+      {
+        "name": "test_private_dns_rejected[10.0.0.1]",
+        "seconds": "0.078",
+        "passed": true
+      },
+      {
+        "name": "test_private_dns_rejected[169.254.169.254]",
+        "seconds": "0.082",
+        "passed": true
+      },
+      {
+        "name": "test_private_dns_rejected[172.16.0.1]",
+        "seconds": "0.069",
+        "passed": true
+      },
+      {
+        "name": "test_private_dns_rejected[192.168.1.1]",
+        "seconds": "0.080",
+        "passed": true
+      },
+      {
+        "name": "test_private_dns_rejected[::1]",
+        "seconds": "0.069",
+        "passed": true
+      },
+      {
+        "name": "test_private_dns_rejected[::ffff:127.0.0.1]",
+        "seconds": "0.077",
+        "passed": true
+      },
+      {
+        "name": "test_dns_pinning",
+        "seconds": "0.116",
+        "passed": true
+      },
+      {
+        "name": "test_redirect_and_body_limits",
+        "seconds": "0.074",
+        "passed": true
+      },
+      {
+        "name": "test_xml_entities_rejected",
+        "seconds": "0.081",
+        "passed": true
+      },
+      {
+        "name": "test_deduplication_and_ranking",
+        "seconds": "0.190",
+        "passed": true
+      },
+      {
+        "name": "test_verification_and_stale_evidence",
+        "seconds": "0.238",
+        "passed": true
+      },
+      {
+        "name": "test_numeric_inconsistency_and_copies",
+        "seconds": "0.196",
+        "passed": true
+      },
+      {
+        "name": "test_conversion_preserves_human_approval",
+        "seconds": "0.154",
+        "passed": true
+      },
+      {
+        "name": "test_collection_and_robots_failure",
+        "seconds": "0.185",
+        "passed": true
+      },
+      {
+        "name": "test_qwen_contract_failure_and_timeout",
+        "seconds": "0.161",
+        "passed": true
+      },
+      {
+        "name": "test_analysis_metrics_cache_and_invalid_output",
+        "seconds": "0.220",
+        "passed": true
+      },
+      {
+        "name": "test_radar_rbac_and_inputs",
+        "seconds": "0.518",
+        "passed": true
+      },
+      {
+        "name": "test_missing_dates_have_no_freshness",
+        "seconds": "0.267",
+        "passed": true
+      },
+      {
+        "name": "test_host_resource_guard",
+        "seconds": "0.245",
+        "passed": true
+      },
+      {
+        "name": "test_jobs_expire_before_retry_and_timestamps",
+        "seconds": "0.365",
+        "passed": true
+      },
+      {
+        "name": "test_periodic_collection_configuration",
+        "seconds": "0.679",
+        "passed": true
+      }
+    ],
+    "tests.test_panel_rights35": [
+      {
+        "name": "test_evidence_checkbox_and_full_review",
+        "seconds": "0.920",
+        "passed": true
+      },
+      {
+        "name": "test_changes_invalidate_bound_authorization[identity]",
+        "seconds": "0.169",
+        "passed": true
+      },
+      {
+        "name": "test_changes_invalidate_bound_authorization[proof]",
+        "seconds": "0.171",
+        "passed": true
+      },
+      {
+        "name": "test_changes_invalidate_bound_authorization[scope]",
+        "seconds": "0.239",
+        "passed": true
+      },
+      {
+        "name": "test_review_never_implies_ownership_and_metrics_stay_unavailable",
+        "seconds": "0.214",
+        "passed": true
+      },
+      {
+        "name": "test_proof_does_not_have_video_lifecycle",
+        "seconds": "0.130",
+        "passed": true
+      },
+      {
+        "name": "test_source_update_preserves_origin_and_rejects_internal_url",
+        "seconds": "0.175",
+        "passed": true
+      },
+      {
+        "name": "test_only_admin_can_approve_content[viewer]",
+        "seconds": "0.169",
+        "passed": true
+      },
+      {
+        "name": "test_only_admin_can_approve_content[editor]",
+        "seconds": "0.175",
+        "passed": true
+      }
+    ],
+    "tests.test_platform33": [
+      {
+        "name": "test_official_connection_status_is_never_fake",
+        "seconds": "0.221",
+        "passed": true
+      },
+      {
+        "name": "test_external_url_validation[http://127.0.0.1/video]",
+        "seconds": "0.354",
+        "passed": true
+      },
+      {
+        "name": "test_external_url_validation[https://youtube.com.evil.example/video]",
+        "seconds": "0.124",
+        "passed": true
+      },
+      {
+        "name": "test_external_url_validation[https://www.youtube.com/watch?token=secret]",
+        "seconds": "0.138",
+        "passed": true
+      },
+      {
+        "name": "test_external_url_validation[https://u:p@www.youtube.com/path]",
+        "seconds": "0.139",
+        "passed": true
+      },
+      {
+        "name": "test_third_party_identity_null_metrics_and_dedup",
+        "seconds": "0.154",
+        "passed": true
+      },
+      {
+        "name": "test_upload_rejects_non_media_and_cleans_temp[<script>alert(1)</script>]",
+        "seconds": "0.129",
+        "passed": true
+      },
+      {
+        "name": "test_upload_rejects_non_media_and_cleans_temp[MZ-not-a-video]",
+        "seconds": "0.125",
+        "passed": true
+      },
+      {
+        "name": "test_upload_rejects_non_media_and_cleans_temp[]",
+        "seconds": "0.109",
+        "passed": true
+      },
+      {
+        "name": "test_upload_rejects_non_media_and_cleans_temp[PKfakezip]",
+        "seconds": "0.109",
+        "passed": true
+      },
+      {
+        "name": "test_upload_requires_origin_and_permissions",
+        "seconds": "0.219",
+        "passed": true
+      },
+      {
+        "name": "test_proof_is_private_attachment_and_hash_checked",
+        "seconds": "0.128",
+        "passed": true
+      },
+      {
+        "name": "test_keyword_does_not_validate_rights_and_revocation_is_effective",
+        "seconds": "0.130",
+        "passed": true
+      },
+      {
+        "name": "test_expired_rights_do_not_authorize_use",
+        "seconds": "0.127",
+        "passed": true
+      },
+      {
+        "name": "test_metrics_growth_uses_two_real_observations_and_marks_manual",
+        "seconds": "0.115",
+        "passed": true
+      },
+      {
+        "name": "test_publication_workflow_requires_rights_and_never_sends",
+        "seconds": "0.153",
+        "passed": true
+      },
+      {
+        "name": "test_profiles_remain_disabled_without_api_credentials",
+        "seconds": "0.122",
+        "passed": true
+      },
+      {
+        "name": "test_national_taxonomy_and_region_detection",
+        "seconds": "0.105",
+        "passed": true
+      },
+      {
+        "name": "test_youtube_watch_query_is_supported_without_tracking",
+        "seconds": "0.121",
+        "passed": true
+      }
+    ],
+    "tests.test_production35": [
+      {
+        "name": "test_tones_grounded_script_and_versions[informativo]",
+        "seconds": "0.160",
+        "passed": true
+      },
+      {
+        "name": "test_tones_grounded_script_and_versions[investigativo]",
+        "seconds": "0.155",
+        "passed": true
+      },
+      {
+        "name": "test_tones_grounded_script_and_versions[explicativo]",
+        "seconds": "0.144",
+        "passed": true
+      },
+      {
+        "name": "test_tones_grounded_script_and_versions[entretenimento]",
+        "seconds": "0.191",
+        "passed": true
+      },
+      {
+        "name": "test_types_are_attributed_not_asserted_as_fact[allegation]",
+        "seconds": "0.123",
+        "passed": true
+      },
+      {
+        "name": "test_types_are_attributed_not_asserted_as_fact[opinion]",
+        "seconds": "0.090",
+        "passed": true
+      },
+      {
+        "name": "test_unknown_speculative_or_quoted_fact_rejected[Invented quote outside any excerpt.]",
+        "seconds": "0.117",
+        "passed": true
+      },
+      {
+        "name": "test_unknown_speculative_or_quoted_fact_rejected[A fonte alega que o resultado ainda depende de revis\\xe3o.]",
+        "seconds": "0.105",
+        "passed": true
+      },
+      {
+        "name": "test_unknown_speculative_or_quoted_fact_rejected[O autor disse \"uma frase\".]",
+        "seconds": "0.132",
+        "passed": true
+      },
+      {
+        "name": "test_qwen_invalid_ids_or_generated_text_rejected[body0]",
+        "seconds": "0.160",
+        "passed": true
+      },
+      {
+        "name": "test_qwen_invalid_ids_or_generated_text_rejected[body1]",
+        "seconds": "0.168",
+        "passed": true
+      },
+      {
+        "name": "test_qwen_invalid_ids_or_generated_text_rejected[body2]",
+        "seconds": "0.134",
+        "passed": true
+      },
+      {
+        "name": "test_qwen_invalid_ids_or_generated_text_rejected[body3]",
+        "seconds": "0.139",
+        "passed": true
+      },
+      {
+        "name": "test_qwen_mock_contract_timeout_and_real_gate",
+        "seconds": "0.324",
+        "passed": true
+      },
+      {
+        "name": "test_paid_provider_cannot_be_enabled_by_flag[openai]",
+        "seconds": "0.074",
+        "passed": true
+      },
+      {
+        "name": "test_paid_provider_cannot_be_enabled_by_flag[image-generation]",
+        "seconds": "0.071",
+        "passed": true
+      },
+      {
+        "name": "test_paid_provider_cannot_be_enabled_by_flag[video-generation]",
+        "seconds": "0.068",
+        "passed": true
+      },
+      {
+        "name": "test_permission_csrf_environment_and_explicit_tts",
+        "seconds": "0.175",
+        "passed": true
+      },
+      {
+        "name": "test_idempotency_claim_once_cancel_and_recovery",
+        "seconds": "0.222",
+        "passed": true
+      },
+      {
+        "name": "test_preview_integrity_human_review_and_no_auto_approval",
+        "seconds": "0.166",
+        "passed": true
+      },
+      {
+        "name": "test_failure_redacted_and_retry_has_cap",
+        "seconds": "0.151",
+        "passed": true
+      },
+      {
+        "name": "test_caption_cues_within_measured_speech_and_authorization",
+        "seconds": "0.076",
+        "passed": true
+      },
+      {
+        "name": "test_invalid_media_file_and_path_never_accepted",
+        "seconds": "0.180",
+        "passed": true
+      },
+      {
+        "name": "test_child_cancel_and_timeout_kill_own_process",
+        "seconds": "0.625",
+        "passed": true
+      },
+      {
+        "name": "test_sqlite_concurrent_admission_unique_key",
+        "seconds": "0.199",
+        "passed": true
+      },
+      {
+        "name": "test_expired_lease_fenced_before_reclaim",
+        "seconds": "0.126",
+        "passed": true
+      },
+      {
+        "name": "test_automatic_recovery_is_bounded_and_gated",
+        "seconds": "0.131",
+        "passed": true
+      },
+      {
+        "name": "test_revoked_actor_cannot_start_render",
+        "seconds": "0.146",
+        "passed": true
+      }
+    ],
+    "tests.test_professional33": [
+      {
+        "name": "test_default_gates_and_authentication",
+        "seconds": "0.151",
+        "passed": true
+      },
+      {
+        "name": "test_real_client_cannot_call_network_when_disabled",
+        "seconds": "0.071",
+        "passed": true
+      },
+      {
+        "name": "test_credential_files_private_no_symlinks",
+        "seconds": "0.071",
+        "passed": true
+      },
+      {
+        "name": "test_submit_replay_exactly_one_post_and_conflict",
+        "seconds": "0.341",
+        "passed": true
+      },
+      {
+        "name": "test_timeout_never_reposts_and_preserves_reservation",
+        "seconds": "0.190",
+        "passed": true
+      },
+      {
+        "name": "test_post_failures_are_not_automatically_retried[400]",
+        "seconds": "0.191",
+        "passed": true
+      },
+      {
+        "name": "test_post_failures_are_not_automatically_retried[401]",
+        "seconds": "0.158",
+        "passed": true
+      },
+      {
+        "name": "test_post_failures_are_not_automatically_retried[429]",
+        "seconds": "0.221",
+        "passed": true
+      },
+      {
+        "name": "test_post_failures_are_not_automatically_retried[500]",
+        "seconds": "0.174",
+        "passed": true
+      },
+      {
+        "name": "test_failed_task_retains_money_until_evidenced_reconciliation",
+        "seconds": "0.161",
+        "passed": true
+      },
+      {
+        "name": "test_billing_overrun_disables_admission",
+        "seconds": "0.138",
+        "passed": true
+      },
+      {
+        "name": "test_admission_limits[expired]",
+        "seconds": "0.123",
+        "passed": true
+      },
+      {
+        "name": "test_admission_limits[revoked]",
+        "seconds": "0.146",
+        "passed": true
+      },
+      {
+        "name": "test_admission_limits[budget]",
+        "seconds": "0.129",
+        "passed": true
+      },
+      {
+        "name": "test_admission_limits[daily]",
+        "seconds": "0.164",
+        "passed": true
+      },
+      {
+        "name": "test_admission_limits[monthly]",
+        "seconds": "0.167",
+        "passed": true
+      },
+      {
+        "name": "test_admission_limits[calls]",
+        "seconds": "0.169",
+        "passed": true
+      },
+      {
+        "name": "test_admission_limits[stale]",
+        "seconds": "0.158",
+        "passed": true
+      },
+      {
+        "name": "test_admission_limits[unverified]",
+        "seconds": "0.171",
+        "passed": true
+      },
+      {
+        "name": "test_cancel_remote_error_keeps_tracking_and_budget",
+        "seconds": "0.170",
+        "passed": true
+      },
+      {
+        "name": "test_invalid_alignment_never_becomes_captions[nan]",
+        "seconds": "0.064",
+        "passed": true
+      },
+      {
+        "name": "test_invalid_alignment_never_becomes_captions[mismatch]",
+        "seconds": "0.077",
+        "passed": true
+      },
+      {
+        "name": "test_invalid_alignment_never_becomes_captions[backward]",
+        "seconds": "0.061",
+        "passed": true
+      },
+      {
+        "name": "test_invalid_alignment_never_becomes_captions[too_long]",
+        "seconds": "0.068",
+        "passed": true
+      },
+      {
+        "name": "test_invalid_alignment_never_becomes_captions[empty]",
+        "seconds": "0.070",
+        "passed": true
+      },
+      {
+        "name": "test_valid_alignment_and_caption_injection_sanitized",
+        "seconds": "0.070",
+        "passed": true
+      },
+      {
+        "name": "test_editorial_review_is_version_bound_and_never_publishes",
+        "seconds": "0.225",
+        "passed": true
+      },
+      {
+        "name": "test_account_cannot_be_enabled_by_editorial_or_financial_form",
+        "seconds": "0.128",
+        "passed": true
+      },
+      {
+        "name": "test_paid_prompt_must_belong_to_authorized_plan",
+        "seconds": "0.148",
+        "passed": true
+      },
+      {
+        "name": "test_openai_real_client_contract_is_mock_tested_only",
+        "seconds": "0.062",
+        "passed": true
+      },
+      {
+        "name": "test_elevenlabs_voice_and_character_alignment_contract",
+        "seconds": "0.066",
+        "passed": true
+      },
+      {
+        "name": "test_runway_get_retries_but_image_post_has_no_reference_requirement",
+        "seconds": "0.328",
+        "passed": true
+      },
+      {
+        "name": "test_remote_result_cannot_trigger_ssrf",
+        "seconds": "0.175",
+        "passed": true
+      },
+      {
+        "name": "test_worker_registers_immutable_version_without_approving",
+        "seconds": "0.199",
+        "passed": true
+      },
+      {
+        "name": "test_stale_render_recovery_does_not_automatically_rerun",
+        "seconds": "0.241",
+        "passed": true
+      },
+      {
+        "name": "test_render_dispatch_uses_single_video_queue",
+        "seconds": "0.346",
+        "passed": true
+      }
+    ],
+    "tests.test_studio": [
+      {
+        "name": "test_creation_dedup_versions_and_stale",
+        "seconds": "0.500",
+        "passed": true
+      },
+      {
+        "name": "test_script_validation_and_evidence",
+        "seconds": "0.995",
+        "passed": true
+      },
+      {
+        "name": "test_render_queue_and_no_implicit_approval",
+        "seconds": "0.317",
+        "passed": true
+      },
+      {
+        "name": "test_explicit_approval_and_edits_revoke_current_status",
+        "seconds": "0.296",
+        "passed": true
+      },
+      {
+        "name": "test_media_files_auth_path_and_ranges",
+        "seconds": "0.332",
+        "passed": true
+      },
+      {
+        "name": "test_rbac",
+        "seconds": "0.547",
+        "passed": true
+      },
+      {
+        "name": "test_failures_recovery_and_storage_retention",
+        "seconds": "0.302",
+        "passed": true
+      },
+      {
+        "name": "test_script_qwen_contract",
+        "seconds": "0.260",
+        "passed": true
+      },
+      {
+        "name": "test_subtitle_chunking_and_path_isolation",
+        "seconds": "0.533",
+        "passed": true
+      },
+      {
+        "name": "test_resource_wait_remains_queued",
+        "seconds": "0.239",
+        "passed": true
+      },
+      {
+        "name": "test_old_brief_approval_does_not_verify_updated_sources",
+        "seconds": "0.144",
+        "passed": true
+      },
+      {
+        "name": "test_qwen_rejects_long_verbatim_excerpt",
+        "seconds": "0.159",
+        "passed": true
+      },
+      {
+        "name": "test_qwen_diagnostics_do_not_disclose_output",
+        "seconds": "0.199",
+        "passed": true
+      },
+      {
+        "name": "test_media_manifest_counts_its_final_size",
+        "seconds": "0.402",
+        "passed": true
+      },
+      {
+        "name": "test_invalid_qwen_job_preserves_safe_diagnostics",
+        "seconds": "0.172",
+        "passed": true
+      }
+    ]
+  },
+  "real_qwen_calls": 0,
+  "real_meta_write_calls": 0,
+  "provider_transports": "HTTP MockTransport for Qwen/Meta contracts; no real provider execution",
+  "test_log": "private/phase36-stage3/backend.log"
+}

@@ -1,0 +1,69 @@
+{
+  "at_utc": "2026-11-07T17:19:10.252828+00:00",
+  "observacao": "amostras pontuais e de maquinas diferentes; nao somar como consumo simultaneo",
+  "ec2": {
+    "instance": "i-0dce308878f46f79d",
+    "region": "us-east-1",
+    "cpu_count": 8,
+    "mem_total_gib": 30.81,
+    "mem_available_before_gib": 12.06,
+    "swap_used_before_gib": 9.62,
+    "disk_free_before_gib": 132.78,
+    "max_cpu_busy_percent_sample": 4.58,
+    "load1": 1.21044921875
+  },
+  "isolated_run": {
+    "elapsed_seconds": 296.38,
+    "checks": 50,
+    "monitor_samples": 71,
+    "min_mem_available_gib": 11.41,
+    "max_cpu_busy_percent": 28.28,
+    "max_load1": 1.83056640625,
+    "limits": {
+      "db": "384MiB/0.5CPU",
+      "redis": "128MiB/0.25CPU",
+      "tools": "512MiB/0.5CPU",
+      "workers_each": "512MiB/0.5CPU",
+      "beat": "128MiB/0.1CPU"
+    },
+    "capacity_aborts": [],
+    "disk_free_after_gib": 132.62
+  },
+  "local_runs_2026_11_07": {
+    "pytest": {
+      "elapsed_seconds": 38.81,
+      "cpu_user_seconds": 46.22,
+      "cpu_sys_seconds": 13.27,
+      "result": "317 passed, 2 skipped"
+    },
+    "vite_build": {
+      "elapsed_seconds": 1.21,
+      "modules": 1640,
+      "js_kb": 364.82,
+      "js_gzip_kb": 106.05,
+      "css_kb": 39.62,
+      "css_gzip_kb": 9.42
+    },
+    "playwright": {
+      "elapsed_seconds": 47.0,
+      "result": "6 passed"
+    }
+  },
+  "media": {
+    "amostras_locais": 4,
+    "duracoes_seconds": [
+      15.012667,
+      30.004333,
+      45.007,
+      60.010667
+    ],
+    "design_version": "news38-v1",
+    "artificial_padding_planned_seconds": 0,
+    "word_alignment": false,
+    "human_listening_accepted": false,
+    "isolated_renders": {
+      "concluidos": 3,
+      "cancelado": 1
+    }
+  }
+}

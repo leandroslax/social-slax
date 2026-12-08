@@ -1,0 +1,13 @@
+{
+  "at_utc": "2026-11-06T03:31:57.948631+00:00",
+  "host": "local macOS; not EC2",
+  "total_bytes": 494384795648,
+  "free_bytes": 23322062848,
+  "directories": {
+    "private/phase35-final": 4822423,
+    "docs/phase35-final": 1288326,
+    "frontend/dist": 391630
+  },
+  "ec2_measured": false,
+  "directory_measurement": "Logical regular-file bytes; symlinks to existing tools excluded; not whole-run peak disk."
+}

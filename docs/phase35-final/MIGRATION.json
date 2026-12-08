@@ -1,0 +1,9 @@
+{
+  "engine": "SQLite disposable",
+  "schema": "009_production35",
+  "tables": 46,
+  "preserved_previous_settings": true,
+  "drift": false,
+  "postgresql_tested": false,
+  "production_changed": false
+}

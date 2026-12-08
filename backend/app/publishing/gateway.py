@@ -61,8 +61,11 @@ def publish(identifier):
                 # Retries with an existing encrypted operation resume the same upload.
                 if not pub.op:
                     from ..security import limited
-                    try:limited('publishing-chat:youtube:daily',3,86400)
-                    except Exception:raise PublishError('publication_daily_limit') from None
+                    from ..config import settings as _settings
+                    _limit=_settings().publish_daily_limit
+                    if _limit>0:
+                        try:limited('publishing-chat:youtube:daily',_limit,86400)
+                        except Exception:raise PublishError('publication_daily_limit') from None
                 # Revalidate after the potentially slow local probe, immediately before the external action.
                 db.expire_all();authorized(db,identifier)
                 uploaded=pub.run();receipt=verification(pub,uploaded['video_id'])

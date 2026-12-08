@@ -1,0 +1,2693 @@
+{
+  "checked_at_utc": "2026-11-06T14:25:55.712223+00:00",
+  "read_only": true,
+  "containers": [
+    {
+      "id": "90850b9e5413bf5543a38a825462a4569b03cf3c5c159048d292b4111f2e6cd6",
+      "name": "slax-social-dev32-worker-1",
+      "image": "slax-social-development:phase32",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "project": "slax-social-dev32",
+      "service": "worker",
+      "working_dir": "/opt/slax-social/private/development/phase32/workspace/deploy",
+      "state": "exited",
+      "running": false,
+      "health": null,
+      "started_at": "2026-11-05T15:53:18.389797909Z",
+      "finished_at": "2026-11-05T16:10:11.438990325Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 1073741824,
+      "nano_cpus": 1000000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": 100,
+      "network_mode": "slax-social-dev32_isolated",
+      "ports": {},
+      "networks": [
+        "slax-social-dev32_isolated"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-social/private/development/phase32/workspace",
+          "Destination": "/workspace",
+          "RW": true
+        }
+      ]
+    },
+    {
+      "id": "ec3f556c193631ced0268c5a4c87f2cf517300ad767673fc3e0e0928f9a04c57",
+      "name": "slax-social-dev32-db-1",
+      "image": "postgres:17-alpine",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "project": "slax-social-dev32",
+      "service": "db",
+      "working_dir": "/opt/slax-social/private/development/phase32/workspace/deploy",
+      "state": "exited",
+      "running": false,
+      "health": "unhealthy",
+      "started_at": "2026-11-05T17:40:07.359215334Z",
+      "finished_at": "2026-11-05T20:55:40.055027459Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 268435456,
+      "nano_cpus": 250000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": null,
+      "network_mode": "slax-social-dev32_isolated",
+      "ports": {},
+      "networks": [
+        "slax-social-dev32_isolated"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-social/private/development/phase32/dev-secrets/postgres_password",
+          "Destination": "/run/secrets/dev_pg",
+          "RW": false
+        },
+        {
+          "Type": "volume",
+          "Name": "slax-social-dev32_dev_pg_data",
+          "Source": "/var/lib/docker/volumes/slax-social-dev32_dev_pg_data/_data",
+          "Destination": "/var/lib/postgresql/data",
+          "RW": true
+        }
+      ]
+    },
+    {
+      "id": "fab176a91227f4ab562db68ceb95a0119056c29cf404d03f7a21b6d327f50987",
+      "name": "slax-social-dev32-redis-1",
+      "image": "redis:7.4-alpine",
+      "image_id": "sha256:8da19c7399dca900c6822a1cf30f9d2285585e2c4b457ff4095b0f4500054d3f",
+      "project": "slax-social-dev32",
+      "service": "redis",
+      "working_dir": "/opt/slax-social/private/development/phase32/workspace/deploy",
+      "state": "exited",
+      "running": false,
+      "health": "unhealthy",
+      "started_at": "2026-11-05T17:40:07.193516127Z",
+      "finished_at": "2026-11-05T20:55:40.006540253Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 100663296,
+      "nano_cpus": 150000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": null,
+      "network_mode": "slax-social-dev32_isolated",
+      "ports": {},
+      "networks": [
+        "slax-social-dev32_isolated"
+      ],
+      "mounts": [
+        {
+          "Type": "volume",
+          "Name": "6291858b742bc1458f5371785030353e7d780466db24b3546cbd25a3cd1f21e7",
+          "Source": "/var/lib/docker/volumes/6291858b742bc1458f5371785030353e7d780466db24b3546cbd25a3cd1f21e7/_data",
+          "Destination": "/data",
+          "RW": true
+        }
+      ]
+    },
+    {
+      "id": "f5190eb7b747d720386a84b1533adf6afccd41b82c73f525254c9dcd2e36f902",
+      "name": "slax-social-worker-1",
+      "image": "slax-social-api:0.3.1",
+      "image_id": "sha256:12a3b2c308d4dcdce4b8d04f873ea50ab94a748e0bbd19f32e09a9f6db25f860",
+      "project": "slax-social",
+      "service": "worker",
+      "working_dir": "/opt/slax-social",
+      "state": "running",
+      "running": true,
+      "health": "healthy",
+      "started_at": "2026-11-05T12:39:26.799048938Z",
+      "finished_at": "0001-01-01T00:00:00Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 402653184,
+      "nano_cpus": 500000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": 80,
+      "network_mode": "slax-social_internal",
+      "ports": {
+        "8000/tcp": null
+      },
+      "networks": [
+        "slax-social_internal",
+        "slax-social_research"
+      ],
+      "mounts": [
+        {
+          "Type": "volume",
+          "Name": "slax-social_qwen_socket",
+          "Source": "/var/lib/docker/volumes/slax-social_qwen_socket/_data",
+          "Destination": "/run/qwen",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-social/secrets/app_password",
+          "Destination": "/run/secrets/app_password",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-social/secrets/bootstrap_token",
+          "Destination": "/run/secrets/bootstrap_token",
+          "RW": false
+        }
+      ]
+    },
+    {
+      "id": "dc66a4a39cd955e50c420250d6d2efda070f57b64ee1ab4ebb043cf3864b55e7",
+      "name": "slax-social-web-1",
+      "image": "slax-social-web:0.3.1",
+      "image_id": "sha256:26df7dff7bf233325eab3d44dbf6ba0ab1e402103e7c7da5d58393bfd71127dc",
+      "project": "slax-social",
+      "service": "web",
+      "working_dir": "/opt/slax-social",
+      "state": "running",
+      "running": true,
+      "health": "healthy",
+      "started_at": "2026-11-05T12:39:17.050395662Z",
+      "finished_at": "0001-01-01T00:00:00Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 100663296,
+      "nano_cpus": 250000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": 50,
+      "network_mode": "slax-social_edge",
+      "ports": {
+        "8080/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18120"
+          }
+        ]
+      },
+      "networks": [
+        "slax-social_edge",
+        "slax-social_internal"
+      ],
+      "mounts": []
+    },
+    {
+      "id": "c35b31dfeb086c2355f94059da1728bdc7da6112897b9be1c4982abd39262023",
+      "name": "slax-social-video-worker-1",
+      "image": "slax-social-studio:0.3.1",
+      "image_id": "sha256:0af9d12b973ab7a05952f3e2d28ecabb37d5e3aafa3ce3093e773c0ef0452819",
+      "project": "slax-social",
+      "service": "video-worker",
+      "working_dir": "/opt/slax-social",
+      "state": "running",
+      "running": true,
+      "health": "healthy",
+      "started_at": "2026-11-05T12:38:56.296557304Z",
+      "finished_at": "0001-01-01T00:00:00Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 1073741824,
+      "nano_cpus": 1000000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": 100,
+      "network_mode": "slax-social_internal",
+      "ports": {
+        "8000/tcp": null
+      },
+      "networks": [
+        "slax-social_internal"
+      ],
+      "mounts": [
+        {
+          "Type": "volume",
+          "Name": "slax-social_media_data",
+          "Source": "/var/lib/docker/volumes/slax-social_media_data/_data",
+          "Destination": "/data/media",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-social/secrets/app_password",
+          "Destination": "/run/secrets/app_password",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-social/secrets/bootstrap_token",
+          "Destination": "/run/secrets/bootstrap_token",
+          "RW": false
+        }
+      ]
+    },
+    {
+      "id": "ff0359c480f11b05a7f6af97ed1c59382a20f647e31a68cf25dcf485d2cfdd46",
+      "name": "slax-social-api-1",
+      "image": "slax-social-api:0.3.1",
+      "image_id": "sha256:12a3b2c308d4dcdce4b8d04f873ea50ab94a748e0bbd19f32e09a9f6db25f860",
+      "project": "slax-social",
+      "service": "api",
+      "working_dir": "/opt/slax-social",
+      "state": "running",
+      "running": true,
+      "health": "healthy",
+      "started_at": "2026-11-05T12:38:56.424024704Z",
+      "finished_at": "0001-01-01T00:00:00Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 536870912,
+      "nano_cpus": 1000000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": 100,
+      "network_mode": "slax-social_internal",
+      "ports": {
+        "8000/tcp": null
+      },
+      "networks": [
+        "slax-social_internal"
+      ],
+      "mounts": [
+        {
+          "Type": "volume",
+          "Name": "slax-social_media_data",
+          "Source": "/var/lib/docker/volumes/slax-social_media_data/_data",
+          "Destination": "/data/media",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-social/secrets/app_password",
+          "Destination": "/run/secrets/app_password",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-social/secrets/bootstrap_token",
+          "Destination": "/run/secrets/bootstrap_token",
+          "RW": false
+        }
+      ]
+    },
+    {
+      "id": "9cb12b96afca4a186c7803a0e7f2f5977f1a671742ff3eb91cea4d6ea4a5efd4",
+      "name": "slax-social-scheduler-1",
+      "image": "slax-social-api:0.3.1",
+      "image_id": "sha256:12a3b2c308d4dcdce4b8d04f873ea50ab94a748e0bbd19f32e09a9f6db25f860",
+      "project": "slax-social",
+      "service": "scheduler",
+      "working_dir": "/opt/slax-social",
+      "state": "running",
+      "running": true,
+      "health": "healthy",
+      "started_at": "2026-11-05T12:38:56.545963705Z",
+      "finished_at": "0001-01-01T00:00:00Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 201326592,
+      "nano_cpus": 150000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": 40,
+      "network_mode": "slax-social_internal",
+      "ports": {
+        "8000/tcp": null
+      },
+      "networks": [
+        "slax-social_internal"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-social/secrets/app_password",
+          "Destination": "/run/secrets/app_password",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-social/secrets/bootstrap_token",
+          "Destination": "/run/secrets/bootstrap_token",
+          "RW": false
+        }
+      ]
+    },
+    {
+      "id": "17d245f28db79820b124a0ef7d1de526bbe25b52cd1dff17927017765a5ff8d8",
+      "name": "slax-social-qwen-bridge-1",
+      "image": "slax-social-api:0.3.1",
+      "image_id": "sha256:12a3b2c308d4dcdce4b8d04f873ea50ab94a748e0bbd19f32e09a9f6db25f860",
+      "project": "slax-social",
+      "service": "qwen-bridge",
+      "working_dir": "/opt/slax-social",
+      "state": "running",
+      "running": true,
+      "health": "healthy",
+      "started_at": "2026-11-05T12:38:56.209724085Z",
+      "finished_at": "0001-01-01T00:00:00Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 67108864,
+      "nano_cpus": 250000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": 30,
+      "network_mode": "host",
+      "ports": {},
+      "networks": [
+        "host"
+      ],
+      "mounts": [
+        {
+          "Type": "volume",
+          "Name": "slax-social_qwen_socket",
+          "Source": "/var/lib/docker/volumes/slax-social_qwen_socket/_data",
+          "Destination": "/run/qwen",
+          "RW": true
+        }
+      ]
+    },
+    {
+      "id": "e8d48fa6eca20eefab09b2ad45a9456eb65bc687f048ce4fe94f83199ba7d753",
+      "name": "slax-social-restore031-db-20261105",
+      "image": "postgres:17-alpine",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "project": null,
+      "service": null,
+      "working_dir": null,
+      "state": "exited",
+      "running": false,
+      "health": null,
+      "started_at": "2026-11-05T12:36:52.43918387Z",
+      "finished_at": "2026-11-05T12:37:02.022568615Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 268435456,
+      "nano_cpus": 250000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": 100,
+      "network_mode": "none",
+      "ports": {},
+      "networks": [
+        "none"
+      ],
+      "mounts": [
+        {
+          "Type": "volume",
+          "Name": "slax-social-restore031-db-20261105",
+          "Source": "/var/lib/docker/volumes/slax-social-restore031-db-20261105/_data",
+          "Destination": "/var/lib/postgresql/data",
+          "RW": true
+        }
+      ]
+    },
+    {
+      "id": "751e4ae16fd4e5fe9c138610756ac07a4212897157bae656ddc6cb431e19ca6b",
+      "name": "slax-social-dev311-worker-1",
+      "image": "slax-social-development:phase311",
+      "image_id": "sha256:173579995a2d556301d6d5d8f59b41b792a36057d5b7df7eee44e5bdd73d8cf9",
+      "project": "slax-social-dev311",
+      "service": "worker",
+      "working_dir": "/opt/slax-social/private/development/phase311/workspace/deploy",
+      "state": "exited",
+      "running": false,
+      "health": null,
+      "started_at": "2026-11-05T12:13:34.976386299Z",
+      "finished_at": "2026-11-05T12:17:16.196540608Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 402653184,
+      "nano_cpus": 500000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": 80,
+      "network_mode": "slax-social-dev311_isolated",
+      "ports": {},
+      "networks": [
+        "slax-social-dev311_isolated"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-social/private/development/phase311/workspace",
+          "Destination": "/workspace",
+          "RW": true
+        }
+      ]
+    },
+    {
+      "id": "56d85b97a5af1accf510b7fdde821c4818e8e1f48a6d059cb115f3e22cb49b89",
+      "name": "slax-social-dev311-db-1",
+      "image": "postgres:17-alpine",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "project": "slax-social-dev311",
+      "service": "db",
+      "working_dir": "/opt/slax-social/private/development/phase311/workspace/deploy",
+      "state": "exited",
+      "running": false,
+      "health": "unhealthy",
+      "started_at": "2026-11-05T11:16:19.017286104Z",
+      "finished_at": "2026-11-05T12:17:16.292359146Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 268435456,
+      "nano_cpus": 250000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": null,
+      "network_mode": "slax-social-dev311_isolated",
+      "ports": {},
+      "networks": [
+        "slax-social-dev311_isolated"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-social/private/development/phase311/dev-secrets/postgres_password",
+          "Destination": "/run/secrets/dev_pg",
+          "RW": false
+        },
+        {
+          "Type": "volume",
+          "Name": "slax-social-dev311_dev_pg_data",
+          "Source": "/var/lib/docker/volumes/slax-social-dev311_dev_pg_data/_data",
+          "Destination": "/var/lib/postgresql/data",
+          "RW": true
+        }
+      ]
+    },
+    {
+      "id": "237a40acb1861dc79028ac371209daf6273a453e9221cfebcb673cbef9922b37",
+      "name": "slax-social-dev311-redis-1",
+      "image": "redis:7.4-alpine",
+      "image_id": "sha256:8da19c7399dca900c6822a1cf30f9d2285585e2c4b457ff4095b0f4500054d3f",
+      "project": "slax-social-dev311",
+      "service": "redis",
+      "working_dir": "/opt/slax-social/private/development/phase311/workspace/deploy",
+      "state": "exited",
+      "running": false,
+      "health": "unhealthy",
+      "started_at": "2026-11-05T11:16:18.847506699Z",
+      "finished_at": "2026-11-05T12:17:16.334547234Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 100663296,
+      "nano_cpus": 150000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": null,
+      "network_mode": "slax-social-dev311_isolated",
+      "ports": {},
+      "networks": [
+        "slax-social-dev311_isolated"
+      ],
+      "mounts": [
+        {
+          "Type": "volume",
+          "Name": "1bb86df5410edd272d716064717ea894fe1372c543332fde4acb4b09fcd676fa",
+          "Source": "/var/lib/docker/volumes/1bb86df5410edd272d716064717ea894fe1372c543332fde4acb4b09fcd676fa/_data",
+          "Destination": "/data",
+          "RW": true
+        }
+      ]
+    },
+    {
+      "id": "1c77824467e749367f5c1435245a427ae80832597588817cdde0d77300c64ef4",
+      "name": "slax-social-migrate-1",
+      "image": "slax-social-api:0.1.0",
+      "image_id": "sha256:579550e6be539e85ae76db8ecbff435283d4b7ba28367380e1c90d6e66e97ac8",
+      "project": "slax-social",
+      "service": "migrate",
+      "working_dir": "/opt/slax-social",
+      "state": "exited",
+      "running": false,
+      "health": null,
+      "started_at": "2026-11-04T19:29:07.357985452Z",
+      "finished_at": "2026-11-04T19:29:09.419632899Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 268435456,
+      "nano_cpus": 500000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": 50,
+      "network_mode": "slax-social_internal",
+      "ports": {},
+      "networks": [
+        "slax-social_internal"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-social/secrets/app_password",
+          "Destination": "/run/secrets/app_password",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-social/secrets/bootstrap_token",
+          "Destination": "/run/secrets/bootstrap_token",
+          "RW": false
+        }
+      ]
+    },
+    {
+      "id": "8eac4f64100ed6498a6b91f5de04c072ebaedc7ec45a3f63c3b8ffb650c0697f",
+      "name": "slax-social-db-1",
+      "image": "postgres:17-alpine",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "project": "slax-social",
+      "service": "db",
+      "working_dir": "/opt/slax-social",
+      "state": "running",
+      "running": true,
+      "health": "healthy",
+      "started_at": "2026-11-04T19:21:23.73088949Z",
+      "finished_at": "0001-01-01T00:00:00Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 536870912,
+      "nano_cpus": 750000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": 150,
+      "network_mode": "slax-social_internal",
+      "ports": {
+        "5432/tcp": null
+      },
+      "networks": [
+        "slax-social_internal"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-social/deploy/init-db.sh",
+          "Destination": "/docker-entrypoint-initdb.d/10-social.sh",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-social/secrets/app_password",
+          "Destination": "/run/secrets/app_password",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-social/secrets/postgres_password",
+          "Destination": "/run/secrets/postgres_password",
+          "RW": false
+        },
+        {
+          "Type": "volume",
+          "Name": "slax-social_postgres_data",
+          "Source": "/var/lib/docker/volumes/slax-social_postgres_data/_data",
+          "Destination": "/var/lib/postgresql/data",
+          "RW": true
+        }
+      ]
+    },
+    {
+      "id": "8d741d99396330740771fdec0b392a0c6089e2263a9e8ade29c1233561bb1349",
+      "name": "slax-social-redis-1",
+      "image": "redis:7.4-alpine",
+      "image_id": "sha256:8da19c7399dca900c6822a1cf30f9d2285585e2c4b457ff4095b0f4500054d3f",
+      "project": "slax-social",
+      "service": "redis",
+      "working_dir": "/opt/slax-social",
+      "state": "running",
+      "running": true,
+      "health": "healthy",
+      "started_at": "2026-11-04T19:21:23.828619511Z",
+      "finished_at": "0001-01-01T00:00:00Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 167772160,
+      "nano_cpus": 250000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": 50,
+      "network_mode": "slax-social_internal",
+      "ports": {
+        "6379/tcp": null
+      },
+      "networks": [
+        "slax-social_internal"
+      ],
+      "mounts": [
+        {
+          "Type": "volume",
+          "Name": "slax-social_redis_data",
+          "Source": "/var/lib/docker/volumes/slax-social_redis_data/_data",
+          "Destination": "/data",
+          "RW": true
+        }
+      ]
+    },
+    {
+      "id": "14b50d6479b410495b93ec70d2d20a4066d4631076472b101be3613fb8a7c962",
+      "name": "slax-operations-ui-dashboard-1",
+      "image": "slax-openai-observer:session-prep",
+      "image_id": "sha256:4bd9e19ed7e635903da4d216e60447d37f1b377aa2a961668c26f1a0d471a519",
+      "project": "slax-operations-ui",
+      "service": "dashboard",
+      "working_dir": "/opt/slax-quantum-trading",
+      "state": "running",
+      "running": true,
+      "health": "healthy",
+      "started_at": "2026-11-04T13:01:24.347759329Z",
+      "finished_at": "2026-11-04T13:01:24.303410572Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 268435456,
+      "nano_cpus": 250000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": 64,
+      "network_mode": "host",
+      "ports": {},
+      "networks": [
+        "host"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-quantum-trading/ops_dashboard",
+          "Destination": "/app",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/var/lib/slax-ops-export",
+          "Destination": "/export",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/var/lib/slax-production-readiness",
+          "Destination": "/production",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/var/lib/slax-slow-observation",
+          "Destination": "/prospective",
+          "RW": false
+        }
+      ]
+    },
+    {
+      "id": "35cb312895fa2af5190c25b19edad4072fb732333219a166a481b8d0dc83d9d1",
+      "name": "slax-prospective-research-observer-1",
+      "image": "slax-openai-observer:session-prep",
+      "image_id": "sha256:4bd9e19ed7e635903da4d216e60447d37f1b377aa2a961668c26f1a0d471a519",
+      "project": "slax-prospective-research",
+      "service": "observer",
+      "working_dir": "/opt/slax-quantum-trading",
+      "state": "running",
+      "running": true,
+      "health": "healthy",
+      "started_at": "2026-11-04T13:01:24.167547766Z",
+      "finished_at": "2026-11-04T13:01:24.098222651Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 536870912,
+      "nano_cpus": 250000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": 32,
+      "network_mode": "slax-prospective-research_default",
+      "ports": {},
+      "networks": [
+        "slax-prospective-research_default"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/var/lib/slax-slow-observation",
+          "Destination": "/data",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-quantum-trading/config/prospective-observer.json",
+          "Destination": "/config/observer.json",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-quantum-trading/session_engine",
+          "Destination": "/work/session_engine",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-quantum-trading/scripts/qualify_slow_candidate.py",
+          "Destination": "/work/slow_features.py",
+          "RW": false
+        }
+      ]
+    },
+    {
+      "id": "5baecac433cf166e869bf502487481dbaa7806c27cc5ec10405b610b2dc0c3c2",
+      "name": "smartpms-api",
+      "image": "slax-analytics-api:20261030",
+      "image_id": "sha256:f8a4c406a60f55f488f25e3de9e95f29882d4a2367d8220fdb4880dfd914c7d2",
+      "project": "slax-analytics",
+      "service": "api",
+      "working_dir": "/opt/analytics",
+      "state": "running",
+      "running": true,
+      "health": null,
+      "started_at": "2026-11-02T16:44:24.459146245Z",
+      "finished_at": "0001-01-01T00:00:00Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 536870912,
+      "nano_cpus": 1000000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": null,
+      "network_mode": "slax-analytics_default",
+      "ports": {
+        "8000/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18085"
+          }
+        ]
+      },
+      "networks": [
+        "robin_default",
+        "slax-analytics_default"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/apps/api/app",
+          "Destination": "/app/app",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/data",
+          "Destination": "/app/data",
+          "RW": true
+        }
+      ]
+    },
+    {
+      "id": "cb466003c0213f1474269607136f7d754a38a0c8bb430eded2a2e72e65728dd8",
+      "name": "slax-paper-objective-watchdog-1",
+      "image": "slax-openai-observer:session-prep",
+      "image_id": "sha256:4bd9e19ed7e635903da4d216e60447d37f1b377aa2a961668c26f1a0d471a519",
+      "project": "slax-paper-objective",
+      "service": "watchdog",
+      "working_dir": "/opt/slax-quantum-trading",
+      "state": "exited",
+      "running": false,
+      "health": null,
+      "started_at": "2026-11-02T16:07:06.575862953Z",
+      "finished_at": "2026-11-02T18:05:08.821948072Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 536870912,
+      "nano_cpus": 500000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": 64,
+      "network_mode": "none",
+      "ports": {},
+      "networks": [
+        "none"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/var/lib/slax-paper-objective",
+          "Destination": "/paper",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-quantum-trading/session_engine",
+          "Destination": "/work/session_engine",
+          "RW": false
+        }
+      ]
+    },
+    {
+      "id": "b57c5de831e171e0cfa37ff23856678d4dd0b73e67790d75d583ca95e317ef93",
+      "name": "slax-paper-observation-watchdog-1",
+      "image": "slax-openai-observer:session-prep",
+      "image_id": "sha256:4bd9e19ed7e635903da4d216e60447d37f1b377aa2a961668c26f1a0d471a519",
+      "project": "slax-paper-observation",
+      "service": "watchdog",
+      "working_dir": "/opt/slax-quantum-trading",
+      "state": "exited",
+      "running": false,
+      "health": null,
+      "started_at": "2026-11-02T16:07:00.02153871Z",
+      "finished_at": "2026-11-02T18:05:02.064199016Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 536870912,
+      "nano_cpus": 500000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": 64,
+      "network_mode": "none",
+      "ports": {},
+      "networks": [
+        "none"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/var/lib/slax-paper-observation",
+          "Destination": "/paper",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-quantum-trading/session_engine",
+          "Destination": "/work/session_engine",
+          "RW": false
+        }
+      ]
+    },
+    {
+      "id": "1ca70f88b7b9707331191b0ea23346e28f515562dd51f831de660507bfc277f8",
+      "name": "slax-operations-ui-data-exporter-1",
+      "image": "slax-openai-observer:session-prep",
+      "image_id": "sha256:4bd9e19ed7e635903da4d216e60447d37f1b377aa2a961668c26f1a0d471a519",
+      "project": "slax-operations-ui",
+      "service": "data-exporter",
+      "working_dir": "/opt/slax-quantum-trading",
+      "state": "running",
+      "running": true,
+      "health": null,
+      "started_at": "2026-11-02T13:09:21.988332858Z",
+      "finished_at": "0001-01-01T00:00:00Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 134217728,
+      "nano_cpus": 100000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": 32,
+      "network_mode": "none",
+      "ports": {},
+      "networks": [
+        "none"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-quantum-trading/ops_dashboard",
+          "Destination": "/app",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/var/lib/slax-ops-export",
+          "Destination": "/export",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/var/lib/slax-paper-objective",
+          "Destination": "/objective",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/var/lib/slax-paper-observation",
+          "Destination": "/paper",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/var/lib/slax-openai",
+          "Destination": "/usage",
+          "RW": true
+        }
+      ]
+    },
+    {
+      "id": "1ee2c00df5a100cf2fdddb568a3aea0e382af75df1bca446adc6ee69b2fbc207",
+      "name": "slax-paper-objective-objective-1",
+      "image": "slax-openai-observer:session-prep",
+      "image_id": "sha256:4bd9e19ed7e635903da4d216e60447d37f1b377aa2a961668c26f1a0d471a519",
+      "project": "slax-paper-objective",
+      "service": "objective",
+      "working_dir": "/opt/slax-quantum-trading",
+      "state": "exited",
+      "running": false,
+      "health": "unhealthy",
+      "started_at": "2026-11-02T16:07:00.345617098Z",
+      "finished_at": "2026-11-02T18:05:01.343791572Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 536870912,
+      "nano_cpus": 500000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": 64,
+      "network_mode": "slax-paper-objective_default",
+      "ports": {},
+      "networks": [
+        "slax-paper-objective_default"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/var/lib/slax-paper-objective",
+          "Destination": "/paper",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-quantum-trading/session_engine",
+          "Destination": "/work/session_engine",
+          "RW": false
+        }
+      ]
+    },
+    {
+      "id": "f7c04517af7ab66bfdc6c1f8f6b0bdc8340b1139bbf874143a6ebcbd5a4994c2",
+      "name": "slax-paper-observation-paper-1",
+      "image": "slax-openai-observer:session-prep",
+      "image_id": "sha256:4bd9e19ed7e635903da4d216e60447d37f1b377aa2a961668c26f1a0d471a519",
+      "project": "slax-paper-observation",
+      "service": "paper",
+      "working_dir": "/opt/slax-quantum-trading",
+      "state": "exited",
+      "running": false,
+      "health": "unhealthy",
+      "started_at": "2026-11-02T16:06:53.846593603Z",
+      "finished_at": "2026-11-02T18:05:01.16337124Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 536870912,
+      "nano_cpus": 500000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": 64,
+      "network_mode": "slax-paper-observation_default",
+      "ports": {},
+      "networks": [
+        "slax-paper-observation_default"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/var/lib/slax-paper-observation",
+          "Destination": "/paper",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/var/lib/slax-openai",
+          "Destination": "/state",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-quantum-trading/openai_observer/config.json",
+          "Destination": "/config/config.json",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-quantum-trading/session_engine",
+          "Destination": "/work/session_engine",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/etc/slax-quantum-trading/openai.env",
+          "Destination": "/run/secrets/openai.env",
+          "RW": false
+        }
+      ]
+    },
+    {
+      "id": "7117deb974cb37be4fdfd00e43eea6fda435ced6afd667a279d21a9cc94551bb",
+      "name": "slax-quantum-trading-freqtrade-1",
+      "image": "freqtradeorg/freqtrade@sha256:bd52747f04d0472ea326480e4800dbaf9dda0313b04e511fe518d04e108c817b",
+      "image_id": "sha256:bd52747f04d0472ea326480e4800dbaf9dda0313b04e511fe518d04e108c817b",
+      "project": "slax-quantum-trading",
+      "service": "freqtrade",
+      "working_dir": "/opt/slax-quantum-trading",
+      "state": "running",
+      "running": true,
+      "health": "healthy",
+      "started_at": "2026-11-01T01:59:12.061755893Z",
+      "finished_at": "0001-01-01T00:00:00Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 2147483648,
+      "nano_cpus": 1000000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": null,
+      "network_mode": "slax-quantum-trading_default",
+      "ports": {
+        "8080/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18089"
+          }
+        ]
+      },
+      "networks": [
+        "slax-quantum-trading_default"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-quantum-trading/config/config.json",
+          "Destination": "/freqtrade/config.json",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-quantum-trading/user_data",
+          "Destination": "/freqtrade/user_data",
+          "RW": true
+        }
+      ]
+    },
+    {
+      "id": "31a315e2d86aaa6c746378de3436efcbc469c5b806a94ac37e5b5da0ee7e0e41",
+      "name": "slax-analytics-airflow-triggerer-1",
+      "image": "slax-analytics-airflow:3.3.0",
+      "image_id": "sha256:dc0ae735dcd297262a557d754bedfdd08a4514706e8a064c8addc132796d9ab7",
+      "project": "slax-analytics",
+      "service": "airflow-triggerer",
+      "working_dir": "/opt/analytics",
+      "state": "running",
+      "running": true,
+      "health": "healthy",
+      "started_at": "2026-10-30T20:00:28.489355515Z",
+      "finished_at": "0001-01-01T00:00:00Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 402653184,
+      "nano_cpus": 500000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": null,
+      "network_mode": "slax-analytics_default",
+      "ports": {
+        "8080/tcp": null
+      },
+      "networks": [
+        "slax-analytics_default"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/airflow/config",
+          "Destination": "/opt/airflow/config",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/airflow/dags",
+          "Destination": "/opt/airflow/dags",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/dbt",
+          "Destination": "/opt/airflow/dbt",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/airflow/logs",
+          "Destination": "/opt/airflow/logs",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/airflow/plugins",
+          "Destination": "/opt/airflow/plugins",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/scripts",
+          "Destination": "/opt/airflow/scripts",
+          "RW": false
+        }
+      ]
+    },
+    {
+      "id": "a3ddaf83e404fcf4e369d69250794b39b38a4eb92ea5692d9450c969c5b4d92c",
+      "name": "slax-analytics-airflow-scheduler-1",
+      "image": "slax-analytics-airflow:3.3.0",
+      "image_id": "sha256:dc0ae735dcd297262a557d754bedfdd08a4514706e8a064c8addc132796d9ab7",
+      "project": "slax-analytics",
+      "service": "airflow-scheduler",
+      "working_dir": "/opt/analytics",
+      "state": "running",
+      "running": true,
+      "health": "healthy",
+      "started_at": "2026-10-30T17:11:05.575105086Z",
+      "finished_at": "2026-10-30T17:02:38.596695937Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 805306368,
+      "nano_cpus": 1000000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": null,
+      "network_mode": "slax-analytics_default",
+      "ports": {
+        "8080/tcp": null
+      },
+      "networks": [
+        "slax-analytics_default"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/airflow/config",
+          "Destination": "/opt/airflow/config",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/airflow/dags",
+          "Destination": "/opt/airflow/dags",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/dbt",
+          "Destination": "/opt/airflow/dbt",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/airflow/logs",
+          "Destination": "/opt/airflow/logs",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/airflow/plugins",
+          "Destination": "/opt/airflow/plugins",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/scripts",
+          "Destination": "/opt/airflow/scripts",
+          "RW": false
+        }
+      ]
+    },
+    {
+      "id": "72e2b54f25b7c314c21e52718b2d7faabf0dd9de4aaae813beca85d5ec42e1ef",
+      "name": "slax-analytics-airflow-apiserver-1",
+      "image": "slax-analytics-airflow:3.3.0",
+      "image_id": "sha256:dc0ae735dcd297262a557d754bedfdd08a4514706e8a064c8addc132796d9ab7",
+      "project": "slax-analytics",
+      "service": "airflow-apiserver",
+      "working_dir": "/opt/analytics",
+      "state": "running",
+      "running": true,
+      "health": "healthy",
+      "started_at": "2026-10-30T15:56:06.399722556Z",
+      "finished_at": "0001-01-01T00:00:00Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 805306368,
+      "nano_cpus": 1000000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": null,
+      "network_mode": "slax-analytics_default",
+      "ports": {
+        "8080/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18086"
+          }
+        ]
+      },
+      "networks": [
+        "slax-analytics_default"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/airflow/config",
+          "Destination": "/opt/airflow/config",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/airflow/dags",
+          "Destination": "/opt/airflow/dags",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/dbt",
+          "Destination": "/opt/airflow/dbt",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/airflow/logs",
+          "Destination": "/opt/airflow/logs",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/airflow/plugins",
+          "Destination": "/opt/airflow/plugins",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/scripts",
+          "Destination": "/opt/airflow/scripts",
+          "RW": false
+        }
+      ]
+    },
+    {
+      "id": "27aff4302811f145842bd76803c180dd1b5df5c9612139980202124c6769a341",
+      "name": "slax-analytics-airflow-dag-processor-1",
+      "image": "slax-analytics-airflow:3.3.0",
+      "image_id": "sha256:dc0ae735dcd297262a557d754bedfdd08a4514706e8a064c8addc132796d9ab7",
+      "project": "slax-analytics",
+      "service": "airflow-dag-processor",
+      "working_dir": "/opt/analytics",
+      "state": "running",
+      "running": true,
+      "health": "healthy",
+      "started_at": "2026-10-30T15:56:06.618257356Z",
+      "finished_at": "0001-01-01T00:00:00Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 805306368,
+      "nano_cpus": 1000000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": null,
+      "network_mode": "slax-analytics_default",
+      "ports": {
+        "8080/tcp": null
+      },
+      "networks": [
+        "slax-analytics_default"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/airflow/config",
+          "Destination": "/opt/airflow/config",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/airflow/dags",
+          "Destination": "/opt/airflow/dags",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/dbt",
+          "Destination": "/opt/airflow/dbt",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/airflow/logs",
+          "Destination": "/opt/airflow/logs",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/airflow/plugins",
+          "Destination": "/opt/airflow/plugins",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/scripts",
+          "Destination": "/opt/airflow/scripts",
+          "RW": false
+        }
+      ]
+    },
+    {
+      "id": "2e62bd409af822ec08049df7f8b38ff267ffcc8c00bd08e318a55bf57c701345",
+      "name": "slax-analytics-airflow-init-1",
+      "image": "slax-analytics-airflow:3.3.0",
+      "image_id": "sha256:dc0ae735dcd297262a557d754bedfdd08a4514706e8a064c8addc132796d9ab7",
+      "project": "slax-analytics",
+      "service": "airflow-init",
+      "working_dir": "/opt/analytics",
+      "state": "exited",
+      "running": false,
+      "health": null,
+      "started_at": "2026-10-30T17:10:49.945243272Z",
+      "finished_at": "2026-10-30T17:11:04.566137255Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 1073741824,
+      "nano_cpus": 1000000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": null,
+      "network_mode": "slax-analytics_default",
+      "ports": {},
+      "networks": [
+        "slax-analytics_default"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/airflow/config",
+          "Destination": "/opt/airflow/config",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/airflow/dags",
+          "Destination": "/opt/airflow/dags",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/dbt",
+          "Destination": "/opt/airflow/dbt",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/airflow/logs",
+          "Destination": "/opt/airflow/logs",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/airflow/plugins",
+          "Destination": "/opt/airflow/plugins",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/scripts",
+          "Destination": "/opt/airflow/scripts",
+          "RW": false
+        }
+      ]
+    },
+    {
+      "id": "4a024a33219d69105536a4457e4af0e91fa6b9ec2d151e9cce0d09274d58b84b",
+      "name": "slax-analytics-postgres-1",
+      "image": "postgres:17-alpine",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "project": "slax-analytics",
+      "service": "postgres",
+      "working_dir": "/opt/analytics",
+      "state": "running",
+      "running": true,
+      "health": "healthy",
+      "started_at": "2026-10-30T15:37:00.929604084Z",
+      "finished_at": "0001-01-01T00:00:00Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 805306368,
+      "nano_cpus": 1000000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": null,
+      "network_mode": "slax-analytics_default",
+      "ports": {
+        "5432/tcp": null
+      },
+      "networks": [
+        "slax-analytics_default"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/analytics/postgres-data",
+          "Destination": "/var/lib/postgresql/data",
+          "RW": true
+        }
+      ]
+    },
+    {
+      "id": "2c2d4fcb9926c13141df327f518d0e47c181a7d11e87710c10c437ac41761a29",
+      "name": "robin-app-1",
+      "image": "robin-slax:1.1",
+      "image_id": "sha256:f206fad1db94f9d18754f8d1a88c703307820cf1963d73023728092211dea33d",
+      "project": "robin",
+      "service": "app",
+      "working_dir": "/opt/robin",
+      "state": "running",
+      "running": true,
+      "health": null,
+      "started_at": "2026-10-30T14:19:48.569351959Z",
+      "finished_at": "0001-01-01T00:00:00Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 1073741824,
+      "nano_cpus": 2000000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": null,
+      "network_mode": "robin_default",
+      "ports": {
+        "8501/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18084"
+          }
+        ]
+      },
+      "networks": [
+        "robin_default"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/robin/robin/.env",
+          "Destination": "/app/.env",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/robin/robin",
+          "Destination": "/app/custom",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/robin/robin/health.py",
+          "Destination": "/app/health.py",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/robin/robin/intelligence_db.py",
+          "Destination": "/app/intelligence_db.py",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/robin/robin/investigations",
+          "Destination": "/app/investigations",
+          "RW": true
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/robin/robin/llm.py",
+          "Destination": "/app/llm.py",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/robin/robin/search.py",
+          "Destination": "/app/search.py",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/robin/robin/slax_black.png",
+          "Destination": "/app/slax_black.png",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/robin/robin/ui.py",
+          "Destination": "/app/ui.py",
+          "RW": false
+        }
+      ]
+    },
+    {
+      "id": "9d4c95599a706601564a5cba8d24fef2f531f74f0757b0ab4d16bd649a23504d",
+      "name": "robin-db-1",
+      "image": "postgres:16-alpine",
+      "image_id": "sha256:f4610795587492cd4fb887c2dc3de301b813278bb6f616992061141b5f15ac36",
+      "project": "robin",
+      "service": "db",
+      "working_dir": "/opt/robin",
+      "state": "running",
+      "running": true,
+      "health": "healthy",
+      "started_at": "2026-10-30T14:19:38.145464151Z",
+      "finished_at": "0001-01-01T00:00:00Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 402653184,
+      "nano_cpus": 0,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": null,
+      "network_mode": "robin_default",
+      "ports": {
+        "5432/tcp": null
+      },
+      "networks": [
+        "robin_default"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/robin/postgres",
+          "Destination": "/var/lib/postgresql/data",
+          "RW": true
+        }
+      ]
+    },
+    {
+      "id": "81542f657eed6a0fde4ee4494ebf965bb7695bcfdca693fe9f26039df8fb1bd6",
+      "name": "robin-ollama-1",
+      "image": "ollama/ollama:0.40.13",
+      "image_id": "sha256:b2f0122c476bc9fe7ce679d8bb4bd555351e25e2554eefb156f61cb0a89cf429",
+      "project": "robin",
+      "service": "ollama",
+      "working_dir": "/opt/robin",
+      "state": "running",
+      "running": true,
+      "health": null,
+      "started_at": "2026-10-30T14:19:38.437688643Z",
+      "finished_at": "0001-01-01T00:00:00Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 3670016000,
+      "nano_cpus": 3000000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": null,
+      "network_mode": "robin_default",
+      "ports": {
+        "11434/tcp": null
+      },
+      "networks": [
+        "robin_default"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/robin/ollama",
+          "Destination": "/root/.ollama",
+          "RW": true
+        }
+      ]
+    },
+    {
+      "id": "6aa0e3ce624d695f5ec38b94955311334a05b1edd8ae47694b9bc655635a3746",
+      "name": "gitea-gitea-1",
+      "image": "docker.gitea.com/gitea:28.2.0",
+      "image_id": "sha256:30777c91280d973fa02be48b1ade735bd6859e8f6f7af3b4444d519437852504",
+      "project": "gitea",
+      "service": "gitea",
+      "working_dir": "/opt/gitea",
+      "state": "running",
+      "running": true,
+      "health": null,
+      "started_at": "2026-10-29T23:02:10.036114819Z",
+      "finished_at": "2026-10-29T23:02:09.512211357Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 0,
+      "nano_cpus": 0,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": null,
+      "network_mode": "gitea_default",
+      "ports": {
+        "22/tcp": null,
+        "3000/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18083"
+          }
+        ]
+      },
+      "networks": [
+        "gitea_default"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/gitea/data",
+          "Destination": "/data",
+          "RW": true
+        }
+      ]
+    },
+    {
+      "id": "f2c4747ae840e5c85421d1d140e6274d7b181ce6ae71bc3541501b32edd95b38",
+      "name": "vaultwarden-vaultwarden-1",
+      "image": "vaultwarden/server@sha256:efb3cde962015fcc036b2ea625242248611943b27212ebf4392841fb30fad055",
+      "image_id": "sha256:efb3cde962015fcc036b2ea625242248611943b27212ebf4392841fb30fad055",
+      "project": "vaultwarden",
+      "service": "vaultwarden",
+      "working_dir": "/opt/vaultwarden",
+      "state": "running",
+      "running": true,
+      "health": "healthy",
+      "started_at": "2026-10-29T14:03:00.629124298Z",
+      "finished_at": "0001-01-01T00:00:00Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 0,
+      "nano_cpus": 0,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": null,
+      "network_mode": "vaultwarden_default",
+      "ports": {
+        "80/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18082"
+          }
+        ]
+      },
+      "networks": [
+        "vaultwarden_default"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/vaultwarden/data",
+          "Destination": "/data",
+          "RW": true
+        }
+      ]
+    },
+    {
+      "id": "76b92628536bfbda2299e4ade9afa3e84e6a30051c7dca34df455508e8a21ca6",
+      "name": "slax-remote-access-backend-1",
+      "image": "slax-remote-access-backend",
+      "image_id": "sha256:3926082de01a2fd1ebc2a2cd2fd4fb1c5ce85ac10b0873067fde3d91b238499d",
+      "project": "slax-remote-access",
+      "service": "backend",
+      "working_dir": "/home/ssm-user/projetos/slax-remote-access",
+      "state": "running",
+      "running": true,
+      "health": null,
+      "started_at": "2026-10-27T19:16:26.807705044Z",
+      "finished_at": "0001-01-01T00:00:00Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 0,
+      "nano_cpus": 0,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": null,
+      "network_mode": "slax-remote-access_default",
+      "ports": {
+        "8000/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18000"
+          }
+        ]
+      },
+      "networks": [
+        "slax-remote-access_default"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/home/ssm-user/projetos/slax-remote-access/backend",
+          "Destination": "/workspace/backend",
+          "RW": true
+        }
+      ]
+    },
+    {
+      "id": "e7976954480ae4daacd40a5226adc5de2af30aa27670fd2762cc3710f5c63e18",
+      "name": "slax-remote-access-db-1",
+      "image": "postgres:15",
+      "image_id": "sha256:baa22e6286bf832cb147b8bb5aa9d8bc999846d69c21d11bf63f58fbeed1fa48",
+      "project": "slax-remote-access",
+      "service": "db",
+      "working_dir": "/home/ssm-user/projetos/slax-remote-access",
+      "state": "running",
+      "running": true,
+      "health": null,
+      "started_at": "2026-10-27T19:10:16.077114928Z",
+      "finished_at": "0001-01-01T00:00:00Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 0,
+      "nano_cpus": 0,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": null,
+      "network_mode": "slax-remote-access_default",
+      "ports": {
+        "5432/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "5432"
+          }
+        ]
+      },
+      "networks": [
+        "slax-remote-access_default"
+      ],
+      "mounts": [
+        {
+          "Type": "volume",
+          "Name": "slax-remote-access_postgres_data",
+          "Source": "/var/lib/docker/volumes/slax-remote-access_postgres_data/_data",
+          "Destination": "/var/lib/postgresql/data",
+          "RW": true
+        }
+      ]
+    },
+    {
+      "id": "1d1a20b4b5d964255a7b46c24f9c8bd6200159e3df10adc125e86659924f9980",
+      "name": "polymarket-brasil-dashboard-1",
+      "image": "polymarket-brasil-dashboard",
+      "image_id": "sha256:db25db8ba3ad3e000f8aa9badf20fc0768c9285ff2790a1df65e33941d840968",
+      "project": "polymarket-brasil",
+      "service": "dashboard",
+      "working_dir": "/home/ssm-user/slax-election-monitor",
+      "state": "exited",
+      "running": false,
+      "health": null,
+      "started_at": "2026-10-26T01:50:42.791489398Z",
+      "finished_at": "2026-10-26T01:51:36.465723187Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 0,
+      "nano_cpus": 0,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": null,
+      "network_mode": "polymarket-brasil_internal",
+      "ports": {},
+      "networks": [
+        "polymarket-brasil_internal"
+      ],
+      "mounts": []
+    },
+    {
+      "id": "c32fabf2b1a4c627434c3927d09d8522bd897eb4e6a0b9af064f825c171e06de",
+      "name": "polymarket-brasil-collector-1",
+      "image": "polymarket-brasil-collector",
+      "image_id": "sha256:457c1c8dd1bae863e5c8fd99df68bd51a13895359ed0b02304ce9515daff63fa",
+      "project": "polymarket-brasil",
+      "service": "collector",
+      "working_dir": "/home/ssm-user/slax-election-monitor",
+      "state": "exited",
+      "running": false,
+      "health": null,
+      "started_at": "2026-10-26T01:50:42.694772033Z",
+      "finished_at": "2026-10-26T01:51:45.997930738Z",
+      "restart_count": 0,
+      "exit_code": 137,
+      "oom_killed": false,
+      "memory_limit": 0,
+      "nano_cpus": 0,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": null,
+      "network_mode": "polymarket-brasil_internal",
+      "ports": {},
+      "networks": [
+        "polymarket-brasil_internal"
+      ],
+      "mounts": []
+    },
+    {
+      "id": "79c2d001a9e4c75099383e0d237c7528f9bcc7f68e8b614b5eda0ed9c733b015",
+      "name": "polymarket-brasil-db-1",
+      "image": "postgres:16-alpine",
+      "image_id": "sha256:f4610795587492cd4fb887c2dc3de301b813278bb6f616992061141b5f15ac36",
+      "project": "polymarket-brasil",
+      "service": "db",
+      "working_dir": "/home/ssm-user/slax-election-monitor",
+      "state": "exited",
+      "running": false,
+      "health": "unhealthy",
+      "started_at": "2026-10-26T01:50:42.565212218Z",
+      "finished_at": "2026-10-26T01:51:36.027253463Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 0,
+      "nano_cpus": 0,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": null,
+      "network_mode": "polymarket-brasil_internal",
+      "ports": {},
+      "networks": [
+        "polymarket-brasil_internal"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/home/ssm-user/slax-election-monitor/database/migrations/001_initial.sql",
+          "Destination": "/docker-entrypoint-initdb.d/001_initial.sql",
+          "RW": false
+        },
+        {
+          "Type": "volume",
+          "Name": "polymarket-brasil_election_pgdata",
+          "Source": "/var/lib/docker/volumes/polymarket-brasil_election_pgdata/_data",
+          "Destination": "/var/lib/postgresql/data",
+          "RW": true
+        }
+      ]
+    },
+    {
+      "id": "d7b8c352057a8e7a726075dc1dcf2d7608ef727fcdc8c86c2c1c3437f5b06684",
+      "name": "slax-quantum-ai",
+      "image": "freqtradeorg/freqtrade:stable_freqai",
+      "image_id": "sha256:e0ca51420b80357edcbec3970fd8a33ebebeacd53b914aed2735a9c14fe94535",
+      "project": "slax-quantum-ai",
+      "service": "freqtrade",
+      "working_dir": "/opt/slax-quantum-ai",
+      "state": "exited",
+      "running": false,
+      "health": null,
+      "started_at": "2026-10-18T19:30:49.289065533Z",
+      "finished_at": "2026-10-19T02:00:08.01689913Z",
+      "restart_count": 0,
+      "exit_code": 130,
+      "oom_killed": false,
+      "memory_limit": 6442450944,
+      "nano_cpus": 3000000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": null,
+      "network_mode": "slax-quantum-ai_default",
+      "ports": {},
+      "networks": [
+        "slax-quantum-ai_default"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/slax-quantum-ai/user_data",
+          "Destination": "/freqtrade/user_data",
+          "RW": true
+        }
+      ]
+    },
+    {
+      "id": "57206bf54445cab124a55a2ee1e4f5e5704ed9eb60f58c06ec24a3b5477e0d5e",
+      "name": "zabbix-recovery-zabbix-server-1",
+      "image": "zabbix/zabbix-server-pgsql:ubuntu-7.0.29",
+      "image_id": "sha256:4d64e0c0082c0d3436d7a1a415c4348124d466c611219ce07ddf4a3786aba1a4",
+      "project": "zabbix-recovery",
+      "service": "zabbix-server",
+      "working_dir": "/opt/zabbix-recovery",
+      "state": "running",
+      "running": true,
+      "health": null,
+      "started_at": "2026-10-26T11:04:38.458713612Z",
+      "finished_at": "2026-10-26T02:00:15.732548392Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 0,
+      "nano_cpus": 0,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": null,
+      "network_mode": "zabbix-recovery_agents",
+      "ports": {
+        "10051/tcp": [
+          {
+            "HostIp": "10.203.0.93",
+            "HostPort": "10051"
+          }
+        ]
+      },
+      "networks": [
+        "zabbix-recovery_agents",
+        "zabbix-recovery_recovery"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/zabbix-recovery/secrets/zabbix_password",
+          "Destination": "/run/secrets/zabbix_password",
+          "RW": false
+        },
+        {
+          "Type": "volume",
+          "Name": "461bcc9b429ded70c2f24323601688642a52314e0fae8b0aa01dc8eb54c7a13c",
+          "Source": "/var/lib/docker/volumes/461bcc9b429ded70c2f24323601688642a52314e0fae8b0aa01dc8eb54c7a13c/_data",
+          "Destination": "/var/lib/zabbix/export",
+          "RW": true
+        },
+        {
+          "Type": "volume",
+          "Name": "2a43cadb11235c65eb248b8bb99af494be0824525ddac8c5d974079f1c636202",
+          "Source": "/var/lib/docker/volumes/2a43cadb11235c65eb248b8bb99af494be0824525ddac8c5d974079f1c636202/_data",
+          "Destination": "/var/lib/zabbix/snmptraps",
+          "RW": true
+        }
+      ]
+    },
+    {
+      "id": "9527a8b9b0ce3f405b361578ff854febb50a0a0c3d480857f9f514e9ce161980",
+      "name": "zabbix-recovery-grafana-1",
+      "image": "grafana/grafana:13.1.1",
+      "image_id": "sha256:7cb8c64c4d57a57e734073f3cc94620adb24a0acb929bd80ba9f14017e3a975b",
+      "project": "zabbix-recovery",
+      "service": "grafana",
+      "working_dir": "/opt/zabbix-recovery",
+      "state": "running",
+      "running": true,
+      "health": null,
+      "started_at": "2026-10-26T11:04:38.519458265Z",
+      "finished_at": "2026-10-26T02:00:05.798800468Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 0,
+      "nano_cpus": 0,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": null,
+      "network_mode": "zabbix-recovery_recovery",
+      "ports": {
+        "3000/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "13000"
+          }
+        ]
+      },
+      "networks": [
+        "zabbix-recovery_recovery",
+        "zabbix-recovery_webaccess"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/zabbix-recovery/runtime/grafana-config",
+          "Destination": "/etc/grafana",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/zabbix-recovery/runtime/grafana",
+          "Destination": "/var/lib/grafana",
+          "RW": true
+        }
+      ]
+    },
+    {
+      "id": "e923d4ab22bf48be77b23529c3274bc610dc1f12a44ec8283e966c05e674f0c6",
+      "name": "zabbix-recovery-zabbix-web-1",
+      "image": "zabbix/zabbix-web-nginx-pgsql:ubuntu-7.0.29",
+      "image_id": "sha256:c1c452e20b8bbf48831e00bd2508f3fa0b5f6097717b4405cc61c1c962d9694c",
+      "project": "zabbix-recovery",
+      "service": "zabbix-web",
+      "working_dir": "/opt/zabbix-recovery",
+      "state": "running",
+      "running": true,
+      "health": "healthy",
+      "started_at": "2026-10-26T11:04:38.472472452Z",
+      "finished_at": "2026-10-26T02:00:05.850333323Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 0,
+      "nano_cpus": 0,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": null,
+      "network_mode": "zabbix-recovery_recovery",
+      "ports": {
+        "8080/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18081"
+          }
+        ],
+        "8443/tcp": null
+      },
+      "networks": [
+        "zabbix-recovery_recovery",
+        "zabbix-recovery_webaccess"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/zabbix-recovery/secrets/zabbix_password",
+          "Destination": "/run/secrets/zabbix_password",
+          "RW": false
+        }
+      ]
+    },
+    {
+      "id": "260ece1ce4fa768ff0b169aac537ada7eabf3f13649d26ad1982781418de7d33",
+      "name": "zabbix-recovery-postgres-1",
+      "image": "postgres:16.14",
+      "image_id": "sha256:95206741a5b214807675e14165369d05b93a9cf692223b616d07cca227e74b0b",
+      "project": "zabbix-recovery",
+      "service": "postgres",
+      "working_dir": "/opt/zabbix-recovery",
+      "state": "running",
+      "running": true,
+      "health": "healthy",
+      "started_at": "2026-10-26T11:04:38.51379145Z",
+      "finished_at": "2026-10-26T02:00:05.835750049Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 0,
+      "nano_cpus": 0,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": null,
+      "network_mode": "zabbix-recovery_recovery",
+      "ports": {
+        "5432/tcp": null
+      },
+      "networks": [
+        "zabbix-recovery_recovery"
+      ],
+      "mounts": [
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/zabbix-recovery/secrets/postgres_password",
+          "Destination": "/run/secrets/postgres_password",
+          "RW": false
+        },
+        {
+          "Type": "bind",
+          "Name": null,
+          "Source": "/opt/zabbix-recovery/runtime/postgres",
+          "Destination": "/var/lib/postgresql/data",
+          "RW": true
+        }
+      ]
+    },
+    {
+      "id": "a2098ffb56be0711c758dcdb6512366a5ec938e8d1dd3b3cf99acb8766d1f7f6",
+      "name": "open-webui",
+      "image": "ghcr.io/open-webui/open-webui:v0.11.1",
+      "image_id": "sha256:6bb1fbe8ab0a3e0456067f493044ffb66a30a65a34be47f6a5862176a370dd16",
+      "project": null,
+      "service": null,
+      "working_dir": null,
+      "state": "exited",
+      "running": false,
+      "health": "unhealthy",
+      "started_at": "2026-10-19T13:20:33.482568375Z",
+      "finished_at": "2026-10-20T02:00:09.848427957Z",
+      "restart_count": 0,
+      "exit_code": 0,
+      "oom_killed": false,
+      "memory_limit": 4294967296,
+      "nano_cpus": 0,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "pids_limit": null,
+      "network_mode": "host",
+      "ports": {},
+      "networks": [
+        "host"
+      ],
+      "mounts": [
+        {
+          "Type": "volume",
+          "Name": "open-webui-data",
+          "Source": "/var/lib/docker/volumes/open-webui-data/_data",
+          "Destination": "/app/backend/data",
+          "RW": true
+        }
+      ]
+    }
+  ],
+  "docker_stats": {
+    "exit_code": 0,
+    "stdout": "{\"BlockIO\":\"4.1kB / 0B\",\"CPUPerc\":\"0.05%\",\"Container\":\"f5190eb7b747d720386a84b1533adf6afccd41b82c73f525254c9dcd2e36f902\",\"ID\":\"f5190eb7b747\",\"MemPerc\":\"27.41%\",\"MemUsage\":\"105.2MiB / 384MiB\",\"Name\":\"slax-social-worker-1\",\"NetIO\":\"28.1MB / 70.2MB\",\"PIDs\":\"3\"}\n{\"BlockIO\":\"332kB / 0B\",\"CPUPerc\":\"0.00%\",\"Container\":\"dc66a4a39cd955e50c420250d6d2efda070f57b64ee1ab4ebb043cf3864b55e7\",\"ID\":\"dc66a4a39cd9\",\"MemPerc\":\"7.98%\",\"MemUsage\":\"7.664MiB / 96MiB\",\"Name\":\"slax-social-web-1\",\"NetIO\":\"15.9MB / 17.5MB\",\"PIDs\":\"9\"}\n{\"BlockIO\":\"688kB / 0B\",\"CPUPerc\":\"0.16%\",\"Container\":\"c35b31dfeb086c2355f94059da1728bdc7da6112897b9be1c4982abd39262023\",\"ID\":\"c35b31dfeb08\",\"MemPerc\":\"10.34%\",\"MemUsage\":\"105.9MiB / 1GiB\",\"Name\":\"slax-social-video-worker-1\",\"NetIO\":\"24.9MB / 69.6MB\",\"PIDs\":\"3\"}\n{\"BlockIO\":\"6.5MB / 0B\",\"CPUPerc\":\"0.15%\",\"Container\":\"ff0359c480f11b05a7f6af97ed1c59382a20f647e31a68cf25dcf485d2cfdd46\",\"ID\":\"ff0359c480f1\",\"MemPerc\":\"16.66%\",\"MemUsage\":\"85.3MiB / 512MiB\",\"Name\":\"slax-social-api-1\",\"NetIO\":\"14.1MB / 19.8MB\",\"PIDs\":\"3\"}\n{\"BlockIO\":\"0B / 0B\",\"CPUPerc\":\"0.00%\",\"Container\":\"9cb12b96afca4a186c7803a0e7f2f5977f1a671742ff3eb91cea4d6ea4a5efd4\",\"ID\":\"9cb12b96afca\",\"MemPerc\":\"42.91%\",\"MemUsage\":\"82.38MiB / 192MiB\",\"Name\":\"slax-social-scheduler-1\",\"NetIO\":\"320kB / 1.05MB\",\"PIDs\":\"2\"}\n{\"BlockIO\":\"102kB / 0B\",\"CPUPerc\":\"0.01%\",\"Container\":\"17d245f28db79820b124a0ef7d1de526bbe25b52cd1dff17927017765a5ff8d8\",\"ID\":\"17d245f28db7\",\"MemPerc\":\"20.95%\",\"MemUsage\":\"13.41MiB / 64MiB\",\"Name\":\"slax-social-qwen-bridge-1\",\"NetIO\":\"0B / 0B\",\"PIDs\":\"1\"}\n{\"BlockIO\":\"23.3MB / 176MB\",\"CPUPerc\":\"0.00%\",\"Container\":\"8eac4f64100ed6498a6b91f5de04c072ebaedc7ec45a3f63c3b8ffb650c0697f\",\"ID\":\"8eac4f64100e\",\"MemPerc\":\"12.19%\",\"MemUsage\":\"62.43MiB / 512MiB\",\"Name\":\"slax-social-db-1\",\"NetIO\":\"8.37MB / 21.8MB\",\"PIDs\":\"11\"}\n{\"BlockIO\":\"64.9MB / 73.7MB\",\"CPUPerc\":\"0.45%\",\"Container\":\"8d741d99396330740771fdec0b392a0c6089e2263a9e8ade29c1233561bb1349\",\"ID\":\"8d741d993963\",\"MemPerc\":\"2.79%\",\"MemUsage\":\"4.469MiB / 160MiB\",\"Name\":\"slax-social-redis-1\",\"NetIO\":\"230MB / 81.3MB\",\"PIDs\":\"6\"}\n{\"BlockIO\":\"3.26MB / 7.02MB\",\"CPUPerc\":\"0.01%\",\"Container\":\"14b50d6479b410495b93ec70d2d20a4066d4631076472b101be3613fb8a7c962\",\"ID\":\"14b50d6479b4\",\"MemPerc\":\"4.80%\",\"MemUsage\":\"12.29MiB / 256MiB\",\"Name\":\"slax-operations-ui-dashboard-1\",\"NetIO\":\"0B / 0B\",\"PIDs\":\"2\"}\n{\"BlockIO\":\"7.75MB / 93.1MB\",\"CPUPerc\":\"0.00%\",\"Container\":\"35cb312895fa2af5190c25b19edad4072fb732333219a166a481b8d0dc83d9d1\",\"ID\":\"35cb312895fa\",\"MemPerc\":\"12.36%\",\"MemUsage\":\"63.26MiB / 512MiB\",\"Name\":\"slax-prospective-research-observer-1\",\"NetIO\":\"209MB / 12.3MB\",\"PIDs\":\"3\"}\n{\"BlockIO\":\"100MB / 89.1MB\",\"CPUPerc\":\"0.11%\",\"Container\":\"5baecac433cf166e869bf502487481dbaa7806c27cc5ec10405b610b2dc0c3c2\",\"ID\":\"5baecac433cf\",\"MemPerc\":\"15.82%\",\"MemUsage\":\"80.98MiB / 512MiB\",\"Name\":\"smartpms-api\",\"NetIO\":\"8.92MB / 18.1MB\",\"PIDs\":\"12\"}\n{\"BlockIO\":\"2.25MB / 1.61GB\",\"CPUPerc\":\"0.00%\",\"Container\":\"1ca70f88b7b9707331191b0ea23346e28f515562dd51f831de660507bfc277f8\",\"ID\":\"1ca70f88b7b9\",\"MemPerc\":\"11.94%\",\"MemUsage\":\"15.28MiB / 128MiB\",\"Name\":\"slax-operations-ui-data-exporter-1\",\"NetIO\":\"0B / 0B\",\"PIDs\":\"2\"}\n{\"BlockIO\":\"104MB / 332MB\",\"CPUPerc\":\"0.14%\",\"Container\":\"7117deb974cb37be4fdfd00e43eea6fda435ced6afd667a279d21a9cc94551bb\",\"ID\":\"7117deb974cb\",\"MemPerc\":\"2.21%\",\"MemUsage\":\"45.23MiB / 2GiB\",\"Name\":\"slax-quantum-trading-freqtrade-1\",\"NetIO\":\"12.3MB / 52.9MB\",\"PIDs\":\"28\"}\n{\"BlockIO\":\"19.6GB / 1.31GB\",\"CPUPerc\":\"1.22%\",\"Container\":\"31a315e2d86aaa6c746378de3436efcbc469c5b806a94ac37e5b5da0ee7e0e41\",\"ID\":\"31a315e2d86a\",\"MemPerc\":\"60.13%\",\"MemUsage\":\"230.9MiB / 384MiB\",\"Name\":\"slax-analytics-airflow-triggerer-1\",\"NetIO\":\"1.12GB / 2.12GB\",\"PIDs\":\"12\"}\n{\"BlockIO\":\"2.62GB / 834MB\",\"CPUPerc\":\"0.92%\",\"Container\":\"a3ddaf83e404fcf4e369d69250794b39b38a4eb92ea5692d9450c969c5b4d92c\",\"ID\":\"a3ddaf83e404\",\"MemPerc\":\"27.48%\",\"MemUsage\":\"211MiB / 768MiB\",\"Name\":\"slax-analytics-airflow-scheduler-1\",\"NetIO\":\"20.7GB / 30.1GB\",\"PIDs\":\"9\"}\n{\"BlockIO\":\"1.77GB / 1.3GB\",\"CPUPerc\":\"0.11%\",\"Container\":\"72e2b54f25b7c314c21e52718b2d7faabf0dd9de4aaae813beca85d5ec42e1ef\",\"ID\":\"72e2b54f25b7\",\"MemPerc\":\"41.31%\",\"MemUsage\":\"317.2MiB / 768MiB\",\"Name\":\"slax-analytics-airflow-apiserver-1\",\"NetIO\":\"613MB / 352MB\",\"PIDs\":\"7\"}\n{\"BlockIO\":\"1.66GB / 507MB\",\"CPUPerc\":\"0.71%\",\"Container\":\"27aff4302811f145842bd76803c180dd1b5df5c9612139980202124c6769a341\",\"ID\":\"27aff4302811\",\"MemPerc\":\"14.26%\",\"MemUsage\":\"109.5MiB / 768MiB\",\"Name\":\"slax-analytics-airflow-dag-processor-1\",\"NetIO\":\"2.54GB / 2.54GB\",\"PIDs\":\"3\"}\n{\"BlockIO\":\"121GB / 97.7GB\",\"CPUPerc\":\"2.35%\",\"Container\":\"4a024a33219d69105536a4457e4af0e91fa6b9ec2d151e9cce0d09274d58b84b\",\"ID\":\"4a024a33219d\",\"MemPerc\":\"27.79%\",\"MemUsage\":\"213.4MiB / 768MiB\",\"Name\":\"slax-analytics-postgres-1\",\"NetIO\":\"34.2GB / 14.6GB\",\"PIDs\":\"19\"}\n{\"BlockIO\":\"1.32GB / 780MB\",\"CPUPerc\":\"0.28%\",\"Container\":\"2c2d4fcb9926c13141df327f518d0e47c181a7d11e87710c10c437ac41761a29\",\"ID\":\"2c2d4fcb9926\",\"MemPerc\":\"9.56%\",\"MemUsage\":\"97.84MiB / 1GiB\",\"Name\":\"robin-app-1\",\"NetIO\":\"18.3MB / 105MB\",\"PIDs\":\"23\"}\n{\"BlockIO\":\"462MB / 110MB\",\"CPUPerc\":\"0.00%\",\"Container\":\"9d4c95599a706601564a5cba8d24fef2f531f74f0757b0ab4d16bd649a23504d\",\"ID\":\"9d4c95599a70\",\"MemPerc\":\"1.81%\",\"MemUsage\":\"6.949MiB / 384MiB\",\"Name\":\"robin-db-1\",\"NetIO\":\"2.44MB / 1.1MB\",\"PIDs\":\"6\"}\n{\"BlockIO\":\"24.5GB / 7.03GB\",\"CPUPerc\":\"0.00%\",\"Container\":\"81542f657eed6a0fde4ee4494ebf965bb7695bcfdca693fe9f26039df8fb1bd6\",\"ID\":\"81542f657eed\",\"MemPerc\":\"0.41%\",\"MemUsage\":\"14.2MiB / 3.418GiB\",\"Name\":\"robin-ollama-1\",\"NetIO\":\"7.06GB / 10.4MB\",\"PIDs\":\"24\"}\n{\"BlockIO\":\"8.99GB / 174MB\",\"CPUPerc\":\"0.10%\",\"Container\":\"6aa0e3ce624d695f5ec38b94955311334a05b1edd8ae47694b9bc655635a3746\",\"ID\":\"6aa0e3ce624d\",\"MemPerc\":\"1.41%\",\"MemUsage\":\"443.6MiB / 30.81GiB\",\"Name\":\"gitea-gitea-1\",\"NetIO\":\"2.89MB / 34.5MB\",\"PIDs\":\"19\"}\n{\"BlockIO\":\"1.31GB / 51.4MB\",\"CPUPerc\":\"0.00%\",\"Container\":\"f2c4747ae840e5c85421d1d140e6274d7b181ce6ae71bc3541501b32edd95b38\",\"ID\":\"f2c4747ae840\",\"MemPerc\":\"0.06%\",\"MemUsage\":\"20.45MiB / 30.81GiB\",\"Name\":\"vaultwarden-vaultwarden-1\",\"NetIO\":\"14.9MB / 653MB\",\"PIDs\":\"22\"}\n{\"BlockIO\":\"64.3MB / 75.7MB\",\"CPUPerc\":\"23.15%\",\"Container\":\"76b92628536bfbda2299e4ade9afa3e84e6a30051c7dca34df455508e8a21ca6\",\"ID\":\"76b92628536b\",\"MemPerc\":\"0.06%\",\"MemUsage\":\"18.75MiB / 30.81GiB\",\"Name\":\"slax-remote-access-backend-1\",\"NetIO\":\"53.6kB / 38kB\",\"PIDs\":\"4\"}\n{\"BlockIO\":\"404MB / 14.2MB\",\"CPUPerc\":\"0.00%\",\"Container\":\"e7976954480ae4daacd40a5226adc5de2af30aa27670fd2762cc3710f5c63e18\",\"ID\":\"e7976954480a\",\"MemPerc\":\"0.02%\",\"MemUsage\":\"7.09MiB / 30.81GiB\",\"Name\":\"slax-remote-access-db-1\",\"NetIO\":\"55.5kB / 37.9kB\",\"PIDs\":\"7\"}\n{\"BlockIO\":\"389MB / 400MB\",\"CPUPerc\":\"0.27%\",\"Container\":\"57206bf54445cab124a55a2ee1e4f5e5704ed9eb60f58c06ec24a3b5477e0d5e\",\"ID\":\"57206bf54445\",\"MemPerc\":\"0.31%\",\"MemUsage\":\"97.02MiB / 30.81GiB\",\"Name\":\"zabbix-recovery-zabbix-server-1\",\"NetIO\":\"54.5GB / 2.87GB\",\"PIDs\":\"77\"}\n{\"BlockIO\":\"8.51GB / 1.86GB\",\"CPUPerc\":\"10.37%\",\"Container\":\"9527a8b9b0ce3f405b361578ff854febb50a0a0c3d480857f9f514e9ce161980\",\"ID\":\"9527a8b9b0ce\",\"MemPerc\":\"3.33%\",\"MemUsage\":\"1.025GiB / 30.81GiB\",\"Name\":\"zabbix-recovery-grafana-1\",\"NetIO\":\"17.5GB / 2.32GB\",\"PIDs\":\"60\"}\n{\"BlockIO\":\"986MB / 162MB\",\"CPUPerc\":\"8.42%\",\"Container\":\"e923d4ab22bf48be77b23529c3274bc610dc1f12a44ec8283e966c05e674f0c6\",\"ID\":\"e923d4ab22bf\",\"MemPerc\":\"0.19%\",\"MemUsage\":\"60.4MiB / 30.81GiB\",\"Name\":\"zabbix-recovery-zabbix-web-1\",\"NetIO\":\"47.5GB / 20.2GB\",\"PIDs\":\"22\"}\n{\"BlockIO\":\"4.61GB / 44.2GB\",\"CPUPerc\":\"13.85%\",\"Container\":\"260ece1ce4fa768ff0b169aac537ada7eabf3f13649d26ad1982781418de7d33\",\"ID\":\"260ece1ce4fa\",\"MemPerc\":\"0.66%\",\"MemUsage\":\"206.7MiB / 30.81GiB\",\"Name\":\"zabbix-recovery-postgres-1\",\"NetIO\":\"7.39GB / 101GB\",\"PIDs\":\"37\"}",
+    "stderr": ""
+  },
+  "volumes": {
+    "exit_code": 0,
+    "stdout": "1bb86df5410edd272d716064717ea894fe1372c543332fde4acb4b09fcd676fa\tlocal\tlocal\n2a43cadb11235c65eb248b8bb99af494be0824525ddac8c5d974079f1c636202\tlocal\tlocal\n461bcc9b429ded70c2f24323601688642a52314e0fae8b0aa01dc8eb54c7a13c\tlocal\tlocal\n6291858b742bc1458f5371785030353e7d780466db24b3546cbd25a3cd1f21e7\tlocal\tlocal\nopen-webui-data\tlocal\tlocal\npolymarket-brasil_election_pgdata\tlocal\tlocal\nslax-remote-access_postgres_data\tlocal\tlocal\nslax-social-dev32_dev_pg_data\tlocal\tlocal\nslax-social-dev311_dev_pg_data\tlocal\tlocal\nslax-social-phase3-restorecheck-20261104-214456\tlocal\tlocal\nslax-social-phase3-restorecheck-20261104-215222\tlocal\tlocal\nslax-social-restore031-db-20261105\tlocal\tlocal\nslax-social-restore031-media-20261105\tlocal\tlocal\nslax-social_media_data\tlocal\tlocal\nslax-social_postgres_data\tlocal\tlocal\nslax-social_qwen_socket\tlocal\tlocal\nslax-social_redis_data\tlocal\tlocal",
+    "stderr": ""
+  },
+  "networks": [
+    {
+      "Name": "bridge",
+      "Id": "0420c21e25716adacb7abd0e94559aa2108f60044423848a833daf4c454e7045",
+      "Driver": "bridge",
+      "Internal": false,
+      "Scope": "local",
+      "IPAM": {
+        "Driver": "default",
+        "Options": null,
+        "Config": [
+          {
+            "Subnet": "172.17.0.0/16",
+            "Gateway": "172.17.0.1"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "gitea_default",
+      "Id": "c636d15350cbd30a0bc510b7a447caf49347ce0291a830a62d37b1e81081d834",
+      "Driver": "bridge",
+      "Internal": false,
+      "Scope": "local",
+      "IPAM": {
+        "Driver": "default",
+        "Options": null,
+        "Config": [
+          {
+            "Subnet": "172.25.0.0/16",
+            "Gateway": "172.25.0.1"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "host",
+      "Id": "63557b16763ac0b87162971f87c590f918bbc20cec0c20c6ae03986b70902284",
+      "Driver": "host",
+      "Internal": false,
+      "Scope": "local",
+      "IPAM": {
+        "Driver": "default",
+        "Options": null,
+        "Config": null
+      }
+    },
+    {
+      "Name": "none",
+      "Id": "d25bc7222fb87ca11eb66f0100596c0e5cb8bca67e285d92368ced09bafd3e45",
+      "Driver": "null",
+      "Internal": false,
+      "Scope": "local",
+      "IPAM": {
+        "Driver": "default",
+        "Options": null,
+        "Config": null
+      }
+    },
+    {
+      "Name": "polymarket-brasil_internal",
+      "Id": "d5906dd48da0ad80695d02094b0bfcf2dbf8c6ae5563a165ce622bc1d98d216b",
+      "Driver": "bridge",
+      "Internal": false,
+      "Scope": "local",
+      "IPAM": {
+        "Driver": "default",
+        "Options": null,
+        "Config": [
+          {
+            "Subnet": "172.22.0.0/16",
+            "Gateway": "172.22.0.1"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "robin_default",
+      "Id": "7076cc3608bfbb793451616dab6116ccaa8178182cf20b3d4a855e903e881ed4",
+      "Driver": "bridge",
+      "Internal": false,
+      "Scope": "local",
+      "IPAM": {
+        "Driver": "default",
+        "Options": null,
+        "Config": [
+          {
+            "Subnet": "172.26.0.0/16",
+            "Gateway": "172.26.0.1"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "slax-analytics_default",
+      "Id": "815acaeacf279e38457d330e3b1737ed17434ff242689eb5c53a417d07afc52b",
+      "Driver": "bridge",
+      "Internal": false,
+      "Scope": "local",
+      "IPAM": {
+        "Driver": "default",
+        "Options": null,
+        "Config": [
+          {
+            "Subnet": "172.28.0.0/16",
+            "Gateway": "172.28.0.1"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "slax-openai-observer_default",
+      "Id": "23bb33482f824b3e40af285fb447945902561e51075ca2dbeb10d8455a536536",
+      "Driver": "bridge",
+      "Internal": false,
+      "Scope": "local",
+      "IPAM": {
+        "Driver": "default",
+        "Options": null,
+        "Config": [
+          {
+            "Subnet": "172.30.0.0/16",
+            "Gateway": "172.30.0.1"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "slax-paper-objective_default",
+      "Id": "99e7ab5a3ebe2249b58b823e52f5584f76e6cb76fceea54a68b4460a71400670",
+      "Driver": "bridge",
+      "Internal": false,
+      "Scope": "local",
+      "IPAM": {
+        "Driver": "default",
+        "Options": null,
+        "Config": [
+          {
+            "Subnet": "192.168.0.0/20",
+            "Gateway": "192.168.0.1"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "slax-paper-observation_default",
+      "Id": "d03496bdae692138402a00c02ea900d0db7afe8f19e911bb149fe94118b7d238",
+      "Driver": "bridge",
+      "Internal": false,
+      "Scope": "local",
+      "IPAM": {
+        "Driver": "default",
+        "Options": null,
+        "Config": [
+          {
+            "Subnet": "172.31.0.0/16",
+            "Gateway": "172.31.0.1"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "slax-prospective-research_default",
+      "Id": "a543f2cdb1eb5f139580b653eb68467f63ebfbc717e65898cade1c686142429e",
+      "Driver": "bridge",
+      "Internal": false,
+      "Scope": "local",
+      "IPAM": {
+        "Driver": "default",
+        "Options": null,
+        "Config": [
+          {
+            "Subnet": "192.168.16.0/20",
+            "Gateway": "192.168.16.1"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "slax-quantum-ai_default",
+      "Id": "dd8214149b851082df742f6aa02856c67c149f3856ed14568036c0da1f5396e5",
+      "Driver": "bridge",
+      "Internal": false,
+      "Scope": "local",
+      "IPAM": {
+        "Driver": "default",
+        "Options": null,
+        "Config": [
+          {
+            "Subnet": "172.21.0.0/16",
+            "Gateway": "172.21.0.1"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "slax-quantum-trading_default",
+      "Id": "dece0e22c80f8d7712719af3d7f4af953ba5ccfb9102fdb86fa55c91245989f5",
+      "Driver": "bridge",
+      "Internal": false,
+      "Scope": "local",
+      "IPAM": {
+        "Driver": "default",
+        "Options": null,
+        "Config": [
+          {
+            "Subnet": "172.29.0.0/16",
+            "Gateway": "172.29.0.1"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "slax-remote-access_default",
+      "Id": "8ff74f66abfc7533db02557eb5f7836856f9c7e141ff5fb8b4da511179a4ff0d",
+      "Driver": "bridge",
+      "Internal": false,
+      "Scope": "local",
+      "IPAM": {
+        "Driver": "default",
+        "Options": null,
+        "Config": [
+          {
+            "Subnet": "172.23.0.0/16",
+            "Gateway": "172.23.0.1"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "slax-social-dev32_isolated",
+      "Id": "2d0b9924c176b28b1fcb1a764a9ee89f2cc71421a4acd6126600b6e66da91d29",
+      "Driver": "bridge",
+      "Internal": true,
+      "Scope": "local",
+      "IPAM": {
+        "Driver": "default",
+        "Options": null,
+        "Config": [
+          {
+            "Subnet": "192.168.96.0/20",
+            "Gateway": "192.168.96.1"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "slax-social-dev311_isolated",
+      "Id": "cff9d576d689b9a26aba881811afadc7f663ddd08a3c9a85c7c81b47f9e5a09f",
+      "Driver": "bridge",
+      "Internal": true,
+      "Scope": "local",
+      "IPAM": {
+        "Driver": "default",
+        "Options": null,
+        "Config": [
+          {
+            "Subnet": "192.168.80.0/20",
+            "Gateway": "192.168.80.1"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "slax-social_edge",
+      "Id": "8dc2c7bd7ac8edeb5fbd55139b64d185745cb74355cdaf43a6d168db8841c6e7",
+      "Driver": "bridge",
+      "Internal": false,
+      "Scope": "local",
+      "IPAM": {
+        "Driver": "default",
+        "Options": null,
+        "Config": [
+          {
+            "Subnet": "192.168.48.0/20",
+            "Gateway": "192.168.48.1"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "slax-social_internal",
+      "Id": "1a1206a414ffaf6705101b3512a58198a1b1b956731bc496f2c0d924e641e157",
+      "Driver": "bridge",
+      "Internal": true,
+      "Scope": "local",
+      "IPAM": {
+        "Driver": "default",
+        "Options": null,
+        "Config": [
+          {
+            "Subnet": "192.168.32.0/20",
+            "Gateway": "192.168.32.1"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "slax-social_research",
+      "Id": "3b2f6525f2cb94474ccbfe2aa47c1ca093089b5f23dd38566d977f830278ce24",
+      "Driver": "bridge",
+      "Internal": false,
+      "Scope": "local",
+      "IPAM": {
+        "Driver": "default",
+        "Options": null,
+        "Config": [
+          {
+            "Subnet": "192.168.64.0/20",
+            "Gateway": "192.168.64.1"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "smartpms_default",
+      "Id": "82e624c0002ea3357594329641cd0daa462c89d20412b206f4f767e93c52f1e6",
+      "Driver": "bridge",
+      "Internal": false,
+      "Scope": "local",
+      "IPAM": {
+        "Driver": "default",
+        "Options": null,
+        "Config": [
+          {
+            "Subnet": "172.27.0.0/16",
+            "Gateway": "172.27.0.1"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "vaultwarden_default",
+      "Id": "acb8f5912b46df7297b9b650be32ef84a0a0d224b618efccc28710cdf1347092",
+      "Driver": "bridge",
+      "Internal": false,
+      "Scope": "local",
+      "IPAM": {
+        "Driver": "default",
+        "Options": null,
+        "Config": [
+          {
+            "Subnet": "172.24.0.0/16",
+            "Gateway": "172.24.0.1"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "zabbix-recovery_agents",
+      "Id": "3d7b267e82d873772cbd85bd9f58dd1cc5949713cec7787dbce4bee78e2f051f",
+      "Driver": "bridge",
+      "Internal": false,
+      "Scope": "local",
+      "IPAM": {
+        "Driver": "default",
+        "Options": null,
+        "Config": [
+          {
+            "Subnet": "172.20.0.0/16",
+            "Gateway": "172.20.0.1"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "zabbix-recovery_recovery",
+      "Id": "060a3824fbd0c0a502b569b6307c45c38235e79dd2b83db78281e221d82bb270",
+      "Driver": "bridge",
+      "Internal": true,
+      "Scope": "local",
+      "IPAM": {
+        "Driver": "default",
+        "Options": null,
+        "Config": [
+          {
+            "Subnet": "172.18.0.0/16",
+            "Gateway": "172.18.0.1"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "zabbix-recovery_webaccess",
+      "Id": "fc835eeb8459d8e81610a4d489ba01bb84b12a15976dab250f33bbba68bdfb08",
+      "Driver": "bridge",
+      "Internal": false,
+      "Scope": "local",
+      "IPAM": {
+        "Driver": "default",
+        "Options": null,
+        "Config": [
+          {
+            "Subnet": "172.19.0.0/16",
+            "Gateway": "172.19.0.1"
+          }
+        ]
+      }
+    }
+  ],
+  "collected_at_utc": "2026-11-06T14:26:03.207513+00:00"
+}

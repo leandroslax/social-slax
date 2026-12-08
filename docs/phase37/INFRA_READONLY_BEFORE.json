@@ -1,0 +1,1083 @@
+{
+  "at_utc": "2026-11-06T17:08:44.722123+00:00",
+  "scope": "read-only; no deployment/migrations/restarts",
+  "host": {
+    "cpu_busy_percent_2s": 12.03,
+    "cpu_count": 8,
+    "load": [
+      0.376953125,
+      0.35986328125,
+      0.39990234375
+    ],
+    "memory": {
+      "MemTotal": 33084862464,
+      "MemAvailable": 13061787648,
+      "SwapTotal": 17179860992,
+      "SwapFree": 6739972096
+    },
+    "disk_root": {
+      "total": 310911414272,
+      "used": 168207253504,
+      "free": 142687383552
+    }
+  },
+  "containers": [
+    {
+      "name": "/slax-social-hom36-c4b856bb-rich-tools",
+      "id": "3f7513f74ecbc5008783ab1e476f2eb194ba2be01094848e817ba39a32dc98d9",
+      "image": "slax-social-development:phase32",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "project": null,
+      "service": null,
+      "test_run": "slax-social-hom36-c4b856bb",
+      "state": "exited",
+      "health": null,
+      "started_at": "2026-11-06T15:13:04.667119912Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-rich-db",
+      "id": "0c3dfefb825ab9de61d72dc105debdd53546653c1fc5df67ae0eb4b4df0d32e4",
+      "image": "postgres:17-alpine",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "project": null,
+      "service": null,
+      "test_run": "slax-social-hom36-c4b856bb",
+      "state": "exited",
+      "health": null,
+      "started_at": "2026-11-06T15:13:03.64475369Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-worker-b",
+      "id": "6c9ae7263581aed67dd8c29cf7f5cb760bb336cb04c57bfb42ec0ccaf20185ea",
+      "image": "slax-social-development:phase32",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "project": null,
+      "service": null,
+      "test_run": "slax-social-hom36-c4b856bb",
+      "state": "exited",
+      "health": null,
+      "started_at": "2026-11-06T14:51:21.56427208Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-worker-a",
+      "id": "27b8e7567b7e2dd5c42861524f25cef6b11d52a3816988067a732e26952ebeb0",
+      "image": "slax-social-development:phase32",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "project": null,
+      "service": null,
+      "test_run": "slax-social-hom36-c4b856bb",
+      "state": "exited",
+      "health": null,
+      "started_at": "2026-11-06T14:51:21.377109234Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-tools",
+      "id": "bb9b771387021fac02d0ad5de3340d905520e8a1d990e9c74e775a766bbfd814",
+      "image": "slax-social-development:phase32",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "project": null,
+      "service": null,
+      "test_run": "slax-social-hom36-c4b856bb",
+      "state": "exited",
+      "health": null,
+      "started_at": "2026-11-06T14:50:13.558486754Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-redis",
+      "id": "b5d656c02b88bc2911176e2c6387e9611a8ffb9f9a3f0784240595f57cb84d6e",
+      "image": "redis:7.4-alpine",
+      "image_id": "sha256:8da19c7399dca900c6822a1cf30f9d2285585e2c4b457ff4095b0f4500054d3f",
+      "project": null,
+      "service": null,
+      "test_run": "slax-social-hom36-c4b856bb",
+      "state": "exited",
+      "health": null,
+      "started_at": "2026-11-06T14:58:13.417566295Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-db",
+      "id": "bbbf06f09457a39a14c0994edac3192b20bae5f8629557b0230d2699313ed955",
+      "image": "postgres:17-alpine",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "project": null,
+      "service": null,
+      "test_run": "slax-social-hom36-c4b856bb",
+      "state": "exited",
+      "health": null,
+      "started_at": "2026-11-06T14:50:10.89087638Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/slax-social-dev32-worker-1",
+      "id": "90850b9e5413bf5543a38a825462a4569b03cf3c5c159048d292b4111f2e6cd6",
+      "image": "slax-social-development:phase32",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "project": "slax-social-dev32",
+      "service": "worker",
+      "test_run": null,
+      "state": "exited",
+      "health": null,
+      "started_at": "2026-11-05T15:53:18.389797909Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/slax-social-dev32-db-1",
+      "id": "ec3f556c193631ced0268c5a4c87f2cf517300ad767673fc3e0e0928f9a04c57",
+      "image": "postgres:17-alpine",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "project": "slax-social-dev32",
+      "service": "db",
+      "test_run": null,
+      "state": "exited",
+      "health": "unhealthy",
+      "started_at": "2026-11-05T17:40:07.359215334Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/slax-social-dev32-redis-1",
+      "id": "fab176a91227f4ab562db68ceb95a0119056c29cf404d03f7a21b6d327f50987",
+      "image": "redis:7.4-alpine",
+      "image_id": "sha256:8da19c7399dca900c6822a1cf30f9d2285585e2c4b457ff4095b0f4500054d3f",
+      "project": "slax-social-dev32",
+      "service": "redis",
+      "test_run": null,
+      "state": "exited",
+      "health": "unhealthy",
+      "started_at": "2026-11-05T17:40:07.193516127Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/slax-social-worker-1",
+      "id": "f5190eb7b747d720386a84b1533adf6afccd41b82c73f525254c9dcd2e36f902",
+      "image": "slax-social-api:0.3.1",
+      "image_id": "sha256:12a3b2c308d4dcdce4b8d04f873ea50ab94a748e0bbd19f32e09a9f6db25f860",
+      "project": "slax-social",
+      "service": "worker",
+      "test_run": null,
+      "state": "running",
+      "health": "healthy",
+      "started_at": "2026-11-05T12:39:26.799048938Z",
+      "restarts": 0,
+      "ports": {
+        "8000/tcp": null
+      }
+    },
+    {
+      "name": "/slax-social-web-1",
+      "id": "dc66a4a39cd955e50c420250d6d2efda070f57b64ee1ab4ebb043cf3864b55e7",
+      "image": "slax-social-web:0.3.1",
+      "image_id": "sha256:26df7dff7bf233325eab3d44dbf6ba0ab1e402103e7c7da5d58393bfd71127dc",
+      "project": "slax-social",
+      "service": "web",
+      "test_run": null,
+      "state": "running",
+      "health": "healthy",
+      "started_at": "2026-11-05T12:39:17.050395662Z",
+      "restarts": 0,
+      "ports": {
+        "8080/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18120"
+          }
+        ]
+      }
+    },
+    {
+      "name": "/slax-social-video-worker-1",
+      "id": "c35b31dfeb086c2355f94059da1728bdc7da6112897b9be1c4982abd39262023",
+      "image": "slax-social-studio:0.3.1",
+      "image_id": "sha256:0af9d12b973ab7a05952f3e2d28ecabb37d5e3aafa3ce3093e773c0ef0452819",
+      "project": "slax-social",
+      "service": "video-worker",
+      "test_run": null,
+      "state": "running",
+      "health": "healthy",
+      "started_at": "2026-11-05T12:38:56.296557304Z",
+      "restarts": 0,
+      "ports": {
+        "8000/tcp": null
+      }
+    },
+    {
+      "name": "/slax-social-api-1",
+      "id": "ff0359c480f11b05a7f6af97ed1c59382a20f647e31a68cf25dcf485d2cfdd46",
+      "image": "slax-social-api:0.3.1",
+      "image_id": "sha256:12a3b2c308d4dcdce4b8d04f873ea50ab94a748e0bbd19f32e09a9f6db25f860",
+      "project": "slax-social",
+      "service": "api",
+      "test_run": null,
+      "state": "running",
+      "health": "healthy",
+      "started_at": "2026-11-05T12:38:56.424024704Z",
+      "restarts": 0,
+      "ports": {
+        "8000/tcp": null
+      }
+    },
+    {
+      "name": "/slax-social-scheduler-1",
+      "id": "9cb12b96afca4a186c7803a0e7f2f5977f1a671742ff3eb91cea4d6ea4a5efd4",
+      "image": "slax-social-api:0.3.1",
+      "image_id": "sha256:12a3b2c308d4dcdce4b8d04f873ea50ab94a748e0bbd19f32e09a9f6db25f860",
+      "project": "slax-social",
+      "service": "scheduler",
+      "test_run": null,
+      "state": "running",
+      "health": "healthy",
+      "started_at": "2026-11-05T12:38:56.545963705Z",
+      "restarts": 0,
+      "ports": {
+        "8000/tcp": null
+      }
+    },
+    {
+      "name": "/slax-social-qwen-bridge-1",
+      "id": "17d245f28db79820b124a0ef7d1de526bbe25b52cd1dff17927017765a5ff8d8",
+      "image": "slax-social-api:0.3.1",
+      "image_id": "sha256:12a3b2c308d4dcdce4b8d04f873ea50ab94a748e0bbd19f32e09a9f6db25f860",
+      "project": "slax-social",
+      "service": "qwen-bridge",
+      "test_run": null,
+      "state": "running",
+      "health": "healthy",
+      "started_at": "2026-11-05T12:38:56.209724085Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/slax-social-restore031-db-20261105",
+      "id": "e8d48fa6eca20eefab09b2ad45a9456eb65bc687f048ce4fe94f83199ba7d753",
+      "image": "postgres:17-alpine",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "project": null,
+      "service": null,
+      "test_run": null,
+      "state": "exited",
+      "health": null,
+      "started_at": "2026-11-05T12:36:52.43918387Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/slax-social-dev311-worker-1",
+      "id": "751e4ae16fd4e5fe9c138610756ac07a4212897157bae656ddc6cb431e19ca6b",
+      "image": "slax-social-development:phase311",
+      "image_id": "sha256:173579995a2d556301d6d5d8f59b41b792a36057d5b7df7eee44e5bdd73d8cf9",
+      "project": "slax-social-dev311",
+      "service": "worker",
+      "test_run": null,
+      "state": "exited",
+      "health": null,
+      "started_at": "2026-11-05T12:13:34.976386299Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/slax-social-dev311-db-1",
+      "id": "56d85b97a5af1accf510b7fdde821c4818e8e1f48a6d059cb115f3e22cb49b89",
+      "image": "postgres:17-alpine",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "project": "slax-social-dev311",
+      "service": "db",
+      "test_run": null,
+      "state": "exited",
+      "health": "unhealthy",
+      "started_at": "2026-11-05T11:16:19.017286104Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/slax-social-dev311-redis-1",
+      "id": "237a40acb1861dc79028ac371209daf6273a453e9221cfebcb673cbef9922b37",
+      "image": "redis:7.4-alpine",
+      "image_id": "sha256:8da19c7399dca900c6822a1cf30f9d2285585e2c4b457ff4095b0f4500054d3f",
+      "project": "slax-social-dev311",
+      "service": "redis",
+      "test_run": null,
+      "state": "exited",
+      "health": "unhealthy",
+      "started_at": "2026-11-05T11:16:18.847506699Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/slax-social-migrate-1",
+      "id": "1c77824467e749367f5c1435245a427ae80832597588817cdde0d77300c64ef4",
+      "image": "slax-social-api:0.1.0",
+      "image_id": "sha256:579550e6be539e85ae76db8ecbff435283d4b7ba28367380e1c90d6e66e97ac8",
+      "project": "slax-social",
+      "service": "migrate",
+      "test_run": null,
+      "state": "exited",
+      "health": null,
+      "started_at": "2026-11-04T19:29:07.357985452Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/slax-social-db-1",
+      "id": "8eac4f64100ed6498a6b91f5de04c072ebaedc7ec45a3f63c3b8ffb650c0697f",
+      "image": "postgres:17-alpine",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "project": "slax-social",
+      "service": "db",
+      "test_run": null,
+      "state": "running",
+      "health": "healthy",
+      "started_at": "2026-11-04T19:21:23.73088949Z",
+      "restarts": 0,
+      "ports": {
+        "5432/tcp": null
+      }
+    },
+    {
+      "name": "/slax-social-redis-1",
+      "id": "8d741d99396330740771fdec0b392a0c6089e2263a9e8ade29c1233561bb1349",
+      "image": "redis:7.4-alpine",
+      "image_id": "sha256:8da19c7399dca900c6822a1cf30f9d2285585e2c4b457ff4095b0f4500054d3f",
+      "project": "slax-social",
+      "service": "redis",
+      "test_run": null,
+      "state": "running",
+      "health": "healthy",
+      "started_at": "2026-11-04T19:21:23.828619511Z",
+      "restarts": 0,
+      "ports": {
+        "6379/tcp": null
+      }
+    },
+    {
+      "name": "/slax-operations-ui-dashboard-1",
+      "id": "14b50d6479b410495b93ec70d2d20a4066d4631076472b101be3613fb8a7c962",
+      "image": "slax-openai-observer:session-prep",
+      "image_id": "sha256:4bd9e19ed7e635903da4d216e60447d37f1b377aa2a961668c26f1a0d471a519",
+      "project": "slax-operations-ui",
+      "service": "dashboard",
+      "test_run": null,
+      "state": "running",
+      "health": "healthy",
+      "started_at": "2026-11-04T13:01:24.347759329Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/slax-prospective-research-observer-1",
+      "id": "35cb312895fa2af5190c25b19edad4072fb732333219a166a481b8d0dc83d9d1",
+      "image": "slax-openai-observer:session-prep",
+      "image_id": "sha256:4bd9e19ed7e635903da4d216e60447d37f1b377aa2a961668c26f1a0d471a519",
+      "project": "slax-prospective-research",
+      "service": "observer",
+      "test_run": null,
+      "state": "running",
+      "health": "healthy",
+      "started_at": "2026-11-04T13:01:24.167547766Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/smartpms-api",
+      "id": "5baecac433cf166e869bf502487481dbaa7806c27cc5ec10405b610b2dc0c3c2",
+      "image": "slax-analytics-api:20261030",
+      "image_id": "sha256:f8a4c406a60f55f488f25e3de9e95f29882d4a2367d8220fdb4880dfd914c7d2",
+      "project": "slax-analytics",
+      "service": "api",
+      "test_run": null,
+      "state": "running",
+      "health": null,
+      "started_at": "2026-11-02T16:44:24.459146245Z",
+      "restarts": 0,
+      "ports": {
+        "8000/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18085"
+          }
+        ]
+      }
+    },
+    {
+      "name": "/slax-paper-objective-watchdog-1",
+      "id": "cb466003c0213f1474269607136f7d754a38a0c8bb430eded2a2e72e65728dd8",
+      "image": "slax-openai-observer:session-prep",
+      "image_id": "sha256:4bd9e19ed7e635903da4d216e60447d37f1b377aa2a961668c26f1a0d471a519",
+      "project": "slax-paper-objective",
+      "service": "watchdog",
+      "test_run": null,
+      "state": "exited",
+      "health": null,
+      "started_at": "2026-11-02T16:07:06.575862953Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/slax-paper-observation-watchdog-1",
+      "id": "b57c5de831e171e0cfa37ff23856678d4dd0b73e67790d75d583ca95e317ef93",
+      "image": "slax-openai-observer:session-prep",
+      "image_id": "sha256:4bd9e19ed7e635903da4d216e60447d37f1b377aa2a961668c26f1a0d471a519",
+      "project": "slax-paper-observation",
+      "service": "watchdog",
+      "test_run": null,
+      "state": "exited",
+      "health": null,
+      "started_at": "2026-11-02T16:07:00.02153871Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/slax-operations-ui-data-exporter-1",
+      "id": "1ca70f88b7b9707331191b0ea23346e28f515562dd51f831de660507bfc277f8",
+      "image": "slax-openai-observer:session-prep",
+      "image_id": "sha256:4bd9e19ed7e635903da4d216e60447d37f1b377aa2a961668c26f1a0d471a519",
+      "project": "slax-operations-ui",
+      "service": "data-exporter",
+      "test_run": null,
+      "state": "running",
+      "health": null,
+      "started_at": "2026-11-02T13:09:21.988332858Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/slax-paper-objective-objective-1",
+      "id": "1ee2c00df5a100cf2fdddb568a3aea0e382af75df1bca446adc6ee69b2fbc207",
+      "image": "slax-openai-observer:session-prep",
+      "image_id": "sha256:4bd9e19ed7e635903da4d216e60447d37f1b377aa2a961668c26f1a0d471a519",
+      "project": "slax-paper-objective",
+      "service": "objective",
+      "test_run": null,
+      "state": "exited",
+      "health": "unhealthy",
+      "started_at": "2026-11-02T16:07:00.345617098Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/slax-paper-observation-paper-1",
+      "id": "f7c04517af7ab66bfdc6c1f8f6b0bdc8340b1139bbf874143a6ebcbd5a4994c2",
+      "image": "slax-openai-observer:session-prep",
+      "image_id": "sha256:4bd9e19ed7e635903da4d216e60447d37f1b377aa2a961668c26f1a0d471a519",
+      "project": "slax-paper-observation",
+      "service": "paper",
+      "test_run": null,
+      "state": "exited",
+      "health": "unhealthy",
+      "started_at": "2026-11-02T16:06:53.846593603Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/slax-quantum-trading-freqtrade-1",
+      "id": "7117deb974cb37be4fdfd00e43eea6fda435ced6afd667a279d21a9cc94551bb",
+      "image": "freqtradeorg/freqtrade@sha256:bd52747f04d0472ea326480e4800dbaf9dda0313b04e511fe518d04e108c817b",
+      "image_id": "sha256:bd52747f04d0472ea326480e4800dbaf9dda0313b04e511fe518d04e108c817b",
+      "project": "slax-quantum-trading",
+      "service": "freqtrade",
+      "test_run": null,
+      "state": "running",
+      "health": "healthy",
+      "started_at": "2026-11-01T01:59:12.061755893Z",
+      "restarts": 0,
+      "ports": {
+        "8080/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18089"
+          }
+        ]
+      }
+    },
+    {
+      "name": "/slax-analytics-airflow-triggerer-1",
+      "id": "31a315e2d86aaa6c746378de3436efcbc469c5b806a94ac37e5b5da0ee7e0e41",
+      "image": "slax-analytics-airflow:3.3.0",
+      "image_id": "sha256:dc0ae735dcd297262a557d754bedfdd08a4514706e8a064c8addc132796d9ab7",
+      "project": "slax-analytics",
+      "service": "airflow-triggerer",
+      "test_run": null,
+      "state": "running",
+      "health": "healthy",
+      "started_at": "2026-10-30T20:00:28.489355515Z",
+      "restarts": 0,
+      "ports": {
+        "8080/tcp": null
+      }
+    },
+    {
+      "name": "/slax-analytics-airflow-scheduler-1",
+      "id": "a3ddaf83e404fcf4e369d69250794b39b38a4eb92ea5692d9450c969c5b4d92c",
+      "image": "slax-analytics-airflow:3.3.0",
+      "image_id": "sha256:dc0ae735dcd297262a557d754bedfdd08a4514706e8a064c8addc132796d9ab7",
+      "project": "slax-analytics",
+      "service": "airflow-scheduler",
+      "test_run": null,
+      "state": "running",
+      "health": "healthy",
+      "started_at": "2026-10-30T17:11:05.575105086Z",
+      "restarts": 0,
+      "ports": {
+        "8080/tcp": null
+      }
+    },
+    {
+      "name": "/slax-analytics-airflow-apiserver-1",
+      "id": "72e2b54f25b7c314c21e52718b2d7faabf0dd9de4aaae813beca85d5ec42e1ef",
+      "image": "slax-analytics-airflow:3.3.0",
+      "image_id": "sha256:dc0ae735dcd297262a557d754bedfdd08a4514706e8a064c8addc132796d9ab7",
+      "project": "slax-analytics",
+      "service": "airflow-apiserver",
+      "test_run": null,
+      "state": "running",
+      "health": "healthy",
+      "started_at": "2026-10-30T15:56:06.399722556Z",
+      "restarts": 0,
+      "ports": {
+        "8080/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18086"
+          }
+        ]
+      }
+    },
+    {
+      "name": "/slax-analytics-airflow-dag-processor-1",
+      "id": "27aff4302811f145842bd76803c180dd1b5df5c9612139980202124c6769a341",
+      "image": "slax-analytics-airflow:3.3.0",
+      "image_id": "sha256:dc0ae735dcd297262a557d754bedfdd08a4514706e8a064c8addc132796d9ab7",
+      "project": "slax-analytics",
+      "service": "airflow-dag-processor",
+      "test_run": null,
+      "state": "running",
+      "health": "healthy",
+      "started_at": "2026-10-30T15:56:06.618257356Z",
+      "restarts": 0,
+      "ports": {
+        "8080/tcp": null
+      }
+    },
+    {
+      "name": "/slax-analytics-airflow-init-1",
+      "id": "2e62bd409af822ec08049df7f8b38ff267ffcc8c00bd08e318a55bf57c701345",
+      "image": "slax-analytics-airflow:3.3.0",
+      "image_id": "sha256:dc0ae735dcd297262a557d754bedfdd08a4514706e8a064c8addc132796d9ab7",
+      "project": "slax-analytics",
+      "service": "airflow-init",
+      "test_run": null,
+      "state": "exited",
+      "health": null,
+      "started_at": "2026-10-30T17:10:49.945243272Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/slax-analytics-postgres-1",
+      "id": "4a024a33219d69105536a4457e4af0e91fa6b9ec2d151e9cce0d09274d58b84b",
+      "image": "postgres:17-alpine",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "project": "slax-analytics",
+      "service": "postgres",
+      "test_run": null,
+      "state": "running",
+      "health": "healthy",
+      "started_at": "2026-10-30T15:37:00.929604084Z",
+      "restarts": 0,
+      "ports": {
+        "5432/tcp": null
+      }
+    },
+    {
+      "name": "/robin-app-1",
+      "id": "2c2d4fcb9926c13141df327f518d0e47c181a7d11e87710c10c437ac41761a29",
+      "image": "robin-slax:1.1",
+      "image_id": "sha256:f206fad1db94f9d18754f8d1a88c703307820cf1963d73023728092211dea33d",
+      "project": "robin",
+      "service": "app",
+      "test_run": null,
+      "state": "running",
+      "health": null,
+      "started_at": "2026-10-30T14:19:48.569351959Z",
+      "restarts": 0,
+      "ports": {
+        "8501/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18084"
+          }
+        ]
+      }
+    },
+    {
+      "name": "/robin-db-1",
+      "id": "9d4c95599a706601564a5cba8d24fef2f531f74f0757b0ab4d16bd649a23504d",
+      "image": "postgres:16-alpine",
+      "image_id": "sha256:f4610795587492cd4fb887c2dc3de301b813278bb6f616992061141b5f15ac36",
+      "project": "robin",
+      "service": "db",
+      "test_run": null,
+      "state": "running",
+      "health": "healthy",
+      "started_at": "2026-10-30T14:19:38.145464151Z",
+      "restarts": 0,
+      "ports": {
+        "5432/tcp": null
+      }
+    },
+    {
+      "name": "/robin-ollama-1",
+      "id": "81542f657eed6a0fde4ee4494ebf965bb7695bcfdca693fe9f26039df8fb1bd6",
+      "image": "ollama/ollama:0.40.13",
+      "image_id": "sha256:b2f0122c476bc9fe7ce679d8bb4bd555351e25e2554eefb156f61cb0a89cf429",
+      "project": "robin",
+      "service": "ollama",
+      "test_run": null,
+      "state": "running",
+      "health": null,
+      "started_at": "2026-10-30T14:19:38.437688643Z",
+      "restarts": 0,
+      "ports": {
+        "11434/tcp": null
+      }
+    },
+    {
+      "name": "/gitea-gitea-1",
+      "id": "6aa0e3ce624d695f5ec38b94955311334a05b1edd8ae47694b9bc655635a3746",
+      "image": "docker.gitea.com/gitea:28.2.0",
+      "image_id": "sha256:30777c91280d973fa02be48b1ade735bd6859e8f6f7af3b4444d519437852504",
+      "project": "gitea",
+      "service": "gitea",
+      "test_run": null,
+      "state": "running",
+      "health": null,
+      "started_at": "2026-10-29T23:02:10.036114819Z",
+      "restarts": 0,
+      "ports": {
+        "22/tcp": null,
+        "3000/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18083"
+          }
+        ]
+      }
+    },
+    {
+      "name": "/vaultwarden-vaultwarden-1",
+      "id": "f2c4747ae840e5c85421d1d140e6274d7b181ce6ae71bc3541501b32edd95b38",
+      "image": "vaultwarden/server@sha256:efb3cde962015fcc036b2ea625242248611943b27212ebf4392841fb30fad055",
+      "image_id": "sha256:efb3cde962015fcc036b2ea625242248611943b27212ebf4392841fb30fad055",
+      "project": "vaultwarden",
+      "service": "vaultwarden",
+      "test_run": null,
+      "state": "running",
+      "health": "healthy",
+      "started_at": "2026-10-29T14:03:00.629124298Z",
+      "restarts": 0,
+      "ports": {
+        "80/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18082"
+          }
+        ]
+      }
+    },
+    {
+      "name": "/slax-remote-access-backend-1",
+      "id": "76b92628536bfbda2299e4ade9afa3e84e6a30051c7dca34df455508e8a21ca6",
+      "image": "slax-remote-access-backend",
+      "image_id": "sha256:3926082de01a2fd1ebc2a2cd2fd4fb1c5ce85ac10b0873067fde3d91b238499d",
+      "project": "slax-remote-access",
+      "service": "backend",
+      "test_run": null,
+      "state": "running",
+      "health": null,
+      "started_at": "2026-10-27T19:16:26.807705044Z",
+      "restarts": 0,
+      "ports": {
+        "8000/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18000"
+          }
+        ]
+      }
+    },
+    {
+      "name": "/slax-remote-access-db-1",
+      "id": "e7976954480ae4daacd40a5226adc5de2af30aa27670fd2762cc3710f5c63e18",
+      "image": "postgres:15",
+      "image_id": "sha256:baa22e6286bf832cb147b8bb5aa9d8bc999846d69c21d11bf63f58fbeed1fa48",
+      "project": "slax-remote-access",
+      "service": "db",
+      "test_run": null,
+      "state": "running",
+      "health": null,
+      "started_at": "2026-10-27T19:10:16.077114928Z",
+      "restarts": 0,
+      "ports": {
+        "5432/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "5432"
+          }
+        ]
+      }
+    },
+    {
+      "name": "/polymarket-brasil-dashboard-1",
+      "id": "1d1a20b4b5d964255a7b46c24f9c8bd6200159e3df10adc125e86659924f9980",
+      "image": "polymarket-brasil-dashboard",
+      "image_id": "sha256:db25db8ba3ad3e000f8aa9badf20fc0768c9285ff2790a1df65e33941d840968",
+      "project": "polymarket-brasil",
+      "service": "dashboard",
+      "test_run": null,
+      "state": "exited",
+      "health": null,
+      "started_at": "2026-10-26T01:50:42.791489398Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/polymarket-brasil-collector-1",
+      "id": "c32fabf2b1a4c627434c3927d09d8522bd897eb4e6a0b9af064f825c171e06de",
+      "image": "polymarket-brasil-collector",
+      "image_id": "sha256:457c1c8dd1bae863e5c8fd99df68bd51a13895359ed0b02304ce9515daff63fa",
+      "project": "polymarket-brasil",
+      "service": "collector",
+      "test_run": null,
+      "state": "exited",
+      "health": null,
+      "started_at": "2026-10-26T01:50:42.694772033Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/polymarket-brasil-db-1",
+      "id": "79c2d001a9e4c75099383e0d237c7528f9bcc7f68e8b614b5eda0ed9c733b015",
+      "image": "postgres:16-alpine",
+      "image_id": "sha256:f4610795587492cd4fb887c2dc3de301b813278bb6f616992061141b5f15ac36",
+      "project": "polymarket-brasil",
+      "service": "db",
+      "test_run": null,
+      "state": "exited",
+      "health": "unhealthy",
+      "started_at": "2026-10-26T01:50:42.565212218Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/slax-quantum-ai",
+      "id": "d7b8c352057a8e7a726075dc1dcf2d7608ef727fcdc8c86c2c1c3437f5b06684",
+      "image": "freqtradeorg/freqtrade:stable_freqai",
+      "image_id": "sha256:e0ca51420b80357edcbec3970fd8a33ebebeacd53b914aed2735a9c14fe94535",
+      "project": "slax-quantum-ai",
+      "service": "freqtrade",
+      "test_run": null,
+      "state": "exited",
+      "health": null,
+      "started_at": "2026-10-18T19:30:49.289065533Z",
+      "restarts": 0,
+      "ports": {}
+    },
+    {
+      "name": "/zabbix-recovery-zabbix-server-1",
+      "id": "57206bf54445cab124a55a2ee1e4f5e5704ed9eb60f58c06ec24a3b5477e0d5e",
+      "image": "zabbix/zabbix-server-pgsql:ubuntu-7.0.29",
+      "image_id": "sha256:4d64e0c0082c0d3436d7a1a415c4348124d466c611219ce07ddf4a3786aba1a4",
+      "project": "zabbix-recovery",
+      "service": "zabbix-server",
+      "test_run": null,
+      "state": "running",
+      "health": null,
+      "started_at": "2026-10-26T11:04:38.458713612Z",
+      "restarts": 0,
+      "ports": {
+        "10051/tcp": [
+          {
+            "HostIp": "10.203.0.93",
+            "HostPort": "10051"
+          }
+        ]
+      }
+    },
+    {
+      "name": "/zabbix-recovery-grafana-1",
+      "id": "9527a8b9b0ce3f405b361578ff854febb50a0a0c3d480857f9f514e9ce161980",
+      "image": "grafana/grafana:13.1.1",
+      "image_id": "sha256:7cb8c64c4d57a57e734073f3cc94620adb24a0acb929bd80ba9f14017e3a975b",
+      "project": "zabbix-recovery",
+      "service": "grafana",
+      "test_run": null,
+      "state": "running",
+      "health": null,
+      "started_at": "2026-10-26T11:04:38.519458265Z",
+      "restarts": 0,
+      "ports": {
+        "3000/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "13000"
+          }
+        ]
+      }
+    },
+    {
+      "name": "/zabbix-recovery-zabbix-web-1",
+      "id": "e923d4ab22bf48be77b23529c3274bc610dc1f12a44ec8283e966c05e674f0c6",
+      "image": "zabbix/zabbix-web-nginx-pgsql:ubuntu-7.0.29",
+      "image_id": "sha256:c1c452e20b8bbf48831e00bd2508f3fa0b5f6097717b4405cc61c1c962d9694c",
+      "project": "zabbix-recovery",
+      "service": "zabbix-web",
+      "test_run": null,
+      "state": "running",
+      "health": "healthy",
+      "started_at": "2026-10-26T11:04:38.472472452Z",
+      "restarts": 0,
+      "ports": {
+        "8080/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18081"
+          }
+        ],
+        "8443/tcp": null
+      }
+    },
+    {
+      "name": "/zabbix-recovery-postgres-1",
+      "id": "260ece1ce4fa768ff0b169aac537ada7eabf3f13649d26ad1982781418de7d33",
+      "image": "postgres:16.14",
+      "image_id": "sha256:95206741a5b214807675e14165369d05b93a9cf692223b616d07cca227e74b0b",
+      "project": "zabbix-recovery",
+      "service": "postgres",
+      "test_run": null,
+      "state": "running",
+      "health": "healthy",
+      "started_at": "2026-10-26T11:04:38.51379145Z",
+      "restarts": 0,
+      "ports": {
+        "5432/tcp": null
+      }
+    },
+    {
+      "name": "/open-webui",
+      "id": "a2098ffb56be0711c758dcdb6512366a5ec938e8d1dd3b3cf99acb8766d1f7f6",
+      "image": "ghcr.io/open-webui/open-webui:v0.11.1",
+      "image_id": "sha256:6bb1fbe8ab0a3e0456067f493044ffb66a30a65a34be47f6a5862176a370dd16",
+      "project": null,
+      "service": null,
+      "test_run": null,
+      "state": "exited",
+      "health": "unhealthy",
+      "started_at": "2026-10-19T13:20:33.482568375Z",
+      "restarts": 0,
+      "ports": {}
+    }
+  ],
+  "health": {
+    "web": {
+      "http_status": 200
+    },
+    "live": {
+      "http_status": 200,
+      "version": "0.3.1"
+    },
+    "ready": {
+      "http_status": 200
+    },
+    "qwen": {
+      "http_status": 200
+    },
+    "openjarvis": {
+      "http_status": 200
+    }
+  },
+  "postgresql_read_only": {
+    "exit_code": 0,
+    "stdout": "BEGIN\nSET\n{\"version\" : \"17.11\", \"schema\" : \"005_editorial\"}\nCOMMIT",
+    "stderr": ""
+  },
+  "redis_read_only": {
+    "ping": {
+      "exit_code": 0,
+      "stdout": "PONG",
+      "stderr": ""
+    },
+    "queue_lengths": {
+      "slax-social": {
+        "exit_code": 0,
+        "stdout": "0",
+        "stderr": ""
+      },
+      "slax-video": {
+        "exit_code": 0,
+        "stdout": "0",
+        "stderr": ""
+      }
+    }
+  },
+  "units": {
+    "nginx": {
+      "exit_code": 0,
+      "stdout": "MainPID=2383149\nNRestarts=0\nActiveState=active\nActiveEnterTimestamp=Wed 2026-11-04 06:42:26 UTC",
+      "stderr": ""
+    },
+    "qwen-server": {
+      "exit_code": 0,
+      "stdout": "MainPID=1654762\nNRestarts=0\nActiveState=active\nActiveEnterTimestamp=Fri 2026-10-30 16:40:31 UTC",
+      "stderr": ""
+    },
+    "openjarvis": {
+      "exit_code": 0,
+      "stdout": "MainPID=1280\nNRestarts=0\nActiveState=active\nActiveEnterTimestamp=Mon 2026-10-26 11:04:33 UTC",
+      "stderr": ""
+    }
+  },
+  "nginx_hashes": {
+    "/etc/nginx/nginx.conf": "48c6a4ec1e1fd28ccf968490f07e34a1d7f755793b2108a3ed8670b1ee2a0aa2",
+    "/etc/nginx/sites-enabled/monitoramento.slax.com.br": "07edcc12bfb464fe3de34675d43040691a27ac34f4af6560671b8f85863d535a",
+    "/etc/nginx/sites-enabled/analytics.slax.com.br": "ddfd1b469bb7f3aa708e6a7ff30044bd176781ecd22d7e7315ff1169b96c13cb",
+    "/etc/nginx/sites-enabled/music.slax.com.br": "a356c2244917102068c81f398e7555f100640068699e1c0b2d5d89c32f3eaf62",
+    "/etc/nginx/sites-enabled/ai.slax.com.br": "cd4ef17adf5dff7e7f8539c84ed3c25c9d1b1c9b0a60e61fd67c3a83490f9a29",
+    "/etc/nginx/sites-enabled/trade.slax.com.br": "f109870f37b4d4e392a99b3a16404b2dfc4c7ce86d633176ffe949ab56053052",
+    "/etc/nginx/sites-enabled/gitea.slax.com.br": "81dcc08831104850374fc1341950d23e180e9b3e5b4d5e9aca4bd67096f0bfcb",
+    "/etc/nginx/sites-enabled/wallet.slax.com.br": "02967ccec5a5b071f757490b920e2374c968625497dff1cee674f2e683a30a24",
+    "/etc/nginx/sites-enabled/dark.slax.com.br": "f64c7ee55431e1e8d40f93ab3fc42a4ebe393be97ae8d8850a59b04404522d45",
+    "/etc/nginx/sites-enabled/social.slax.com.br": "a4dfac193be98cf20445db73d17e214f564a69eb3b78e4f6420457b7713c7e0f"
+  },
+  "production_source_hashes": {
+    ".gitignore": "5bcf23b569b6789a4c4c3ca56be74da78aa227a9ecabcca04fddd7a027e4a56f",
+    "backend/.dockerignore": "04cf422df180f6dff88b7a29f692f0ee6d059a504d2cb95f232de5d815f00d5e",
+    "backend/Dockerfile": "86f13cd7064ea6f289ea6b7c08473fe49035bff1a285948e581a62debb3be3f9",
+    "backend/Dockerfile.dev311": "2beb2efc3e944bb2a2e445a9572e204a1690ee221ffa069c8c333981fe482cc1",
+    "backend/Dockerfile.studio": "439917ec45a870277183cb215908c19262468ebf16a90e02a3fa775af9b8fbfa",
+    "backend/alembic.ini": "ebfad8a9c8f352d2381e48df599dd04dad764ca95b03f0dc9949d0691c6d2517",
+    "backend/app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/audiovisual/__init__.py": "d7bc9435ce77edf33581315262151bd8c058d7c6d916524ea5f713b95ad5f6ac",
+    "backend/app/audiovisual/budget.py": "52a46e46a3b4ef1bc87b1e97c0ccc8a64606507b09972381a4f5f03371e169b5",
+    "backend/app/audiovisual/contracts.py": "a2d946389f8597138cb8a0e55312a28668e61b18bdfaeb5b98428db468951b2b",
+    "backend/app/audiovisual/costs.py": "d09c44b3720ae4833a58237834992f063a8cc0be33709ad9c0e0351471cea057",
+    "backend/app/audiovisual/engines.py": "3946eb71d450398236e742f6511c4caf7f2fc535c70174733b6428e096713892",
+    "backend/app/audiovisual/journalism.py": "d6cb53952982b30d9386b523ef43c41c6f00d6d1c031d71c2db92979f271640b",
+    "backend/app/audiovisual/manager.py": "0169134b1d42565a9cc6a0cddd3292d40665c41d520914a7e367109d32504cb5",
+    "backend/app/audiovisual/memory.py": "991b76e76984ca61262d5564c8d5f4dc1bb7a4c3e6c0a9470053163b66913bb5",
+    "backend/app/audiovisual/models.py": "5da2da988f18c6f176ff2721ddb4161416d0b6b7dfbd09d7009346daaebd0dcf",
+    "backend/app/audiovisual/orchestrator.py": "1dc547a6487627d4238968c49118e288c1238438af37993d269604fc87f04bce",
+    "backend/app/audiovisual/performance.py": "fb22a4ab2ca620ffbedc051f761798becb4a609e8cbdbaff1976f232857da3a8",
+    "backend/app/audiovisual/pipeline.py": "34c0e0fecf65a1d64123606598fe37cd61ea628396529372422b1bd72f98e9e6",
+    "backend/app/audiovisual/planning.py": "8280273582333c3ea3428564524276b1f9fd7421754336792e6594b1c520c90c",
+    "backend/app/audiovisual/providers.py": "229da8b34579e4ae7e5c71b5c88e1123d64c053f37db4fad84f2dedcb0c71b68",
+    "backend/app/audiovisual/quality.py": "6419491c7b9130c97b9e243b8cecb5c430f34e2b727a6468be5cdc8beb67f46a",
+    "backend/app/audiovisual/qwen_adapter.py": "5d3ca893c55cebdebff3af3152d4c5e8f71a7ddb0c576e4046394a20dce748ec",
+    "backend/app/audiovisual/retention.py": "9e1dc45af4ad92a97a16a79c56d0aabf4ab9315d45c0c6eb0a3c2c5b9bd26a46",
+    "backend/app/audiovisual/router.py": "f6fca316265b2c3783caf65d224dbbe38be83ca0c923966fec523ccae56b2a7b",
+    "backend/app/audiovisual/tasks.py": "05911a3810080dad8ae082ae6983e53b410d04b047c4041a287572858459c94d",
+    "backend/app/audiovisual/templates.py": "f2a77d97ea3495a91920572c7652fa4be871f0cfd61ba840d979f55e30f4b08a",
+    "backend/app/config.py": "2a431b463c943732154f4aa26123502aac6acb1735307e06bac0f00b2a8b0feb",
+    "backend/app/db.py": "7853f9f47671af7b9bb7b083afd8654ea63198d0d3b174274614123e89a3cc4d",
+    "backend/app/intelligence/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/intelligence/bridge.py": "ce6aa42838bd7a23fac9f848ce5e3a09d5b6d89ce3c33bb545d3de1097e9050d",
+    "backend/app/intelligence/feeds.py": "089c4840f972cf8f6d694532f5798260aed028408f5ffae7a8ea4d93bdd37cd5",
+    "backend/app/intelligence/fetch.py": "5ffff4c311a075190eb716e333d6412c664f7fda40641ddad331ef5afacc849a",
+    "backend/app/intelligence/models.py": "60e093961740cd290430a560e2de277f6299869c6e727d0d7db4f18c1bacd599",
+    "backend/app/intelligence/qwen.py": "61ff9f4cd06ec6df6848908cba84165ec393c6caf0e152dc27ae2e297a63bc40",
+    "backend/app/intelligence/router.py": "70a5116941c4d6881bb6f7f93341b30b7596958497ecf63f379a852783f7bff3",
+    "backend/app/intelligence/service.py": "85b9207916bc3710fe579b398a18a12e57441927e71db3abbf89a10eda67f5fd",
+    "backend/app/intelligence/tasks.py": "ca85cd50aa9666cbba26c48983476592639570b6838ca5951ff9420787d92efd",
+    "backend/app/main.py": "702b42d72ba31bd90562a83f9b7325a43a9a2331c27c17dbd503696c804a0a80",
+    "backend/app/models.py": "2348d223012fbad84a7d77b1666c22fa61163d9a3d2ca8db5f1008091e2a2117",
+    "backend/app/scheduler.py": "9242f429ac18f52e748dbf29ad553b9d67eadcd970326d935178ea756283e5f7",
+    "backend/app/schemas.py": "f46c1dd4f16c7af375e75e32baa2aba7c86bdddfdd0512061ac13c006e0fc86f",
+    "backend/app/security.py": "723e109b50e3366b26a927c0d32e2a3e2cfd0a80b4d8e104e2f59325e7e947de",
+    "backend/app/studio/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/studio/ai.py": "f7eb7ec6cec1de7e8605df27a4724e952f79d347d0cb46aa82b98d18394e6b7d",
+    "backend/app/studio/models.py": "5ca69d5fa47c213e5f418f9fce33dfff5404515d9dda428732a5e752418f087a",
+    "backend/app/studio/render.py": "501e4d27df6e5036db910ddedbeceae4f5061682591f5192aef526dbe7baba62",
+    "backend/app/studio/router.py": "d4124abc4776f0f8a85ac61cfc404c5f5b43f0c62acc99313dad784005f90d23",
+    "backend/app/studio/schemas.py": "eb4d545353ac621ccba777cd9c65d0df1b35976c2b94c77b3d9d02771ebce092",
+    "backend/app/studio/service.py": "3d71941dc45241eff43a2daf79cb2fe19971b9b55aa71fc758a21210c709382c",
+    "backend/app/studio/tasks.py": "e761a3a80f4068e923dc057faceb9704543cbf4734b55c21b4bfcac6a9472c24",
+    "backend/app/worker.py": "064819b7aac55ca44c6d7078358d5f850f23000c24f4b7516e4c4c17ca7b1d5e",
+    "backend/migrations/env.py": "28e454dd58eeefe66ac0525e07da60f024f97699cd7ddae2c744ee62a75f2db9",
+    "backend/migrations/script.py.mako": "60e00804eac7777266fa4aa49aea903fa4314458ffd43aefdefb2c7d2a81eced",
+    "backend/migrations/versions/001_foundation.py": "a99535d7e4f7f9edfb5f4615b573acb53faf93ec94e458d90adb1fe4b2013dcd",
+    "backend/migrations/versions/002_intelligence_intelligence.py": "53e71b5a1d045d523b5d9ddf7fe3d1bfee97038c57e74fb57f193f5a6b0fc47c",
+    "backend/migrations/versions/003_studio_studio.py": "8560ef71edff55a55a24ccd2529d6474ca0378c2f9e541b9578512c1955f5642",
+    "backend/migrations/versions/004_audiovisual_audiovisual_preparation.py": "9af1b94ea6ea490b19ca293cfaa770047dbe958d8748c7990db41106b0579aa8",
+    "backend/migrations/versions/005_editorial_editorial_orchestration_and_simulated_.py": "bbe35af867c97915caae2fde8bbec56d37556c33de5203e5f82354f6f086d8d8",
+    "backend/pytest.ini": "b160d82f7811555051f8966d8e02750a985227c1d022208c784e606946f2eada",
+    "backend/requirements-dev.txt": "55cccd99efb3956970a8ad073450673a1a6f8d58f60ed6f35780976fcb3909b2",
+    "backend/requirements.lock": "8088182b8bedbfdf8427637dcf2483f0139aa8eaf707ff5fd9140d4ecb15bbcd",
+    "backend/requirements.txt": "52b613fec49b6450635eb7e56e08601e31019ed4431a97eb242c68f2b53e64d7",
+    "backend/tests/conftest.py": "d6e5468257968c0c4fc2a932c0a8e0b8604bc6b3992c9dc21c0c2ddb42e4a2a3",
+    "backend/tests/test_audiovisual.py": "7c1b79b93bf53c8ecbcb397e6fc55c8a6da0d280082b9b7e244ae75bec14d603",
+    "backend/tests/test_editorial_engines.py": "f408c12b69bd28fc14b3fb9c479e6e239ecc60ca582077a4f4aa763533b1ab32",
+    "backend/tests/test_editorial_selection.py": "2827e375a226b9d0d30f38fb2a5ea5148d59edc678ee94bd8f2e75903a89c0cf",
+    "backend/tests/test_foundation.py": "def00f11e639178d686f3cd4850bd088507eb9e1ed41d20e12e5eea42c310ab6",
+    "backend/tests/test_intelligence.py": "ae5f0d286b3a2cad6adda6240e6b1238c879912502c4ae4c3babebcc1a758d44",
+    "backend/tests/test_studio.py": "ef881da233b62340b728edfd16d9e4d8a1786407b804f336fe7f6068883d3af0",
+    "compose.yaml": "b5b0fb0d622c2030fa740c8a4cf0be9321926e607fc21fdcd0dbec89816064e8",
+    "deploy/audiovisual.env.example": "223e28354159fc117b6a63e9896eaed6894ef122d9f8c606187affe6c7843e55",
+    "deploy/init-db.sh": "19dda8444eb5bdf785b807a7dba7f0080e980f96806fd13b53b3f88089a4f2c1",
+    "deploy/phase311-dev.compose.yaml": "a2031d65c9b4afe78eae8d84451e934c67d2f736347fbf17887f3517cf192de6",
+    "deploy/phase311-release.overlay.yaml": "9dda49976d31c003706fbeaa879c4d825ab102ba473d80bd8a9ccdbd8186d4a7",
+    "deploy/social.slax.com.br.conf": "a4dfac193be98cf20445db73d17e214f564a69eb3b78e4f6420457b7713c7e0f",
+    "deploy/social.slax.com.br.http.conf": "9b9116fc71a6e6a9bb092610e93cb84d6f747cb08f96de4d759431e6832acdd8",
+    "frontend/.dockerignore": "00ebee03ef720a963fb6d7ff958c566a6d3ee3152ef32a04d8b0a8e266e24778",
+    "frontend/Dockerfile": "d0bb62681df0129d9c82948ce6db8b7f99efd0644a5f5f96d80c6b48d7b965e3",
+    "frontend/index.html": "511198266c834deadc0f900816b568ea4125c64c9f136354d566c1ba7cda6a67",
+    "frontend/nginx.conf": "d08e17eb78914ffdab122594be01681902b461e2b5ea756520c17c1ec8a56176",
+    "frontend/package-lock.json": "8e1d5032c18521146ad5facbf5a1c027081c95d30bb13b9ec1e2763da0d76973",
+    "frontend/package.json": "ba5debf471fa35f793767f0b83f54665bcf8ee57d9d6b3eaab767542ecdd5280",
+    "frontend/playwright.config.ts": "d4037d41e8aacb98587521a0456216de74940ceb02315c1980ace7dcc962a3d1",
+    "frontend/public/favicon.svg": "31b2b5c8474a18e1ef435a00712f7ab0f619aa7d03dea57c0c70fa2caba3754f",
+    "frontend/run-production-media.mjs": "7e7f518c9143808aa17991cb7cacc0f4dd8499088a65016096559fc5acd52890",
+    "frontend/src/Radar.tsx": "1dde9378397d8cf1420e8f2b87745bd2c5ca7b15bb5aff9235704f997d0cf83a",
+    "frontend/src/SceneWorkshop.tsx": "639ab470a13d4ffdd5c9dd65cc9811f15178b8de17f000fd7fb6cdf65854ee2a",
+    "frontend/src/Studio.tsx": "fdf2e1f09ce3488aca95836f31f6d52f92f49f7df28d75be842d460cc10b4a33",
+    "frontend/src/api.ts": "19d08b9c4536a4d59ecc232b6934da80d3eb876947a8a5ae0dc4c44c8cdb3760",
+    "frontend/src/main.tsx": "18de523a41a9373f1b32f5b0b745b29320f9c708f71f626c83da20d640a0d533",
+    "frontend/src/styles.css": "ce81f30f5ac4b614106f010f2d8a6131822636bc0f6ae03fd66c9ec9c0e1c8d9",
+    "frontend/tests/editorial.spec.ts": "549df665e606347854bfcd2dd62c994e1c21a181e5e4bd8b4c944a67693e33bb",
+    "frontend/tsconfig.json": "160ce32b73b3fd1dfe953c3c516f21cddfc3cbd13deeb0f6f1bae83564f70155",
+    "frontend/validate-final-render.mjs": "0833777938e92935fd8f8e139fceda04b2f895e7f17528365e2f879666f5740a",
+    "frontend/validate-production.mjs": "4c89bfad09a63d7ee5da755121d48a9b5b62bc3dbbcb5218a603cbd3fc7f7fcd",
+    "frontend/validate-real-playback.mjs": "548dfbb8ca23afc901855241547e1e31ac31898909bff9b40f9ee606ce1e579c",
+    "frontend/vite.config.ts": "4e1292281d501994852a9f4a2ddb71881b1aaeba1158930493087c38332e4a8f",
+    "scripts/backup-verify-phase3.sh": "55bbeb67889ba0eb786541f304764e273332b2c1e0ac2871bc164715f3f0b590",
+    "scripts/backup.sh": "76327ce59a5f90876048765337aa2e0cad21b01c1ca35420391ca538239f4acb",
+    "scripts/fetch-sample.py": "be3a65358d5e5831b6f5b365e1b57ed1920e4d10c205e7fe9ac2c12e57d11b9f",
+    "scripts/init-secrets.py": "85dab0df7130a99c9477620c33f0251666b6c9273a1fe25adb22931dcce7718c",
+    "scripts/monitor-phase3.py": "9499b398b550d77382f42df21e6163755c8c587627f92b99a02bd0febf9ff594",
+    "scripts/monitor-phase311.py": "a43e783e74536473e00602f5da6be5a2f4db05543c7f84caa98ab6ac31e91a28",
+    "scripts/serve-test.py": "d1eb5d32f224395dda91fa409e317999a2a5c8446d2d7b9286b10157aaf6c3e3",
+    "scripts/verify-db.py": "21ba08d47479de727d4f4dd2caa9ca3e4d46edfc679432ade240bbdaf6490b16",
+    "scripts/verify-phase2.py": "e0c987cf0d17cf162b4c07175c56cbe17b580b67e9e9b6431edb76bccfb452ca",
+    "scripts/verify-phase3-infra.py": "4a180244fad732a8d01d8896b1613f38ec3685149f2a8881ef7345ca37fa464e",
+    "scripts/verify-phase3-recovery.py": "a7237f9b2820780a03927add8a06b197aa6af11bb8475dc8811e19af623bd81c",
+    "scripts/verify-phase3-restored.py": "47af361756e1dc857bea219fd237b49b4957bf0a3297bf7830980265caf2666d",
+    "scripts/verify-phase31-migration.py": "519071c4cdcccb1fb8f7c6ea97f081701c2f810acbb372ad53023a287db5d7f1",
+    "scripts/verify-phase311-pg.py": "a3e570dfb76e80a1a85ad41b2b32a4766bd171259f5e64b49c0a459d9998c682",
+    "scripts/verify-real-media.py": "c0b7af342ba388f23bcf3d49124520cf26124650b728878f3aa4aa0cf76df3f6"
+  },
+  "production_absent_relative_to_candidate": [],
+  "provider_inference_calls": 0,
+  "external_write_calls": 0
+}

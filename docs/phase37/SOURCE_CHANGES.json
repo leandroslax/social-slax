@@ -1,0 +1,95 @@
+{
+  "baseline": "phase35-final/FILES_AND_HASHES.json local_files196",
+  "modified": [
+    {
+      "path": "backend/app/instagram/api.py",
+      "before_sha256": "8c1d18d651627f4e914e8647aa59026848c9bee0cd13b21e730a5e79b07865bb",
+      "sha256": "dc7033f870cfe109f077e0b795254e1ce260d290fa38d71d1f3b795797d37ebe"
+    },
+    {
+      "path": "backend/app/instagram/reels.py",
+      "before_sha256": "80a67fd3f7232da47fb11fef5ececf355053af763b53f10f10685dd03dabfbe5",
+      "sha256": "4d16123dfe63c5197aa57471f7975baa9532f4391c7bf0edc95b16ac8e701ea5"
+    },
+    {
+      "path": "backend/app/main.py",
+      "before_sha256": "d82cac8ac434cd8444440db920313fe35f20f2204bafb7d642286cf57b122a66",
+      "sha256": "34d9c0c8c03041169ad7b2a816d699c934c2a7455e798b9f835bd6e9fa8e2bfe"
+    },
+    {
+      "path": "backend/app/production35/render.py",
+      "before_sha256": "0315d856c7eba70486d907d190b56a770c1b9c18ddfd8077c31a1b7800d40ae2",
+      "sha256": "d3c28ceefb791bebaccd92215384634b61332938e5e99120b2ea7e7499d7d041"
+    },
+    {
+      "path": "backend/app/production35/router.py",
+      "before_sha256": "aa3f93fb7a93deb75ff6aade27118b1ada4d056145fe04174eae5c2bce5501f2",
+      "sha256": "fbf15604eda1c68e1d4b9fa2dd1187af1eeca2c10854eb3150237e008ad03741"
+    },
+    {
+      "path": "backend/app/production35/service.py",
+      "before_sha256": "0d08b86ba9e837a770f29e66f040724764106362a07b6680370540ecb863b0fe",
+      "sha256": "e9caa7369b46a4660af0e1c88b94cdc08b645b4f9a94bfabad693ddc0be054e8"
+    },
+    {
+      "path": "backend/app/worker.py",
+      "before_sha256": "47c2f7bbb3d0ccb8cf5b4a29df785fd5ecb6a37e42cdddac902c722e3a9b1953",
+      "sha256": "a7d801e9bf6ba6c928045276ba824bf719bad24ce882d4102a81cdd7cc66b13d"
+    },
+    {
+      "path": "backend/migrations/env.py",
+      "before_sha256": "a1eeb2ace6a188f6da60b4ff9db50e86a4c5b79afc33a9373c87dd95c73c3c31",
+      "sha256": "bde882ca8a6ea08cbdc5e9e7e16d26897fa8418d91068b6459a2445d57800f03"
+    },
+    {
+      "path": "frontend/src/Production35.tsx",
+      "before_sha256": "82c01e795b95716ef06175e631483bd71d1d3ddafcf2d7dbe9ecadc255081890",
+      "sha256": "368cfb8e38c0ab5af3ea79b0c8a51612cf2ec1d627764eea10c06654783dc5b3"
+    }
+  ],
+  "new_implementation": [
+    {
+      "path": "backend/app/automation37/service.py",
+      "sha256": "641a89db206fa390c29c9c88375abdfaee2f4fa835a3ac84ebdd0c789961860d"
+    },
+    {
+      "path": "backend/app/automation37/models.py",
+      "sha256": "be43d2dbc14d590ba2254321496b7afeadab0a7058add5ba30ac3751c29a1598"
+    },
+    {
+      "path": "backend/app/automation37/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "backend/app/automation37/gates.py",
+      "sha256": "92656c3177db8a92f07994a855532981f53c8e73fc32227396dfaf00e8b86dc9"
+    },
+    {
+      "path": "backend/app/automation37/router.py",
+      "sha256": "00d64b212076b898fa73dee0469a572fe104d25423843873782c1bf820040644"
+    },
+    {
+      "path": "backend/migrations/versions/010_automation37_versioned_editorial.py",
+      "sha256": "3b91be61761b10ca1076dd022dbd13cf12db4a894311975eeed4e54303ab4f34"
+    },
+    {
+      "path": "backend/tests/test_automation37.py",
+      "sha256": "e3a94adba67d20ac7870fe6906b1463f6e7a9f6ae1f6f8f15e747c2d4e89da52"
+    },
+    {
+      "path": "backend/tests/test_reconciliation37.py",
+      "sha256": "4b08112e187a6625cc3a6cfa7511f7a11b5b994a9b1ea6ab8683ea73ba58a7eb"
+    },
+    {
+      "path": "frontend/src/Automation37.tsx",
+      "sha256": "0ecb0203c05154c699d97bc523ffde7fc465eb6a9f2ce6b1b60f806bf8b0dc40"
+    },
+    {
+      "path": "frontend/tests/zz_automation37.spec.ts",
+      "sha256": "af141ac869f37cb09a71509b8e74d37dd87a721c34e3a4741005ccd95853d7d3"
+    }
+  ],
+  "final_remote_app_matches": true,
+  "remote_app_compared": 94,
+  "note": "source-final isolated only; not deployment or synchronization to production. The initial live Celery rehearsal preceded final coordinator duration/dedup/regeneration adjustments; final PG checks cover changed coordinator."
+}

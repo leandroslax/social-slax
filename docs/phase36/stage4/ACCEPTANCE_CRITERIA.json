@@ -1,0 +1,71 @@
+{
+  "verdict": "NO-GO",
+  "scope": "Implantação/ativação integral do candidato; manter produção0.3.1 atual",
+  "gates": [
+    {
+      "id": "A01",
+      "status": "PASS",
+      "criterion": "Testes locais atuais:272pytest/5Playwright/TypeScript/Vite"
+    },
+    {
+      "id": "A02",
+      "status": "PASS",
+      "criterion": "Migrations/filas/restore sintéticos e preservação de serviços"
+    },
+    {
+      "id": "A03",
+      "status": "FAIL",
+      "criterion": "Aprovação independente de roteiro antes de render ausente"
+    },
+    {
+      "id": "A04",
+      "status": "FAIL",
+      "criterion": "Gate editorial unificado com fontes/direitos atuais não demonstrado; approve_demo é técnico"
+    },
+    {
+      "id": "A05",
+      "status": "PENDING",
+      "criterion": "Qualidade profissional e aceite humano de áudio/vídeo"
+    },
+    {
+      "id": "A06",
+      "status": "BLOCKED",
+      "criterion": "Instagram real e reconciliação uncertain ausentes/não homologados"
+    },
+    {
+      "id": "A07",
+      "status": "BLOCKED",
+      "criterion": "Qwen real sem autorização/amostra"
+    },
+    {
+      "id": "A08",
+      "status": "NOT_TESTED",
+      "criterion": "Build final de imagens e configuração produtiva sem contorno de guards"
+    },
+    {
+      "id": "A09",
+      "status": "NOT_TESTED",
+      "criterion": "Backup fresco, restauração representativa e compatibilidade0.3.1 com009"
+    },
+    {
+      "id": "A10",
+      "status": "NOT_TESTED",
+      "criterion": "Coexistência/recursos sob pico e coordenação de renderizadores/IA"
+    },
+    {
+      "id": "A11",
+      "status": "PENDING",
+      "criterion": "RPO/RTO, janela de escrita e exceções de infraestrutura aprovados"
+    },
+    {
+      "id": "A12",
+      "status": "PENDING",
+      "criterion": "Autorização explícita de mudança para release concreta"
+    }
+  ],
+  "production_deployment_performed": false,
+  "production_migrations": 0,
+  "shared_services_restarted": 0,
+  "automatic_publication_enabled": false,
+  "phase37_started": false
+}

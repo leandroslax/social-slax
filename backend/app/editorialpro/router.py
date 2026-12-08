@@ -1,9 +1,10 @@
 import re
-from datetime import datetime
+from datetime import datetime, timedelta
 from uuid import UUID
 import hashlib
 import struct
 import zlib
+from pydantic import BaseModel, Field
 from fastapi import APIRouter, Depends, HTTPException, UploadFile, File, Query
 from fastapi.responses import FileResponse
 from sqlalchemy import select, delete
@@ -849,3 +850,35 @@ def source_media(
 ):
     _, path = boundary(media.source_guard, db, str(identifier))
     return FileResponse(path, media_type="video/mp4")
+
+
+class BatchIn(BaseModel):
+    topic_ids: list[UUID] = Field(min_length=1, max_length=12)
+    days: int = Field(default=7, ge=1, le=30)
+    min_views: int = Field(default=10000, ge=0)
+    min_likes: int = Field(default=1000, ge=0)
+    query: str = Field(default="", max_length=160)
+
+
+@router.post("/research/batch", status_code=202, dependencies=[Depends(require)])
+def research_batch(
+    data: BatchIn,
+    user: User = Depends(roles("admin", "editor")),
+    db: Session = Depends(database),
+):
+    import uuid
+    jobs = []
+    for identifier in data.topic_ids:
+        topic = s.get(db, Topic, str(identifier))
+        key = uuid.uuid4().hex
+        search = {
+            "provider": "youtube", "query": data.query, "kind": "video",
+            "duration": "short", "order": "viewCount",
+            "published_after": (now() - timedelta(days=data.days)).isoformat(),
+            "min_views": data.min_views, "min_likes": data.min_likes, "key": key,
+        }
+        row = s.enqueue(db, user, "research", "batch:" + str(identifier) + ":" + key,
+                        {"topic_id": topic.id, "search": search})
+        dispatch(row)
+        jobs.append(row.id)
+    return {"jobs": jobs, "count": len(jobs)}

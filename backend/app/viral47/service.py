@@ -395,7 +395,7 @@ def seed(db, user):
             created.append(existing)
             continue
         candidate = ViralCandidate(
-            platform="instagram",
+            platform=data.platform,
             url=item["url"],
             author=item["author"],
             caption=item["caption"],

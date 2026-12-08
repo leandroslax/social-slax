@@ -1,0 +1,31 @@
+{
+  "production": "005_editorial",
+  "candidate": "009_production35",
+  "pending_in_production": [
+    {
+      "file": "backend/migrations/versions/006_generation_generation.py",
+      "revision": "006_generation",
+      "down_revision": "005_editorial",
+      "sha256": "fd2f706c3fdfad8b5d4aae7b62eefff9a1f5c4d9ea59b5fbca54129d03f9915c"
+    },
+    {
+      "file": "backend/migrations/versions/007_platform.py",
+      "revision": "007_platform",
+      "down_revision": "006_generation",
+      "sha256": "c85c80731b9d3606209d02390233d663cf9cdc1b96c3a07bdf4200045ecf838c"
+    },
+    {
+      "file": "backend/migrations/versions/008_instagram_editorial_instagram_editorial_mock_only.py",
+      "revision": "008_instagram_editorial",
+      "down_revision": "007_platform",
+      "sha256": "18e19644ef21f6e9f46e5958ef67eca5feef0d8b0ed911d287f75c8fc634023d"
+    },
+    {
+      "file": "backend/migrations/versions/009_production35_isolated_production_engine.py",
+      "revision": "009_production35",
+      "down_revision": "008_instagram_editorial",
+      "sha256": "3ff6d91950596287aa4c6ac38a85dfe961ee4ed1659e4438fff8243d3a0598f1"
+    }
+  ],
+  "executed_in_production": false
+}

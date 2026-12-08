@@ -1,0 +1,1058 @@
+{
+  "exported_at_utc": "2026-11-06T15:03:07.270250+00:00",
+  "checks": {
+    "migration": {
+      "checks": [
+        {
+          "name": "all_original_columns_and_rows_preserved_005_to_009",
+          "passed": true,
+          "details": {
+            "original_tables": 21
+          }
+        },
+        {
+          "name": "schema_009",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "foreign_keys_all_validated",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "46_tables_including_alembic",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "postgresql_rejects_orphan_foreign_key",
+          "passed": true,
+          "details": {}
+        }
+      ]
+    },
+    "integration": {
+      "checks": [
+        {
+          "name": "real_isolated_redis_ping",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "real_celery_roundtrip_no_publication",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "postgresql_concurrent_idempotency_single_job",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "one_row_after_concurrent_requests",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "idempotency_conflict_rejected",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "postgresql_global_claim_single_renderer",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "two_workers_duplicate_delivery_one_execution_each",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "maximum_one_simulated_render_across_two_workers",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "queued_cancellation_prevents_execution",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "running_cancellation_fences_completion",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "processing_failure_persisted",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "anonymous_denied_real_pg",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "real_login_pg_redis",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "paid_and_publication_gates_remain_blocked",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "csrf_cross_origin_denied",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "csrf_marker_required",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "admin_recovery_uses_real_broker",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "recovered_job_real_ffmpeg_tts_render",
+          "passed": true,
+          "details": {
+            "bytes": 1625261,
+            "quality": {
+              "width": 1080,
+              "height": 1920,
+              "duration": 15.013333,
+              "video_codec": "h264",
+              "audio_codec": "aac",
+              "fps": 24.0,
+              "full_decode_validated": true
+            }
+          }
+        },
+        {
+          "name": "real_preview_integrity_and_authenticated_access",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "viewer_login",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "viewer_cannot_recover",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "viewer_cannot_produce",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "editor_login",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "editor_cannot_admin_recover",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "expired_session_denied_real_pg",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "reauthentication_after_expiry",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "logout_revokes_session",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "worker_child_loss_preserves_durable_job",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "expired_job_recovery_dispatched_via_real_redis",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "crashed_job_recovers_to_real_synthetic_video",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "celery_hard_timeout_kills_only_own_test_child",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "worker_available_after_child_timeout",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "postgresql_stale_lease_cannot_commit_completion",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "production_events_audited",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "auth_logins_audited",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "no_automatic_human_approval",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "no_active_jobs_left",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "render_counter_released",
+          "passed": true,
+          "details": {}
+        }
+      ],
+      "elapsed_seconds": 62.17,
+      "jobs": {
+        "real_failed_recovered": "2ad5ac4b-cc26-4649-8d99-5a86ff7a5b21",
+        "real_crash_recovered": "67678947-0a08-4f3b-b4b6-80a7018b3699"
+      },
+      "media_stage_controlled_tests": "simulated; real media separately verified in recovery jobs",
+      "paid_calls": 0
+    },
+    "initial_fixture_failure": {
+      "checks": [
+        {
+          "name": "real_isolated_redis_ping",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "real_celery_roundtrip_no_publication",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "postgresql_concurrent_idempotency_single_job",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "one_row_after_concurrent_requests",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "idempotency_conflict_rejected",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "postgresql_global_claim_single_renderer",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "two_workers_duplicate_delivery_one_execution_each",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "maximum_one_simulated_render_across_two_workers",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "queued_cancellation_prevents_execution",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "running_cancellation_fences_completion",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "processing_failure_persisted",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "anonymous_denied_real_pg",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "real_login_pg_redis",
+          "passed": false,
+          "details": {}
+        }
+      ],
+      "elapsed_seconds": 4.53
+    },
+    "redis_outage": {
+      "checks": [
+        {
+          "name": "readiness_detects_isolated_redis_outage",
+          "passed": true,
+          "details": {}
+        },
+        {
+          "name": "auth_fails_closed_when_real_redis_unavailable",
+          "passed": true,
+          "details": {}
+        }
+      ]
+    },
+    "redis_restored": {
+      "checks": [
+        {
+          "name": "redis_aof_sentinel_survives_own_restart",
+          "passed": true,
+          "details": {}
+        }
+      ]
+    },
+    "backup_restore": {
+      "dump_bytes": 125384,
+      "dump_sha256": "24a69fd13a892e2c382011d2128186ac4440c1ded556c574aecdd4a255be4433",
+      "backup_directory": "/opt/slax-social/private/development/slax-social-hom36-c4b856bb/backup-0455147f",
+      "restored_database": "slax_phase36_restore_1c6a3d78",
+      "database_checks": {
+        "all_tables_hashes_equal": true,
+        "tables_with_data_and_empty": 45,
+        "rows_total": 94,
+        "schema": "009_production35",
+        "foreign_keys_validated": true
+      },
+      "media_files": 39,
+      "media_archive_bytes": 2339817,
+      "media_restore_hashes_equal": true,
+      "cross_container_filesystem_render_lock": true,
+      "elapsed_seconds": 4.0,
+      "production_access": false
+    }
+  },
+  "metrics": {
+    "samples": 137,
+    "start_utc": "2026-11-06T14:51:06.453243+00:00",
+    "end_utc": "2026-11-06T15:00:16.699953+00:00",
+    "elapsed_sample_window_seconds": 554.3,
+    "host_cpu_busy_peak_percent": 28.96,
+    "host_memory_available_min_bytes": 13137817600,
+    "host_disk_free_min_bytes": 142664478720,
+    "test_containers_memory_sum_peak_bytes": 533005860.864,
+    "test_containers_cpu_sum_peak_percent_of_one_core": 79.76,
+    "per_container_peaks": {
+      "slax-social-hom36-c4b856bb-tools": {
+        "memory_peak_bytes_docker_stats": 140614041.6,
+        "cpu_peak_percent_of_one_core": 50.25
+      },
+      "slax-social-hom36-c4b856bb-redis": {
+        "memory_peak_bytes_docker_stats": 5840568.32,
+        "cpu_peak_percent_of_one_core": 0.65
+      },
+      "slax-social-hom36-c4b856bb-db": {
+        "memory_peak_bytes_docker_stats": 54054092.8,
+        "cpu_peak_percent_of_one_core": 3.42
+      },
+      "slax-social-hom36-c4b856bb-worker-b": {
+        "memory_peak_bytes_docker_stats": 256586547.2,
+        "cpu_peak_percent_of_one_core": 52.89
+      },
+      "slax-social-hom36-c4b856bb-worker-a": {
+        "memory_peak_bytes_docker_stats": 268645171.2,
+        "cpu_peak_percent_of_one_core": 51.46
+      }
+    },
+    "safety_abort_count": 0,
+    "raw_monitor_sha256": "de702046b0c5792dd0ba332af9dcafd8ddeb061077f7c8b03de763c73fdb10f4",
+    "raw_monitor_path": "/opt/slax-social/private/development/slax-social-hom36-c4b856bb/monitor.jsonl",
+    "disk_owned_artifacts_bytes": 14768185,
+    "owned_volumes_allocated_bytes": {
+      "slax-social-hom36-c4b856bb-pgdata": 77660160,
+      "slax-social-hom36-c4b856bb-redisdata": 90112
+    },
+    "owned_workspace_artifacts_allocated_bytes": 17264640
+  },
+  "runtime": {
+    "run": "slax-social-hom36-c4b856bb",
+    "root": "/opt/slax-social/private/development/slax-social-hom36-c4b856bb",
+    "network": "slax-social-hom36-c4b856bb-net",
+    "containers": {
+      "db": "slax-social-hom36-c4b856bb-db",
+      "redis": "slax-social-hom36-c4b856bb-redis",
+      "tools": "slax-social-hom36-c4b856bb-tools",
+      "worker-a": "slax-social-hom36-c4b856bb-worker-a",
+      "worker-b": "slax-social-hom36-c4b856bb-worker-b"
+    },
+    "volumes": {
+      "pgdata": "slax-social-hom36-c4b856bb-pgdata",
+      "redisdata": "slax-social-hom36-c4b856bb-redisdata"
+    },
+    "image": "slax-social-development:phase32",
+    "memory_cap_total_bytes": 1879048192,
+    "cpu_cap_total": 2.25,
+    "created_at_utc": "2026-11-06T14:50:13.663066+00:00",
+    "production_access": false,
+    "public_ports": [],
+    "outbound_network": "internal Docker network only",
+    "worker_command": [
+      "celery",
+      "-A",
+      "phase36_tasks:celery",
+      "worker",
+      "--loglevel=warning",
+      "--concurrency=1",
+      "--prefetch-multiplier=1",
+      "--queues=phase36-render,slax-video",
+      "--without-gossip",
+      "--without-mingle",
+      "--max-tasks-per-child=20"
+    ]
+  },
+  "owned_containers": {
+    "db": {
+      "id": "bbbf06f09457a39a14c0994edac3192b20bae5f8629557b0230d2699313ed955",
+      "name": "slax-social-hom36-c4b856bb-db",
+      "image": "postgres:17-alpine",
+      "image_id": "sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b",
+      "state": "exited",
+      "oom_killed": false,
+      "memory_limit": 402653184,
+      "nano_cpus": 500000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "port_bindings": {}
+    },
+    "redis": {
+      "id": "b5d656c02b88bc2911176e2c6387e9611a8ffb9f9a3f0784240595f57cb84d6e",
+      "name": "slax-social-hom36-c4b856bb-redis",
+      "image": "redis:7.4-alpine",
+      "image_id": "sha256:8da19c7399dca900c6822a1cf30f9d2285585e2c4b457ff4095b0f4500054d3f",
+      "state": "exited",
+      "oom_killed": false,
+      "memory_limit": 134217728,
+      "nano_cpus": 250000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "port_bindings": {}
+    },
+    "tools": {
+      "id": "bb9b771387021fac02d0ad5de3340d905520e8a1d990e9c74e775a766bbfd814",
+      "name": "slax-social-hom36-c4b856bb-tools",
+      "image": "slax-social-development:phase32",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "state": "exited",
+      "oom_killed": false,
+      "memory_limit": 536870912,
+      "nano_cpus": 500000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "port_bindings": {}
+    },
+    "worker-a": {
+      "id": "27b8e7567b7e2dd5c42861524f25cef6b11d52a3816988067a732e26952ebeb0",
+      "name": "slax-social-hom36-c4b856bb-worker-a",
+      "image": "slax-social-development:phase32",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "state": "exited",
+      "oom_killed": false,
+      "memory_limit": 402653184,
+      "nano_cpus": 500000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "port_bindings": {}
+    },
+    "worker-b": {
+      "id": "6c9ae7263581aed67dd8c29cf7f5cb760bb336cb04c57bfb42ec0ccaf20185ea",
+      "name": "slax-social-hom36-c4b856bb-worker-b",
+      "image": "slax-social-development:phase32",
+      "image_id": "sha256:95640f023f124f7d8f8d4c925685792cfe462a75f10f7819ffb2f1857410e067",
+      "state": "exited",
+      "oom_killed": false,
+      "memory_limit": 402653184,
+      "nano_cpus": 500000000,
+      "cpu_quota": 0,
+      "cpu_period": 0,
+      "port_bindings": {}
+    }
+  },
+  "network": {
+    "name": "slax-social-hom36-c4b856bb-net",
+    "internal": true,
+    "driver": "bridge"
+  },
+  "final": {
+    "at_utc": "2026-11-06T15:00:19.181710+00:00",
+    "run": "slax-social-hom36-c4b856bb",
+    "stopped_only_owned_test_containers": [
+      "slax-social-hom36-c4b856bb-worker-a",
+      "slax-social-hom36-c4b856bb-worker-b",
+      "slax-social-hom36-c4b856bb-tools",
+      "slax-social-hom36-c4b856bb-redis",
+      "slax-social-hom36-c4b856bb-db"
+    ],
+    "containers": [
+      {
+        "id": "6c9ae7263581aed67dd8c29cf7f5cb760bb336cb04c57bfb42ec0ccaf20185ea",
+        "name": "/slax-social-hom36-c4b856bb-worker-b",
+        "started_at": "2026-11-06T14:51:21.56427208Z",
+        "state": "exited",
+        "health": null,
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "27b8e7567b7e2dd5c42861524f25cef6b11d52a3816988067a732e26952ebeb0",
+        "name": "/slax-social-hom36-c4b856bb-worker-a",
+        "started_at": "2026-11-06T14:51:21.377109234Z",
+        "state": "exited",
+        "health": null,
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "bb9b771387021fac02d0ad5de3340d905520e8a1d990e9c74e775a766bbfd814",
+        "name": "/slax-social-hom36-c4b856bb-tools",
+        "started_at": "2026-11-06T14:50:13.558486754Z",
+        "state": "exited",
+        "health": null,
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "b5d656c02b88bc2911176e2c6387e9611a8ffb9f9a3f0784240595f57cb84d6e",
+        "name": "/slax-social-hom36-c4b856bb-redis",
+        "started_at": "2026-11-06T14:58:13.417566295Z",
+        "state": "exited",
+        "health": null,
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "bbbf06f09457a39a14c0994edac3192b20bae5f8629557b0230d2699313ed955",
+        "name": "/slax-social-hom36-c4b856bb-db",
+        "started_at": "2026-11-06T14:50:10.89087638Z",
+        "state": "exited",
+        "health": null,
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "90850b9e5413bf5543a38a825462a4569b03cf3c5c159048d292b4111f2e6cd6",
+        "name": "/slax-social-dev32-worker-1",
+        "started_at": "2026-11-05T15:53:18.389797909Z",
+        "state": "exited",
+        "health": null,
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "ec3f556c193631ced0268c5a4c87f2cf517300ad767673fc3e0e0928f9a04c57",
+        "name": "/slax-social-dev32-db-1",
+        "started_at": "2026-11-05T17:40:07.359215334Z",
+        "state": "exited",
+        "health": "unhealthy",
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "fab176a91227f4ab562db68ceb95a0119056c29cf404d03f7a21b6d327f50987",
+        "name": "/slax-social-dev32-redis-1",
+        "started_at": "2026-11-05T17:40:07.193516127Z",
+        "state": "exited",
+        "health": "unhealthy",
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "f5190eb7b747d720386a84b1533adf6afccd41b82c73f525254c9dcd2e36f902",
+        "name": "/slax-social-worker-1",
+        "started_at": "2026-11-05T12:39:26.799048938Z",
+        "state": "running",
+        "health": "healthy",
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "dc66a4a39cd955e50c420250d6d2efda070f57b64ee1ab4ebb043cf3864b55e7",
+        "name": "/slax-social-web-1",
+        "started_at": "2026-11-05T12:39:17.050395662Z",
+        "state": "running",
+        "health": "healthy",
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "c35b31dfeb086c2355f94059da1728bdc7da6112897b9be1c4982abd39262023",
+        "name": "/slax-social-video-worker-1",
+        "started_at": "2026-11-05T12:38:56.296557304Z",
+        "state": "running",
+        "health": "healthy",
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "ff0359c480f11b05a7f6af97ed1c59382a20f647e31a68cf25dcf485d2cfdd46",
+        "name": "/slax-social-api-1",
+        "started_at": "2026-11-05T12:38:56.424024704Z",
+        "state": "running",
+        "health": "healthy",
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "9cb12b96afca4a186c7803a0e7f2f5977f1a671742ff3eb91cea4d6ea4a5efd4",
+        "name": "/slax-social-scheduler-1",
+        "started_at": "2026-11-05T12:38:56.545963705Z",
+        "state": "running",
+        "health": "healthy",
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "17d245f28db79820b124a0ef7d1de526bbe25b52cd1dff17927017765a5ff8d8",
+        "name": "/slax-social-qwen-bridge-1",
+        "started_at": "2026-11-05T12:38:56.209724085Z",
+        "state": "running",
+        "health": "healthy",
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "e8d48fa6eca20eefab09b2ad45a9456eb65bc687f048ce4fe94f83199ba7d753",
+        "name": "/slax-social-restore031-db-20261105",
+        "started_at": "2026-11-05T12:36:52.43918387Z",
+        "state": "exited",
+        "health": null,
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "751e4ae16fd4e5fe9c138610756ac07a4212897157bae656ddc6cb431e19ca6b",
+        "name": "/slax-social-dev311-worker-1",
+        "started_at": "2026-11-05T12:13:34.976386299Z",
+        "state": "exited",
+        "health": null,
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "56d85b97a5af1accf510b7fdde821c4818e8e1f48a6d059cb115f3e22cb49b89",
+        "name": "/slax-social-dev311-db-1",
+        "started_at": "2026-11-05T11:16:19.017286104Z",
+        "state": "exited",
+        "health": "unhealthy",
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "237a40acb1861dc79028ac371209daf6273a453e9221cfebcb673cbef9922b37",
+        "name": "/slax-social-dev311-redis-1",
+        "started_at": "2026-11-05T11:16:18.847506699Z",
+        "state": "exited",
+        "health": "unhealthy",
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "1c77824467e749367f5c1435245a427ae80832597588817cdde0d77300c64ef4",
+        "name": "/slax-social-migrate-1",
+        "started_at": "2026-11-04T19:29:07.357985452Z",
+        "state": "exited",
+        "health": null,
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "8eac4f64100ed6498a6b91f5de04c072ebaedc7ec45a3f63c3b8ffb650c0697f",
+        "name": "/slax-social-db-1",
+        "started_at": "2026-11-04T19:21:23.73088949Z",
+        "state": "running",
+        "health": "healthy",
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "8d741d99396330740771fdec0b392a0c6089e2263a9e8ade29c1233561bb1349",
+        "name": "/slax-social-redis-1",
+        "started_at": "2026-11-04T19:21:23.828619511Z",
+        "state": "running",
+        "health": "healthy",
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "14b50d6479b410495b93ec70d2d20a4066d4631076472b101be3613fb8a7c962",
+        "name": "/slax-operations-ui-dashboard-1",
+        "started_at": "2026-11-04T13:01:24.347759329Z",
+        "state": "running",
+        "health": "healthy",
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "35cb312895fa2af5190c25b19edad4072fb732333219a166a481b8d0dc83d9d1",
+        "name": "/slax-prospective-research-observer-1",
+        "started_at": "2026-11-04T13:01:24.167547766Z",
+        "state": "running",
+        "health": "healthy",
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "5baecac433cf166e869bf502487481dbaa7806c27cc5ec10405b610b2dc0c3c2",
+        "name": "/smartpms-api",
+        "started_at": "2026-11-02T16:44:24.459146245Z",
+        "state": "running",
+        "health": null,
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "cb466003c0213f1474269607136f7d754a38a0c8bb430eded2a2e72e65728dd8",
+        "name": "/slax-paper-objective-watchdog-1",
+        "started_at": "2026-11-02T16:07:06.575862953Z",
+        "state": "exited",
+        "health": null,
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "b57c5de831e171e0cfa37ff23856678d4dd0b73e67790d75d583ca95e317ef93",
+        "name": "/slax-paper-observation-watchdog-1",
+        "started_at": "2026-11-02T16:07:00.02153871Z",
+        "state": "exited",
+        "health": null,
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "1ca70f88b7b9707331191b0ea23346e28f515562dd51f831de660507bfc277f8",
+        "name": "/slax-operations-ui-data-exporter-1",
+        "started_at": "2026-11-02T13:09:21.988332858Z",
+        "state": "running",
+        "health": null,
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "1ee2c00df5a100cf2fdddb568a3aea0e382af75df1bca446adc6ee69b2fbc207",
+        "name": "/slax-paper-objective-objective-1",
+        "started_at": "2026-11-02T16:07:00.345617098Z",
+        "state": "exited",
+        "health": "unhealthy",
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "f7c04517af7ab66bfdc6c1f8f6b0bdc8340b1139bbf874143a6ebcbd5a4994c2",
+        "name": "/slax-paper-observation-paper-1",
+        "started_at": "2026-11-02T16:06:53.846593603Z",
+        "state": "exited",
+        "health": "unhealthy",
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "7117deb974cb37be4fdfd00e43eea6fda435ced6afd667a279d21a9cc94551bb",
+        "name": "/slax-quantum-trading-freqtrade-1",
+        "started_at": "2026-11-01T01:59:12.061755893Z",
+        "state": "running",
+        "health": "healthy",
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "31a315e2d86aaa6c746378de3436efcbc469c5b806a94ac37e5b5da0ee7e0e41",
+        "name": "/slax-analytics-airflow-triggerer-1",
+        "started_at": "2026-10-30T20:00:28.489355515Z",
+        "state": "running",
+        "health": "healthy",
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "a3ddaf83e404fcf4e369d69250794b39b38a4eb92ea5692d9450c969c5b4d92c",
+        "name": "/slax-analytics-airflow-scheduler-1",
+        "started_at": "2026-10-30T17:11:05.575105086Z",
+        "state": "running",
+        "health": "healthy",
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "72e2b54f25b7c314c21e52718b2d7faabf0dd9de4aaae813beca85d5ec42e1ef",
+        "name": "/slax-analytics-airflow-apiserver-1",
+        "started_at": "2026-10-30T15:56:06.399722556Z",
+        "state": "running",
+        "health": "healthy",
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "27aff4302811f145842bd76803c180dd1b5df5c9612139980202124c6769a341",
+        "name": "/slax-analytics-airflow-dag-processor-1",
+        "started_at": "2026-10-30T15:56:06.618257356Z",
+        "state": "running",
+        "health": "healthy",
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "2e62bd409af822ec08049df7f8b38ff267ffcc8c00bd08e318a55bf57c701345",
+        "name": "/slax-analytics-airflow-init-1",
+        "started_at": "2026-10-30T17:10:49.945243272Z",
+        "state": "exited",
+        "health": null,
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "4a024a33219d69105536a4457e4af0e91fa6b9ec2d151e9cce0d09274d58b84b",
+        "name": "/slax-analytics-postgres-1",
+        "started_at": "2026-10-30T15:37:00.929604084Z",
+        "state": "running",
+        "health": "healthy",
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "2c2d4fcb9926c13141df327f518d0e47c181a7d11e87710c10c437ac41761a29",
+        "name": "/robin-app-1",
+        "started_at": "2026-10-30T14:19:48.569351959Z",
+        "state": "running",
+        "health": null,
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "9d4c95599a706601564a5cba8d24fef2f531f74f0757b0ab4d16bd649a23504d",
+        "name": "/robin-db-1",
+        "started_at": "2026-10-30T14:19:38.145464151Z",
+        "state": "running",
+        "health": "healthy",
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "81542f657eed6a0fde4ee4494ebf965bb7695bcfdca693fe9f26039df8fb1bd6",
+        "name": "/robin-ollama-1",
+        "started_at": "2026-10-30T14:19:38.437688643Z",
+        "state": "running",
+        "health": null,
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "6aa0e3ce624d695f5ec38b94955311334a05b1edd8ae47694b9bc655635a3746",
+        "name": "/gitea-gitea-1",
+        "started_at": "2026-10-29T23:02:10.036114819Z",
+        "state": "running",
+        "health": null,
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "f2c4747ae840e5c85421d1d140e6274d7b181ce6ae71bc3541501b32edd95b38",
+        "name": "/vaultwarden-vaultwarden-1",
+        "started_at": "2026-10-29T14:03:00.629124298Z",
+        "state": "running",
+        "health": "healthy",
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "76b92628536bfbda2299e4ade9afa3e84e6a30051c7dca34df455508e8a21ca6",
+        "name": "/slax-remote-access-backend-1",
+        "started_at": "2026-10-27T19:16:26.807705044Z",
+        "state": "running",
+        "health": null,
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "e7976954480ae4daacd40a5226adc5de2af30aa27670fd2762cc3710f5c63e18",
+        "name": "/slax-remote-access-db-1",
+        "started_at": "2026-10-27T19:10:16.077114928Z",
+        "state": "running",
+        "health": null,
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "1d1a20b4b5d964255a7b46c24f9c8bd6200159e3df10adc125e86659924f9980",
+        "name": "/polymarket-brasil-dashboard-1",
+        "started_at": "2026-10-26T01:50:42.791489398Z",
+        "state": "exited",
+        "health": null,
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "c32fabf2b1a4c627434c3927d09d8522bd897eb4e6a0b9af064f825c171e06de",
+        "name": "/polymarket-brasil-collector-1",
+        "started_at": "2026-10-26T01:50:42.694772033Z",
+        "state": "exited",
+        "health": null,
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "79c2d001a9e4c75099383e0d237c7528f9bcc7f68e8b614b5eda0ed9c733b015",
+        "name": "/polymarket-brasil-db-1",
+        "started_at": "2026-10-26T01:50:42.565212218Z",
+        "state": "exited",
+        "health": "unhealthy",
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "d7b8c352057a8e7a726075dc1dcf2d7608ef727fcdc8c86c2c1c3437f5b06684",
+        "name": "/slax-quantum-ai",
+        "started_at": "2026-10-18T19:30:49.289065533Z",
+        "state": "exited",
+        "health": null,
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "57206bf54445cab124a55a2ee1e4f5e5704ed9eb60f58c06ec24a3b5477e0d5e",
+        "name": "/zabbix-recovery-zabbix-server-1",
+        "started_at": "2026-10-26T11:04:38.458713612Z",
+        "state": "running",
+        "health": null,
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "9527a8b9b0ce3f405b361578ff854febb50a0a0c3d480857f9f514e9ce161980",
+        "name": "/zabbix-recovery-grafana-1",
+        "started_at": "2026-10-26T11:04:38.519458265Z",
+        "state": "running",
+        "health": null,
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "e923d4ab22bf48be77b23529c3274bc610dc1f12a44ec8283e966c05e674f0c6",
+        "name": "/zabbix-recovery-zabbix-web-1",
+        "started_at": "2026-10-26T11:04:38.472472452Z",
+        "state": "running",
+        "health": "healthy",
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "260ece1ce4fa768ff0b169aac537ada7eabf3f13649d26ad1982781418de7d33",
+        "name": "/zabbix-recovery-postgres-1",
+        "started_at": "2026-10-26T11:04:38.51379145Z",
+        "state": "running",
+        "health": "healthy",
+        "restart_count": 0,
+        "oom_killed": false
+      },
+      {
+        "id": "a2098ffb56be0711c758dcdb6512366a5ec938e8d1dd3b3cf99acb8766d1f7f6",
+        "name": "/open-webui",
+        "started_at": "2026-10-19T13:20:33.482568375Z",
+        "state": "exited",
+        "health": "unhealthy",
+        "restart_count": 0,
+        "oom_killed": false
+      }
+    ],
+    "health": {
+      "social_live": {
+        "http_status": 200,
+        "version": "0.3.1"
+      },
+      "social_ready": {
+        "http_status": 200
+      },
+      "qwen": {
+        "http_status": 200
+      },
+      "openjarvis": {
+        "http_status": 200
+      }
+    },
+    "production_schema_readonly": {
+      "code": 0,
+      "stdout": "BEGIN\nSET\n005_editorial\nCOMMIT",
+      "stderr": ""
+    },
+    "host_units": {
+      "nginx": {
+        "code": 0,
+        "stdout": "MainPID=2383149\nNRestarts=0\nActiveState=active\nActiveEnterTimestamp=Wed 2026-11-04 06:42:26 UTC",
+        "stderr": ""
+      },
+      "qwen-server": {
+        "code": 0,
+        "stdout": "MainPID=1654762\nNRestarts=0\nActiveState=active\nActiveEnterTimestamp=Fri 2026-10-30 16:40:31 UTC",
+        "stderr": ""
+      },
+      "openjarvis": {
+        "code": 0,
+        "stdout": "MainPID=1280\nNRestarts=0\nActiveState=active\nActiveEnterTimestamp=Mon 2026-10-26 11:04:33 UTC",
+        "stderr": ""
+      }
+    },
+    "nginx_config_hashes": {
+      "/etc/nginx/nginx.conf": "48c6a4ec1e1fd28ccf968490f07e34a1d7f755793b2108a3ed8670b1ee2a0aa2",
+      "/etc/nginx/sites-enabled/monitoramento.slax.com.br": "07edcc12bfb464fe3de34675d43040691a27ac34f4af6560671b8f85863d535a",
+      "/etc/nginx/sites-enabled/analytics.slax.com.br": "ddfd1b469bb7f3aa708e6a7ff30044bd176781ecd22d7e7315ff1169b96c13cb",
+      "/etc/nginx/sites-enabled/music.slax.com.br": "a356c2244917102068c81f398e7555f100640068699e1c0b2d5d89c32f3eaf62",
+      "/etc/nginx/sites-enabled/ai.slax.com.br": "cd4ef17adf5dff7e7f8539c84ed3c25c9d1b1c9b0a60e61fd67c3a83490f9a29",
+      "/etc/nginx/sites-enabled/trade.slax.com.br": "f109870f37b4d4e392a99b3a16404b2dfc4c7ce86d633176ffe949ab56053052",
+      "/etc/nginx/sites-enabled/gitea.slax.com.br": "81dcc08831104850374fc1341950d23e180e9b3e5b4d5e9aca4bd67096f0bfcb",
+      "/etc/nginx/sites-enabled/wallet.slax.com.br": "02967ccec5a5b071f757490b920e2374c968625497dff1cee674f2e683a30a24",
+      "/etc/nginx/sites-enabled/dark.slax.com.br": "f64c7ee55431e1e8d40f93ab3fc42a4ebe393be97ae8d8850a59b04404522d45",
+      "/etc/nginx/sites-enabled/social.slax.com.br": "a4dfac193be98cf20445db73d17e214f564a69eb3b78e4f6420457b7713c7e0f"
+    },
+    "safety_abort": false,
+    "private_disk_bytes_excluding_source": 14768185
+  },
+  "worker_failure_log_markers": {
+    "worker-a": {
+      "WorkerLostError": 4,
+      "TimeLimitExceeded": 5,
+      "exitcode 17": 3,
+      "Hard time limit (2s) exceeded": 1
+    },
+    "worker-b": {
+      "WorkerLostError": 0,
+      "TimeLimitExceeded": 0,
+      "exitcode 17": 0,
+      "Hard time limit (2s) exceeded": 0
+    }
+  },
+  "paid_calls": 0,
+  "production_deployment": false
+}

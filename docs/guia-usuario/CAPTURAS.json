@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-19",
+  "version": "0.5.0",
+  "public_login": "01-login-publico",
+  "internal_environment": "isolated local demonstration; disposable synthetic data",
+  "account_and_review_fixtures": [
+    "02-visao-geral",
+    "15-revisar-exportar",
+    "21-compartilhamento",
+    "24-mobile"
+  ],
+  "production_editorial_writes": 0,
+  "paid_calls": 0,
+  "inferences": 0,
+  "screenshots": [
+    "01-login-publico",
+    "02-visao-geral",
+    "03-criar-pauta",
+    "04-aprovar-pauta",
+    "05-radar",
+    "06-evidencias",
+    "07-fontes-rss",
+    "08-assuntos",
+    "09-pesquisa-bloqueada",
+    "10-estudio",
+    "11-brand-studio",
+    "12-upload",
+    "13-transcricao",
+    "14-cortes",
+    "15-revisar-exportar",
+    "16-terceiros",
+    "17-fila",
+    "18-redes",
+    "19-agendamentos",
+    "20-custos",
+    "21-compartilhamento",
+    "22-configuracoes",
+    "23-auditoria",
+    "24-mobile"
+  ]
+}

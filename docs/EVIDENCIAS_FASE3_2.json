@@ -1,0 +1,554 @@
+{
+  "checked_utc": "2026-11-05T16:10:13Z",
+  "production": {
+    "version": "0.3.1",
+    "schema": "005_editorial",
+    "qwen_editorial_enabled": false,
+    "qwen_real_authorized": false
+  },
+  "production_services": [
+    {
+      "service": "worker",
+      "image": "slax-social-api:0.3.1",
+      "health": "healthy",
+      "ports": {
+        "8000/tcp": null
+      }
+    },
+    {
+      "service": "web",
+      "image": "slax-social-web:0.3.1",
+      "health": "healthy",
+      "ports": {
+        "8080/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "18120"
+          }
+        ]
+      }
+    },
+    {
+      "service": "video-worker",
+      "image": "slax-social-studio:0.3.1",
+      "health": "healthy",
+      "ports": {
+        "8000/tcp": null
+      }
+    },
+    {
+      "service": "api",
+      "image": "slax-social-api:0.3.1",
+      "health": "healthy",
+      "ports": {
+        "8000/tcp": null
+      }
+    },
+    {
+      "service": "scheduler",
+      "image": "slax-social-api:0.3.1",
+      "health": "healthy",
+      "ports": {
+        "8000/tcp": null
+      }
+    },
+    {
+      "service": "qwen-bridge",
+      "image": "slax-social-api:0.3.1",
+      "health": "healthy",
+      "ports": {}
+    },
+    {
+      "service": "db",
+      "image": "postgres:17-alpine",
+      "health": "healthy",
+      "ports": {
+        "5432/tcp": null
+      }
+    },
+    {
+      "service": "redis",
+      "image": "redis:7.4-alpine",
+      "health": "healthy",
+      "ports": {
+        "6379/tcp": null
+      }
+    }
+  ],
+  "baseline_count": 29,
+  "baseline_unchanged": true,
+  "baseline_checks": [
+    {
+      "name": "/slax-social-worker-1",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/slax-social-web-1",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/slax-social-video-worker-1",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/slax-social-api-1",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/slax-social-scheduler-1",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/slax-social-qwen-bridge-1",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/slax-social-db-1",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/slax-social-redis-1",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/slax-operations-ui-dashboard-1",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/slax-prospective-research-observer-1",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/smartpms-api",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": null,
+      "final_health": null
+    },
+    {
+      "name": "/slax-operations-ui-data-exporter-1",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": null,
+      "final_health": null
+    },
+    {
+      "name": "/slax-quantum-trading-freqtrade-1",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/slax-analytics-airflow-triggerer-1",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/slax-analytics-airflow-scheduler-1",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/slax-analytics-airflow-apiserver-1",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/slax-analytics-airflow-dag-processor-1",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/slax-analytics-postgres-1",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/robin-app-1",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": null,
+      "final_health": null
+    },
+    {
+      "name": "/robin-db-1",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/robin-ollama-1",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": null,
+      "final_health": null
+    },
+    {
+      "name": "/gitea-gitea-1",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": null,
+      "final_health": null
+    },
+    {
+      "name": "/vaultwarden-vaultwarden-1",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/slax-remote-access-backend-1",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": null,
+      "final_health": null
+    },
+    {
+      "name": "/slax-remote-access-db-1",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": null,
+      "final_health": null
+    },
+    {
+      "name": "/zabbix-recovery-zabbix-server-1",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": null,
+      "final_health": null
+    },
+    {
+      "name": "/zabbix-recovery-grafana-1",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": null,
+      "final_health": null
+    },
+    {
+      "name": "/zabbix-recovery-zabbix-web-1",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    },
+    {
+      "name": "/zabbix-recovery-postgres-1",
+      "same_container": true,
+      "same_start": true,
+      "initial_health": "healthy",
+      "final_health": "healthy"
+    }
+  ],
+  "host_services": {
+    "nginx": {
+      "same_process_start": true,
+      "active": true
+    },
+    "qwen-server": {
+      "same_process_start": true,
+      "active": true
+    },
+    "openjarvis": {
+      "same_process_start": true,
+      "active": true
+    }
+  },
+  "public_readiness_http": 200,
+  "metrics": {
+    "samples": 974,
+    "sample_period_seconds": 2,
+    "elapsed_window_seconds": 8796,
+    "gaps_over_10_seconds": 1,
+    "isolated_peak_cpu_percent": 104.12,
+    "isolated_peak_memory_mib": 1042.0,
+    "host_min_available_memory_mib": 9788.1,
+    "host_peak_load1": 3.1796875,
+    "host_min_free_disk_gib": 133.53,
+    "host_current_free_disk_gib": 133.53,
+    "services": {
+      "tools": {
+        "peak_cpu_percent": 102.35,
+        "peak_memory_mib": 1000.5
+      },
+      "worker": {
+        "peak_cpu_percent": 52.67,
+        "peak_memory_mib": 129.1
+      },
+      "db": {
+        "peak_cpu_percent": 6.63,
+        "peak_memory_mib": 80.2
+      },
+      "redis": {
+        "peak_cpu_percent": 1.98,
+        "peak_memory_mib": 11.0
+      }
+    }
+  },
+  "tests_backend_log": "tests-backend-final.log",
+  "media_tests": {
+    "renders": [
+      {
+        "file": "renders/53d46670815c3369a5c57c6c360c035fb8ab8b1bc434545cfdcc810872080635/preview-1793894278939916401.mp4",
+        "cues": "renders/53d46670815c3369a5c57c6c360c035fb8ab8b1bc434545cfdcc810872080635/cues.json",
+        "duration_seconds": 15.016,
+        "width": 1080,
+        "height": 1920,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "reused_scene_clips": 3,
+        "scene_count": 3,
+        "processing_ms": 5155,
+        "bytes": 6660445,
+        "sha256": "a30b3ff5f5b8c9563cfabf62fbc30087f628831b9c162a79d54a14b4549f32a9",
+        "caption_timing": "estimated_from_measured_scene_speech",
+        "voice": "local_espeak_test_not_professional",
+        "voice_profile": "mock-pt-br-female",
+        "soundtrack": "synthetic-test",
+        "sound_effects": true,
+        "transitions": "cuts and short fades; overlapping cross-dissolve not implemented",
+        "synthetic_test": true,
+        "human_approval": false,
+        "publish_enabled": false,
+        "wall_seconds": 5.82,
+        "child_cpu_seconds": 5.78,
+        "child_peak_rss_kib": 189328
+      },
+      {
+        "file": "renders/c9142e5385006bed1957ed8e3e1fcc6d8203a5d8c93123d6d589c45e1a4b36db/preview-1793894299993486382.mp4",
+        "cues": "renders/c9142e5385006bed1957ed8e3e1fcc6d8203a5d8c93123d6d589c45e1a4b36db/cues.json",
+        "duration_seconds": 30.004,
+        "width": 1080,
+        "height": 1920,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "reused_scene_clips": 0,
+        "scene_count": 3,
+        "processing_ms": 20398,
+        "bytes": 13154416,
+        "sha256": "b90f6358059aa0eee70512d71f61f1ac029f10d768d647a6e72a2b695ececb38",
+        "caption_timing": "estimated_from_measured_scene_speech",
+        "voice": "local_espeak_test_not_professional",
+        "voice_profile": "mock-pt-br-male",
+        "soundtrack": "synthetic-test",
+        "sound_effects": false,
+        "transitions": "cuts and short fades; overlapping cross-dissolve not implemented",
+        "synthetic_test": true,
+        "human_approval": false,
+        "publish_enabled": false,
+        "wall_seconds": 21.6,
+        "child_cpu_seconds": 21.53,
+        "child_peak_rss_kib": 189328
+      },
+      {
+        "file": "renders/931cfac939a28fe28997d384b8f7fc4f3fffe485ec650d43849f2a2398919fad/preview-1793894314046515432.mp4",
+        "cues": "renders/931cfac939a28fe28997d384b8f7fc4f3fffe485ec650d43849f2a2398919fad/cues.json",
+        "duration_seconds": 45.013333,
+        "width": 1080,
+        "height": 1920,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "reused_scene_clips": 3,
+        "scene_count": 3,
+        "processing_ms": 12852,
+        "bytes": 19731769,
+        "sha256": "fcdfd0a4cc3b1514eaf5c35783547a365c222855885434d29777b4ee4a6a8ea3",
+        "caption_timing": "estimated_from_measured_scene_speech",
+        "voice": "local_espeak_test_not_professional",
+        "voice_profile": "mock-pt-br-female",
+        "soundtrack": "synthetic-test",
+        "sound_effects": false,
+        "transitions": "cuts and short fades; overlapping cross-dissolve not implemented",
+        "synthetic_test": true,
+        "human_approval": false,
+        "publish_enabled": false,
+        "wall_seconds": 14.53,
+        "child_cpu_seconds": 14.47,
+        "child_peak_rss_kib": 189328
+      },
+      {
+        "file": "renders/84aa227e3818ba5666f084f6834edd44e0d0a1ebe99071c02d1e09d576522dff/preview-1793894350957305410.mp4",
+        "cues": "renders/84aa227e3818ba5666f084f6834edd44e0d0a1ebe99071c02d1e09d576522dff/cues.json",
+        "duration_seconds": 60.001333,
+        "width": 1080,
+        "height": 1920,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "reused_scene_clips": 1,
+        "scene_count": 3,
+        "processing_ms": 35223,
+        "bytes": 26274677,
+        "sha256": "a03c69a5cefe2d9ac3513020e81bf31073f4a053f3f1b1b628eb8b0a372f243a",
+        "caption_timing": "estimated_from_measured_scene_speech",
+        "voice": "local_espeak_test_not_professional",
+        "voice_profile": "mock-pt-br-male",
+        "soundtrack": "synthetic-test",
+        "sound_effects": false,
+        "transitions": "cuts and short fades; overlapping cross-dissolve not implemented",
+        "synthetic_test": true,
+        "human_approval": false,
+        "publish_enabled": false,
+        "wall_seconds": 37.57,
+        "child_cpu_seconds": 37.44,
+        "child_peak_rss_kib": 189520
+      },
+      {
+        "file": "renders/34780a1f97f775a39e3fe8ae4639f3e34b364437c761694f65774eb718ac30a2/preview-1793894376646007272.mp4",
+        "cues": "renders/34780a1f97f775a39e3fe8ae4639f3e34b364437c761694f65774eb718ac30a2/cues.json",
+        "duration_seconds": 60.001333,
+        "width": 1080,
+        "height": 1920,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "reused_scene_clips": 2,
+        "scene_count": 3,
+        "processing_ms": 23354,
+        "bytes": 26257893,
+        "sha256": "b0c846ce6fae02a3695b5e5cfc5af89f3e4fae0c4b2d66eca75ff61195af649f",
+        "caption_timing": "estimated_from_measured_scene_speech",
+        "voice": "local_espeak_test_not_professional",
+        "voice_profile": "mock-pt-br-male",
+        "soundtrack": "synthetic-test",
+        "sound_effects": false,
+        "transitions": "cuts and short fades; overlapping cross-dissolve not implemented",
+        "synthetic_test": true,
+        "human_approval": false,
+        "publish_enabled": false
+      }
+    ],
+    "paid_api_calls": 0,
+    "qwen_calls": 0,
+    "news_generated": false,
+    "caption_timing": "estimated scene speech; not forced alignment",
+    "audio_subjective_review": "not_performed"
+  },
+  "postgres_tests": {
+    "migration": "004/005 fixtures and legacy reservation preserved through 006",
+    "monthly_concurrency": {
+      "contenders": 8,
+      "accepted": 3,
+      "simulated_reserved_peak": 90,
+      "simulated_reconciled": 30,
+      "actual_billed": 0
+    },
+    "postgres_redis_celery": true,
+    "plan_id": "cf2e01e2-cec1-4db2-a49c-b19c0b128fea",
+    "run_id": "e709037e-c6e3-4669-80ba-87784c642ec5",
+    "local_mp4": {
+      "file": "renders/a0b497f21ee5c949a23b0bfec56ce537a9ab4010e4ff87752d65d5c274fa04be/preview.mp4",
+      "cues": "renders/a0b497f21ee5c949a23b0bfec56ce537a9ab4010e4ff87752d65d5c274fa04be/cues.json",
+      "duration_seconds": 15.016,
+      "width": 1080,
+      "height": 1920,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "reused_scene_clips": 0,
+      "scene_count": 3,
+      "processing_ms": 13142,
+      "bytes": 2365458,
+      "sha256": "2032f97c1fb65c31152240ef5f0018199e125a946a5eb6a93a3f9d8b0d8ac9bb",
+      "caption_timing": "estimated_from_measured_scene_speech",
+      "voice": "local_espeak_test_not_professional",
+      "transitions": "cuts and short fades; overlapping cross-dissolve not implemented",
+      "synthetic_test": true,
+      "human_approval": false,
+      "publish_enabled": false
+    },
+    "idempotency_reused": true,
+    "authenticated_range_http": 206,
+    "anonymous_preview_http": 401,
+    "paid_calls": 0,
+    "qwen_calls": 0,
+    "human_content_approval": false
+  },
+  "rollback_original": {
+    "image_runtime_version": "0.3.1",
+    "schema": "006_generation",
+    "compatibility_contract": false,
+    "accepted_plans": 1,
+    "rejected_plans": 11,
+    "data_mutated": false
+  },
+  "rollback_compatible": {
+    "image_runtime_version": "0.3.1",
+    "schema": "006_generation",
+    "compatibility_contract": true,
+    "accepted_plans": 12,
+    "rejected_plans": 0,
+    "data_mutated": false
+  },
+  "sample": {
+    "sample": "social-slax-synthetic-15s.mp4",
+    "bytes": 6660445,
+    "sha256": "a30b3ff5f5b8c9563cfabf62fbc30087f628831b9c162a79d54a14b4549f32a9",
+    "first_scene_motion_observed": true,
+    "synthetic_test_only": true,
+    "human_content_approval": false
+  },
+  "development_services_stopped": true,
+  "monitor_stopped": true,
+  "new_public_ports": false,
+  "production_migrations_executed": false,
+  "paid_api_calls": 0,
+  "qwen_inferences": 0,
+  "artifact_transfer": {
+    "archive_bytes": 8629945,
+    "archive_sha256": "e01069854ddc8bee6a70ad0395e863d3ee5b245ce481de5e4a5a40dcc1d056eb",
+    "sample_sha256_verified_locally": true
+  },
+  "screenshots": {
+    "desktop": "audiovisual-phase32-desktop.png",
+    "mobile": "audiovisual-phase32-mobile.png"
+  },
+  "frontend_final": {
+    "build_seconds": 5.98,
+    "javascript_kb": 291.37,
+    "javascript_gzip_kb": 87.32,
+    "playwright_test_seconds": 23.6,
+    "playwright_total_seconds": 30.3,
+    "result": "passed",
+    "copy_review": "Portuguese labels; behavior unchanged"
+  }
+}

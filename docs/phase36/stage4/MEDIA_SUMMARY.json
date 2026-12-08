@@ -1,0 +1,10 @@
+{
+  "checked_paths": 7,
+  "distinct_sha256": 6,
+  "local_files": 5,
+  "remote_files": 2,
+  "full_decode_all_passed": true,
+  "new_videos_generated_this_stage": 0,
+  "approval_status": "No new editorial approval; manifest flags are not a substitute for current rights/source review",
+  "duplicate_note": "The two recovery jobs use the same intentional synthetic fixture; file count is not distinct-content/news count."
+}

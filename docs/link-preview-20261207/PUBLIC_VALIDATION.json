@@ -1,0 +1,26 @@
+[
+  {
+    "user_agent": "Mozilla/5.0",
+    "status": 200,
+    "image_url": "https://social.slax.com.br/social-slax-preview-v1.png",
+    "html_bytes": 1937
+  },
+  {
+    "user_agent": "WhatsApp/2.24.1.1 A",
+    "status": 200,
+    "image_url": "https://social.slax.com.br/social-slax-preview-v1.png",
+    "html_bytes": 1937
+  },
+  {
+    "url": "https://social.slax.com.br/social-slax-preview-v1.png",
+    "status": 200,
+    "content_type": "image/png",
+    "bytes": 336353
+  },
+  {
+    "url": "https://social.slax.com.br/favicon.svg",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "bytes": 176
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "domain": "social.slax.com.br",
+  "https_certificate_issued": true,
+  "maintenance_http_status": 503,
+  "application_publicly_enabled": false,
+  "other_vhosts_changed": false,
+  "verified_https_status": 503,
+  "original_containers_preserved": 4,
+  "monitoring_https_status": 200,
+  "memory_available_mib": 60872,
+  "disk_free_gib": 471.69
+}

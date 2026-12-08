@@ -1,0 +1,9 @@
+{
+  "sync": {
+    "files_checked": 199,
+    "divergences": []
+  },
+  "api_tmpfs": {
+    "/tmp": "size=32m,mode=1777"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "output/pdf/GUIA_DE_USO_SOCIAL_SLAX_0_5_0.pdf": {
+    "sha256": "6114614818290ace40c605a861b67d82c018e685e5fd3501fde912ad18de33e6",
+    "bytes": 1435248
+  },
+  "docs/guia-usuario/GUIA_DE_USO_SOCIAL_SLAX.html": {
+    "sha256": "2458bbb9b8c54cbf870e7d90253da39488e39cdc6f9ebb76d6ef1d3e53608a32",
+    "bytes": 1623505
+  },
+  "docs/guia-usuario/GUIA_DE_USO_SOCIAL_SLAX.md": {
+    "sha256": "03662be356ebd545777b8f37fb5604616ee8b308a120f6123363f3e5612c53c6",
+    "bytes": 17392
+  },
+  "docs/guia-usuario/VALIDACAO.json": {
+    "sha256": "53cef103db6ede429ebb2b14801ca0233bf71532f0aab9ede4b820ddd6979ee6",
+    "bytes": 662
+  },
+  "docs/guia-usuario/prints/01-login-publico.png": {
+    "sha256": "6ca13a1be0ecfe474a291dd6e3f9c3d0d565ca738829e4ca69218ffb8aff88d3",
+    "bytes": 268552
+  },
+  "docs/guia-usuario/prints/19-agendamentos.png": {
+    "sha256": "3b48731b11a6ae95806584255a6fb4daa15d87b212c776b196a826c98ba9c852",
+    "bytes": 47785
+  },
+  "docs/guia-usuario/prints/12-upload.png": {
+    "sha256": "325e06d821a24ce827a768d58ab61fa0c4afa094e0fa2c2f3513860b1274da9e",
+    "bytes": 41954
+  },
+  "docs/guia-usuario/prints/17-fila.png": {
+    "sha256": "d47212eab755735e08c1944d99afc4b931c2eb95bc038590f7a84a2eada34e00",
+    "bytes": 48958
+  },
+  "docs/guia-usuario/prints/10-estudio.png": {
+    "sha256": "8b40ac456d091c4f10d8d882e3d527db8fe83c938b48940bb6f8487a9f1756ad",
+    "bytes": 57362
+  },
+  "docs/guia-usuario/prints/22-configuracoes.png": {
+    "sha256": "53c8f6041fcf8898223327004a39ef2b2777c9809bd6c2199d454002e5f2da28",
+    "bytes": 37662
+  },
+  "docs/guia-usuario/prints/03-criar-pauta.png": {
+    "sha256": "290947400d5ddcc7bef1db22d43a740f3c7a7fbc7b1fbc29f5591e8296acf856",
+    "bytes": 27374
+  },
+  "docs/guia-usuario/prints/09-pesquisa-bloqueada.png": {
+    "sha256": "43c9ac2986e1f6b5bb449be96b9a70eb1d6c4a734ef3e8938027bb35af93a036",
+    "bytes": 16870
+  },
+  "docs/guia-usuario/prints/20-custos.png": {
+    "sha256": "113c8f6816ff59cb371767f498a5daad657b2ae9a725a926656eb3084392454c",
+    "bytes": 42697
+  },
+  "docs/guia-usuario/prints/23-auditoria.png": {
+    "sha256": "f0e56f748c5cadbe365ea522ab2e4dd1946c4e3e39d4dc72c3e1844d26052111",
+    "bytes": 32903
+  },
+  "docs/guia-usuario/prints/16-terceiros.png": {
+    "sha256": "7052460517084064ae4b6e39271db4875addcd1427f0ab776cc3ba79e44d0da4",
+    "bytes": 24451
+  },
+  "docs/guia-usuario/prints/08-assuntos.png": {
+    "sha256": "534a32ab0f2ecf496d5301bbad4dd591f7a3d2aad11606d711caf02dc41de741",
+    "bytes": 43780
+  },
+  "docs/guia-usuario/prints/24-mobile.png": {
+    "sha256": "411bdbf8fe1981f9f9788c2e8149f1c77989ddcfe2eb3b8c3c69acf3bf6fb024",
+    "bytes": 50634
+  },
+  "docs/guia-usuario/prints/13-transcricao.png": {
+    "sha256": "b027cdea10cf0678c5074ce8043b3c72ca2c0607dd7abf6b4fdee6fc1d393d6b",
+    "bytes": 52730
+  },
+  "docs/guia-usuario/prints/04-aprovar-pauta.png": {
+    "sha256": "a2401662ff811d798fe81de48c619490944a02636630fbece0cdfceb2289e834",
+    "bytes": 22502
+  },
+  "docs/guia-usuario/prints/05-radar.png": {
+    "sha256": "179c135a47d9f2f2ed8ec165242838e4595f51362adaa45c9993791b49e874c5",
+    "bytes": 38360
+  },
+  "docs/guia-usuario/prints/21-compartilhamento.png": {
+    "sha256": "5ad15de7f3c1eb5fc06daff065a57fbf53e6331c61809b713472c2cb8caf4533",
+    "bytes": 32131
+  },
+  "docs/guia-usuario/prints/15-revisar-exportar.png": {
+    "sha256": "ad32d2ce1fd8771bf31128e54604d7e955c81dd96584d30d7eee277bd6eaa381",
+    "bytes": 11350
+  },
+  "docs/guia-usuario/prints/14-cortes.png": {
+    "sha256": "2f04b8b57f859e1e0a339a0c3983c263c34d1501ac99b1fe26dfca847c799117",
+    "bytes": 36750
+  },
+  "docs/guia-usuario/prints/02-visao-geral.png": {
+    "sha256": "f4aa1b420dcf398b2326d91739c3376833d1952ca2ef95b8198398cfbb7fab46",
+    "bytes": 78346
+  },
+  "docs/guia-usuario/prints/18-redes.png": {
+    "sha256": "84bd6b2ae8d4dbec4b9a796f6b4637b233bd958a1e125bcf0ea7509eedecb059",
+    "bytes": 56642
+  },
+  "docs/guia-usuario/prints/11-brand-studio.png": {
+    "sha256": "3eea37ccc6f1e485ec0669ee919d0927cba3a32b6d11939d89e48b0fc1c7b34a",
+    "bytes": 51645
+  },
+  "docs/guia-usuario/prints/06-evidencias.png": {
+    "sha256": "5a57668ca90e5c1ca556e0f5fc59b30c68d979d0a7954ff051b6e5996b775269",
+    "bytes": 40690
+  },
+  "docs/guia-usuario/prints/07-fontes-rss.png": {
+    "sha256": "f898944a02cb84713476fe09c0be2f7236af62f38cdd4d3b5edff6667156d96c",
+    "bytes": 33441
+  }
+}

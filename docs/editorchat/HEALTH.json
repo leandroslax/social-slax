@@ -1,0 +1,858 @@
+{
+  "health": {
+    "site": 200,
+    "live": 200,
+    "ready": 200,
+    "qwen": 200,
+    "openjarvis": 200
+  },
+  "databases": {
+    "slax_social": {
+      "schema": "020_editor_conversations",
+      "tables": 80,
+      "users": 1,
+      "briefs": 1,
+      "editor_conversations": 1
+    },
+    "accounts18_raphael_live": {
+      "schema": "020_editor_conversations",
+      "tables": 80,
+      "users": 1,
+      "briefs": 1,
+      "editor_conversations": 1
+    },
+    "accounts18_shared_live": {
+      "schema": "020_editor_conversations",
+      "tables": 80,
+      "users": 1,
+      "briefs": 0,
+      "editor_conversations": 1
+    }
+  },
+  "units": {
+    "qwen-server": "NRestarts=0\nActiveState=active\n",
+    "nginx": "NRestarts=0\nActiveState=active\n",
+    "openjarvis": "NRestarts=0\nActiveState=active\n"
+  },
+  "containers": [
+    {
+      "name": "/slax-social-web-1",
+      "image": "slax-social-web:0.5.1",
+      "status": "running",
+      "health": "healthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-api-1",
+      "image": "slax-social-api:0.5.1",
+      "status": "running",
+      "health": "healthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-editorchat-verify-real-qwen-compact",
+      "image": "slax-social-api:0.5.1",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-editorchat-verify-canary-runtime",
+      "image": "slax-social-api:0.5.1",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-editorchat-verify-real-qwen",
+      "image": "slax-social-api:0.5.1",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-editorchat-verify-canary-release",
+      "image": "slax-social-api:0.5.1",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-editorchat-verify-canary-final",
+      "image": "slax-social-api:0.5.1",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-editorchat-verify-canary",
+      "image": "slax-social-api:0.5.1",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-editorchat-verify-redis",
+      "image": "redis:7.4-alpine",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-editorchat-verify-pg",
+      "image": "postgres:17-alpine",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-video-worker-1",
+      "image": "slax-social-studio:0.5.0",
+      "status": "running",
+      "health": "healthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-worker-1",
+      "image": "slax-social-api:0.5.0",
+      "status": "running",
+      "health": "healthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-scheduler-1",
+      "image": "slax-social-api:0.5.0",
+      "status": "running",
+      "health": "healthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/accounts18-raphael-live-worker",
+      "image": "slax-social-api:0.5.0",
+      "status": "running",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/accounts18-raphael-live-video",
+      "image": "slax-social-studio:0.5.0",
+      "status": "running",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/accounts18-raphael-live-scheduler",
+      "image": "slax-social-api:0.5.0",
+      "status": "running",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/accounts18-shared-live-worker",
+      "image": "slax-social-api:0.5.0",
+      "status": "running",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/accounts18-shared-live-video",
+      "image": "slax-social-studio:0.5.0",
+      "status": "running",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/accounts18-shared-live-scheduler",
+      "image": "slax-social-api:0.5.0",
+      "status": "running",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-deploy050-verify-canary",
+      "image": "slax-social-api:0.5.0",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-deploy050-verify-redis",
+      "image": "redis:7.4-alpine",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-deploy050-verify-pg",
+      "image": "postgres:17-alpine",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-pro-lab-20261118-finalcheck",
+      "image": "slax-social-studio:0.4.4-rc1",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-pro-lab-20261118-artifacts",
+      "image": "slax-social-studio:0.4.4-rc1",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-pro-lab-20261118-runner",
+      "image": "slax-social-studio:0.4.4-rc1",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-pro-lab-20261118-worker-b",
+      "image": "slax-social-studio:0.4.4-rc1",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-pro-lab-20261118-worker-a",
+      "image": "slax-social-studio:0.4.4-rc1",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-pro-lab-20261118-redis",
+      "image": "redis:7.4-alpine",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-pro-lab-20261118-pg",
+      "image": "postgres:17-alpine",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/accounts18-shared-live-scheduler-pre050",
+      "image": "slax-social-api:0.4.4-rc1",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/accounts18-shared-live-video-pre050",
+      "image": "slax-social-studio:0.4.4-rc1",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/accounts18-shared-live-worker-pre050",
+      "image": "slax-social-api:0.4.4-rc1",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/accounts18-raphael-live-scheduler-pre050",
+      "image": "slax-social-api:0.4.4-rc1",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/accounts18-raphael-live-video-pre050",
+      "image": "slax-social-studio:0.4.4-rc1",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/accounts18-raphael-live-worker-pre050",
+      "image": "slax-social-api:0.4.4-rc1",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/accounts18-shared-live-scheduler-preflight-original",
+      "image": "slax-social-api:0.4.4-rc1",
+      "status": "created",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/accounts18-shared-live-video-preflight-original",
+      "image": "slax-social-studio:0.4.4-rc1",
+      "status": "created",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/accounts18-shared-live-worker-preflight-original",
+      "image": "slax-social-api:0.4.4-rc1",
+      "status": "created",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/accounts18-shared-live-redis",
+      "image": "redis:7.4-alpine",
+      "status": "running",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/accounts18-raphael-live-scheduler-preflight-original",
+      "image": "slax-social-api:0.4.4-rc1",
+      "status": "created",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/accounts18-raphael-live-video-preflight-original",
+      "image": "slax-social-studio:0.4.4-rc1",
+      "status": "created",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/accounts18-raphael-live-worker-preflight-original",
+      "image": "slax-social-api:0.4.4-rc1",
+      "status": "created",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/accounts18-raphael-live-redis",
+      "image": "redis:7.4-alpine",
+      "status": "running",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/accounts18-stage-api",
+      "image": "slax-social-api:0.4.4-rc1",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/accounts18-db",
+      "image": "postgres:17-alpine",
+      "status": "running",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/accounts18-stage-redis",
+      "image": "redis:7.4-alpine",
+      "status": "exited",
+      "health": null,
+      "restart_count": 12
+    },
+    {
+      "name": "/accounts18-shared-redis",
+      "image": "redis:7.4-alpine",
+      "status": "exited",
+      "health": null,
+      "restart_count": 12
+    },
+    {
+      "name": "/accounts18-raphael-redis",
+      "image": "redis:7.4-alpine",
+      "status": "exited",
+      "health": null,
+      "restart_count": 12
+    },
+    {
+      "name": "/slax-remote-access-frontend-1",
+      "image": "slax-remote-access-frontend",
+      "status": "running",
+      "health": "healthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-remote-access-backend-1",
+      "image": "slax-remote-access-backend",
+      "status": "running",
+      "health": "healthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-remote-access-guacd-1",
+      "image": "guacamole/guacd:1.5.5",
+      "status": "running",
+      "health": "healthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-remote-access-db-1",
+      "image": "postgres:15",
+      "status": "running",
+      "health": "healthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-migrate-1",
+      "image": "slax-social-api:0.4.3-rc2",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-qwen-bridge-1",
+      "image": "slax-social-api:0.4.3-rc2",
+      "status": "running",
+      "health": "healthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-hom38-ae7c419b-legacy-readonly",
+      "image": "slax-social-api:0.3.1",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-hom38-ae7c419b-beat",
+      "image": "slax-social-development:phase32",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-hom38-ae7c419b-worker-b",
+      "image": "slax-social-development:phase32",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-hom38-ae7c419b-worker-a",
+      "image": "slax-social-development:phase32",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-hom38-ae7c419b-tools",
+      "image": "slax-social-development:phase32",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-hom38-ae7c419b-redis",
+      "image": "redis:7.4-alpine",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-hom38-ae7c419b-db",
+      "image": "postgres:17-alpine",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-hom38-745c93ef-tools-attempt2",
+      "image": "slax-social-development:phase32",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-hom38-745c93ef-worker-b",
+      "image": "slax-social-development:phase32",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-hom38-745c93ef-worker-a",
+      "image": "slax-social-development:phase32",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-hom38-745c93ef-tools",
+      "image": "slax-social-development:phase32",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-hom38-745c93ef-redis",
+      "image": "redis:7.4-alpine",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-hom38-745c93ef-db",
+      "image": "postgres:17-alpine",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-hom37-6f012caa-final-tools",
+      "image": "slax-social-development:phase32",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-hom37-6f012caa-worker",
+      "image": "slax-social-development:phase32",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-hom37-6f012caa-tools",
+      "image": "slax-social-development:phase32",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-hom37-6f012caa-redis",
+      "image": "redis:7.4-alpine",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-hom37-6f012caa-db",
+      "image": "postgres:17-alpine",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-rich-tools",
+      "image": "slax-social-development:phase32",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-rich-db",
+      "image": "postgres:17-alpine",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-worker-b",
+      "image": "slax-social-development:phase32",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-worker-a",
+      "image": "slax-social-development:phase32",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-tools",
+      "image": "slax-social-development:phase32",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-redis",
+      "image": "redis:7.4-alpine",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-hom36-c4b856bb-db",
+      "image": "postgres:17-alpine",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-dev32-worker-1",
+      "image": "slax-social-development:phase32",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-dev32-db-1",
+      "image": "postgres:17-alpine",
+      "status": "exited",
+      "health": "unhealthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-dev32-redis-1",
+      "image": "redis:7.4-alpine",
+      "status": "exited",
+      "health": "unhealthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-restore031-db-20261105",
+      "image": "postgres:17-alpine",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-dev311-worker-1",
+      "image": "slax-social-development:phase311",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-dev311-db-1",
+      "image": "postgres:17-alpine",
+      "status": "exited",
+      "health": "unhealthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-dev311-redis-1",
+      "image": "redis:7.4-alpine",
+      "status": "exited",
+      "health": "unhealthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-db-1",
+      "image": "postgres:17-alpine",
+      "status": "running",
+      "health": "healthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-social-redis-1",
+      "image": "redis:7.4-alpine",
+      "status": "running",
+      "health": "healthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-operations-ui-dashboard-1",
+      "image": "slax-openai-observer:session-prep",
+      "status": "running",
+      "health": "healthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-prospective-research-observer-1",
+      "image": "slax-openai-observer:session-prep",
+      "status": "exited",
+      "health": "unhealthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/smartpms-api",
+      "image": "slax-analytics-api:20261030",
+      "status": "running",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-paper-objective-watchdog-1",
+      "image": "slax-openai-observer:session-prep",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-paper-observation-watchdog-1",
+      "image": "slax-openai-observer:session-prep",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-operations-ui-data-exporter-1",
+      "image": "slax-openai-observer:session-prep",
+      "status": "running",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-paper-objective-objective-1",
+      "image": "slax-openai-observer:session-prep",
+      "status": "exited",
+      "health": "unhealthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-paper-observation-paper-1",
+      "image": "slax-openai-observer:session-prep",
+      "status": "exited",
+      "health": "unhealthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-quantum-trading-freqtrade-1",
+      "image": "freqtradeorg/freqtrade@sha256:bd52747f04d0472ea326480e4800dbaf9dda0313b04e511fe518d04e108c817b",
+      "status": "running",
+      "health": "healthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-analytics-airflow-triggerer-1",
+      "image": "slax-analytics-airflow:3.3.0",
+      "status": "running",
+      "health": "healthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-analytics-airflow-scheduler-1",
+      "image": "slax-analytics-airflow:3.3.0",
+      "status": "running",
+      "health": "healthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-analytics-airflow-apiserver-1",
+      "image": "slax-analytics-airflow:3.3.0",
+      "status": "running",
+      "health": "healthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-analytics-airflow-dag-processor-1",
+      "image": "slax-analytics-airflow:3.3.0",
+      "status": "running",
+      "health": "healthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-analytics-airflow-init-1",
+      "image": "slax-analytics-airflow:3.3.0",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-analytics-postgres-1",
+      "image": "postgres:17-alpine",
+      "status": "running",
+      "health": "healthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/robin-app-1",
+      "image": "robin-slax:1.1",
+      "status": "running",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/robin-db-1",
+      "image": "postgres:16-alpine",
+      "status": "running",
+      "health": "healthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/robin-ollama-1",
+      "image": "ollama/ollama:0.40.13",
+      "status": "running",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/gitea-gitea-1",
+      "image": "docker.gitea.com/gitea:28.2.0",
+      "status": "running",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/vaultwarden-vaultwarden-1",
+      "image": "vaultwarden/server@sha256:efb3cde962015fcc036b2ea625242248611943b27212ebf4392841fb30fad055",
+      "status": "running",
+      "health": "healthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/polymarket-brasil-dashboard-1",
+      "image": "polymarket-brasil-dashboard",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/polymarket-brasil-collector-1",
+      "image": "polymarket-brasil-collector",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/polymarket-brasil-db-1",
+      "image": "postgres:16-alpine",
+      "status": "exited",
+      "health": "unhealthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/slax-quantum-ai",
+      "image": "freqtradeorg/freqtrade:stable_freqai",
+      "status": "exited",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/zabbix-recovery-zabbix-server-1",
+      "image": "zabbix/zabbix-server-pgsql:ubuntu-7.0.29",
+      "status": "running",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/zabbix-recovery-grafana-1",
+      "image": "grafana/grafana:13.1.1",
+      "status": "running",
+      "health": null,
+      "restart_count": 0
+    },
+    {
+      "name": "/zabbix-recovery-zabbix-web-1",
+      "image": "zabbix/zabbix-web-nginx-pgsql:ubuntu-7.0.29",
+      "status": "running",
+      "health": "healthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/zabbix-recovery-postgres-1",
+      "image": "postgres:16.14",
+      "status": "running",
+      "health": "healthy",
+      "restart_count": 0
+    },
+    {
+      "name": "/open-webui",
+      "image": "ghcr.io/open-webui/open-webui:v0.11.1",
+      "status": "exited",
+      "health": "unhealthy",
+      "restart_count": 0
+    }
+  ]
+}

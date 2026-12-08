@@ -1,0 +1,42 @@
+{
+  "authorized_total_usd": "1",
+  "authorization": "explicit user reply 2026-12-07",
+  "provider": "Alibaba Cloud Model Studio",
+  "approved_models": {
+    "social": "qwen-flash",
+    "factory": "qwen3-coder-flash"
+  },
+  "rates_usd_per_million_tokens": {
+    "qwen-flash": {
+      "input": "0.05",
+      "output": "0.4"
+    },
+    "qwen3-coder-flash": {
+      "input": "0.3",
+      "output": "1.5",
+      "input_tier": "at most 32K"
+    }
+  },
+  "price_sources": [
+    "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen3-coder-flash",
+    "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen-flash"
+  ],
+  "reported_probe_tokens": {
+    "input": 40,
+    "output": 5
+  },
+  "probe_estimated_usd": "0.000004",
+  "factory_maximum_reserved_usd": "0.4",
+  "application_maximum_available_usd": "0.5",
+  "billing_invoice_verified": false,
+  "note": "Prices estimate cost from reported tokens. Keep conservative reservation for incomplete calls; do not claim invoice reconciliation or call extra models.",
+  "factory_estimated_usd": "0.0083127",
+  "factory_reservation_reconciled": true,
+  "application_nonrenewing_cap_usd": "0.5",
+  "native_factory_additional_calls_planned": 0,
+  "application_validation_calls": 2,
+  "application_validation_estimated_usd": "0.000104",
+  "total_tests_estimated_usd": "0.0084207",
+  "remaining_authorized_test_usd": "0.9915793"
+}

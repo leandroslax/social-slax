@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-07",
+  "environment": "EC2 isolated unprivileged container",
+  "voice_id": "oArP4WehPe3qjqvCwHNo",
+  "model": "eleven_multilingual_v2",
+  "authorized_test_budget_usd": 1,
+  "generation_attempts": 1,
+  "audio_files_generated": 0,
+  "state": "blocked_provider_response",
+  "budget_reservation_micro_usd": 74000,
+  "reservation_is_not_invoice": true,
+  "diagnostic": [
+    {
+      "endpoint": "/v1/user/subscription",
+      "http_status": 401,
+      "provider_error_code": "missing_permissions"
+    },
+    {
+      "endpoint": "/v1/voices/oArP4WehPe3qjqvCwHNo",
+      "http_status": 401,
+      "provider_error_code": "missing_permissions"
+    }
+  ],
+  "production_updated": false,
+  "published": false,
+  "next_step": "Verify Text to Speech permission and provider request logs; do not retry generation automatically."
+}

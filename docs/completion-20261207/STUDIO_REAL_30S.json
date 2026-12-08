@@ -1,0 +1,41 @@
+{
+  "synthetic_only": true,
+  "duration_seconds": 30.0,
+  "width": 1080,
+  "height": 1920,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "full_decode_ok": true,
+  "sha256": "2287f2351da63dc7ce88bbc17388c9bda59a79a963ad109531b6268da87a2046",
+  "files": {
+    "audio": "artifacts/synthetic-demo/script-demo/job-demo/narration.wav",
+    "subtitles": "artifacts/synthetic-demo/script-demo/job-demo/captions.srt",
+    "captions": "artifacts/synthetic-demo/script-demo/job-demo/captions.json",
+    "video": "artifacts/synthetic-demo/script-demo/job-demo/video.mp4",
+    "poster": "artifacts/synthetic-demo/script-demo/job-demo/poster.png",
+    "manifest": "artifacts/synthetic-demo/script-demo/job-demo/manifest.json"
+  },
+  "metrics": {
+    "tts": "espeak-ng:pt-br",
+    "duration_seconds": 30,
+    "caption_segments": 13,
+    "rights": "Original procedural graphics and optional original mathematical tone. No third-party media.",
+    "verified_at_render": false,
+    "width": 1080,
+    "height": 1920,
+    "fps": 24,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 1494775,
+    "processing_ms": 7493,
+    "child_cpu_seconds": 7.462,
+    "peak_child_rss_kib": 135116,
+    "sampled_peak_child_rss_kib": 136040,
+    "peak_child_cpu_percent": 119.7,
+    "measurement_interval_ms": 100,
+    "artifact_bytes": 4384678
+  },
+  "human_approved": false,
+  "published": false,
+  "real_llm_calls": 0
+}

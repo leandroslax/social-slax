@@ -1,0 +1,26 @@
+[
+  {
+    "path": "/index.html",
+    "status": 200,
+    "sha256": "fc0702c52a7edc44edb4232a76e6a2a4eb47d862f7877633d0f4e67990b0bb14",
+    "matches_local": true
+  },
+  {
+    "path": "/favicon.svg",
+    "status": 200,
+    "sha256": "31b2b5c8474a18e1ef435a00712f7ab0f619aa7d03dea57c0c70fa2caba3754f",
+    "matches_local": true
+  },
+  {
+    "path": "/assets/index-ZwCAry13.js",
+    "status": 200,
+    "sha256": "440ac77559bbf6e6afe1eaf76062754aba85331e7e3cddfea1d4992e17162e9f",
+    "matches_local": true
+  },
+  {
+    "path": "/assets/index-CsI9er6D.css",
+    "status": 200,
+    "sha256": "f41d31b978b3915c42e7dbe22f0614224b6f49238149d65648c73a07cac350e2",
+    "matches_local": true
+  }
+]

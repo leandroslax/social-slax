@@ -1,0 +1,80 @@
+{
+  "at_utc": "2026-11-07T17:19:10.252503+00:00",
+  "candidate": "0.3.8-rc1",
+  "schema": "011_stability38",
+  "gates": [
+    {
+      "id": "A01",
+      "criterion": "Regressao local completa",
+      "status": "PASS",
+      "evidence": "pytest 317 passed / 2 skipped (ffmpeg ausente local) / 0 failed em 07/11/2026; Playwright 6/6; tsc+Vite OK"
+    },
+    {
+      "id": "A02",
+      "criterion": "Ensaios isolados e preservacao",
+      "status": "PASS",
+      "evidence": "50 checks PostgreSQL/Redis/Celery/render em 06/11/2026; 49 tabelas no backup/restore; 131 midias por hash"
+    },
+    {
+      "id": "A03",
+      "criterion": "Aprovacao pre-render versionada",
+      "status": "PASS",
+      "evidence": "binding por versao/fontes/snapshot; aprovacao antiga invalida bloqueia"
+    },
+    {
+      "id": "A04",
+      "criterion": "Gate editorial com fontes/direitos atuais",
+      "status": "PASS",
+      "evidence": "video_binding exige fontes, midia, perfil tecnico e direitos; negativa separada"
+    },
+    {
+      "id": "A05",
+      "criterion": "Qualidade audiovisual e aceite humano",
+      "status": "PENDENTE",
+      "evidence": "4 amostras tecnicas; nenhuma escuta/aprovacao humana; usuario declarou que sao apenas testes"
+    },
+    {
+      "id": "A06",
+      "criterion": "Meta real e reconciliacao",
+      "status": "BLOQUEADO",
+      "evidence": "App Meta indisponivel; transporte MockTransport; contrato v25.0 e fixture"
+    },
+    {
+      "id": "A07",
+      "criterion": "Qwen real",
+      "status": "BLOQUEADO",
+      "evidence": "0 inferencias; autorizacao especifica pendente"
+    },
+    {
+      "id": "A08",
+      "criterion": "Imagens e configuracao finais de release",
+      "status": "NAO TESTADO",
+      "evidence": "build Vite nao e imagem de release; sem lockfile de imagem/TTS Linux"
+    },
+    {
+      "id": "A09",
+      "criterion": "Backup/restauracao/rollback representativos",
+      "status": "NAO TESTADO",
+      "evidence": "dump sintetico 011; nenhum restore produtivo nem compatibilidade 0.3.1<->011"
+    },
+    {
+      "id": "A10",
+      "criterion": "Coexistencia e capacidade sob pico",
+      "status": "NAO TESTADO",
+      "evidence": "amostras pontuais; sem ensaio noturno/HA"
+    },
+    {
+      "id": "A11",
+      "criterion": "Operacao, RPO/RTO e excecoes",
+      "status": "PENDENTE",
+      "evidence": "sem responsaveis/janela acordados"
+    },
+    {
+      "id": "A12",
+      "criterion": "Autorizacao de mudanca",
+      "status": "PENDENTE",
+      "evidence": "nenhum deploy, migration produtiva ou publicacao autorizados"
+    }
+  ],
+  "verdict": "GO CONDICIONAL para homologacao isolada; NO-GO para implantacao/ativacao integral"
+}

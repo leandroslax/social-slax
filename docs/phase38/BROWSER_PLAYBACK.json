@@ -1,0 +1,41 @@
+{
+  "scope": "Chrome local file play/seek at mobile viewport; authenticated API tested separately",
+  "results": [
+    {
+      "path": "/Users/leandrosantos/Documents/ChatGPT/Social/private/phase38/media-9e68a647/a42f14b2-d3ad-46bd-89d1-a52f46304a40/preview.mp4",
+      "played": true,
+      "seeked": true,
+      "duration": 15.012667,
+      "width": 1080,
+      "height": 1920,
+      "error": null
+    },
+    {
+      "path": "/Users/leandrosantos/Documents/ChatGPT/Social/private/phase38/media-9e68a647/edcd0f30-60ba-4698-9a15-7b806002b6b2/preview.mp4",
+      "played": true,
+      "seeked": true,
+      "duration": 30.004333,
+      "width": 1080,
+      "height": 1920,
+      "error": null
+    },
+    {
+      "path": "/Users/leandrosantos/Documents/ChatGPT/Social/private/phase38/media-9e68a647/69c9b018-7f72-4b5c-aaf4-1630ead56226/preview.mp4",
+      "played": true,
+      "seeked": true,
+      "duration": 45.007,
+      "width": 1080,
+      "height": 1920,
+      "error": null
+    },
+    {
+      "path": "/Users/leandrosantos/Documents/ChatGPT/Social/private/phase38/media-9e68a647/2e84d58b-f36b-4cbd-bff0-0a790022c1a0/preview.mp4",
+      "played": true,
+      "seeked": true,
+      "duration": 60.010667,
+      "width": 1080,
+      "height": 1920,
+      "error": null
+    }
+  ]
+}

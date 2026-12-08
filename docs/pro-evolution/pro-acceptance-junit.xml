@@ -1,0 +1,459 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="31" time="5.170" timestamp="2026-11-18T21:29:31.986207-03:00" hostname="MacBook-Pro-de-Leandro.local"><testcase classname="tests.test_editorialpro" name="test_flag_auth_and_csrf" time="0.214" /><testcase classname="tests.test_editorialpro" name="test_topic_rss_search_score_dedupe_and_pause" time="0.181" /><testcase classname="tests.test_editorialpro" name="test_youtube_urls_fail_closed[http://youtube.com/watch?v=abcdefghijk]" time="0.120" /><testcase classname="tests.test_editorialpro" name="test_youtube_urls_fail_closed[https://youtube.com.evil.invalid/watch?v=abcdefghijk]" time="0.096" /><testcase classname="tests.test_editorialpro" name="test_youtube_urls_fail_closed[https://127.0.0.1/watch?v=abcdefghijk]" time="0.101" /><testcase classname="tests.test_editorialpro" name="test_youtube_urls_fail_closed[https://user@youtube.com/watch?v=abcdefghijk]" time="0.094" /><testcase classname="tests.test_editorialpro" name="test_youtube_urls_fail_closed[https://youtube.com:444/watch?v=abcdefghijk]" time="0.133" /><testcase classname="tests.test_editorialpro" name="test_youtube_urls_fail_closed[https://youtube.com/watch?v=abc&amp;v=def]" time="0.119" /><testcase classname="tests.test_editorialpro" name="test_youtube_urls_fail_closed[https://youtube.com/watch?v=abcdefghijk#fragment]" time="0.097" /><testcase classname="tests.test_editorialpro" name="test_youtube_urls_supported[https://youtu.be/abcdefghijk]" time="0.097" /><testcase classname="tests.test_editorialpro" name="test_youtube_urls_supported[https://www.youtube.com/watch?v=abcdefghijk]" time="0.118" /><testcase classname="tests.test_editorialpro" name="test_youtube_urls_supported[https://youtube.com/live/abcdefghijk]" time="0.111" /><testcase classname="tests.test_editorialpro" name="test_youtube_urls_supported[https://youtube.com/shorts/abcdefghijk]" time="0.100" /><testcase classname="tests.test_editorialpro" name="test_official_reader_contract_missing_metrics_and_credentials" time="0.178" /><testcase classname="tests.test_editorialpro" name="test_youtube_failure_redaction[401]" time="0.099" /><testcase classname="tests.test_editorialpro" name="test_youtube_failure_redaction[403]" time="0.098" /><testcase classname="tests.test_editorialpro" name="test_youtube_failure_redaction[429]" time="0.106" /><testcase classname="tests.test_editorialpro" name="test_youtube_failure_redaction[500]" time="0.112" /><testcase classname="tests.test_editorialpro" name="test_brand_versions_logo_and_concurrency" time="0.175" /><testcase classname="tests.test_editorialpro" name="test_transcript_hash_rights_candidates_and_metadata" time="0.183" /><testcase classname="tests.test_editorialpro" name="test_render_review_export_idempotency_and_cancel" time="0.268" /><testcase classname="tests.test_editorialpro" name="test_leases_recovery_policy_and_no_spending" time="0.236" /><testcase classname="tests.test_editorialpro" name="test_captions_escape_and_time_offset" time="0.123" /><testcase classname="tests.test_editorialpro" name="test_new_endpoints_preserve_private_workspaces" time="0.532" /><testcase classname="tests.test_editorialpro" name="test_auto_research_requires_live_policy_and_revocation_cancels" time="0.174" /><testcase classname="tests.test_editorialpro" name="test_official_api_quota_reservation_and_expired_metadata_removal" time="0.224" /><testcase classname="tests.test_editorialpro" name="test_automatic_clip_selection_requires_verified_platform_profile" time="0.175" /><testcase classname="tests.test_editorialpro" name="test_render_checkpoint_stops_when_rights_are_revoked" time="0.180" /><testcase classname="tests.test_editorialpro" name="test_legacy_upload_never_falls_back_to_shared_temporary_storage" time="0.163" /><testcase classname="tests.test_editorialpro" name="test_concurrent_enqueue_returns_one_durable_job" time="0.148" /><testcase classname="tests.test_editorialpro" name="test_third_party_keyword_alone_is_not_usable_evidence" time="0.138"><failure message="NameError: name 're' is not defined. Did you forget to import 're'">+ Exception Group Traceback (most recent call last):
+  |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/_utils.py", line 104, in create_collapsing_task_group
+  |     async with anyio.create_task_group() as tg:
+  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/anyio/_backends/_asyncio.py", line 871, in __aexit__
+  |     raise BaseExceptionGroup(
+  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/backend/tests/test_editorialpro.py", line 746, in test_third_party_keyword_alone_is_not_usable_evidence
+    |     pro.post("/api/pro/sources/" + sid + "/transcript", json=payload).status_code
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/httpx/_client.py", line 1144, in post
+    |     return self.request(
+    |            ^^^^^^^^^^^^^
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/testclient.py", line 518, in request
+    |     return super().request(
+    |            ^^^^^^^^^^^^^^^^
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/httpx/_client.py", line 825, in request
+    |     return self.send(request, auth=auth, follow_redirects=follow_redirects)
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/httpx/_client.py", line 928, in send
+    |     raise exc
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/httpx/_client.py", line 922, in send
+    |     response.read()
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/httpx/_models.py", line 881, in read
+    |     self._content = b"".join(self.iter_bytes())
+    |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/httpx/_models.py", line 897, in iter_bytes
+    |     for raw_bytes in self.iter_raw():
+    |                      ^^^^^^^^^^^^^^^
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/httpx/_models.py", line 951, in iter_raw
+    |     for raw_stream_bytes in self.stream:
+    |                             ^^^^^^^^^^^
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/httpx/_client.py", line 153, in __iter__
+    |     for chunk in self._stream:
+    |                  ^^^^^^^^^^^^
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/testclient.py", line 384, in iter_body
+    |     exit_stack.close()
+    |   File "/Users/leandrosantos/.local/share/uv/python/cpython-3.12.15-macos-aarch64-none/lib/python3.12/contextlib.py", line 618, in close
+    |     self.__exit__(None, None, None)
+    |   File "/Users/leandrosantos/.local/share/uv/python/cpython-3.12.15-macos-aarch64-none/lib/python3.12/contextlib.py", line 610, in __exit__
+    |     raise exc_details[1]
+    |   File "/Users/leandrosantos/.local/share/uv/python/cpython-3.12.15-macos-aarch64-none/lib/python3.12/contextlib.py", line 595, in __exit__
+    |     if cb(*exc_details):
+    |        ^^^^^^^^^^^^^^^^
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/testclient.py", line 399, in close_app
+    |     raise exception
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/anyio/from_thread.py", line 272, in _call_func
+    |     retval = await retval_or_awaitable
+    |              ^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/testclient.py", line 366, in run_app
+    |     await self.app(scope, receive, send)
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/fastapi/applications.py", line 1194, in __call__
+    |     await super().__call__(scope, receive, send)
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/applications.py", line 96, in __call__
+    |     await self.middleware_stack(scope, receive, send)
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    |     raise exc
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    |     await self.app(scope, receive, _send)
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/fastapi/telemetry/_asgi.py", line 151, in __call__
+    |     await self.app(scope, receive, send)
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 203, in __call__
+    |     response = await self.dispatch_func(request, call_next)
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/backend/app/main.py", line 409, in account18_scope
+    |     return await call_next(request)
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 179, in call_next
+    |     raise app_exc from app_exc.__cause__ or app_exc.__context__
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 149, in coro
+    |     await self.app(scope, receive_or_disconnect, send_no_error)
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 203, in __call__
+    |     response = await self.dispatch_func(request, call_next)
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/backend/app/main.py", line 144, in guard
+    |     response = await call_next(request)
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 179, in call_next
+    |     raise app_exc from app_exc.__cause__ or app_exc.__context__
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 149, in coro
+    |     await self.app(scope, receive_or_disconnect, send_no_error)
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    |     raise exc
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    |     await app(scope, receive, sender)
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    |     await self.app(scope, receive, send)
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/routing.py", line 683, in __call__
+    |     await self.middleware_stack(scope, receive, send)
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 2811, in app
+    |     await route.handle(scope, receive, send)
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 1839, in handle
+    |     await self.original_router.handle(scope, receive, send)
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 2894, in handle
+    |     await included_router._handle_selected(scope, receive, send)
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 1865, in _handle_selected
+    |     await original_route.handle(scope, receive, send)
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 1328, in handle
+    |     await effective_context.app(scope, receive, send)
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 166, in app
+    |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    |     raise exc
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    |     await app(scope, receive, sender)
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 152, in app
+    |     response = await f(request)
+    |                ^^^^^^^^^^^^^^^^
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 745, in app
+    |     raw_response = await run_endpoint_function(
+    |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 374, in run_endpoint_function
+    |     return await run_in_threadpool(
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/concurrency.py", line 34, in run_in_threadpool
+    |     return await anyio.to_thread.run_sync(func)
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/anyio/to_thread.py", line 65, in run_sync
+    |     return await get_async_backend().run_sync_in_worker_thread(
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/anyio/_backends/_asyncio.py", line 2779, in run_sync_in_worker_thread
+    |     return await future
+    |            ^^^^^^^^^^^^
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/anyio/_backends/_asyncio.py", line 1124, in run
+    |     result = context.run(func, *args)
+    |              ^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/fastapi/telemetry/_api.py", line 244, in _run_sync_endpoint
+    |     return function(**arguments)
+    |            ^^^^^^^^^^^^^^^^^^^^^
+    |   File "/Users/leandrosantos/Documents/ChatGPT/Social/backend/app/editorialpro/router.py", line 435, in transcript_upload
+    |     re.search(r"https://[^\s]+", evidence)
+    |     ^^
+    | NameError: name 're' is not defined. Did you forget to import 're'
+    +------------------------------------
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/backend/tests/test_editorialpro.py", line 746, in test_third_party_keyword_alone_is_not_usable_evidence
+    pro.post("/api/pro/sources/" + sid + "/transcript", json=payload).status_code
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/httpx/_client.py", line 1144, in post
+    return self.request(
+           ^^^^^^^^^^^^^
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/testclient.py", line 518, in request
+    return super().request(
+           ^^^^^^^^^^^^^^^^
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/httpx/_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/httpx/_client.py", line 928, in send
+    raise exc
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/httpx/_client.py", line 922, in send
+    response.read()
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/httpx/_models.py", line 881, in read
+    self._content = b"".join(self.iter_bytes())
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/httpx/_models.py", line 897, in iter_bytes
+    for raw_bytes in self.iter_raw():
+                     ^^^^^^^^^^^^^^^
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/httpx/_models.py", line 951, in iter_raw
+    for raw_stream_bytes in self.stream:
+                            ^^^^^^^^^^^
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/httpx/_client.py", line 153, in __iter__
+    for chunk in self._stream:
+                 ^^^^^^^^^^^^
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/testclient.py", line 384, in iter_body
+    exit_stack.close()
+  File "/Users/leandrosantos/.local/share/uv/python/cpython-3.12.15-macos-aarch64-none/lib/python3.12/contextlib.py", line 618, in close
+    self.__exit__(None, None, None)
+  File "/Users/leandrosantos/.local/share/uv/python/cpython-3.12.15-macos-aarch64-none/lib/python3.12/contextlib.py", line 610, in __exit__
+    raise exc_details[1]
+  File "/Users/leandrosantos/.local/share/uv/python/cpython-3.12.15-macos-aarch64-none/lib/python3.12/contextlib.py", line 595, in __exit__
+    if cb(*exc_details):
+       ^^^^^^^^^^^^^^^^
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/testclient.py", line 399, in close_app
+    raise exception
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/anyio/from_thread.py", line 272, in _call_func
+    retval = await retval_or_awaitable
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/testclient.py", line 366, in run_app
+    await self.app(scope, receive, send)
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/fastapi/applications.py", line 1194, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/fastapi/telemetry/_asgi.py", line 151, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 203, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/backend/app/main.py", line 409, in account18_scope
+    return await call_next(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 179, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 149, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 203, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/backend/app/main.py", line 144, in guard
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 179, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 149, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 2811, in app
+    await route.handle(scope, receive, send)
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 1839, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 2894, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 1865, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 1328, in handle
+    await effective_context.app(scope, receive, send)
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 166, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 152, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 745, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 374, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/starlette/concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/anyio/_backends/_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/anyio/_backends/_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/.venv/lib/python3.12/site-packages/fastapi/telemetry/_api.py", line 244, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/leandrosantos/Documents/ChatGPT/Social/backend/app/editorialpro/router.py", line 435, in transcript_upload
+    re.search(r"https://[^\s]+", evidence)
+    ^^
+NameError: name 're' is not defined. Did you forget to import 're'
+
+The above exception was the direct cause of the following exception:
+
+pro = &lt;starlette.testclient.TestClient object at 0x10c20a0c0&gt;
+
+    def test_third_party_keyword_alone_is_not_usable_evidence(pro):
+        sid = own_source()
+        with SessionLocal() as db:
+            source = db.get(ReshareSource, sid)
+            source.rights_class = "authorized"
+            source.evidence = "AUTORIZADO"
+            db.commit()
+        payload = {
+            "segments": [
+                {"start": 0, "end": 5, "text": "Transcrição fornecida pelo detentor."}
+            ],
+            "attestation": "Revisão administrativa solicitada para teste de autorização.",
+            "platforms": ["reels"],
+        }
+        assert (
+            pro.post("/api/pro/sources/" + sid + "/transcript", json=payload).status_code
+            == 422
+        )
+        with SessionLocal() as db:
+            source = db.get(ReshareSource, sid)
+            source.evidence = (
+                "Declaração assinada: https://example.com/autorizacao-verificavel"
+            )
+            db.commit()
+        assert (
+&gt;           pro.post("/api/pro/sources/" + sid + "/transcript", json=payload).status_code
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            == 201
+        )
+
+backend/tests/test_editorialpro.py:746: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.12/site-packages/httpx/_client.py:1144: in post
+    return self.request(
+.venv/lib/python3.12/site-packages/starlette/testclient.py:518: in request
+    return super().request(
+.venv/lib/python3.12/site-packages/httpx/_client.py:825: in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.12/site-packages/httpx/_client.py:928: in send
+    raise exc
+.venv/lib/python3.12/site-packages/httpx/_client.py:922: in send
+    response.read()
+.venv/lib/python3.12/site-packages/httpx/_models.py:881: in read
+    self._content = b"".join(self.iter_bytes())
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.12/site-packages/httpx/_models.py:897: in iter_bytes
+    for raw_bytes in self.iter_raw():
+                     ^^^^^^^^^^^^^^^
+.venv/lib/python3.12/site-packages/httpx/_models.py:951: in iter_raw
+    for raw_stream_bytes in self.stream:
+                            ^^^^^^^^^^^
+.venv/lib/python3.12/site-packages/httpx/_client.py:153: in __iter__
+    for chunk in self._stream:
+                 ^^^^^^^^^^^^
+.venv/lib/python3.12/site-packages/starlette/testclient.py:384: in iter_body
+    exit_stack.close()
+../../../.local/share/uv/python/cpython-3.12.15-macos-aarch64-none/lib/python3.12/contextlib.py:618: in close
+    self.__exit__(None, None, None)
+../../../.local/share/uv/python/cpython-3.12.15-macos-aarch64-none/lib/python3.12/contextlib.py:610: in __exit__
+    raise exc_details[1]
+../../../.local/share/uv/python/cpython-3.12.15-macos-aarch64-none/lib/python3.12/contextlib.py:595: in __exit__
+    if cb(*exc_details):
+       ^^^^^^^^^^^^^^^^
+.venv/lib/python3.12/site-packages/starlette/testclient.py:399: in close_app
+    raise exception
+.venv/lib/python3.12/site-packages/anyio/from_thread.py:272: in _call_func
+    retval = await retval_or_awaitable
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.12/site-packages/starlette/testclient.py:366: in run_app
+    await self.app(scope, receive, send)
+.venv/lib/python3.12/site-packages/fastapi/applications.py:1194: in __call__
+    await super().__call__(scope, receive, send)
+.venv/lib/python3.12/site-packages/starlette/applications.py:96: in __call__
+    await self.middleware_stack(scope, receive, send)
+.venv/lib/python3.12/site-packages/starlette/middleware/errors.py:186: in __call__
+    raise exc
+.venv/lib/python3.12/site-packages/starlette/middleware/errors.py:164: in __call__
+    await self.app(scope, receive, _send)
+.venv/lib/python3.12/site-packages/fastapi/telemetry/_asgi.py:151: in __call__
+    await self.app(scope, receive, send)
+.venv/lib/python3.12/site-packages/starlette/middleware/base.py:203: in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend/app/main.py:409: in account18_scope
+    return await call_next(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.12/site-packages/starlette/middleware/base.py:179: in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+.venv/lib/python3.12/site-packages/starlette/middleware/base.py:149: in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+.venv/lib/python3.12/site-packages/starlette/middleware/base.py:203: in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend/app/main.py:144: in guard
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.12/site-packages/starlette/middleware/base.py:179: in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+.venv/lib/python3.12/site-packages/starlette/middleware/base.py:149: in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+.venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py:63: in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+.venv/lib/python3.12/site-packages/starlette/_exception_handler.py:53: in wrapped_app
+    raise exc
+.venv/lib/python3.12/site-packages/starlette/_exception_handler.py:42: in wrapped_app
+    await app(scope, receive, sender)
+.venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py:18: in __call__
+    await self.app(scope, receive, send)
+.venv/lib/python3.12/site-packages/starlette/routing.py:683: in __call__
+    await self.middleware_stack(scope, receive, send)
+.venv/lib/python3.12/site-packages/fastapi/routing.py:2811: in app
+    await route.handle(scope, receive, send)
+.venv/lib/python3.12/site-packages/fastapi/routing.py:1839: in handle
+    await self.original_router.handle(scope, receive, send)
+.venv/lib/python3.12/site-packages/fastapi/routing.py:2894: in handle
+    await included_router._handle_selected(scope, receive, send)
+.venv/lib/python3.12/site-packages/fastapi/routing.py:1865: in _handle_selected
+    await original_route.handle(scope, receive, send)
+.venv/lib/python3.12/site-packages/fastapi/routing.py:1328: in handle
+    await effective_context.app(scope, receive, send)
+.venv/lib/python3.12/site-packages/fastapi/routing.py:166: in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+.venv/lib/python3.12/site-packages/starlette/_exception_handler.py:53: in wrapped_app
+    raise exc
+.venv/lib/python3.12/site-packages/starlette/_exception_handler.py:42: in wrapped_app
+    await app(scope, receive, sender)
+.venv/lib/python3.12/site-packages/fastapi/routing.py:152: in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+.venv/lib/python3.12/site-packages/fastapi/routing.py:745: in app
+    raw_response = await run_endpoint_function(
+.venv/lib/python3.12/site-packages/fastapi/routing.py:374: in run_endpoint_function
+    return await run_in_threadpool(
+.venv/lib/python3.12/site-packages/starlette/concurrency.py:34: in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.12/site-packages/anyio/to_thread.py:65: in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+.venv/lib/python3.12/site-packages/anyio/_backends/_asyncio.py:2779: in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+.venv/lib/python3.12/site-packages/anyio/_backends/_asyncio.py:1124: in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.12/site-packages/fastapi/telemetry/_api.py:244: in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+identifier = UUID('0eea9e3d-708c-4ce8-8297-3605e149a55b')
+data = TranscriptInput(segments=[Segment(start=0.0, end=5.0, text='Transcrição fornecida pelo detentor.', speaker=None)], att...'Revisão administrativa solicitada para teste de autorização.', language='pt-BR', platforms=['reels'], expires_at=None)
+user = &lt;app.models.User object at 0x10c6cf380&gt;
+db = &lt;sqlalchemy.orm.session.Session object at 0x10c6cd5b0&gt;
+
+    @router.post(
+        "/sources/{identifier}/transcript", status_code=201, dependencies=[Depends(require)]
+    )
+    def transcript_upload(
+        identifier: UUID,
+        data: TranscriptInput,
+        user: User = Depends(roles("admin", "editor")),
+        db: Session = Depends(database),
+    ):
+        source, _ = boundary(media.source_guard, db, str(identifier))
+        if source.rights_class != "own" and user.role != "admin":
+            raise HTTPException(
+                403,
+                "Transcrição de terceiros exige conferência administrativa de direitos.",
+            )
+        if source.rights_class != "own":
+            evidence = source.evidence.strip()
+            if (
+                not source.author.strip()
+                or len(evidence) &lt; 20
+                or not (
+&gt;                   re.search(r"https://[^\s]+", evidence)
+                    ^^
+                    or re.search(r"\b[a-fA-F0-9]{64}\b", evidence)
+                )
+            ):
+E           NameError: name 're' is not defined. Did you forget to import 're'
+
+backend/app/editorialpro/router.py:435: NameError</failure></testcase></testsuite></testsuites>

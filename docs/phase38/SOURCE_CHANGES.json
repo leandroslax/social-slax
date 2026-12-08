@@ -1,0 +1,210 @@
+{
+  "candidate": "0.3.8-rc1",
+  "schema": "011_stability38",
+  "at_utc": "2026-11-07T17:19:10.251277+00:00",
+  "baseline": "docs/phase35-final/FILES_AND_HASHES.json (196 arquivos do candidato 0.3.5-dev)",
+  "modified_count": 17,
+  "new_count": 24,
+  "modified": [
+    {
+      "path": "backend/app/instagram/api.py",
+      "before_sha256": "8c1d18d651627f4e914e8647aa59026848c9bee0cd13b21e730a5e79b07865bb",
+      "sha256": "dc7033f870cfe109f077e0b795254e1ce260d290fa38d71d1f3b795797d37ebe"
+    },
+    {
+      "path": "backend/app/instagram/reels.py",
+      "before_sha256": "80a67fd3f7232da47fb11fef5ececf355053af763b53f10f10685dd03dabfbe5",
+      "sha256": "4d16123dfe63c5197aa57471f7975baa9532f4391c7bf0edc95b16ac8e701ea5"
+    },
+    {
+      "path": "backend/app/intelligence/tasks.py",
+      "before_sha256": "ca85cd50aa9666cbba26c48983476592639570b6838ca5951ff9420787d92efd",
+      "sha256": "d0a5b34fc3584fcb475939069cb5b5960dd0e48ebfde8051327efa5d54cfda2a"
+    },
+    {
+      "path": "backend/app/main.py",
+      "before_sha256": "d82cac8ac434cd8444440db920313fe35f20f2204bafb7d642286cf57b122a66",
+      "sha256": "88ed182e47f30a84e998bf489ae6c668434b1b1daa9f5a53351384336711b56b"
+    },
+    {
+      "path": "backend/app/production35/render.py",
+      "before_sha256": "0315d856c7eba70486d907d190b56a770c1b9c18ddfd8077c31a1b7800d40ae2",
+      "sha256": "b3982c639088ff7145056f84b38d2c1158ec72816a0987b4586f273dd58d679f"
+    },
+    {
+      "path": "backend/app/production35/router.py",
+      "before_sha256": "aa3f93fb7a93deb75ff6aade27118b1ada4d056145fe04174eae5c2bce5501f2",
+      "sha256": "fbf15604eda1c68e1d4b9fa2dd1187af1eeca2c10854eb3150237e008ad03741"
+    },
+    {
+      "path": "backend/app/production35/service.py",
+      "before_sha256": "0d08b86ba9e837a770f29e66f040724764106362a07b6680370540ecb863b0fe",
+      "sha256": "e9caa7369b46a4660af0e1c88b94cdc08b645b4f9a94bfabad693ddc0be054e8"
+    },
+    {
+      "path": "backend/app/worker.py",
+      "before_sha256": "47c2f7bbb3d0ccb8cf5b4a29df785fd5ecb6a37e42cdddac902c722e3a9b1953",
+      "sha256": "a7d801e9bf6ba6c928045276ba824bf719bad24ce882d4102a81cdd7cc66b13d"
+    },
+    {
+      "path": "backend/migrations/env.py",
+      "before_sha256": "a1eeb2ace6a188f6da60b4ff9db50e86a4c5b79afc33a9373c87dd95c73c3c31",
+      "sha256": "bde882ca8a6ea08cbdc5e9e7e16d26897fa8418d91068b6459a2445d57800f03"
+    },
+    {
+      "path": "frontend/package-lock.json",
+      "before_sha256": "1a1f7ebe6fe6cbb35d957d532a82138bf3694c022a397503cf865724f40bfa77",
+      "sha256": "1430333560cd07b7dd5ca0baff86b9f6456bab941a74e88b492b38d24984d497"
+    },
+    {
+      "path": "frontend/package.json",
+      "before_sha256": "d7e153d181bb8a9067350d97b18100dfd4dcf9f77189d0ebf37236d08676ef8a",
+      "sha256": "6f57613f79f2ae3e9a540cd780b3dc08ceb22fd31c196b94b61fa64026e6433c"
+    },
+    {
+      "path": "frontend/src/Production35.tsx",
+      "before_sha256": "82c01e795b95716ef06175e631483bd71d1d3ddafcf2d7dbe9ecadc255081890",
+      "sha256": "368cfb8e38c0ab5af3ea79b0c8a51612cf2ec1d627764eea10c06654783dc5b3"
+    },
+    {
+      "path": "frontend/src/SceneWorkshop.tsx",
+      "before_sha256": "ddd279121051a628070eb442731ad51fad10016c2755930f0acd8c7456cc8bbf",
+      "sha256": "f18df6150cf781bffb5d00e4a1d989ca0d7458cdc4242c9ed49a42363e7f955f"
+    },
+    {
+      "path": "frontend/src/styles.css",
+      "before_sha256": "f350a994a4b30389424a70ee9969cb68234a47c255114761391cb9fbbcfc2113",
+      "sha256": "c5ff29177e2c3e2d0caec11f514e55255f9bd51a25de50eb4f7b5a3e76266a31"
+    },
+    {
+      "path": "frontend/tests/instagram34.spec.ts",
+      "before_sha256": "43d3be53caff0358a6462fee5e1d45e04babb590c9698dbdde29983f8f947f8e",
+      "sha256": "502538978503395292e52610353d57e106bdbb9516dfebc6facea4159d8e32a5"
+    },
+    {
+      "path": "frontend/tests/platform.spec.ts",
+      "before_sha256": "f60dcd842442bcbd2f861aacb1627c707a8b5a048f5c8e412ba41132b3d884ba",
+      "sha256": "4d507400ad8c7434092798372a3a258cd48f094ea35c028b2904de5b689844ec"
+    },
+    {
+      "path": "frontend/tests/production35.spec.ts",
+      "before_sha256": "0f014bfb2c2397b4c70bcc2059526e31eba93991940120071caeec4db27e1c1c",
+      "sha256": "b88ef64ecc6e2e31e9a254ec02ad3e2099923fb5843d584807248494e8c9c861"
+    }
+  ],
+  "new_implementation": [
+    {
+      "path": "backend/app/automation37/service.py",
+      "sha256": "bfc24e490413f61a132dbd679da0a50b7596e57c7e8c1a807619ccfe08c20cd5"
+    },
+    {
+      "path": "backend/app/automation37/models.py",
+      "sha256": "87018ad89030d7cfc641971dc45679cb1bfb03b429109ede4c5df8e54f95823a"
+    },
+    {
+      "path": "backend/app/automation37/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "backend/app/automation37/gates.py",
+      "sha256": "22de8260862b9dc4ee90a85c2088e664aec059ddf02dbd7faf96cad50bf2326e"
+    },
+    {
+      "path": "backend/app/automation37/execution38.py",
+      "sha256": "8ae1b3f992da03727a8e2da0a125ad8c73f017e6ed3448ee5fe9fac952de4e08"
+    },
+    {
+      "path": "backend/app/automation37/router.py",
+      "sha256": "94933732276402276e55619495b4c85737bdacb8b1ec2805f7ea54c314564f1c"
+    },
+    {
+      "path": "backend/app/production35/design38.py",
+      "sha256": "0d102b3f60e750c41a31d2da15dc078d99db9dff313b749c0e30fba15f69866b"
+    },
+    {
+      "path": "backend/migrations/versions/010_automation37_versioned_editorial.py",
+      "sha256": "3b91be61761b10ca1076dd022dbd13cf12db4a894311975eeed4e54303ab4f34"
+    },
+    {
+      "path": "backend/migrations/versions/011_stability38_coordinator_leases.py",
+      "sha256": "7df8d38707d76272d1d2f71b45573131abfed8699b8c708ca263af506cf3443c"
+    },
+    {
+      "path": "backend/tests/test_stability38.py",
+      "sha256": "e957051e78034af64d909065bc6d21ef7a25518defdc342dbe4438c1e78f2447"
+    },
+    {
+      "path": "backend/tests/test_automation37.py",
+      "sha256": "f84362b638d6843d329c0437c5931f3f575e72c7b5c87dd0f40b1d7d12dcbf27"
+    },
+    {
+      "path": "backend/tests/test_reconciliation37.py",
+      "sha256": "4b08112e187a6625cc3a6cfa7511f7a11b5b994a9b1ea6ab8683ea73ba58a7eb"
+    },
+    {
+      "path": "frontend/src/Automation37.tsx",
+      "sha256": "01b8323e123eeb1c4726b3675ada9b230e8a1fba99ebefa0ac960093d6233e01"
+    },
+    {
+      "path": "frontend/tests/zz_automation37.spec.ts",
+      "sha256": "eeec2a2a1054517799d673cad59d1d16755def952dcb404b7379c04b4f3768a3"
+    },
+    {
+      "path": "scripts/validate-phase36-editorial.py",
+      "sha256": "16c5cc17f21796b18240b8a35cdced8d35aa9078f82f3321357533410278658e"
+    },
+    {
+      "path": "scripts/validate-phase37-editorial.py",
+      "sha256": "fb83cde86c8c8efd1027cad184af6ca7892a778cc72ccfa9200b3418df8f60eb"
+    },
+    {
+      "path": "scripts/validate-phase38-media.py",
+      "sha256": "9e4b49696709edf3f88d6f34cf36a18344700994233ea8c488a1edab1c91eefa"
+    },
+    {
+      "path": "scripts/phase36_tasks.py",
+      "sha256": "fe891ee7a5b046903a8975bff2486e739b3ba7d373f9b672df0e9577129cd3bd"
+    },
+    {
+      "path": "scripts/phase38_tasks.py",
+      "sha256": "2018136f807f0d1eec30c01e7b300d17b1bc42e5997c1890568aa9b20e18d4ce"
+    },
+    {
+      "path": "scripts/validate-phase36-integration.py",
+      "sha256": "6cde6eb9bfb7733e9c8175f492528b04553ff2a739adc995291fd14e6e57305f"
+    },
+    {
+      "path": "scripts/validate-phase36-legacy-migration.py",
+      "sha256": "d1db4f5a8ca9383d695822f0901c726186ed87222999b28919f08ca0fd93f2dd"
+    },
+    {
+      "path": "scripts/validate-phase38-isolated.py",
+      "sha256": "34788a0c4d16906cbc04cd2f3184a941346e0a9816293a952d3bcea9dd7ac361"
+    },
+    {
+      "path": "scripts/validate-phase37-media.py",
+      "sha256": "290b43443a339c393e60759bb301631e11a28065e79ba2122eaa7a97ec1308e6"
+    },
+    {
+      "path": "scripts/validate-phase37-isolated.py",
+      "sha256": "c8c1a2ffc1e29977a6ee1dc58aeb35f68d43fba4f109518478075dabc64edd44"
+    }
+  ],
+  "isolated_snapshot": {
+    "arquivos_no_manifesto": 111,
+    "arquivos_conferidos_hoje": 110,
+    "divergentes": [],
+    "escopo": "backend/app + backend/migrations/versions + 2 scripts da fase38; frontend e testes nao fazem parte do manifesto"
+  },
+  "pos_snapshot_local": [
+    {
+      "path": "backend/tests/test_automation37.py",
+      "motivo": "relogio deterministico (data real em America/Sao_Paulo)"
+    },
+    {
+      "path": "frontend/src/SceneWorkshop.tsx",
+      "motivo": "correcao de corrida no scene_count enviado ao plano"
+    }
+  ],
+  "produção": "113/113 hashes iguais ao manifesto 0.3.1 (leitura de 06/11/2026)"
+}

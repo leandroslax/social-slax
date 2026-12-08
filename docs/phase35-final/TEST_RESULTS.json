@@ -1,0 +1,61 @@
+{
+  "at_utc": "2026-11-06T03:29:11.271608+00:00",
+  "backend": {
+    "passed": 272,
+    "failed": 0,
+    "skipped": 0,
+    "real_synthetic_mp4_mov_upload": true
+  },
+  "playwright": {
+    "passed": 5,
+    "failed": 0,
+    "physical_mobile_devices": false
+  },
+  "build": "passed",
+  "ruff": "passed",
+  "migration": {
+    "engine": "SQLite disposable",
+    "schema": "009_production35",
+    "tables": 46,
+    "preserved_previous_settings": true,
+    "drift": false,
+    "postgresql_tested": false,
+    "production_changed": false
+  },
+  "backend_resources": {
+    "exit_code": 0,
+    "elapsed_seconds": 32.36,
+    "user_cpu_seconds": 36.309029,
+    "system_cpu_seconds": 10.556558,
+    "child_max_rss_bytes": 201588736,
+    "peak_scope": "largest child process, not total process tree",
+    "paid_calls": 0
+  },
+  "render_resources": {
+    "elapsed_seconds": 9.8,
+    "child_cpu_seconds": 7.6,
+    "child_max_rss_raw": 133824512,
+    "rss_unit": "bytes",
+    "paid_calls": 0
+  },
+  "aws": {
+    "authenticated": false,
+    "reason": "session_expired",
+    "ec2_inspected": false
+  },
+  "postgresql": {
+    "validated_now": false,
+    "reason": "AWS expired; local Docker daemon absent and only libpq client available"
+  },
+  "paid_provider_calls": {
+    "qwen_real": 0,
+    "openai_real": 0,
+    "image_video_generation_real": 0,
+    "paid_tts_real": 0
+  },
+  "external_inference_tokens": null,
+  "tokens_reason": "No real inference; mocks do not establish actual token usage",
+  "external_cost_usd": 0,
+  "production_modified": false,
+  "publication_performed": false
+}

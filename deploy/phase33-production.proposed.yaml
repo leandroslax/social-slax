@@ -1,0 +1,31 @@
+# PROPOSAL ONLY: requires explicit deployment authorization; not applied.
+# Merge from repository root with compose.yaml. Keeps paid generation disabled.
+x-professional: &professional
+  image: slax-social-api:0.3.3-candidate
+  build:
+    context: ./backend
+    dockerfile: Dockerfile.professional
+  environment:
+    PRO_PAID_ENABLED: 'false'
+    PRO_MEDIA_ROOT: /data/professional
+services:
+  api:
+    <<: *professional
+    volumes: [professional_media:/data/professional]
+    # Provider egress needs explicit review; no ports are added here.
+  web:
+    image: slax-social-web:0.3.3-candidate
+    build:
+      context: ./frontend
+  migrate:
+    <<: *professional
+  worker:
+    <<: *professional
+    volumes: [professional_media:/data/professional]
+  video-worker:
+    <<: *professional
+    volumes: [professional_media:/data/professional]
+    mem_limit: 1536m
+    pids_limit: 256
+volumes:
+  professional_media:

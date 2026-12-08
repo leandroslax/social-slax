@@ -93,6 +93,8 @@ class Search(Contract):
     published_after: str = Field(default="", max_length=40)
     duration: Literal["any", "short", "medium", "long"] = "any"
     order: Literal["relevance", "date", "viewCount"] = "relevance"
+    min_views: int = Field(default=10000, ge=0, le=100000000)
+    min_likes: int = Field(default=1000, ge=0, le=10000000)
     url: str = Field(default="", max_length=1000)
     refresh_feeds: bool = False
     key: str = Field(min_length=8, max_length=80)

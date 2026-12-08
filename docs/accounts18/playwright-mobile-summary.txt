@@ -1,0 +1,17 @@
+[2m[WebServer] [22mINFO:     Started server process [25779]
+[2m[WebServer] [22mINFO:     Waiting for application startup.
+[2m[WebServer] [22mINFO:     Application startup complete.
+[2m[WebServer] [22mINFO:     Uvicorn running on http://127.0.0.1:18120 (Press CTRL+C to quit)
+[2m[WebServer] [22m(node:25802) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[2m[WebServer] [22m(Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 2 tests using 1 worker
+
+(node:25809) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:25809) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/editorial.spec.ts:2:1 › primeiro acesso, pauta, aprovação, configurações e sessão (15.4s)
+  ✓  2 tests/zzzzzzz_accounts18.spec.ts:2:1 › ambientes: seleção, convite, permissões e responsividade (contratos simulados) (1.5s)
+
+  2 passed (20.2s)

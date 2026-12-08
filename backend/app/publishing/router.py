@@ -1,4 +1,5 @@
 import hashlib,json,re
+from datetime import datetime, timezone
 from uuid import UUID
 from typing import Literal
 from types import SimpleNamespace
@@ -6,6 +7,7 @@ from fastapi import APIRouter,Depends,HTTPException,UploadFile,File
 from pydantic import BaseModel,Field,ConfigDict
 from sqlalchemy import select
 from sqlalchemy.orm import Session
+from ..audiovisual.contracts import Contract
 from ..db import database
 from ..models import User
 from ..security import roles,limited
@@ -24,7 +26,12 @@ class Message(BaseModel):
     source_id:UUID|None=None
     url:str=Field(default='',max_length=500)
     publish:bool=True
+    mode:Literal['prepare','publish','download','schedule']='publish'
+    scheduled_at:str=''
     rights_confirmed:bool=False
+    watermark:bool=True
+    captions:bool=True
+    cover:bool=True
     targets:list[Literal['youtube','instagram','facebook','tiktok']]=Field(default_factory=lambda:['youtube'],min_length=1,max_length=4)
 
 def conversation(db,identifier,user):
@@ -61,6 +68,14 @@ def detail(identifier:UUID,user:User=Depends(roles('admin','editor')),db:Session
 @router.post('/conversations/{identifier}/messages',status_code=202)
 def message(identifier:UUID,data:Message,user:User=Depends(roles('admin')),db:Session=Depends(database)):
     chat=conversation(db,identifier,user)
+    if data.mode=='schedule' and not data.scheduled_at:
+        raise HTTPException(422,'Informe data e hora para agendar.')
+    if data.mode=='schedule':
+        try:
+            when=datetime.fromisoformat(data.scheduled_at.replace('Z','+00:00'))
+        except ValueError:
+            raise HTTPException(422,'Data de agendamento inválida.') from None
+        if when<=datetime.now(timezone.utc): raise HTTPException(422,'Escolha uma data futura para agendar.')
     request_fingerprint=hashlib.sha256(json.dumps({'conversation_id':chat.id,**data.model_dump(mode='json')},sort_keys=True).encode()).hexdigest()
     key=user.id+':'+str(data.key)
     old=db.scalar(select(Job).where(Job.kind==KIND,Job.key==key))
@@ -93,7 +108,7 @@ def message(identifier:UUID,data:Message,user:User=Depends(roles('admin')),db:Se
     if bool(source)==bool(url):raise HTTPException(422,'Envie um arquivo ou um único link de vídeo.')
     existing_rights=bool(source and service.rights_ok(source,db,'shorts')[0])
     if data.publish and not preview_only and not (data.rights_confirmed or existing_rights):raise HTTPException(422,'Confirme que tem direitos para editar e publicar este vídeo, ou escolha preparar prévia.')
-    payload={'conversation_id':chat.id,'text':data.text,'source_id':source.id if source else None,'url':url,'publish':data.publish and not preview_only,'rights_confirmed':data.rights_confirmed or existing_rights,'rights_declared':data.rights_confirmed,'request_fingerprint':request_fingerprint,'targets':['youtube']}
+    payload={'conversation_id':chat.id,'text':data.text,'source_id':source.id if source else None,'url':url,'publish':data.publish and not preview_only,'rights_confirmed':data.rights_confirmed or existing_rights,'rights_declared':data.rights_confirmed,'request_fingerprint':request_fingerprint,'targets':['youtube'],'mode':data.mode,'scheduled_at':data.scheduled_at}
     if chat.title=='Chat de publicação':chat.title='Publicação · '+re.sub(r'https://\S+','vídeo',data.text)[:65]
     key=user.id+':'+str(data.key)
     job=enqueue(db,user,KIND,key,payload)
@@ -110,3 +125,82 @@ def action(identifier:UUID,job_id:UUID,action:Literal['cancel','retry'],user:Use
         if not (job.state=='failed' and job.attempts<3 or job.state=='succeeded' and job.result.get('stage')=='uploaded' and job.attempts<12):raise HTTPException(409,'Retentativa indisponível.')
         job.state='queued';job.error='';db.commit();dispatch(job)
     return result(db,chat)
+
+
+class RewriteIn(Contract):
+    instruction: str = Field(min_length=3, max_length=1000)
+
+
+@router.post("/conversations/{identifier}/messages/{job_identifier}/rewrite")
+def rewrite(identifier: UUID, job_identifier: str, data: RewriteIn,
+            user: User = Depends(roles("admin")), db: Session = Depends(database)):
+    chat = conversation(db, identifier, user)
+    job = db.get(Job, job_identifier)
+    if not job or job.payload.get("conversation_id") != chat.id:
+        raise HTTPException(404, "Pedido não encontrado.")
+    editorial = job.result.get("editorial") or {}
+    source = db.get(ReshareSource, job.result.get("source_id")) if job.result.get("source_id") else None
+    from ..agents import service as agents
+    context = json.dumps({
+        "titulo_original": source.title if source else "",
+        "descricao_atual": editorial.get("description", ""),
+        "titulo_atual": editorial.get("title", ""),
+        "hashtags_atuais": editorial.get("hashtags", []),
+    }, ensure_ascii=False)
+    run = agents.run(db, user, "description", data.instruction, context)
+    if run.status != "done":
+        raise HTTPException(409, run.error or "agent_failed")
+    out = run.output or {}
+    job.result = {**job.result, "editorial": {
+        "title": str(out.get("title", editorial.get("title", "")))[:120],
+        "description": str(out.get("description", editorial.get("description", "")))[:1500],
+        "hashtags": out.get("hashtags", editorial.get("hashtags", [])),
+        "engine": run.engine,
+    }}
+    db.commit()
+    return result(db, chat)
+
+
+@router.post('/conversations/{identifier}/messages/{job_identifier}/approve')
+def approve_prepared(identifier:UUID,job_identifier:str,user:User=Depends(roles('admin')),db:Session=Depends(database)):
+    chat=conversation(db,identifier,user)
+    job=db.get(Job,job_identifier)
+    if not job or job.payload.get('conversation_id')!=chat.id:
+        raise HTTPException(404,'Pedido não encontrado.')
+    if job.result.get('stage')!='prepared':
+        raise HTTPException(409,'A prévia ainda não está pronta para aprovação.')
+    if not job.payload.get('rights_confirmed'):
+        raise HTTPException(409,'Confirme a autorização de direitos antes de publicar.')
+    job.payload={**job.payload,'publish':True,'mode':'publish','rights_declared':True}
+    job.state='queued';job.error='';job.lease=None
+    db.commit()
+    dispatch(job)
+    return result(db,chat)
+
+
+@router.get('/queue')
+def publishing_queue(user:User=Depends(roles('admin','editor')),db:Session=Depends(database)):
+    rows=list(db.scalars(select(Job).where(Job.kind==KIND).order_by(Job.created_at.asc()).limit(100)))
+    items=[]
+    for job in rows:
+        stage=job.result.get('stage','queued')
+        receipt=job.result.get('receipt') or {}
+        items.append({
+            'id':job.id,'state':job.state,'stage':stage,'publish':job.payload.get('publish',False),
+            'error':readable(job.error) if job.error else '',
+            'url':receipt.get('url',''),'scheduled_at':job.payload.get('scheduled_at',''),'published_confirmed':bool(receipt.get('published_confirmed')),
+            'created_at':job.created_at.isoformat(),
+        })
+    active=[i for i in items if i['state'] in ('queued','running')]
+    return {'items':items,'active':len(active),'publishing':any(i['stage']=='publishing' for i in active)}
+
+
+@router.post('/scheduled/{identifier}/cancel')
+def cancel_scheduled(identifier:str,user:User=Depends(roles('admin')),db:Session=Depends(database)):
+    job=db.get(Job,identifier)
+    if not job or job.kind!=KIND or job.state!='scheduled':
+        raise HTTPException(404,'Agendamento não encontrado.')
+    job.state='cancelled'
+    job.payload={**job.payload,'publish':False,'mode':'prepare'}
+    db.commit()
+    return {'id':job.id,'state':job.state}

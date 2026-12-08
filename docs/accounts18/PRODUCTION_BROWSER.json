@@ -1,0 +1,10 @@
+{
+  "domain": "social.slax.com.br",
+  "login": true,
+  "private_workspace_only": true,
+  "private_team": true,
+  "desktop": true,
+  "mobile": true,
+  "logout": true,
+  "page_errors": 0
+}

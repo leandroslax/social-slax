@@ -1,0 +1,21 @@
+{
+  "domain": "https://social.slax.com.br",
+  "passed": 12,
+  "checks": [
+    "login_with_requested_credentials",
+    "only_own_private_workspace_visible",
+    "fresh_private_briefs",
+    "only_own_team_member",
+    "private_dashboard_healthy",
+    "cannot_switch_to_other_private_workspace",
+    "forged_workspace_header_rejected",
+    "csrf_rejected",
+    "private_workspace_cannot_invite",
+    "social_status_readable_no_activation",
+    "logout",
+    "logged_out_session_rejected"
+  ],
+  "business_content_created": 0,
+  "paid_calls": 0,
+  "social_publications": 0
+}

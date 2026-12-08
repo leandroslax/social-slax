@@ -1,0 +1,29 @@
+{
+  "pdf_pages": 24,
+  "pdf_text_extraction": true,
+  "html": [
+    {
+      "device": "desktop",
+      "images": 24,
+      "sections": 24,
+      "no_overflow": true,
+      "zoom": true
+    },
+    {
+      "device": "mobile",
+      "images": 24,
+      "sections": 24,
+      "no_overflow": true,
+      "zoom": true
+    }
+  ],
+  "page_errors": [],
+  "production_writes": 0,
+  "pdf_outline_entries": 24,
+  "pdf_all_pages_visually_reviewed": true,
+  "screenshots": 24,
+  "aws_session": "expired; no production authenticated session created",
+  "public_login_capture": true,
+  "internal_captures": "local demonstration with synthetic data",
+  "qa_date": "2026-11-19"
+}

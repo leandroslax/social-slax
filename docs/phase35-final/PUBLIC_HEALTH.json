@@ -1,0 +1,22 @@
+{
+  "checked_at_utc": "2026-11-06T03:27:06.859249+00:00",
+  "checks": [
+    {
+      "path": "/api/health/live",
+      "http_status": 200,
+      "status": "ok",
+      "version": "0.3.1"
+    },
+    {
+      "path": "/api/health/ready",
+      "http_status": 200,
+      "status": "ok",
+      "version": null
+    },
+    {
+      "path": "/",
+      "http_status": 200
+    }
+  ],
+  "internal_infrastructure_verified": false
+}

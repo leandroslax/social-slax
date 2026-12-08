@@ -1,0 +1,658 @@
+{
+  "phase": "3.4",
+  "scope": "analysis_and_instagram_preparation_only",
+  "initial": {
+    "containers": [
+      {
+        "id": "f5190eb7b747d720386a84b1533adf6afccd41b82c73f525254c9dcd2e36f902",
+        "name": "/slax-social-worker-1",
+        "started": "2026-11-05T12:39:26.799048938Z",
+        "health": "healthy",
+        "project": "slax-social",
+        "service": "worker",
+        "published_ports": {
+          "8000/tcp": null
+        }
+      },
+      {
+        "id": "dc66a4a39cd955e50c420250d6d2efda070f57b64ee1ab4ebb043cf3864b55e7",
+        "name": "/slax-social-web-1",
+        "started": "2026-11-05T12:39:17.050395662Z",
+        "health": "healthy",
+        "project": "slax-social",
+        "service": "web",
+        "published_ports": {
+          "8080/tcp": [
+            {
+              "HostIp": "127.0.0.1",
+              "HostPort": "18120"
+            }
+          ]
+        }
+      },
+      {
+        "id": "c35b31dfeb086c2355f94059da1728bdc7da6112897b9be1c4982abd39262023",
+        "name": "/slax-social-video-worker-1",
+        "started": "2026-11-05T12:38:56.296557304Z",
+        "health": "healthy",
+        "project": "slax-social",
+        "service": "video-worker",
+        "published_ports": {
+          "8000/tcp": null
+        }
+      },
+      {
+        "id": "ff0359c480f11b05a7f6af97ed1c59382a20f647e31a68cf25dcf485d2cfdd46",
+        "name": "/slax-social-api-1",
+        "started": "2026-11-05T12:38:56.424024704Z",
+        "health": "healthy",
+        "project": "slax-social",
+        "service": "api",
+        "published_ports": {
+          "8000/tcp": null
+        }
+      },
+      {
+        "id": "9cb12b96afca4a186c7803a0e7f2f5977f1a671742ff3eb91cea4d6ea4a5efd4",
+        "name": "/slax-social-scheduler-1",
+        "started": "2026-11-05T12:38:56.545963705Z",
+        "health": "healthy",
+        "project": "slax-social",
+        "service": "scheduler",
+        "published_ports": {
+          "8000/tcp": null
+        }
+      },
+      {
+        "id": "17d245f28db79820b124a0ef7d1de526bbe25b52cd1dff17927017765a5ff8d8",
+        "name": "/slax-social-qwen-bridge-1",
+        "started": "2026-11-05T12:38:56.209724085Z",
+        "health": "healthy",
+        "project": "slax-social",
+        "service": "qwen-bridge",
+        "published_ports": {}
+      },
+      {
+        "id": "8eac4f64100ed6498a6b91f5de04c072ebaedc7ec45a3f63c3b8ffb650c0697f",
+        "name": "/slax-social-db-1",
+        "started": "2026-11-04T19:21:23.73088949Z",
+        "health": "healthy",
+        "project": "slax-social",
+        "service": "db",
+        "published_ports": {
+          "5432/tcp": null
+        }
+      },
+      {
+        "id": "8d741d99396330740771fdec0b392a0c6089e2263a9e8ade29c1233561bb1349",
+        "name": "/slax-social-redis-1",
+        "started": "2026-11-04T19:21:23.828619511Z",
+        "health": "healthy",
+        "project": "slax-social",
+        "service": "redis",
+        "published_ports": {
+          "6379/tcp": null
+        }
+      },
+      {
+        "id": "14b50d6479b410495b93ec70d2d20a4066d4631076472b101be3613fb8a7c962",
+        "name": "/slax-operations-ui-dashboard-1",
+        "started": "2026-11-04T13:01:24.347759329Z",
+        "health": "healthy",
+        "project": "slax-operations-ui",
+        "service": "dashboard",
+        "published_ports": {}
+      },
+      {
+        "id": "35cb312895fa2af5190c25b19edad4072fb732333219a166a481b8d0dc83d9d1",
+        "name": "/slax-prospective-research-observer-1",
+        "started": "2026-11-04T13:01:24.167547766Z",
+        "health": "healthy",
+        "project": "slax-prospective-research",
+        "service": "observer",
+        "published_ports": {}
+      },
+      {
+        "id": "5baecac433cf166e869bf502487481dbaa7806c27cc5ec10405b610b2dc0c3c2",
+        "name": "/smartpms-api",
+        "started": "2026-11-02T16:44:24.459146245Z",
+        "health": null,
+        "project": "slax-analytics",
+        "service": "api",
+        "published_ports": {
+          "8000/tcp": [
+            {
+              "HostIp": "127.0.0.1",
+              "HostPort": "18085"
+            }
+          ]
+        }
+      },
+      {
+        "id": "1ca70f88b7b9707331191b0ea23346e28f515562dd51f831de660507bfc277f8",
+        "name": "/slax-operations-ui-data-exporter-1",
+        "started": "2026-11-02T13:09:21.988332858Z",
+        "health": null,
+        "project": "slax-operations-ui",
+        "service": "data-exporter",
+        "published_ports": {}
+      },
+      {
+        "id": "7117deb974cb37be4fdfd00e43eea6fda435ced6afd667a279d21a9cc94551bb",
+        "name": "/slax-quantum-trading-freqtrade-1",
+        "started": "2026-11-01T01:59:12.061755893Z",
+        "health": "healthy",
+        "project": "slax-quantum-trading",
+        "service": "freqtrade",
+        "published_ports": {
+          "8080/tcp": [
+            {
+              "HostIp": "127.0.0.1",
+              "HostPort": "18089"
+            }
+          ]
+        }
+      },
+      {
+        "id": "31a315e2d86aaa6c746378de3436efcbc469c5b806a94ac37e5b5da0ee7e0e41",
+        "name": "/slax-analytics-airflow-triggerer-1",
+        "started": "2026-10-30T20:00:28.489355515Z",
+        "health": "healthy",
+        "project": "slax-analytics",
+        "service": "airflow-triggerer",
+        "published_ports": {
+          "8080/tcp": null
+        }
+      },
+      {
+        "id": "a3ddaf83e404fcf4e369d69250794b39b38a4eb92ea5692d9450c969c5b4d92c",
+        "name": "/slax-analytics-airflow-scheduler-1",
+        "started": "2026-10-30T17:11:05.575105086Z",
+        "health": "healthy",
+        "project": "slax-analytics",
+        "service": "airflow-scheduler",
+        "published_ports": {
+          "8080/tcp": null
+        }
+      },
+      {
+        "id": "72e2b54f25b7c314c21e52718b2d7faabf0dd9de4aaae813beca85d5ec42e1ef",
+        "name": "/slax-analytics-airflow-apiserver-1",
+        "started": "2026-10-30T15:56:06.399722556Z",
+        "health": "healthy",
+        "project": "slax-analytics",
+        "service": "airflow-apiserver",
+        "published_ports": {
+          "8080/tcp": [
+            {
+              "HostIp": "127.0.0.1",
+              "HostPort": "18086"
+            }
+          ]
+        }
+      },
+      {
+        "id": "27aff4302811f145842bd76803c180dd1b5df5c9612139980202124c6769a341",
+        "name": "/slax-analytics-airflow-dag-processor-1",
+        "started": "2026-10-30T15:56:06.618257356Z",
+        "health": "healthy",
+        "project": "slax-analytics",
+        "service": "airflow-dag-processor",
+        "published_ports": {
+          "8080/tcp": null
+        }
+      },
+      {
+        "id": "4a024a33219d69105536a4457e4af0e91fa6b9ec2d151e9cce0d09274d58b84b",
+        "name": "/slax-analytics-postgres-1",
+        "started": "2026-10-30T15:37:00.929604084Z",
+        "health": "healthy",
+        "project": "slax-analytics",
+        "service": "postgres",
+        "published_ports": {
+          "5432/tcp": null
+        }
+      },
+      {
+        "id": "2c2d4fcb9926c13141df327f518d0e47c181a7d11e87710c10c437ac41761a29",
+        "name": "/robin-app-1",
+        "started": "2026-10-30T14:19:48.569351959Z",
+        "health": null,
+        "project": "robin",
+        "service": "app",
+        "published_ports": {
+          "8501/tcp": [
+            {
+              "HostIp": "127.0.0.1",
+              "HostPort": "18084"
+            }
+          ]
+        }
+      },
+      {
+        "id": "9d4c95599a706601564a5cba8d24fef2f531f74f0757b0ab4d16bd649a23504d",
+        "name": "/robin-db-1",
+        "started": "2026-10-30T14:19:38.145464151Z",
+        "health": "healthy",
+        "project": "robin",
+        "service": "db",
+        "published_ports": {
+          "5432/tcp": null
+        }
+      },
+      {
+        "id": "81542f657eed6a0fde4ee4494ebf965bb7695bcfdca693fe9f26039df8fb1bd6",
+        "name": "/robin-ollama-1",
+        "started": "2026-10-30T14:19:38.437688643Z",
+        "health": null,
+        "project": "robin",
+        "service": "ollama",
+        "published_ports": {
+          "11434/tcp": null
+        }
+      },
+      {
+        "id": "6aa0e3ce624d695f5ec38b94955311334a05b1edd8ae47694b9bc655635a3746",
+        "name": "/gitea-gitea-1",
+        "started": "2026-10-29T23:02:10.036114819Z",
+        "health": null,
+        "project": "gitea",
+        "service": "gitea",
+        "published_ports": {
+          "22/tcp": null,
+          "3000/tcp": [
+            {
+              "HostIp": "127.0.0.1",
+              "HostPort": "18083"
+            }
+          ]
+        }
+      },
+      {
+        "id": "f2c4747ae840e5c85421d1d140e6274d7b181ce6ae71bc3541501b32edd95b38",
+        "name": "/vaultwarden-vaultwarden-1",
+        "started": "2026-10-29T14:03:00.629124298Z",
+        "health": "healthy",
+        "project": "vaultwarden",
+        "service": "vaultwarden",
+        "published_ports": {
+          "80/tcp": [
+            {
+              "HostIp": "127.0.0.1",
+              "HostPort": "18082"
+            }
+          ]
+        }
+      },
+      {
+        "id": "76b92628536bfbda2299e4ade9afa3e84e6a30051c7dca34df455508e8a21ca6",
+        "name": "/slax-remote-access-backend-1",
+        "started": "2026-10-27T19:16:26.807705044Z",
+        "health": null,
+        "project": "slax-remote-access",
+        "service": "backend",
+        "published_ports": {
+          "8000/tcp": [
+            {
+              "HostIp": "127.0.0.1",
+              "HostPort": "18000"
+            }
+          ]
+        }
+      },
+      {
+        "id": "e7976954480ae4daacd40a5226adc5de2af30aa27670fd2762cc3710f5c63e18",
+        "name": "/slax-remote-access-db-1",
+        "started": "2026-10-27T19:10:16.077114928Z",
+        "health": null,
+        "project": "slax-remote-access",
+        "service": "db",
+        "published_ports": {
+          "5432/tcp": [
+            {
+              "HostIp": "127.0.0.1",
+              "HostPort": "5432"
+            }
+          ]
+        }
+      },
+      {
+        "id": "57206bf54445cab124a55a2ee1e4f5e5704ed9eb60f58c06ec24a3b5477e0d5e",
+        "name": "/zabbix-recovery-zabbix-server-1",
+        "started": "2026-10-26T11:04:38.458713612Z",
+        "health": null,
+        "project": "zabbix-recovery",
+        "service": "zabbix-server",
+        "published_ports": {
+          "10051/tcp": [
+            {
+              "HostIp": "10.203.0.93",
+              "HostPort": "10051"
+            }
+          ]
+        }
+      },
+      {
+        "id": "9527a8b9b0ce3f405b361578ff854febb50a0a0c3d480857f9f514e9ce161980",
+        "name": "/zabbix-recovery-grafana-1",
+        "started": "2026-10-26T11:04:38.519458265Z",
+        "health": null,
+        "project": "zabbix-recovery",
+        "service": "grafana",
+        "published_ports": {
+          "3000/tcp": [
+            {
+              "HostIp": "127.0.0.1",
+              "HostPort": "13000"
+            }
+          ]
+        }
+      },
+      {
+        "id": "e923d4ab22bf48be77b23529c3274bc610dc1f12a44ec8283e966c05e674f0c6",
+        "name": "/zabbix-recovery-zabbix-web-1",
+        "started": "2026-10-26T11:04:38.472472452Z",
+        "health": "healthy",
+        "project": "zabbix-recovery",
+        "service": "zabbix-web",
+        "published_ports": {
+          "8080/tcp": [
+            {
+              "HostIp": "127.0.0.1",
+              "HostPort": "18081"
+            }
+          ],
+          "8443/tcp": null
+        }
+      },
+      {
+        "id": "260ece1ce4fa768ff0b169aac537ada7eabf3f13649d26ad1982781418de7d33",
+        "name": "/zabbix-recovery-postgres-1",
+        "started": "2026-10-26T11:04:38.51379145Z",
+        "health": "healthy",
+        "project": "zabbix-recovery",
+        "service": "postgres",
+        "published_ports": {
+          "5432/tcp": null
+        }
+      }
+    ],
+    "host": {
+      "nginx": "MainPID=2383149\nExecMainStartTimestamp=Wed 2026-11-04 06:42:26 UTC\nActiveState=active\n",
+      "qwen-server": "MainPID=1654762\nExecMainStartTimestamp=Fri 2026-10-30 16:40:31 UTC\nActiveState=active\n",
+      "openjarvis": "MainPID=1280\nExecMainStartTimestamp=Mon 2026-10-26 11:04:33 UTC\nActiveState=active\n"
+    },
+    "load": [
+      0.4052734375,
+      0.47119140625,
+      0.51220703125
+    ],
+    "disk_free_gib": 133.37,
+    "memory": {
+      "MemAvailable": 12162944,
+      "SwapTotal": 16777208,
+      "SwapFree": 7858200
+    },
+    "qwen_http_health": 200,
+    "openjarvis_http_health": 200
+  },
+  "final": {
+    "baseline_count": 29,
+    "current_count": 29,
+    "original_ids_and_start_unchanged": true,
+    "shared_processes_unchanged": true,
+    "social_health": {
+      "worker": "healthy",
+      "web": "healthy",
+      "video-worker": "healthy",
+      "api": "healthy",
+      "scheduler": "healthy",
+      "qwen-bridge": "healthy",
+      "db": "healthy",
+      "redis": "healthy"
+    },
+    "active_analysis_containers": 0,
+    "samples": 50,
+    "active_samples": 0,
+    "tools_cpu_peak_one_core_percent": null,
+    "tools_memory_peak_mib": null,
+    "minimum_mem_available_mib": 11335.37,
+    "minimum_swap_free_mib": 7674.07,
+    "minimum_disk_free_gib": 133.23,
+    "tools_aborted": false
+  },
+  "social_services": {
+    "host_logical_cpus": 8,
+    "social_services": [
+      {
+        "service": "worker",
+        "image": "slax-social-api:0.3.1",
+        "memory_mib": 384.0,
+        "cpus": 0.5,
+        "pids_limit": 80,
+        "read_only_root": true,
+        "network_mode": "slax-social_internal",
+        "networks": [
+          "slax-social_internal",
+          "slax-social_research"
+        ],
+        "depends_on": "qwen-bridge:service_healthy:false",
+        "mounts": [
+          {
+            "target": "/run/qwen",
+            "read_write": false,
+            "type": "volume"
+          },
+          {
+            "target": "/run/secrets/app_password",
+            "read_write": false,
+            "type": "bind"
+          },
+          {
+            "target": "/run/secrets/bootstrap_token",
+            "read_write": false,
+            "type": "bind"
+          }
+        ]
+      },
+      {
+        "service": "web",
+        "image": "slax-social-web:0.3.1",
+        "memory_mib": 96.0,
+        "cpus": 0.25,
+        "pids_limit": 50,
+        "read_only_root": true,
+        "network_mode": "slax-social_edge",
+        "networks": [
+          "slax-social_edge",
+          "slax-social_internal"
+        ],
+        "depends_on": "api:service_healthy:false",
+        "mounts": []
+      },
+      {
+        "service": "video-worker",
+        "image": "slax-social-studio:0.3.1",
+        "memory_mib": 1024.0,
+        "cpus": 1.0,
+        "pids_limit": 100,
+        "read_only_root": true,
+        "network_mode": "slax-social_internal",
+        "networks": [
+          "slax-social_internal"
+        ],
+        "depends_on": "",
+        "mounts": [
+          {
+            "target": "/data/media",
+            "read_write": true,
+            "type": "volume"
+          },
+          {
+            "target": "/run/secrets/app_password",
+            "read_write": false,
+            "type": "bind"
+          },
+          {
+            "target": "/run/secrets/bootstrap_token",
+            "read_write": false,
+            "type": "bind"
+          }
+        ]
+      },
+      {
+        "service": "api",
+        "image": "slax-social-api:0.3.1",
+        "memory_mib": 512.0,
+        "cpus": 1.0,
+        "pids_limit": 100,
+        "read_only_root": true,
+        "network_mode": "slax-social_internal",
+        "networks": [
+          "slax-social_internal"
+        ],
+        "depends_on": "",
+        "mounts": [
+          {
+            "target": "/data/media",
+            "read_write": false,
+            "type": "volume"
+          },
+          {
+            "target": "/run/secrets/app_password",
+            "read_write": false,
+            "type": "bind"
+          },
+          {
+            "target": "/run/secrets/bootstrap_token",
+            "read_write": false,
+            "type": "bind"
+          }
+        ]
+      },
+      {
+        "service": "scheduler",
+        "image": "slax-social-api:0.3.1",
+        "memory_mib": 192.0,
+        "cpus": 0.15,
+        "pids_limit": 40,
+        "read_only_root": true,
+        "network_mode": "slax-social_internal",
+        "networks": [
+          "slax-social_internal"
+        ],
+        "depends_on": "",
+        "mounts": [
+          {
+            "target": "/run/secrets/app_password",
+            "read_write": false,
+            "type": "bind"
+          },
+          {
+            "target": "/run/secrets/bootstrap_token",
+            "read_write": false,
+            "type": "bind"
+          }
+        ]
+      },
+      {
+        "service": "qwen-bridge",
+        "image": "slax-social-api:0.3.1",
+        "memory_mib": 64.0,
+        "cpus": 0.25,
+        "pids_limit": 30,
+        "read_only_root": true,
+        "network_mode": "host",
+        "networks": [
+          "host"
+        ],
+        "depends_on": "",
+        "mounts": [
+          {
+            "target": "/run/qwen",
+            "read_write": true,
+            "type": "volume"
+          }
+        ]
+      },
+      {
+        "service": "db",
+        "image": "postgres:17-alpine",
+        "memory_mib": 512.0,
+        "cpus": 0.75,
+        "pids_limit": 150,
+        "read_only_root": false,
+        "network_mode": "slax-social_internal",
+        "networks": [
+          "slax-social_internal"
+        ],
+        "depends_on": "",
+        "mounts": [
+          {
+            "target": "/docker-entrypoint-initdb.d/10-social.sh",
+            "read_write": false,
+            "type": "bind"
+          },
+          {
+            "target": "/run/secrets/app_password",
+            "read_write": false,
+            "type": "bind"
+          },
+          {
+            "target": "/run/secrets/postgres_password",
+            "read_write": false,
+            "type": "bind"
+          },
+          {
+            "target": "/var/lib/postgresql/data",
+            "read_write": true,
+            "type": "volume"
+          }
+        ]
+      },
+      {
+        "service": "redis",
+        "image": "redis:7.4-alpine",
+        "memory_mib": 160.0,
+        "cpus": 0.25,
+        "pids_limit": 50,
+        "read_only_root": false,
+        "network_mode": "slax-social_internal",
+        "networks": [
+          "slax-social_internal"
+        ],
+        "depends_on": "",
+        "mounts": [
+          {
+            "target": "/data",
+            "read_write": true,
+            "type": "volume"
+          }
+        ]
+      }
+    ]
+  },
+  "tests": {
+    "python_passed": 191,
+    "python_seconds": 40.33,
+    "build_seconds": 5.93,
+    "browser_flows": 2,
+    "browser_seconds": 36.2,
+    "instagram_capture_flow_passed": true,
+    "instagram_capture_seconds": 13.5
+  },
+  "production_version": "0.3.1",
+  "production_schema": "005_editorial",
+  "production_tables": 22,
+  "candidate_version": "0.3.4-dev",
+  "candidate_schema_changed": false,
+  "migrations_created": 0,
+  "migrations_executed": 0,
+  "postgres_or_redis_restarted": false,
+  "meta_app_created": false,
+  "instagram_connected": false,
+  "tokens_stored": false,
+  "real_meta_api_calls": 0,
+  "external_publications": 0,
+  "paid_calls": 0
+}

@@ -1,0 +1,29 @@
+{
+  "checked_at_utc": "2026-11-06T01:59:33.344852+00:00",
+  "method": "public_read_only_https",
+  "checks": [
+    {
+      "path": "/api/health/live",
+      "status": 200,
+      "final_url": "https://social.slax.com.br/api/health/live",
+      "content_type": "application/json",
+      "health_status": "ok",
+      "version": "0.3.1"
+    },
+    {
+      "path": "/api/health/ready",
+      "status": 200,
+      "final_url": "https://social.slax.com.br/api/health/ready",
+      "content_type": "application/json",
+      "health_status": "ok",
+      "version": null
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "final_url": "https://social.slax.com.br/",
+      "content_type": "text/html"
+    }
+  ],
+  "container_health_verified": false
+}

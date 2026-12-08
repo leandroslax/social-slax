@@ -1,0 +1,22 @@
+{
+  "migration_checks": 5,
+  "integration_checks": 38,
+  "redis_fault_checks": 3,
+  "final_checks_all_passed": true,
+  "initial_fixture_failure_preserved": 1,
+  "candidate_app_source_modified": false,
+  "original_containers_preserved": true,
+  "owned_memory_peak_mib": 508.31,
+  "host_available_min_gib": 12.24,
+  "main_window_owned_disk_allocated_mib": 90.61,
+  "legacy_populated_tables": 17,
+  "legacy_rows_preserved": 19,
+  "legacy_migration_passed": true,
+  "complemental_fixture_failure_preserved": 1,
+  "final_total_owned_disk_allocated_mib": 138.75,
+  "all_seven_owned_containers_stopped": true,
+  "original_running_containers_final": 29,
+  "local_remote_source_files_matching": 199,
+  "implementation_source_files_unchanged": 196,
+  "new_validation_helpers": 3
+}

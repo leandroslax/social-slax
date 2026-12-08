@@ -1,0 +1,12 @@
+{
+  "backup": "/opt/slax-social/private/curation-20261207/backup",
+  "database_restore_verified": true,
+  "restored": {
+    "schema": "020_editor_conversations",
+    "tables": 80,
+    "users": 1
+  },
+  "source_manifest_054_verified": 256,
+  "production_changed": false,
+  "other_projects_recorded": 12
+}

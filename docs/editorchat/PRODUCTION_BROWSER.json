@@ -1,0 +1,19 @@
+{
+  "version": "0.5.1",
+  "results": [
+    {
+      "name": "desktop",
+      "no_overflow": true,
+      "qwen_enabled": true,
+      "history_visible": true
+    },
+    {
+      "name": "mobile",
+      "no_overflow": true,
+      "qwen_enabled": true,
+      "history_visible": true
+    }
+  ],
+  "page_errors": [],
+  "business_writes": 0
+}

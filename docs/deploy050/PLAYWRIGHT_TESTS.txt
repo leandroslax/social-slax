@@ -1,0 +1,28 @@
+[2m[WebServer] [22mINFO:     Started server process [50483]
+[2m[WebServer] [22mINFO:     Waiting for application startup.
+[2m[WebServer] [22mINFO:     Application startup complete.
+[2m[WebServer] [22mINFO:     Uvicorn running on http://127.0.0.1:18120 (Press CTRL+C to quit)
+[2m[WebServer] [22m(node:50508) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[2m[WebServer] [22m(Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 13 tests using 1 worker
+
+(node:50511) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:50511) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/editorial.spec.ts:2:1 › primeiro acesso, pauta, aprovação, configurações e sessão (18.6s)
+  ✓   2 tests/instagram34.spec.ts:2:1 › Instagram simulado, fila local e estados mobile sem envio externo (2.8s)
+  ✓   3 tests/login-visual.spec.ts:2:1 › login com arte fornecida: desktop e mobile sem sobreposição (772ms)
+  ✓   4 tests/platform.spec.ts:2:1 › plataforma privada: terceiros, direitos, custos e publicação bloqueada (3.5s)
+  ✓   5 tests/production35.spec.ts:2:1 › motor35: limites, autorização local e apresentação desktop/mobile (1.7s)
+  ✓   6 tests/rights35.spec.ts:2:1 › direitos vinculados: revisão humana, revogação e origem preservada (2.8s)
+  ✓   7 tests/zz_automation37.spec.ts:2:1 › automação38: criar, revisar, rejeitar, pausar e regenerar desktop/mobile (2.3s)
+  ✓   8 tests/zzz_social40.spec.ts:2:1 › redes sociais 4.0: conexão simulada, publicação mock e desconexão (1.5s)
+  ✓   9 tests/zzzz_youtube46.spec.ts:2:1 › R4DAR / YouTube: conexão simulada, preparo e envio mock (1.4s)
+  ✓  10 tests/zzzzz_viral47.spec.ts:2:1 › radar de virais: dataset MOCK, score, recomendações e bloqueio de direitos (1.4s)
+  ✓  11 tests/zzzzzz_reshare48.spec.ts:4:1 › recompartilhamento: importar, adaptar 9:16, aprovar e exportar (1.8s)
+  ✓  12 tests/zzzzzzz_accounts18.spec.ts:2:1 › ambientes: seleção, convite, permissões e responsividade (contratos simulados) (2.0s)
+  ✓  13 tests/zzzzzzzz_professional.spec.ts:4:1 › evolução profissional: assunto, YouTube bloqueado, marca, SRT, cortes e mobile (2.8s)
+
+  13 passed (51.9s)

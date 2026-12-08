@@ -1,0 +1,15 @@
+{
+  "backup_completed": true,
+  "database_restore_verified": true,
+  "restored_counts": {
+    "schema": "020_editor_conversations",
+    "tables": 80,
+    "users": 1,
+    "briefs": 0,
+    "articles": 221
+  },
+  "media_archive_extracted": true,
+  "source_and_config_preserved": true,
+  "production_modified": false,
+  "database_restore_target": "isolated_only"
+}

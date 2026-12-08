@@ -1,0 +1,185 @@
+{
+  "id": "mundo-senai-sc-20261105",
+  "prepared_at": "2026-11-05",
+  "title": "Mundo SENAI em Santa Catarina tem nova data",
+  "region": "Santa Catarina",
+  "category": "Educação",
+  "sources": [
+    {
+      "url": "https://www.fiesc.com.br/pt-br/imprensa/devido-chuvas-no-estado-mundo-senai-tem-nova-data-de-12-14-de-novembro",
+      "retrieved_at": "2026-11-05T17:06:51.275382+00:00",
+      "status": 200,
+      "sha256": "a4b4e00c194d89a530bcabef351bcfa696b3f2937a5e405190943de4bef0379e",
+      "bytes": 93244,
+      "date_markers": {
+        "2026": true,
+        "12, 13 e 14": false,
+        "12 a 14": true,
+        "novembro": true,
+        "04.11.2026": true,
+        "workshops": true
+      },
+      "id": "official-0",
+      "publisher_group": "Sistema FIESC / SENAI-SC",
+      "independent": false,
+      "media_reuse_authorized": false
+    },
+    {
+      "url": "https://mundosenai.sc.senai.br/",
+      "retrieved_at": "2026-11-05T17:06:54.040020+00:00",
+      "status": 200,
+      "sha256": "a522bf981c906601fd2445e5675d91a65fed9ffb8fa24168ebd51bdec10d6b00",
+      "bytes": 227978,
+      "date_markers": {
+        "2026": true,
+        "12, 13 e 14": true,
+        "12 a 14": false,
+        "novembro": true,
+        "04.11.2026": false,
+        "workshops": true
+      },
+      "id": "official-1",
+      "publisher_group": "Sistema FIESC / SENAI-SC",
+      "independent": false,
+      "media_reuse_authorized": false
+    }
+  ],
+  "verification": "unverified",
+  "verification_reason": "Duas páginas oficiais do mesmo grupo; não constituem confirmação independente. Revisão humana pendente.",
+  "human_approved": false,
+  "scene_plan": {
+    "duration_seconds": 45,
+    "mode": "hybrid",
+    "soundtrack": "none",
+    "scenes": [
+      {
+        "id": "pilot-1",
+        "start": 0,
+        "end": 3,
+        "role": "hook",
+        "narration": "O Mundo SENAI em Santa Catarina mudou de data.",
+        "caption_text": "O Mundo SENAI em Santa Catarina mudou de data.",
+        "visual_brief": "Cartela original Social SLAX com calendário; não usar fotografias do evento.",
+        "evidence_ids": [
+          "official-0"
+        ],
+        "transition": "crossfade",
+        "media_kind": "animation",
+        "visual_provider": "licensed-local"
+      },
+      {
+        "id": "pilot-2",
+        "start": 3,
+        "end": 15,
+        "role": "development",
+        "narration": "Segundo o comunicado do SENAI catarinense, divulgado em quatro de novembro, a programação foi transferida para os dias doze, treze e quatorze deste mês.",
+        "caption_text": "Segundo o comunicado do SENAI catarinense, divulgado em quatro de novembro, a programação foi transferida para os dias doze, treze e quatorze deste mês.",
+        "visual_brief": "Calendário animado original com 12, 13 e 14 de novembro; fonte visível.",
+        "evidence_ids": [
+          "official-0"
+        ],
+        "transition": "crossfade",
+        "media_kind": "animation",
+        "visual_provider": "licensed-local"
+      },
+      {
+        "id": "pilot-3",
+        "start": 15,
+        "end": 22,
+        "role": "development",
+        "narration": "A mudança foi anunciada por precaução diante das condições do tempo.",
+        "caption_text": "A mudança foi anunciada por precaução diante das condições do tempo.",
+        "visual_brief": "Ilustração de chuva em calendário, sem representar desastre real.",
+        "evidence_ids": [
+          "official-0"
+        ],
+        "transition": "crossfade",
+        "media_kind": "animation",
+        "visual_provider": "licensed-local"
+      },
+      {
+        "id": "pilot-4",
+        "start": 22,
+        "end": 30,
+        "role": "development",
+        "narration": "Na página oficial do evento, continuam previstas oficinas, projetos e atividades para estudantes.",
+        "caption_text": "Na página oficial do evento, continuam previstas oficinas, projetos e atividades para estudantes.",
+        "visual_brief": "Ilustração de ferramentas e projetos educacionais, sem pessoas ou marcas de terceiros.",
+        "evidence_ids": [
+          "official-1"
+        ],
+        "transition": "crossfade",
+        "media_kind": "animation",
+        "visual_provider": "licensed-local"
+      },
+      {
+        "id": "pilot-5",
+        "start": 30,
+        "end": 40,
+        "role": "development",
+        "narration": "Antes de sair, confira a programação e a unidade no site oficial. As informações podem ser atualizadas.",
+        "caption_text": "Antes de sair, confira a programação e a unidade no site oficial. As informações podem ser atualizadas.",
+        "visual_brief": "Cartela de serviço com endereço mundosenai.sc.senai.br; não imitar página oficial.",
+        "evidence_ids": [
+          "official-1"
+        ],
+        "transition": "crossfade",
+        "media_kind": "animation",
+        "visual_provider": "licensed-local"
+      },
+      {
+        "id": "pilot-6",
+        "start": 40,
+        "end": 45,
+        "role": "closing",
+        "narration": "Social SLAX. Informação com fonte e contexto.",
+        "caption_text": "Social SLAX. Informação com fonte e contexto.",
+        "visual_brief": "Encerramento original Social SLAX com crédito das fontes.",
+        "evidence_ids": [
+          "official-1"
+        ],
+        "transition": "crossfade",
+        "media_kind": "animation",
+        "visual_provider": "licensed-local"
+      }
+    ],
+    "adjustment_notes": "Plano editorial preparado manualmente. Voz do contrato é marcador mock; ElevenLabs real ainda não conectado. Sem aprovação de fontes ou conteúdo."
+  },
+  "narration_characters": 516,
+  "script_origin": "Preparação editorial manual com atribuição; não gerado por Qwen.",
+  "paid_authorized": false,
+  "authorized_budget_micro_usd": 0,
+  "real_execution_enabled": false,
+  "proposed_costs": [
+    {
+      "provider": "Runway",
+      "operation": "gen4_image_turbo",
+      "calls": 3,
+      "credits": 6,
+      "micro_usd": 60000
+    },
+    {
+      "provider": "Runway",
+      "operation": "gen4_turbo / 3 clipes de 5 s",
+      "calls": 3,
+      "credits": 75,
+      "micro_usd": 750000
+    },
+    {
+      "provider": "ElevenLabs",
+      "operation": "eleven_multilingual_v2 com alinhamento",
+      "calls": 1,
+      "characters": 516,
+      "micro_usd": 41280
+    }
+  ],
+  "cost_notes": "Proposta opcional, não execução. US$0,01/crédito Runway e US$0,08/1000 caracteres ElevenLabs. Sem assinatura, compra mínima, impostos ou tentativas extras. Clipes ilustrativos são uma opção; plano atual usa cartelas autorais. Imagens e vídeos Runway ainda exigem ingestão segura, licença e novo adaptador de imagem.",
+  "delivery": {
+    "width": 1080,
+    "height": 1920,
+    "duration_seconds": 45,
+    "music": false,
+    "professional_video_created": false,
+    "subtitles": "Texto preparado; tempos finais dependem do áudio real e alinhamento validado."
+  }
+}

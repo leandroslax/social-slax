@@ -1,0 +1,152 @@
+{
+  "rows": [
+    {
+      "page": "Editor de conteúdo",
+      "headings": [
+        "Editor de conteúdo."
+      ],
+      "errors": [],
+      "blocked_responses": [],
+      "horizontal_overflow": false
+    },
+    {
+      "page": "Visão geral",
+      "headings": [
+        "Um novo dia. Boas histórias."
+      ],
+      "errors": [],
+      "blocked_responses": [],
+      "horizontal_overflow": false
+    },
+    {
+      "page": "Pautas e aprovação",
+      "headings": [
+        "Pautas e aprovação."
+      ],
+      "errors": [],
+      "blocked_responses": [],
+      "horizontal_overflow": false
+    },
+    {
+      "page": "Radar de tendências",
+      "headings": [
+        "Radar de tendências."
+      ],
+      "errors": [],
+      "blocked_responses": [],
+      "horizontal_overflow": false
+    },
+    {
+      "page": "Estúdio de vídeos",
+      "headings": [
+        "Estúdio de vídeos."
+      ],
+      "errors": [],
+      "blocked_responses": [],
+      "horizontal_overflow": false
+    },
+    {
+      "page": "Calendário04",
+      "headings": [
+        "Calendário."
+      ],
+      "errors": [],
+      "blocked_responses": [],
+      "horizontal_overflow": false
+    },
+    {
+      "page": "Analytics05",
+      "headings": [
+        "Analytics."
+      ],
+      "errors": [],
+      "blocked_responses": [],
+      "horizontal_overflow": false
+    },
+    {
+      "page": "Vídeos gerados por IA",
+      "headings": [
+        "Vídeos gerados por IA."
+      ],
+      "errors": [],
+      "blocked_responses": [],
+      "horizontal_overflow": false
+    },
+    {
+      "page": "Radar de vídeos virais",
+      "headings": [
+        "Radar de vídeos virais."
+      ],
+      "errors": [],
+      "blocked_responses": [],
+      "horizontal_overflow": false
+    },
+    {
+      "page": "Fila de produção",
+      "headings": [
+        "Fila de produção."
+      ],
+      "errors": [],
+      "blocked_responses": [],
+      "horizontal_overflow": false
+    },
+    {
+      "page": "Vídeos de terceiros",
+      "headings": [
+        "Vídeos de terceiros."
+      ],
+      "errors": [],
+      "blocked_responses": [],
+      "horizontal_overflow": false
+    },
+    {
+      "page": "Upload de vídeos",
+      "headings": [
+        "Upload de vídeos."
+      ],
+      "errors": [],
+      "blocked_responses": [],
+      "horizontal_overflow": false
+    },
+    {
+      "page": "Revisão e aprovação",
+      "headings": [
+        "Revisão e aprovação."
+      ],
+      "errors": [],
+      "blocked_responses": [],
+      "horizontal_overflow": false
+    },
+    {
+      "page": "Redes sociais",
+      "headings": [
+        "Redes sociais."
+      ],
+      "errors": [],
+      "blocked_responses": [],
+      "horizontal_overflow": false
+    },
+    {
+      "page": "Publicações e agendamentos",
+      "headings": [
+        "Publicações e agendamentos."
+      ],
+      "errors": [],
+      "blocked_responses": [],
+      "horizontal_overflow": false
+    },
+    {
+      "page": "Custos de IA",
+      "headings": [
+        "Custos de IA."
+      ],
+      "errors": [],
+      "blocked_responses": [],
+      "horizontal_overflow": false
+    }
+  ],
+  "js_errors": [],
+  "bad_responses": [],
+  "temporary_session_revoked": true,
+  "business_data_written": false
+}

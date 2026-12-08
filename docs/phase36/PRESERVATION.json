@@ -1,0 +1,385 @@
+{
+  "containers_before": 47,
+  "containers_after": 47,
+  "all_ids_starts_states_restarts_preserved": true,
+  "containers": [
+    {
+      "name": "slax-social-dev32-worker-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-social-dev32-db-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-social-dev32-redis-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-social-worker-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-social-web-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-social-video-worker-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-social-api-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-social-scheduler-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-social-qwen-bridge-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-social-restore031-db-20261105",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-social-dev311-worker-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-social-dev311-db-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-social-dev311-redis-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-social-migrate-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-social-db-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-social-redis-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-operations-ui-dashboard-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-prospective-research-observer-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "smartpms-api",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-paper-objective-watchdog-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-paper-observation-watchdog-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-operations-ui-data-exporter-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-paper-objective-objective-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-paper-observation-paper-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-quantum-trading-freqtrade-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-analytics-airflow-triggerer-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-analytics-airflow-scheduler-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-analytics-airflow-apiserver-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-analytics-airflow-dag-processor-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-analytics-airflow-init-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-analytics-postgres-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "robin-app-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "robin-db-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "robin-ollama-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "gitea-gitea-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "vaultwarden-vaultwarden-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-remote-access-backend-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-remote-access-db-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "polymarket-brasil-dashboard-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "polymarket-brasil-collector-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "polymarket-brasil-db-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "slax-quantum-ai",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "zabbix-recovery-zabbix-server-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "zabbix-recovery-grafana-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "zabbix-recovery-zabbix-web-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "zabbix-recovery-postgres-1",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    },
+    {
+      "name": "open-webui",
+      "same_id": true,
+      "same_started_at": true,
+      "same_state": true,
+      "same_restart_count": true
+    }
+  ],
+  "social_vs_deploy031": [
+    {
+      "service": "worker",
+      "same_id": true,
+      "same_image_id": true
+    },
+    {
+      "service": "web",
+      "same_id": true,
+      "same_image_id": true
+    },
+    {
+      "service": "video-worker",
+      "same_id": true,
+      "same_image_id": true
+    },
+    {
+      "service": "api",
+      "same_id": true,
+      "same_image_id": true
+    },
+    {
+      "service": "scheduler",
+      "same_id": true,
+      "same_image_id": true
+    },
+    {
+      "service": "qwen-bridge",
+      "same_id": true,
+      "same_image_id": true
+    },
+    {
+      "service": "db",
+      "same_id": true,
+      "same_image_id": true
+    },
+    {
+      "service": "redis",
+      "same_id": true,
+      "same_image_id": true
+    }
+  ],
+  "historical_other_names_present_running": true,
+  "nginx_hashes_unchanged_during_audit": true,
+  "host_units_mainpid_state_unchanged": {
+    "nginx": true,
+    "qwen-server": true,
+    "openjarvis": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "migration": "020_editor_conversations",
+  "tables": 80,
+  "api_live": 200,
+  "api_ready": 200,
+  "anonymous_protected": true,
+  "real_ai_calls": 0,
+  "publications": 0,
+  "isolated_restore": true,
+  "web_nginx_config": true,
+  "ffmpeg_available": true,
+  "existing_containers_preserved": 4,
+  "validation_containers_stopped": true,
+  "public_dns_changed": false,
+  "production_database_created": false
+}
