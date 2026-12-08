@@ -1,0 +1,2 @@
+class ReshareError(ValueError):
+    pass

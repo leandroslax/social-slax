@@ -1,0 +1,22 @@
+[Unit]
+Description=Social SLAX verified profile provisioning
+After=docker.service network-online.target
+Requires=docker.service
+[Service]
+Type=simple
+User=root
+ExecStart=/usr/bin/python3 /opt/slax-social/scripts/signup-provisioner.py
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/opt/slax-social /run/docker.sock
+Environment=DOCKER_CONFIG=/opt/slax-social/private/docker-operator
+MemoryMax=256M
+CPUQuota=20%
+StandardOutput=journal
+StandardError=journal
+[Install]
+WantedBy=multi-user.target

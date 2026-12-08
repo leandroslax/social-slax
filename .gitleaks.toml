@@ -1,0 +1,18 @@
+title = "Social SLAX — source secret scanning"
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Generated manifest contains only paths and verified SHA-256 file digests"
+paths = ['''(^|/)SOURCE_MANIFEST\.json$''']
+
+[[allowlists]]
+description = "Docker image version references are not API credentials"
+regexTarget = "match"
+regexes = ['''^slax-social-api:0\.5\.[0-9]+(?:-[A-Za-z0-9]+)?["']?$''']
+
+[[allowlists]]
+description = "Explicit synthetic idempotency IDs and mocked voice credential in unit tests"
+condition = "AND"
+paths = ['''(^|/)backend/tests/test_(automation37|audiovisual|professional33)\.py$''']
+regexes = ['''^(explicit-regeneration37|dedupe-simulation-001|orphaned-test-00[12]|voice-test-key-123)$''']

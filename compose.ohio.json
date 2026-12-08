@@ -1,0 +1,967 @@
+{
+  "name": "slax-social-ohio",
+  "networks": {
+    "edge": {
+      "name": "slax-social-ohio_edge",
+      "ipam": {}
+    },
+    "internal": {
+      "name": "slax-social-ohio_internal",
+      "ipam": {},
+      "internal": true
+    },
+    "research": {
+      "name": "slax-social-ohio_research",
+      "ipam": {}
+    }
+  },
+  "secrets": {
+    "app_password": {
+      "name": "slax-social-ohio_app_password",
+      "file": "/opt/slax-social/secrets/app_password"
+    },
+    "bootstrap_token": {
+      "name": "slax-social-ohio_bootstrap_token",
+      "file": "/opt/slax-social/secrets/bootstrap_token"
+    },
+    "postgres_password": {
+      "name": "slax-social-ohio_postgres_password",
+      "file": "/opt/slax-social/secrets/postgres_password"
+    }
+  },
+  "services": {
+    "api": {
+      "cap_drop": [
+        "ALL"
+      ],
+      "cpus": 1,
+      "command": null,
+      "depends_on": {
+        "migrate": {
+          "condition": "service_completed_successfully",
+          "required": true
+        },
+        "redis": {
+          "condition": "service_healthy",
+          "required": true
+        }
+      },
+      "entrypoint": null,
+      "environment": {
+        "AV_QWEN_ENABLED": "false",
+        "AV_QWEN_REAL_AUTHORIZED": "false",
+        "ENVIRONMENT": "production",
+        "ORIGIN": "https://social.slax.com.br",
+        "REDIS_URL": "redis://redis:6379/0",
+        "ACCOUNTS_ENABLED": "true",
+        "EDITOR_CHAT_QWEN_AUTHORIZED": "false",
+        "EDITOR_OPENCODE_AUTHORIZED": "false",
+        "PRO_PAID_ENABLED": "false",
+        "PRO_EVOLUTION_ENABLED": "true",
+        "PRO_PRODUCTION_AUTHORIZED": "true",
+        "PRO_YOUTUBE_READ_ENABLED": "true",
+        "INSTAGRAM_MODE": "disabled",
+        "SOCIAL_ENABLED": "false",
+        "YOUTUBE_ENABLED": "false",
+        "EDITORIAL_PLANNER_ENABLED": "false",
+        "AV35_ENABLED": "false",
+        "VIDEOAPI_ENABLED": "false",
+        "EDITOR_ALIBABA_ENABLED": "true",
+        "EDITOR_ALIBABA_AUTHORIZED": "true",
+        "EDITOR_ALIBABA_KEY_FILE": "/run/secrets/alibaba_api_key",
+        "EDITOR_ALIBABA_BUDGET_MICRO_USD": "500000",
+        "EDITOR_ALIBABA_DAILY_CALLS": "20",
+        "PRO_YOUTUBE_SEARCH_DAILY": "10",
+        "PRO_YOUTUBE_READ_DAILY": "20",
+        "LINK_DOWNLOAD_ENABLED": "true",
+        "PUBLISH_CHAT_ENABLED": "true",
+        "PUBLIC_SIGNUP_ENABLED": "true",
+        "TMPDIR": "/data/media/.upload-tmp"
+      },
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health/ready', timeout=3)"
+        ],
+        "timeout": "5s",
+        "interval": "20s",
+        "retries": 5
+      },
+      "image": "slax-social-api:0.5.9-signup1",
+      "init": true,
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-file": "3",
+          "max-size": "10m"
+        }
+      },
+      "mem_limit": "1073741824",
+      "networks": {
+        "internal": null,
+        "research": null
+      },
+      "pids_limit": 100,
+      "read_only": true,
+      "restart": "unless-stopped",
+      "secrets": [
+        {
+          "source": "app_password",
+          "target": "/run/secrets/app_password"
+        },
+        {
+          "source": "bootstrap_token",
+          "target": "/run/secrets/bootstrap_token"
+        }
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "tmpfs": [
+        "/tmp:size=32m,mode=1777"
+      ],
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "media_data",
+          "target": "/data/media"
+        },
+        {
+          "type": "bind",
+          "source": "/opt/slax-social/secrets/alibaba_api_key",
+          "target": "/run/secrets/alibaba_api_key",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/slax-social/secrets/youtube_data_api_key",
+          "target": "/run/secrets/youtube_data_api_key",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/slax-social/secrets/publishing_gateway_token",
+          "target": "/run/secrets/publishing_gateway_token",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/slax-social/secrets/registration_smtp.json",
+          "target": "/run/secrets/registration_smtp.json",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/slax-social/secrets/accounts18",
+          "target": "/run/secrets/accounts18",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/slax-social/workspaces",
+          "target": "/data/workspaces",
+          "read_only": false,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/slax-social/private/signup-provisioner",
+          "target": "/run/signup-provisioner",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "db": {
+      "cpus": 0.75,
+      "command": null,
+      "entrypoint": null,
+      "environment": {
+        "POSTGRES_DB": "slax_social",
+        "POSTGRES_PASSWORD_FILE": "/run/secrets/postgres_password",
+        "POSTGRES_USER": "slax_owner"
+      },
+      "healthcheck": {
+        "test": [
+          "CMD-SHELL",
+          "pg_isready -U slax_owner -d slax_social"
+        ],
+        "timeout": "3s",
+        "interval": "10s",
+        "retries": 12
+      },
+      "image": "postgres:17-alpine",
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-file": "3",
+          "max-size": "10m"
+        }
+      },
+      "mem_limit": "536870912",
+      "networks": {
+        "internal": null
+      },
+      "pids_limit": 150,
+      "restart": "unless-stopped",
+      "secrets": [
+        {
+          "source": "postgres_password",
+          "target": "/run/secrets/postgres_password"
+        },
+        {
+          "source": "app_password",
+          "target": "/run/secrets/app_password"
+        }
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "postgres_data",
+          "target": "/var/lib/postgresql/data",
+          "volume": {}
+        },
+        {
+          "type": "bind",
+          "source": "/opt/slax-social/deploy/init-db.sh",
+          "target": "/docker-entrypoint-initdb.d/10-social.sh",
+          "read_only": true,
+          "bind": {
+            "create_host_path": true
+          }
+        }
+      ]
+    },
+    "migrate": {
+      "cap_drop": [
+        "ALL"
+      ],
+      "cpus": 0.5,
+      "command": [
+        "alembic",
+        "upgrade",
+        "head"
+      ],
+      "depends_on": {
+        "db": {
+          "condition": "service_healthy",
+          "required": true
+        }
+      },
+      "entrypoint": null,
+      "environment": {
+        "AV_QWEN_ENABLED": "false",
+        "AV_QWEN_REAL_AUTHORIZED": "false",
+        "ENVIRONMENT": "production",
+        "ORIGIN": "https://social.slax.com.br",
+        "REDIS_URL": "redis://redis:6379/0",
+        "ACCOUNTS_ENABLED": "false",
+        "EDITOR_CHAT_QWEN_AUTHORIZED": "false",
+        "EDITOR_OPENCODE_AUTHORIZED": "false",
+        "PRO_PAID_ENABLED": "false",
+        "PRO_EVOLUTION_ENABLED": "true",
+        "PRO_PRODUCTION_AUTHORIZED": "true",
+        "PRO_YOUTUBE_READ_ENABLED": "false",
+        "INSTAGRAM_MODE": "disabled",
+        "SOCIAL_ENABLED": "false",
+        "YOUTUBE_ENABLED": "false",
+        "EDITORIAL_PLANNER_ENABLED": "false",
+        "AV35_ENABLED": "false",
+        "VIDEOAPI_ENABLED": "false"
+      },
+      "image": "slax-social-api:0.5.9-signup1",
+      "init": true,
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-file": "3",
+          "max-size": "10m"
+        }
+      },
+      "mem_limit": "268435456",
+      "networks": {
+        "internal": null
+      },
+      "pids_limit": 50,
+      "read_only": true,
+      "restart": "no",
+      "secrets": [
+        {
+          "source": "app_password",
+          "target": "/run/secrets/app_password"
+        },
+        {
+          "source": "bootstrap_token",
+          "target": "/run/secrets/bootstrap_token"
+        }
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "tmpfs": [
+        "/tmp:size=32m,mode=1777"
+      ],
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "media_data",
+          "target": "/data/media"
+        }
+      ]
+    },
+    "redis": {
+      "cpus": 0.25,
+      "command": [
+        "redis-server",
+        "--appendonly",
+        "yes",
+        "--maxmemory",
+        "96mb",
+        "--maxmemory-policy",
+        "noeviction"
+      ],
+      "entrypoint": null,
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "redis-cli",
+          "ping"
+        ],
+        "timeout": "3s",
+        "interval": "10s",
+        "retries": 12
+      },
+      "image": "redis:7.4-alpine",
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-file": "3",
+          "max-size": "10m"
+        }
+      },
+      "mem_limit": "167772160",
+      "networks": {
+        "internal": null
+      },
+      "pids_limit": 50,
+      "restart": "unless-stopped",
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "redis_data",
+          "target": "/data",
+          "volume": {}
+        }
+      ]
+    },
+    "scheduler": {
+      "cap_drop": [
+        "ALL"
+      ],
+      "cpus": 0.15,
+      "command": [
+        "celery",
+        "-A",
+        "app.worker.celery",
+        "beat",
+        "--loglevel=warning",
+        "--scheduler=app.scheduler.ProbedScheduler",
+        "--max-interval=60",
+        "--schedule=/tmp/celerybeat-schedule"
+      ],
+      "depends_on": {
+        "migrate": {
+          "condition": "service_completed_successfully",
+          "required": true
+        },
+        "redis": {
+          "condition": "service_healthy",
+          "required": true
+        }
+      },
+      "entrypoint": null,
+      "environment": {
+        "AV_QWEN_ENABLED": "false",
+        "AV_QWEN_REAL_AUTHORIZED": "false",
+        "ENVIRONMENT": "production",
+        "ORIGIN": "https://social.slax.com.br",
+        "REDIS_URL": "redis://redis:6379/0",
+        "ACCOUNTS_ENABLED": "false",
+        "EDITOR_CHAT_QWEN_AUTHORIZED": "false",
+        "EDITOR_OPENCODE_AUTHORIZED": "false",
+        "PRO_PAID_ENABLED": "false",
+        "PRO_EVOLUTION_ENABLED": "true",
+        "PRO_PRODUCTION_AUTHORIZED": "true",
+        "PRO_YOUTUBE_READ_ENABLED": "false",
+        "INSTAGRAM_MODE": "disabled",
+        "SOCIAL_ENABLED": "false",
+        "YOUTUBE_ENABLED": "false",
+        "EDITORIAL_PLANNER_ENABLED": "false",
+        "AV35_ENABLED": "false",
+        "VIDEOAPI_ENABLED": "false"
+      },
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "from pathlib import Path; import time; p=Path('/tmp/scheduler-heartbeat'); assert p.exists() and p.stat().st_mtime>time.time()-180"
+        ],
+        "timeout": "5s",
+        "interval": "1m0s",
+        "retries": 3
+      },
+      "image": "slax-social-api:0.5.3",
+      "init": true,
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-file": "3",
+          "max-size": "10m"
+        }
+      },
+      "mem_limit": "201326592",
+      "networks": {
+        "internal": null
+      },
+      "pids_limit": 40,
+      "read_only": true,
+      "restart": "unless-stopped",
+      "secrets": [
+        {
+          "source": "app_password",
+          "target": "/run/secrets/app_password"
+        },
+        {
+          "source": "bootstrap_token",
+          "target": "/run/secrets/bootstrap_token"
+        }
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "tmpfs": [
+        "/tmp:size=32m,mode=1777"
+      ],
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "media_data",
+          "target": "/data/media"
+        }
+      ]
+    },
+    "video-worker": {
+      "cap_drop": [
+        "ALL"
+      ],
+      "cpus": 1,
+      "command": [
+        "celery",
+        "-A",
+        "app.worker.celery",
+        "worker",
+        "--loglevel=warning",
+        "--concurrency=1",
+        "--queues=slax-video",
+        "--hostname=video@%h",
+        "--max-tasks-per-child=20",
+        "--without-gossip",
+        "--without-mingle"
+      ],
+      "depends_on": {
+        "db": {
+          "condition": "service_healthy",
+          "required": true
+        },
+        "redis": {
+          "condition": "service_healthy",
+          "required": true
+        }
+      },
+      "entrypoint": null,
+      "environment": {
+        "AV_QWEN_ENABLED": "false",
+        "AV_QWEN_REAL_AUTHORIZED": "false",
+        "ENVIRONMENT": "production",
+        "ORIGIN": "https://social.slax.com.br",
+        "REDIS_URL": "redis://redis:6379/0",
+        "ACCOUNTS_ENABLED": "false",
+        "EDITOR_CHAT_QWEN_AUTHORIZED": "false",
+        "EDITOR_OPENCODE_AUTHORIZED": "false",
+        "PRO_PAID_ENABLED": "false",
+        "PRO_EVOLUTION_ENABLED": "true",
+        "PRO_PRODUCTION_AUTHORIZED": "true",
+        "PRO_YOUTUBE_READ_ENABLED": "true",
+        "INSTAGRAM_MODE": "disabled",
+        "SOCIAL_ENABLED": "false",
+        "YOUTUBE_ENABLED": "false",
+        "EDITORIAL_PLANNER_ENABLED": "false",
+        "AV35_ENABLED": "false",
+        "VIDEOAPI_ENABLED": "false",
+        "PRO_YOUTUBE_SEARCH_DAILY": "10",
+        "PRO_YOUTUBE_READ_DAILY": "20",
+        "LINK_DOWNLOAD_ENABLED": "true",
+        "PUBLISH_CHAT_ENABLED": "true",
+        "EDITOR_ALIBABA_ENABLED": "true",
+        "EDITOR_ALIBABA_AUTHORIZED": "true",
+        "EDITOR_ALIBABA_KEY_FILE": "/run/secrets/alibaba_api_key",
+        "EDITOR_ALIBABA_BUDGET_MICRO_USD": "500000",
+        "EDITOR_ALIBABA_DAILY_CALLS": "20"
+      },
+      "healthcheck": {
+        "test": [
+          "CMD-SHELL",
+          "celery -A app.worker.celery inspect ping --destination video@$$HOSTNAME --timeout 3 | grep -q pong"
+        ],
+        "timeout": "10s",
+        "interval": "1m0s",
+        "retries": 3,
+        "start_period": "30s"
+      },
+      "image": "slax-social-api:0.5.9-signup1",
+      "init": true,
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-file": "3",
+          "max-size": "10m"
+        }
+      },
+      "mem_limit": "1073741824",
+      "networks": {
+        "internal": null,
+        "research": null
+      },
+      "pids_limit": 100,
+      "read_only": true,
+      "restart": "unless-stopped",
+      "secrets": [
+        {
+          "source": "app_password",
+          "target": "/run/secrets/app_password"
+        },
+        {
+          "source": "bootstrap_token",
+          "target": "/run/secrets/bootstrap_token"
+        }
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "tmpfs": [
+        "/tmp:size=32m,mode=1777"
+      ],
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "media_data",
+          "target": "/data/media"
+        },
+        {
+          "type": "bind",
+          "source": "/opt/slax-social/secrets/youtube_data_api_key",
+          "target": "/run/secrets/youtube_data_api_key",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/slax-social/secrets/publishing_gateway_token",
+          "target": "/run/secrets/publishing_gateway_token",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/slax-social/secrets/alibaba_api_key",
+          "target": "/run/secrets/alibaba_api_key",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "web": {
+      "cap_drop": [
+        "ALL"
+      ],
+      "cpus": 0.25,
+      "command": null,
+      "depends_on": {
+        "api": {
+          "condition": "service_healthy",
+          "required": true
+        }
+      },
+      "entrypoint": null,
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "wget",
+          "-q",
+          "--spider",
+          "http://127.0.0.1:8080/api/health/live"
+        ],
+        "timeout": "5s",
+        "interval": "20s",
+        "retries": 5
+      },
+      "image": "slax-social-web:0.5.9-signup1",
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-file": "3",
+          "max-size": "10m"
+        }
+      },
+      "mem_limit": "100663296",
+      "networks": {
+        "edge": null,
+        "internal": null
+      },
+      "pids_limit": 50,
+      "ports": [
+        {
+          "mode": "ingress",
+          "host_ip": "127.0.0.1",
+          "target": 8080,
+          "published": "18120",
+          "protocol": "tcp"
+        }
+      ],
+      "read_only": true,
+      "restart": "unless-stopped",
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "tmpfs": [
+        "/tmp:size=32m,mode=1777"
+      ]
+    },
+    "worker": {
+      "cap_drop": [
+        "ALL"
+      ],
+      "cpus": 0.5,
+      "command": [
+        "celery",
+        "-A",
+        "app.worker.celery",
+        "worker",
+        "--loglevel=warning",
+        "--concurrency=1",
+        "--max-tasks-per-child=100",
+        "--without-gossip",
+        "--without-mingle"
+      ],
+      "depends_on": {
+        "migrate": {
+          "condition": "service_completed_successfully",
+          "required": true
+        },
+        "redis": {
+          "condition": "service_healthy",
+          "required": true
+        }
+      },
+      "entrypoint": null,
+      "environment": {
+        "AV_QWEN_ENABLED": "false",
+        "AV_QWEN_REAL_AUTHORIZED": "false",
+        "ENVIRONMENT": "production",
+        "ORIGIN": "https://social.slax.com.br",
+        "REDIS_URL": "redis://redis:6379/0",
+        "ACCOUNTS_ENABLED": "false",
+        "EDITOR_CHAT_QWEN_AUTHORIZED": "false",
+        "EDITOR_OPENCODE_AUTHORIZED": "false",
+        "PRO_PAID_ENABLED": "false",
+        "PRO_EVOLUTION_ENABLED": "true",
+        "PRO_PRODUCTION_AUTHORIZED": "true",
+        "PRO_YOUTUBE_READ_ENABLED": "false",
+        "INSTAGRAM_MODE": "disabled",
+        "SOCIAL_ENABLED": "false",
+        "YOUTUBE_ENABLED": "false",
+        "EDITORIAL_PLANNER_ENABLED": "false",
+        "AV35_ENABLED": "false",
+        "VIDEOAPI_ENABLED": "false"
+      },
+      "healthcheck": {
+        "test": [
+          "CMD-SHELL",
+          "celery -A app.worker.celery inspect ping --destination celery@$$HOSTNAME --timeout 3 | grep -q pong"
+        ],
+        "timeout": "10s",
+        "interval": "1m0s",
+        "retries": 3,
+        "start_period": "30s"
+      },
+      "image": "slax-social-api:0.5.3",
+      "init": true,
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-file": "3",
+          "max-size": "10m"
+        }
+      },
+      "mem_limit": "402653184",
+      "networks": {
+        "internal": null,
+        "research": null
+      },
+      "pids_limit": 80,
+      "read_only": true,
+      "restart": "unless-stopped",
+      "secrets": [
+        {
+          "source": "app_password",
+          "target": "/run/secrets/app_password"
+        },
+        {
+          "source": "bootstrap_token",
+          "target": "/run/secrets/bootstrap_token"
+        }
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "tmpfs": [
+        "/tmp:size=32m,mode=1777"
+      ],
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "media_data",
+          "target": "/data/media"
+        }
+      ]
+    },
+    "download-proxy": {
+      "image": "slax-social-api:0.5.7-download1",
+      "entrypoint": [
+        "python",
+        "-m",
+        "app.reshare48.linkproxy"
+      ],
+      "command": [],
+      "user": "10001:10001",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "mem_limit": "100663296",
+      "cpus": 0.25,
+      "pids_limit": 32,
+      "restart": "unless-stopped",
+      "networks": {
+        "research": null
+      },
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import socket;s=socket.create_connection((\"127.0.0.1\",8080),2);s.close()"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      }
+    },
+    "publisher": {
+      "image": "slax-social-api:0.5.9-signup1",
+      "entrypoint": [
+        "python",
+        "-m",
+        "app.publishing.gateway"
+      ],
+      "command": [],
+      "user": "10001:10001",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "mem_limit": "536870912",
+      "cpus": 0.5,
+      "pids_limit": 64,
+      "restart": "unless-stopped",
+      "environment": {
+        "ENVIRONMENT": "production",
+        "ORIGIN": "https://social.slax.com.br",
+        "REDIS_URL": "redis://redis:6379/0",
+        "PUBLISH_CHAT_ENABLED": "true"
+      },
+      "networks": {
+        "internal": null,
+        "research": null
+      },
+      "secrets": [
+        {
+          "source": "app_password",
+          "target": "/run/secrets/app_password"
+        }
+      ],
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/opt/slax-social/secrets/publishing_gateway_token",
+          "target": "/run/secrets/publishing_gateway_token",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "volume",
+          "source": "media_data",
+          "target": "/data/media",
+          "read_only": true
+        },
+        {
+          "type": "bind",
+          "source": "/opt/slax-social/secrets/youtube_oauth_client.json",
+          "target": "/run/secrets/youtube_oauth_client.json",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/slax-social/secrets/youtube_vault_keys",
+          "target": "/run/secrets/youtube_vault_keys",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "/opt/slax-social/private/youtube-live-state",
+          "target": "/state",
+          "read_only": false,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ],
+      "tmpfs": [
+        "/tmp:rw,size=16m,mode=1777"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import socket;s=socket.create_connection((\"127.0.0.1\",8090),2);s.close()"
+        ],
+        "interval": "30s",
+        "timeout": "5s",
+        "retries": 3
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-size": "5m",
+          "max-file": "2"
+        }
+      },
+      "init": true,
+      "stop_grace_period": "10s"
+    }
+  },
+  "volumes": {
+    "media_data": {
+      "name": "slax-social-ohio_media_data"
+    },
+    "postgres_data": {
+      "name": "slax-social-ohio_postgres_data"
+    },
+    "redis_data": {
+      "name": "slax-social-ohio_redis_data"
+    }
+  },
+  "x-api": {
+    "build": "./backend",
+    "cap_drop": [
+      "ALL"
+    ],
+    "environment": {
+      "AV_QWEN_ENABLED": "false",
+      "AV_QWEN_REAL_AUTHORIZED": "false",
+      "ENVIRONMENT": "production",
+      "ORIGIN": "https://social.slax.com.br",
+      "REDIS_URL": "redis://redis:6379/0"
+    },
+    "image": "slax-social-api:0.3.1",
+    "init": true,
+    "logging": {
+      "driver": "json-file",
+      "options": {
+        "max-file": "3",
+        "max-size": "10m"
+      }
+    },
+    "networks": [
+      "internal"
+    ],
+    "read_only": true,
+    "restart": "unless-stopped",
+    "secrets": [
+      "app_password",
+      "bootstrap_token"
+    ],
+    "security_opt": [
+      "no-new-privileges:true"
+    ],
+    "tmpfs": [
+      "/tmp:size=32m,mode=1777"
+    ]
+  }
+}

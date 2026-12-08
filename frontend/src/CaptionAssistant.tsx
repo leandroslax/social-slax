@@ -1,0 +1,15 @@
+import {useEffect,useState} from 'react'
+import {api} from './api'
+type Source={id:string;title:string;author:string;url:string;caption:string}
+type Chat={id:string;version:number;turns:{proposal:{body?:string}|null}[]}
+export function CaptionAssistant({source}:{source:Source}){
+ const[available,setAvailable]=useState(false),[facts,setFacts]=useState(source.caption||source.title),[proposal,setProposal]=useState(''),[busy,setBusy]=useState(false),[error,setError]=useState(''),[notice,setNotice]=useState('')
+ useEffect(()=>{let live=true;api<{alibaba_available:boolean}>('/editor-chat/status').then(s=>{if(live)setAvailable(s.alibaba_available)}).catch(()=>{if(live)setAvailable(false)});return()=>{live=false}},[])
+ async function generate(){setBusy(true);setError('');setNotice('');try{
+ const c=await api<Chat>('/editor-chat/conversations',{title:(source.title.length>=5?source.title:'Descrição de vídeo').slice(0,180),body:facts})
+ const result=await api<Chat>(`/editor-chat/conversations/${c.id}/messages`,{key:crypto.randomUUID(),version:c.version,engine:'alibaba',text:'Prepare uma descrição para republicação no Instagram, TikTok ou Facebook, baseada somente no texto informado. Linguagem natural, sem inventar acontecimentos, números, citações ou alegar que assistiu ao vídeo. Não afirme que há autorização. Sugira poucas hashtags pertinentes, sem prometer viralidade. Retorne a descrição no campo body.'})
+ const body=result.turns[result.turns.length-1]?.proposal?.body;if(!body)throw Error('Nenhuma descrição proposta. Confira o contexto informado.')
+ setProposal(body+'\n\nCréditos: '+(source.author||'autor a confirmar')+(source.url?' — '+source.url:''))
+ }catch(e){setError((e as Error).message)}finally{setBusy(false)}}
+ return <section aria-label="Descrição assistida para republicação"><h3>Descrição por IA</h3><p>A IA usa somente o contexto abaixo; não assistiu ao arquivo. O texto será enviado à Alibaba Cloud, dentro do saldo autorizado. A geração não aprova direitos nem publica.</p><label>Contexto confirmado do vídeo<textarea aria-label="Contexto confirmado do vídeo" value={facts} maxLength={1800} onChange={e=>{setFacts(e.target.value);setProposal('')}}/></label><button className="button secondary" disabled={!available||busy||facts.trim().length<5} onClick={generate}>{busy?'Preparando descrição…':'Sugerir descrição com Alibaba'}</button>{!available&&<p>IA indisponível ou sem saldo. Você pode preparar a descrição manualmente.</p>}{error&&<p role="alert">{error}</p>}{proposal&&<><label>Descrição para revisão<textarea aria-label="Descrição para revisão" value={proposal} maxLength={4000} onChange={e=>setProposal(e.target.value)}/></label><button className="text-button" onClick={async()=>{try{await navigator.clipboard.writeText(proposal);setNotice('Descrição copiada. Revise direitos e conteúdo antes de publicar.')}catch{setError('Não foi possível copiar; selecione o texto manualmente.')}}}>Copiar descrição revisada</button></>}{notice&&<p role="status">{notice}</p>}</section>
+}
