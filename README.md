@@ -1,6 +1,26 @@
 # Social SLAX — central editorial
 
-Versão em produção: **0.5.9**, em https://social.slax.com.br, atualizada em 08/12/2026. A EC2 Ohio é o ambiente principal; este Mac mantém a cópia de recuperação.
+Versão em produção: **0.5.10-ai38 (schema 026)**, em https://social.slax.com.br, atualizada em 08/12/2026. A EC2 Ohio é o ambiente principal; este Mac mantém a cópia de recuperação.
+
+
+## Atualizações de 08/12/2026
+
+- **Seletor de IA na barra superior**: Alibaba Qwen Flash (pago), Qwen local (`qwen2.5:1.5b` em Ollama dedicado) e **Minha API** (OpenAI compatível, chave criptografada em `/run/secrets/ai_vault_key`, nunca devolvida ao navegador).
+- **Agentes de IA**: marketing digital, engenharia de software (apenas diagnóstico/plano, sem executar), descrição de vídeos e direitos/compliance. Histórico, motor usado e custo por execução.
+- **Revisar descrição** no Chat de publicação: reescreve a partir da versão atual usando o agente de descrição.
+- **Radar de virais**: filtros mínimos (10.000 views / 1.000 curtidas), ordenação por views, categorias rápidas (Educação, Tecnologia, Games, Música, Esportes, Notícias, Entretenimento, Finanças, Saúde, Ciência), coleta em lote, filtro por plataforma e cadastro manual de links (Instagram/TikTok/Facebook/YouTube).
+- **Cortes de vídeos longos**: upload até 8 GB (2–4 h), 3/4/5/10 cortes de 15–60 s, detecção de cenas, **Whisper local** para cortes por fala e **legendas automáticas queimadas**, prévia e download do corte.
+- **Fila de publicação serializada**: um vídeo por vez, com modos **publicar agora**, **preparar prévia**, **baixar arquivo** e **agendar** (data/hora, calendário e cancelamento).
+- **Download direto**: `/api/reshare48/jobs/{id}/download` e `/api/longcuts/clips/{id}/download` (sessão autenticada).
+- **Conector oficial do Instagram** preparado (Graph API, hashtag search) e **desativado** até existir app Meta aprovado, conta profissional e token na EC2.
+- **Serviços novos no Compose**: `ollama` (modelo local) e `pot-provider` (PO token); `yt-dlp` e `Deno` na imagem.
+
+### Limitações conhecidas
+
+- Download por link do YouTube/Instagram continua bloqueado a partir do IP da EC2; use o fluxo assistido (baixar no navegador e anexar no chat).
+- Instagram/TikTok/Facebook não têm descoberta automática sem API aprovada; o cadastro é manual.
+- Whisper usa o modelo `base` em CPU: preciso para fala limpa, lento em vídeos de várias horas.
+- Capa/thumbnail do YouTube e transcrição em tempo real ainda não estão implementados.
 
 ## Arquitetura do sistema
 
@@ -198,7 +218,7 @@ Em **Chat de publicação**, envie arquivo ou link público compatível e expliq
 
 Links públicos de Instagram, YouTube e TikTok dependem da disponibilidade da plataforma. O importador não contorna login, CAPTCHA, DRM ou bloqueio de robôs. O YouTube pode recusar downloads originados da EC2; nesse caso, envie o arquivo obtido por meio permitido. Arquivos têm limite de 200 MB; novos perfis aceitam vídeo de até 180 segundos e resolução até 1080 × 1920, em qualquer orientação. O upload usa disco para arquivos grandes.
 
-A republicação exige autorização dos direitos do vídeo, áudio e imagem. A marca não substitui esses direitos. Uma conversa ou preparação não publica automaticamente: o fluxo exige a intenção de publicar e um destino disponível. O perfil original tem orçamento já autorizado de US$ 0,50 para texto Alibaba, até 20 chamadas diárias e três novos uploads por dia. Voz, imagem e vídeo pagos continuam desabilitados.
+A republicação exige autorização dos direitos do vídeo, áudio e imagem. A marca não substitui esses direitos. Uma conversa ou preparação não publica automaticamente: o fluxo exige a intenção de publicar e um destino disponível. O perfil original tem orçamento já autorizado de US$ 0,50 para texto Alibaba, até 20 chamadas diárias e limite interno de uploads por dia desativado (0 = ilimitado); a cota externa do YouTube continua valendo (cerca de 6 uploads/dia). Voz, imagem e vídeo pagos continuam desabilitados.
 
 YouTube Shorts é um vídeo elegível por formato e duração; não existe endpoint separado de upload de Shorts. O YouTube faz a classificação. Instagram, TikTok e Facebook não estão conectados para publicação automática neste fluxo.
 
