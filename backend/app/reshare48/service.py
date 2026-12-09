@@ -330,7 +330,26 @@ def mascot_command(job, source, preview=False):
     return cmd, target
 
 
-def build_command(job, source, preview=False):
+def _write_srt(segments, path):
+    def stamp(value):
+        ms = int(round(value * 1000))
+        h, ms = divmod(ms, 3600000)
+        m, ms = divmod(ms, 60000)
+        sec, ms = divmod(ms, 1000)
+        return f"{h:02d}:{m:02d}:{sec:02d},{ms:03d}"
+    lines = []
+    for index, seg in enumerate(segments, start=1):
+        text = (seg.get("text") or "").strip()
+        if not text or seg["end"] - seg["start"] < 0.25:
+            continue
+        lines.append(f"{index}\n{stamp(seg['start'])} --> {stamp(seg['end'])}\n{text}\n")
+    if not lines:
+        return None
+    path.write_text("\n".join(lines), encoding="utf8")
+    return path
+
+
+def build_command(job, source, preview=False, srt=None):
     if (job.config or {}).get("mode") == "watermark_only":
         return watermark_only_command(job, source, preview)
 
@@ -391,6 +410,8 @@ def build_command(job, source, preview=False):
         f"[1:v]scale={wm_width}:-1,format=rgba,colorchannelmixer=aa={float(wm['opacity'])}[wm];"
         f"[base][wm]overlay=x={x}:y={y}"
     )
+    if srt:
+        graph += ",subtitles=" + str(srt).replace(":", "\\:") + ":force_style='Fontsize=30,PrimaryColour=&HFFFFFF&,OutlineColour=&H000000&,BorderStyle=1,Outline=2'"
     if preview:
         graph += ",scale=540:960"
     graph += "[v]"
@@ -436,7 +457,16 @@ def render_job(db, job_id):
             job.progress = 100
             job.state = "rendered"
         else:
-            cmd, target = build_command(job, source, preview=False)
+            srt = None
+            if (job.config or {}).get('captions'):
+                try:
+                    from ..speech.whisper import transcribe
+                    segments = transcribe(source.path)
+                    if segments:
+                        srt = _write_srt(segments, Path(source.path).parent / (job.id + '.srt'))
+                except Exception:
+                    srt = None
+            cmd, target = build_command(job, source, preview=False, srt=srt)
             subprocess.run(cmd, check=True, capture_output=True, text=True, timeout=RENDER_TIMEOUT_SECONDS)
             pcmd, preview = build_command(job, source, preview=True)
             if (job.config or {}).get("mode") == "watermark_only":
