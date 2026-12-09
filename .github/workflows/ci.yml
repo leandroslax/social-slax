@@ -14,7 +14,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install dependencies
-        run: pip install -r backend/requirements.lock
+        run: pip install -r backend/requirements.lock -r backend/requirements-dev.txt
       - name: Run tests
         working-directory: backend
         env:
