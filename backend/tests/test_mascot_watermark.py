@@ -1,9 +1,12 @@
+import shutil
+import pytest
 import json,subprocess
 from pathlib import Path
 from types import SimpleNamespace
 from app.reshare48.service import build_command,DEFAULT_CONFIG
 
 
+@pytest.mark.skipif(shutil.which('ffmpeg') is None, reason='ffmpeg ausente')
 def test_mascot_real_render_keeps_duration_audio_and_layout(tmp_path):
     path=tmp_path/'input.mp4'
     subprocess.run(['ffmpeg','-nostdin','-v','error','-f','lavfi','-i','color=c=navy:s=320x180:r=10:d=1','-f','lavfi','-i','sine=frequency=440:duration=1','-c:v','libx264','-threads','1','-c:a','aac','-shortest',str(path)],check=True,capture_output=True,timeout=30)

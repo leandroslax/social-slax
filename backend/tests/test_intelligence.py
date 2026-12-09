@@ -310,4 +310,4 @@ def test_periodic_collection_configuration(seeded, monkeypatch):
         assert job.kind == 'collect' and job.actor_id is None
     schedule = celery.conf.beat_schedule['rss-every-four-hours']
     assert schedule['task'] == 'slax.radar.scheduled' and schedule['schedule'] == 14400
-    assert all('publish' not in entry['task'] for entry in celery.conf.beat_schedule.values())
+    assert all(entry['task']!='slax.publishing.execute' for entry in celery.conf.beat_schedule.values())

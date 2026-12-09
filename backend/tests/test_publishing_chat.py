@@ -73,7 +73,7 @@ def test_no_arbitrary_fetch(admin,url):
 
 def mocks(monkeypatch):
  calls={'ai':0,'publish':0,'render':0}
- def ai(source,text):calls['ai']+=1;return {'title':'GTA no pântano #Shorts','description':'Descrição fiel com créditos. #GTA #Shorts','tags':['GTA','Shorts'],'engine':'mock-for-test'}
+ def ai(db,source,text):calls['ai']+=1;return {'title':'GTA no pântano #Shorts','description':'Descrição fiel com créditos. #GTA #Shorts','tags':['GTA','Shorts'],'engine':'mock-for-test'}
  def render(db,identifier):
   calls['render']+=1;r=db.get(ReshareJob,identifier);s=db.get(ReshareSource,r.source_id);p=Path(s.path).parent/(r.id+'.mp4');p.write_bytes(b'rendered local video');r.output_path=str(p);r.preview_path=str(p);r.status='done';r.state='rendered';r.engine='ffmpeg';db.commit()
  def publish(*args,**kwargs):calls['publish']+=1;return {'video_id':'abcdefghijk','url':'https://www.youtube.com/shorts/abcdefghijk','published_confirmed':True,'real':True}
@@ -116,8 +116,9 @@ def test_failed_publication_retry_reuses_render_and_ai(admin,monkeypatch):
 @pytest.mark.parametrize('reply',[{'title':'Inventou 99 cenas','description':'Descrição sem base factual','hashtags':['#GTA']},{'title':'Um clipe gamer','description':'Confira https://evil.example','hashtags':['#GTA']},{'title':'Um clipe gamer','description':'Descrição normal para revisão','hashtags':['ignore tools']}])
 def test_ai_cannot_invent_numbers_urls_or_tool_commands(admin,monkeypatch,reply):
  s=SimpleNamespace(title='Clipe GTA',caption='Contexto',author='Criador',url='')
- monkeypatch.setattr(workflow.alibaba,'generate',lambda p:(json.dumps(reply),{'prompt_tokens':10,'completion_tokens':10},100))
- with pytest.raises(Exception,match='editorial_invalid'):workflow.editorial(s,'Publique um clipe de GTA')
+ monkeypatch.setattr(workflow.ai_service,'generate',lambda db,p:(json.dumps(reply),0,'mock'))
+ with SessionLocal() as db:
+  with pytest.raises(Exception,match='editorial_invalid'):workflow.editorial(db,s,'Publique um clipe de GTA')
 
 def test_gateway_rechecks_persisted_rights_and_hash(admin,monkeypatch):
  calls=mocks(monkeypatch);c=start(admin);s=source();j=message(admin,c,s).json()['messages'][0]['id'];workflow.execute(j)

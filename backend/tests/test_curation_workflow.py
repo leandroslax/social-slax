@@ -37,7 +37,7 @@ def test_mock_link_blocked_in_production(monkeypatch):
 
 def test_status_no_automated_discovery(admin):
  r=admin.get('/api/viral47/discovery-status');assert r.status_code==200
- assert {p['platform'] for p in r.json()['platforms']}=={'tiktok','instagram','facebook'}
+ assert {p['platform'] for p in r.json()['platforms']}=={'youtube','tiktok','instagram','facebook'}
  assert all(p['automated_search'] is False for p in r.json()['platforms'])
 
 @pytest.mark.parametrize('missing',['commercial','edit_allowed','platforms'])
