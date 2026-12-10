@@ -28,7 +28,7 @@ export function LongCuts() {
       }
     } catch (e) { setError((e as Error).message) }
   }
-  useEffect(() => { load(); const t = setInterval(load, 8000); return () => clearInterval(t) }, [selected])
+  useEffect(() => { load(); if (!selected) return; const active = videos.find(v => v.id === selected)?.status === 'processing'; if (!active) return; const t = setInterval(load, 8000); return () => clearInterval(t) }, [selected, videos.find(v => v.id === selected)?.status])
 
   const upload = async (form: HTMLFormElement) => {
     const file = fileRef.current?.files?.[0]
@@ -104,7 +104,7 @@ export function LongCuts() {
               <article className="pro-card" key={clip.id}>
                 <h3>Corte {clip.position + 1} · {Math.round(clip.start)}s → {Math.round(clip.end)}s</h3>
                 <p>{clip.status}{clip.error ? ' · ' + clip.error : ''}</p>
-                {clip.has_output && <video controls preload="none" style={{ maxWidth: '100%' }} src={`/api/longcuts/clips/${clip.id}/preview`} />}
+                {clip.has_output && <video controls preload="none" poster={`/api/longcuts/clips/${clip.id}/poster`} style={{ maxWidth: '100%' }} src={`/api/longcuts/clips/${clip.id}/preview`} />}
                 {clip.has_output && <a className="button secondary" href={`/api/longcuts/clips/${clip.id}/download`}>Baixar corte</a>}{clip.has_output && <button type="button" className="button secondary" onClick={async()=>{const r=await api<{url:string}>(`/longcuts/clips/${clip.id}/share`,{});await navigator.clipboard.writeText(location.origin+r.url)}}>Copiar link (24h)</button>}
               </article>
             ))}

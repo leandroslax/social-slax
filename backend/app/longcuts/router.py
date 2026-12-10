@@ -1,4 +1,6 @@
 from fastapi import APIRouter, Depends, File, Form, HTTPException, Request, UploadFile
+from pathlib import Path
+
 from fastapi.responses import FileResponse
 from pydantic import Field
 from sqlalchemy import select
@@ -133,6 +135,17 @@ def source(identifier: str, user: User = Depends(roles("admin", "editor")), db: 
     if not video.path:
         raise HTTPException(404, "Arquivo indisponível.")
     return FileResponse(video.path, media_type="video/mp4")
+
+
+@router.get("/clips/{identifier}/poster")
+def poster(identifier: str, user: User = Depends(roles("admin", "editor")), db: Session = Depends(database)):
+    clip = db.get(LongClip, identifier)
+    if not clip or not clip.preview_path:
+        raise HTTPException(404, "Capa indisponível.")
+    target = Path(clip.preview_path).parent / (clip.id + ".jpg")
+    if not target.exists():
+        raise HTTPException(404, "Capa indisponível.")
+    return FileResponse(target, media_type="image/jpeg")
 
 
 @router.get("/clips/{identifier}/preview")

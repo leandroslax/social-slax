@@ -170,6 +170,16 @@ def _apply_speech(clips, segments):
         clip.end = round(start + seconds, 2)
 
 
+def _poster(video, clip):
+    target = Path(video.path).parent / (clip.id + ".jpg")
+    subprocess.run(
+        ["ffmpeg", "-nostdin", "-v", "error", "-y", "-ss", f"{min(video.duration - 0.1, clip.start + 1):.2f}",
+         "-i", video.path, "-frames:v", "1", "-vf", "scale=540:-2", "-q:v", "3", str(target)],
+        check=True, capture_output=True, text=True,
+    )
+    return target
+
+
 def _render(video, clip, preview=False, srt=None):
     folder = Path(video.path).parent
     suffix = ".preview.mp4" if preview else ".mp4"
@@ -228,6 +238,7 @@ def render_all(db, video_id):
             srt = _srt(segments or [], clip, Path(video.path).parent / (clip.id + ".srt")) if getattr(video, "captions", False) else None
             clip.path = str(_render(video, clip, preview=False, srt=srt))
             clip.preview_path = str(_render(video, clip, preview=True, srt=srt))
+            _poster(video, clip)
             clip.status = "done"
             video.progress = int(100 * sum(1 for item in clips if item.status == "done") / max(1, total))
         except Exception as exc:
