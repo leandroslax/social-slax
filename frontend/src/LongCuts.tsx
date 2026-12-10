@@ -77,6 +77,7 @@ export function LongCuts() {
           {videos.map(v => <option key={v.id} value={v.id}>{v.title} · {Math.round(v.duration / 60)} min</option>)}
         </select></label>
         {current && <p className="hint">{current.duration.toFixed(0)} s · {current.width}×{current.height} · {current.status} · enviado em {date(current.created_at)}</p>}
+        {current && <video controls preload="metadata" style={{ maxWidth: '100%', maxHeight: 320, marginTop: 10, borderRadius: 8 }} src={`/api/longcuts/videos/${current.id}/source`} />}
         {current && (current.status === 'processing' || current.status === 'failed') && <><div style={{ height: 10, background: 'rgba(0,0,0,.08)', borderRadius: 5, overflow: 'hidden', margin: '10px 0' }}><div style={{ height: '100%', width: `${current.progress || 0}%`, background: '#4c7a34', transition: 'width .4s' }} /></div><p className="hint">{stageLabel[current.stage || ''] || current.stage || ''} · {current.progress || 0}%</p></>}
       </section>
 

@@ -127,6 +127,14 @@ def detail(identifier: str, user: User = Depends(roles("admin", "editor")), db: 
     return _serialize(video, clips)
 
 
+@router.get("/videos/{identifier}/source")
+def source(identifier: str, user: User = Depends(roles("admin", "editor")), db: Session = Depends(database)):
+    video = _video(db, identifier)
+    if not video.path:
+        raise HTTPException(404, "Arquivo indisponível.")
+    return FileResponse(video.path, media_type="video/mp4")
+
+
 @router.get("/clips/{identifier}/preview")
 def preview(identifier: str, user: User = Depends(roles("admin", "editor")), db: Session = Depends(database)):
     clip = db.get(LongClip, identifier)
