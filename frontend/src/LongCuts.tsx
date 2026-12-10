@@ -3,7 +3,7 @@ import { LoaderCircle, Scissors, Upload } from 'lucide-react'
 import { api, date, workspaceHeaders } from './api'
 
 type Clip = { id: string; position: number; start: number; end: number; status: string; error: string; has_output: boolean }
-type Video = { id: string; title: string; duration: number; width: number; height: number; status: string; error: string; created_at: string; clips?: Clip[] }
+type Video = { id: string; title: string; duration: number; width: number; height: number; status: string; stage?: string; progress?: number; error: string; created_at: string; clips?: Clip[] }
 
 export function LongCuts() {
   const [videos, setVideos] = useState<Video[]>([])
@@ -56,6 +56,7 @@ export function LongCuts() {
     } catch (e) { setError((e as Error).message) } finally { setBusy('') }
   }
 
+  const stageLabel: Record<string,string> = { queued: 'Na fila', transcribing: 'Transcrevendo áudio (Whisper)', rendering: 'Renderizando cortes', done: 'Concluído', failed: 'Falhou' }
   const current = videos.find(v => v.id === selected)
   return (
     <>
@@ -76,6 +77,7 @@ export function LongCuts() {
           {videos.map(v => <option key={v.id} value={v.id}>{v.title} · {Math.round(v.duration / 60)} min</option>)}
         </select></label>
         {current && <p className="hint">{current.duration.toFixed(0)} s · {current.width}×{current.height} · {current.status} · enviado em {date(current.created_at)}</p>}
+        {current && (current.status === 'processing' || current.status === 'failed') && <><div style={{ height: 10, background: 'rgba(0,0,0,.08)', borderRadius: 5, overflow: 'hidden', margin: '10px 0' }}><div style={{ height: '100%', width: `${current.progress || 0}%`, background: '#4c7a34', transition: 'width .4s' }} /></div><p className="hint">{stageLabel[current.stage || ''] || current.stage || ''} · {current.progress || 0}%</p></>}
       </section>
 
       {current && (

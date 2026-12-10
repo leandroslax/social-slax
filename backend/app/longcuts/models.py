@@ -18,6 +18,8 @@ class LongVideo(Base):
     height: Mapped[int] = mapped_column(Integer, default=0)
     size: Mapped[int] = mapped_column(Integer, default=0)
     status: Mapped[str] = mapped_column(String(20), default="uploaded", index=True)
+    stage: Mapped[str] = mapped_column(String(30), default="")
+    progress: Mapped[int] = mapped_column(Integer, default=0)
     scene_aware: Mapped[bool] = mapped_column(Boolean, default=False)
     speech_aware: Mapped[bool] = mapped_column(Boolean, default=False)
     captions: Mapped[bool] = mapped_column(Boolean, default=False)

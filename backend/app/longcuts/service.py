@@ -94,6 +94,8 @@ def plan(db, user, video, count, seconds, scene_aware=False, speech_aware=False,
                         end=round(min(video.duration, start + seconds), 2), status="queued")
         db.add(clip)
         clips.append(clip)
+    video.stage = "queued"
+    video.progress = 0
     video.scene_aware = bool(scene_aware)
     video.speech_aware = bool(speech_aware)
     video.captions = bool(captions)
@@ -178,12 +180,15 @@ def _render(video, clip, preview=False, srt=None):
     cmd = [
         "ffmpeg", "-nostdin", "-v", "error", "-y",
         "-ss", f"{clip.start:.2f}", "-t", f"{clip.end - clip.start:.2f}", "-i", video.path,
-        "-filter_complex", graph, "-map", "[v]", "-map", "0:a?",
-        "-c:v", "libx264", "-preset", "veryfast", "-crf", "27" if preview else "20", "-threads", "2",
+        "-filter_complex_threads", "1", "-filter_complex", graph, "-map", "[v]", "-map", "0:a?",
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", "27" if preview else "20", "-threads", "1",
         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart",
         str(target),
     ]
-    subprocess.run(cmd, check=True, capture_output=True, text=True)
+    try:
+        subprocess.run(cmd, check=True, capture_output=True, text=True)
+    except subprocess.CalledProcessError as exc:
+        raise RuntimeError((exc.stderr or "ffmpeg falhou")[-600:]) from exc
     return target
 
 
@@ -192,12 +197,18 @@ def render_all(db, video_id):
     if not video:
         return
     clips = list(db.scalars(select(LongClip).where(LongClip.video_id == video.id).order_by(LongClip.position)))
+    total = len(clips)
+    video.stage = "transcribing" if (getattr(video, "speech_aware", False) or getattr(video, "captions", False)) else "rendering"
+    video.progress = 0
+    db.commit()
     segments = None
     if getattr(video, "speech_aware", False) or getattr(video, "captions", False):
         from .whisper import transcribe
         segments = transcribe(video.path)
         if len(segments) > 1:
             db.commit()
+    video.stage = "rendering"
+    db.commit()
     if getattr(video, "speech_aware", False) and segments:
         _apply_speech(clips, segments)
     elif getattr(video, "scene_aware", False):
@@ -211,11 +222,14 @@ def render_all(db, video_id):
             clip.path = str(_render(video, clip, preview=False, srt=srt))
             clip.preview_path = str(_render(video, clip, preview=True, srt=srt))
             clip.status = "done"
+            video.progress = int(100 * sum(1 for item in clips if item.status == "done") / max(1, total))
         except Exception as exc:
             clip.status = "failed"
             clip.error = str(exc)[:500]
             failed = True
         db.commit()
+    video.progress = int(100 * sum(1 for item in clips if item.status == "done") / max(1, total))
+    video.stage = "done" if not failed else "failed"
     video.status = "done" if not failed else "failed"
     video.error = "" if not failed else "Alguns cortes falharam."
     db.commit()
