@@ -28,7 +28,7 @@ const nav: { id: Page; name: string; icon: LucideIcon; later?: string }[] = [
   {id:'longcuts',name:'Cortes de vídeos longos',icon:Scissors},
   {id:'publishqueue',name:'Fila de publicação',icon:Activity}, {id:'editorchat',name:'Editor de conteúdo',icon:Sparkles}, { id: 'overview', name: 'Visão geral', icon: LayoutDashboard }, { id: 'briefs', name: 'Pautas e aprovação', icon: FileText },
   { id: 'radar', name: 'Radar de tendências', icon: Radio }, { id: 'studio', name: 'Estúdio de vídeos', icon: Video },
-  { id: 'calendar', name: 'Calendário', icon: CalendarDays, later: '04' }, { id: 'analytics', name: 'Analytics', icon: TrendingUp, later: '05' },
+  { id: 'calendar', name: 'Calendário', icon: CalendarDays, later: '04' }, { id: 'analytics', name: 'Analytics', icon: TrendingUp },
   { id: 'generated', name: 'Vídeos gerados por IA', icon: Video }, { id: 'viral', name: 'Radar de vídeos virais', icon: TrendingUp }, { id: 'queue', name: 'Fila de produção', icon: Activity }, { id: 'third', name: 'Vídeos de terceiros', icon: Link2 }, { id: 'upload', name: 'Upload de vídeos', icon: Plus }, { id: 'review', name: 'Revisão e aprovação', icon: ShieldCheck }, { id: 'social', name: 'Redes sociais', icon: Users }, { id: 'publications', name: 'Publicações e agendamentos', icon: CalendarDays }, { id: 'costs', name: 'Custos de IA', icon: CreditCard },
 ]
 const blank = { title: '', summary: '', category: 'Tecnologia', sources: [] as string[], risk: 'low' }
@@ -86,7 +86,7 @@ function App() {
     {page === 'audit' && user.role === 'admin' && <AuditLog reload={reload}/>}
     {page === 'radar' && <Radar user={user} onConverted={() => { refresh(); setNotice('Rascunho criado. Abra Pautas e aprovação para editar e encaminhar à revisão.') }}/>}
     {page === 'studio' && <Studio user={user}/>}
-    {['calendar', 'analytics'].includes(page) && <ComingSoon page={page}/>}
+    {page === 'calendar' && <ComingSoon page={page}/>}
     {(['generated','viral','queue','third','upload','review','social','publications','costs'] as const).map(section => page === section && <PlatformHub key={section} section={section} user={user}/>)}
     </main><footer className="page-footer"><span>{prefs?.brand_name || 'SLAX Social'} <span> / </span> Central editorial</span><span>Construído para boas histórias.</span></footer></div>
     {notice && <div className="toast" role="status"><CheckCircle2 size={18}/>{notice}<button aria-label="Fechar aviso" onClick={() => setNotice('')}><X size={16}/></button></div>}
