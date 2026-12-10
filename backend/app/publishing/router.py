@@ -92,7 +92,14 @@ def message(identifier:UUID,data:Message,user:User=Depends(roles('admin')),db:Se
     preview_only=bool(re.search(r'(?:não|nao)\s+publi|(?:s[oó]|apenas)\s+(?:prepar|pr[eé]via)',data.text,re.I))
     if data.publish and not preview_only and not root_scope():raise HTTPException(409,'Conecte o YouTube deste perfil antes de publicar.')
     source=None;url=data.url.strip()
-    if data.source_id:
+    if data.clip_id:
+        from ..longcuts.models import LongClip, LongVideo
+        clip=db.get(LongClip,data.clip_id)
+        if not clip or clip.status!='done':raise HTTPException(404,'Corte não encontrado ou ainda não está pronto.')
+        video=db.get(LongVideo,clip.video_id)
+        source=ReshareSource(title=((video.title if video else 'Corte')+' · corte '+str(clip.position+1))[:200],origin='longcut',path=clip.path,author='R4DAR',rights_class='third_party_unauthorized',rights_status='pending',mode='real',duration=max(0.0,clip.end-clip.start),width=1080,height=1920,bytes=__import__('os').path.getsize(clip.path) if __import__('os').path.exists(clip.path) else 0,created_by=user.id)
+        db.add(source);db.commit()
+    if data.source_id and not data.clip_id:
         source=db.get(ReshareSource,str(data.source_id))
         if not source or source.created_by!=user.id:raise HTTPException(404,'Arquivo não encontrado para este usuário.')
     if not url and not source:
@@ -108,13 +115,6 @@ def message(identifier:UUID,data:Message,user:User=Depends(roles('admin')),db:Se
         for prior in previous:
             source=db.get(ReshareSource,prior.result.get('source_id',''))
             if source:break
-    if data.clip_id and not source:
-        from ..longcuts.models import LongClip, LongVideo
-        clip=db.get(LongClip,data.clip_id)
-        if not clip or clip.status!='done':raise HTTPException(404,'Corte não encontrado ou ainda não está pronto.')
-        video=db.get(LongVideo,clip.video_id)
-        source=ReshareSource(title=((video.title if video else 'Corte')+' · corte '+str(clip.position+1))[:200],origin='longcut',path=clip.path,author='R4DAR',rights_class='third_party_unauthorized',rights_status='pending',mode='real',duration=max(0.0,clip.end-clip.start),width=1080,height=1920,bytes=__import__('os').path.getsize(clip.path) if __import__('os').path.exists(clip.path) else 0,created_by=user.id)
-        db.add(source);db.commit()
     if bool(source)==bool(url):raise HTTPException(422,'Envie um arquivo ou um único link de vídeo.')
     existing_rights=bool(source and service.rights_ok(source,db,'shorts')[0])
     if data.publish and not preview_only and not (data.rights_confirmed or existing_rights):raise HTTPException(422,'Confirme que tem direitos para editar e publicar este vídeo, ou escolha preparar prévia.')
