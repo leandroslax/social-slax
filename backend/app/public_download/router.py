@@ -1,17 +1,19 @@
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, HTTPException, Request
 from fastapi.responses import FileResponse
 from sqlalchemy import select
 
 from ..db import SessionLocal
 from ..longcuts.models import LongClip
 from ..reshare48.models import ReshareJob
+from ..security import limited
 from ..signing import verify
 
 router = APIRouter(prefix="/api/public-download", tags=["public-download"])
 
 
 @router.get("/{token}")
-def download(token: str):
+def download(token: str, request: Request):
+    limited('public-download:' + (request.client.host if request.client else 'unknown'), 60, 60)
     payload = verify(token)
     if not payload:
         raise HTTPException(403, "Link inválido ou expirado.")

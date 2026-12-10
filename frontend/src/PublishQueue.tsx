@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { LoaderCircle, RefreshCw, X } from 'lucide-react'
 import { date } from './api'
 
-type Item = { id: string; state: string; stage: string; publish: boolean; error: string; url: string; published_confirmed: boolean; created_at: string; scheduled_at?: string }
+type Item = { id: string; position?: number; state: string; stage: string; publish: boolean; error: string; url: string; published_confirmed: boolean; created_at: string; scheduled_at?: string }
 
 const stageLabel: Record<string, string> = {
   queued: 'Na fila', scheduled: 'Agendado', downloading: 'Baixando', downloaded: 'Baixado',
@@ -23,6 +23,15 @@ export function PublishQueue() {
     setError('')
     try {
       const res = await fetch(`/api/publish-chat/scheduled/${id}/cancel`, { method: 'POST', credentials: 'same-origin', headers: { 'X-Slax-Request': '1', 'Content-Type': 'application/json' }, body: '{}' })
+      if (!res.ok) throw new Error((await res.json().catch(() => ({}))).detail || 'Falha ao cancelar.')
+      await load()
+    } catch (e) { setError((e as Error).message) }
+  }
+
+  const cancelQueue = async (id: string) => {
+    setError('')
+    try {
+      const res = await fetch(`/api/publish-chat/queue/${id}/cancel`, { method: 'POST', credentials: 'same-origin', headers: { 'X-Slax-Request': '1', 'Content-Type': 'application/json' }, body: '{}' })
       if (!res.ok) throw new Error((await res.json().catch(() => ({}))).detail || 'Falha ao cancelar.')
       await load()
     } catch (e) { setError((e as Error).message) }
@@ -76,9 +85,10 @@ export function PublishQueue() {
         <h2>Em andamento ({active.length})</h2>
         {!active.length && <p className="hint">Nenhum vídeo na fila agora.</p>}
         {active.map(i => <article className="pro-card" key={i.id}>
-          <h3>{i.stage === 'publishing' ? <><LoaderCircle className="spin" size={15}/> Publicando</> : stageLabel[i.stage] || i.stage}</h3>
+          <h3>#{i.position} · {i.stage === 'publishing' ? <><LoaderCircle className="spin" size={15}/> Publicando</> : stageLabel[i.stage] || i.stage}</h3>
           <p>{i.publish ? 'Publicação autorizada' : 'Prévia — aguardando aprovação'} · criado em {date(i.created_at)}</p>
           {i.error && <p className="error">{i.error}</p>}
+          {i.state !== 'scheduled' && i.stage !== 'publishing' && <button className="button secondary" onClick={() => cancelQueue(i.id)}>Cancelar</button>}
         </article>)}
       </section>
       <section className="panel">

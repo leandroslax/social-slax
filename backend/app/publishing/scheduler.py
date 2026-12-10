@@ -1,5 +1,5 @@
 """Publish scheduled chat jobs when their time arrives."""
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 from sqlalchemy import select
 
@@ -21,6 +21,14 @@ def run_scheduled():
                 continue
             if when.tzinfo is None:
                 when = when.replace(tzinfo=timezone.utc)
+            recurrence = (job.payload or {}).get("recurrence", "none")
+            if recurrence in ("daily", "weekly"):
+                step = timedelta(days=1 if recurrence == "daily" else 7)
+                next_job = Job(kind="publish_chat", key=job.key + ":" + str(int(when.timestamp())),
+                               state="scheduled", payload={**job.payload, "publish": False, "mode": "schedule",
+                               "scheduled_at": (when + step).isoformat()})
+                db.add(next_job)
+                db.commit()
             if when <= now:
                 job.payload = {**job.payload, "mode": "publish", "publish": True}
                 job.state = "queued"
