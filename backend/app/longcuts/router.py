@@ -137,6 +137,18 @@ def source(identifier: str, user: User = Depends(roles("admin", "editor")), db: 
     return FileResponse(video.path, media_type="video/mp4")
 
 
+@router.get("/clips")
+def list_clips(user: User = Depends(roles("admin", "editor")), db: Session = Depends(database)):
+    rows = db.execute(
+        select(LongClip, LongVideo.title).join(LongVideo, LongVideo.id == LongClip.video_id)
+        .where(LongClip.status == "done").order_by(LongClip.id.desc()).limit(50)
+    ).all()
+    return {"items": [
+        {"id": clip.id, "label": f"{title[:40]} · Corte {clip.position + 1} · {int(clip.end - clip.start)}s",
+         "duration": round(clip.end - clip.start, 1)} for clip, title in rows
+    ]}
+
+
 @router.get("/clips/{identifier}/poster")
 def poster(identifier: str, user: User = Depends(roles("admin", "editor")), db: Session = Depends(database)):
     clip = db.get(LongClip, identifier)

@@ -29,6 +29,7 @@ class Message(BaseModel):
     mode:Literal['prepare','publish','download','schedule']='publish'
     scheduled_at:str=''
     cover_id:str=''
+    clip_id:str=''
     recurrence:Literal['none','daily','weekly']='none'
     rights_confirmed:bool=False
     watermark:bool=True
@@ -107,10 +108,17 @@ def message(identifier:UUID,data:Message,user:User=Depends(roles('admin')),db:Se
         for prior in previous:
             source=db.get(ReshareSource,prior.result.get('source_id',''))
             if source:break
+    if data.clip_id and not source:
+        from ..longcuts.models import LongClip, LongVideo
+        clip=db.get(LongClip,data.clip_id)
+        if not clip or clip.status!='done':raise HTTPException(404,'Corte não encontrado ou ainda não está pronto.')
+        video=db.get(LongVideo,clip.video_id)
+        source=ReshareSource(title=((video.title if video else 'Corte')+' · corte '+str(clip.position+1))[:200],origin='longcut',path=clip.path,author='R4DAR',rights_class='third_party_unauthorized',rights_status='pending',mode='real',duration=max(0.0,clip.end-clip.start),width=1080,height=1920,bytes=__import__('os').path.getsize(clip.path) if __import__('os').path.exists(clip.path) else 0,created_by=user.id)
+        db.add(source);db.commit()
     if bool(source)==bool(url):raise HTTPException(422,'Envie um arquivo ou um único link de vídeo.')
     existing_rights=bool(source and service.rights_ok(source,db,'shorts')[0])
     if data.publish and not preview_only and not (data.rights_confirmed or existing_rights):raise HTTPException(422,'Confirme que tem direitos para editar e publicar este vídeo, ou escolha preparar prévia.')
-    payload={'conversation_id':chat.id,'text':data.text,'source_id':source.id if source else None,'url':url,'publish':data.publish and not preview_only,'rights_confirmed':data.rights_confirmed or existing_rights,'rights_declared':data.rights_confirmed,'request_fingerprint':request_fingerprint,'targets':['youtube'],'mode':data.mode,'scheduled_at':data.scheduled_at,'cover_id':data.cover_id,'recurrence':data.recurrence}
+    payload={'conversation_id':chat.id,'text':data.text,'source_id':source.id if source else None,'url':url,'publish':data.publish and not preview_only,'rights_confirmed':data.rights_confirmed or existing_rights,'rights_declared':data.rights_confirmed,'request_fingerprint':request_fingerprint,'targets':['youtube'],'mode':data.mode,'scheduled_at':data.scheduled_at,'cover_id':data.cover_id,'recurrence':data.recurrence,'clip_id':data.clip_id}
     if chat.title=='Chat de publicação':chat.title='Publicação · '+re.sub(r'https://\S+','vídeo',data.text)[:65]
     key=user.id+':'+str(data.key)
     job=enqueue(db,user,KIND,key,payload)
