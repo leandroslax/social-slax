@@ -40,6 +40,7 @@ from .ai.router import router as ai_router
 from .instagram_graph.router import router as instagram_graph_router
 from .longcuts.router import router as longcuts_router
 from .public_download.router import router as public_download_router
+from .ops.router import router as ops_router
 from .agents.router import router as agents_router
 from .viral47.errors import ViralError
 from .reshare48.router import router as reshare48_router
@@ -56,7 +57,7 @@ async def lifespan(app):
     yield
 
 
-app = FastAPI(title='SLAX Social', version='0.5.14', docs_url=None, redoc_url=None,
+app = FastAPI(title='SLAX Social', version='0.5.15', docs_url=None, redoc_url=None,
               openapi_url=None, lifespan=lifespan)
 app.include_router(radar_router)
 app.include_router(studio_router)
@@ -77,6 +78,7 @@ app.include_router(ai_router)
 app.include_router(instagram_graph_router)
 app.include_router(longcuts_router)
 app.include_router(public_download_router)
+app.include_router(ops_router)
 app.include_router(agents_router)
 app.include_router(reshare48_router)
 
