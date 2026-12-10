@@ -178,7 +178,7 @@ def _render(video, clip, preview=False, srt=None):
     cmd = [
         "ffmpeg", "-nostdin", "-v", "error", "-y",
         "-ss", f"{clip.start:.2f}", "-t", f"{clip.end - clip.start:.2f}", "-i", video.path,
-        "-loop", "1", "-filter_complex", graph, "-map", "[v]", "-map", "0:a?",
+        "-filter_complex", graph, "-map", "[v]", "-map", "0:a?",
         "-c:v", "libx264", "-preset", "veryfast", "-crf", "27" if preview else "20", "-threads", "2",
         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart",
         str(target),
