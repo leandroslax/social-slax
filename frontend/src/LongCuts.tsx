@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { LoaderCircle, Scissors, Upload } from 'lucide-react'
-import { api, date } from './api'
+import { api, date, workspaceHeaders } from './api'
 
 type Clip = { id: string; position: number; start: number; end: number; status: string; error: string; has_output: boolean }
 type Video = { id: string; title: string; duration: number; width: number; height: number; status: string; error: string; created_at: string; clips?: Clip[] }
@@ -29,7 +29,7 @@ export function LongCuts() {
     data.set('title', String(new FormData(form).get('title') || file.name))
     setBusy('upload'); setError(''); setNotice('')
     try {
-      const res = await fetch('/api/longcuts/videos', { method: 'POST', credentials: 'same-origin', headers: { 'X-Slax-Request': '1' }, body: data })
+      const res = await fetch('/api/longcuts/videos', { method: 'POST', credentials: 'same-origin', headers: { ...workspaceHeaders(), 'X-Slax-Request': '1' }, body: data })
       if (!res.ok) throw new Error((await res.json().catch(() => ({}))).detail || 'Falha no upload.')
       const row = await res.json() as Video
       setSelected(row.id)
