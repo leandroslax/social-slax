@@ -109,3 +109,13 @@ def download_clip(identifier: str, user: User = Depends(roles("admin", "editor")
     if not clip or not clip.path:
         raise HTTPException(404, "Arquivo indisponível.")
     return FileResponse(clip.path, media_type="video/mp4", filename=f"r4dar-corte-{clip.position + 1}.mp4")
+
+
+@router.post("/clips/{identifier}/share")
+def share_clip(identifier: str, user: User = Depends(roles("admin", "editor")), db: Session = Depends(database)):
+    from ..signing import make
+    clip = db.get(LongClip, identifier)
+    if not clip or not clip.path:
+        raise HTTPException(404, "Arquivo indisponível.")
+    token, exp = make("longcut", clip.id)
+    return {"url": "/api/public-download/" + token, "expires_at": exp}

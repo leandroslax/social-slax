@@ -253,3 +253,13 @@ def preview(identifier: str, user: User = Depends(roles("admin", "editor")), db:
     if not row.preview_path:
         raise HTTPException(404, "Prévia ainda não gerada.")
     return FileResponse(service.media_file(row.preview_path), media_type="video/mp4", filename=f"preview-{row.id}.mp4")
+
+
+@router.post("/jobs/{identifier}/share")
+def share(identifier: str, user: User = Depends(roles("admin", "editor")), db: Session = Depends(database)):
+    from ..signing import make
+    row = _job(db, identifier)
+    if not row.output_path:
+        raise HTTPException(404, "Arquivo ainda não gerado.")
+    token, exp = make("reshare", row.id)
+    return {"url": "/api/public-download/" + token, "expires_at": exp}

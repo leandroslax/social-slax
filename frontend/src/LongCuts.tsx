@@ -92,7 +92,7 @@ export function LongCuts() {
                 <h3>Corte {clip.position + 1} · {Math.round(clip.start)}s → {Math.round(clip.end)}s</h3>
                 <p>{clip.status}{clip.error ? ' · ' + clip.error : ''}</p>
                 {clip.has_output && <video controls preload="none" style={{ maxWidth: '100%' }} src={`/api/longcuts/clips/${clip.id}/preview`} />}
-                {clip.has_output && <a className="button secondary" href={`/api/longcuts/clips/${clip.id}/download`}>Baixar corte</a>}
+                {clip.has_output && <a className="button secondary" href={`/api/longcuts/clips/${clip.id}/download`}>Baixar corte</a>}{clip.has_output && <button type="button" className="button secondary" onClick={async()=>{const r=await api<{url:string}>(`/longcuts/clips/${clip.id}/share`,{});await navigator.clipboard.writeText(location.origin+r.url)}}>Copiar link (24h)</button>}
               </article>
             ))}
           </div>
