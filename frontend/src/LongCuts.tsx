@@ -18,8 +18,17 @@ export function LongCuts() {
   const [notice, setNotice] = useState('')
   const fileRef = useRef<HTMLInputElement>(null)
 
-  const load = () => api<{ videos: Video[] }>('/longcuts/videos').then(r => setVideos(r.videos)).catch(e => setError((e as Error).message))
-  useEffect(() => { load(); const t = setInterval(load, 8000); return () => clearInterval(t) }, [])
+  const load = async () => {
+    try {
+      const r = await api<{ videos: Video[] }>('/longcuts/videos')
+      setVideos(r.videos)
+      if (selected) {
+        const detail = await api<Video>(`/longcuts/videos/${selected}`)
+        setVideos(current => current.map(v => v.id === selected ? { ...v, ...detail } : v))
+      }
+    } catch (e) { setError((e as Error).message) }
+  }
+  useEffect(() => { load(); const t = setInterval(load, 8000); return () => clearInterval(t) }, [selected])
 
   const upload = async (form: HTMLFormElement) => {
     const file = fileRef.current?.files?.[0]
@@ -83,6 +92,7 @@ export function LongCuts() {
           <label className="checkbox-label"><input type="checkbox" checked={sceneAware} onChange={e => setSceneAware(e.target.checked)}/>Escolher melhores momentos (detecção de cenas)</label>
 <label className="checkbox-label"><input type="checkbox" checked={speechAware} onChange={e => setSpeechAware(e.target.checked)}/>Escolher cortes por fala (Whisper)</label>
 <label className="checkbox-label"><input type="checkbox" checked={captions} onChange={e => setCaptions(e.target.checked)}/>Gerar legendas automáticas</label>
+          <p className="hint">{current.status === 'processing' ? 'Processando: transcrição/renderização em andamento. Os cortes aparecem aqui conforme ficam prontos.' : ''}</p>
           <button className="button" disabled={!!busy || current.status === 'processing'} onClick={plan}>
             {busy === 'plan' ? <LoaderCircle className="spin" size={15}/> : <Scissors size={15}/>} Gerar cortes
           </button>
