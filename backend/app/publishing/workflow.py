@@ -123,6 +123,10 @@ def execute(identifier):
                         celery.send_task('slax.publishing.execute',args=[job.id],queue='slax-video',countdown=30)
                         return {'queued':True}
                     raise BoundaryError(str(exc)) from None
+                cover=job.payload.get('cover_id','')
+                if cover and receipt.get('video_id'):
+                    try:gateway('POST','/thumbnail',{'job_id':job.id,'image_path':'/data/media/covers/'+cover},timeout=60)
+                    except Exception:pass
                 save('published' if receipt.get('published_confirmed') else 'uploaded',receipt=receipt)
                 service._audit(db,actor,'publishing_chat.youtube_result',job.id,receipt)
                 job.lease=None

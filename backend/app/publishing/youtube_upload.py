@@ -8,6 +8,7 @@ from cryptography.fernet import Fernet
 EXPECTED='UCimnPyxiCCxl3i0HTYRtVWw'
 BASE='https://www.googleapis.com/youtube/v3/'
 UPLOAD='https://www.googleapis.com/upload/youtube/v3/videos'
+THUMB='https://www.googleapis.com/upload/youtube/v3/thumbnails/set'
 TOKEN='https://oauth2.googleapis.com/token'
 
 SCOPES={'https://www.googleapis.com/auth/youtube.upload','https://www.googleapis.com/auth/youtube.readonly'}
@@ -50,13 +51,19 @@ class Publisher:
         self.auth['tokens']={**tokens,**new};self.auth['expires_at']=int(time.time())+int(new.get('expires_in',3600))
         atomic(self.root/'youtube-token.fernet',self.cipher.encrypt(json.dumps(self.auth).encode()))
     def request(self,method,url,**kwargs):
-        if url not in (TOKEN,UPLOAD) and not url.startswith(BASE):session_url(url)
+        if url not in (TOKEN,UPLOAD,THUMB) and not url.startswith(BASE):session_url(url)
         if self.auth.get('expires_at',0)<time.time()+120:self.refresh()
         headers=kwargs.pop('headers',{});headers['Authorization']='Bearer '+self.auth['tokens']['access_token']
         r=self.http.request(method,url,headers=headers,**kwargs)
         if r.status_code==401:
             self.refresh();headers['Authorization']='Bearer '+self.auth['tokens']['access_token'];r=self.http.request(method,url,headers=headers,**kwargs)
         return r
+    def set_thumbnail(self,video_id,image_path):
+        data=Path(image_path).read_bytes()
+        ctype='image/png' if str(image_path).lower().endswith('.png') else 'image/jpeg'
+        r=self.request('POST',THUMB,params={'videoId':video_id,'uploadType':'media'},content=data,headers={'Content-Type':ctype})
+        if r.status_code not in (200,201):raise PublishError('thumbnail_failed_'+str(r.status_code))
+        return {'ok':True,'video_id':video_id}
     def read(self,resource,params):
         if resource not in ('channels','playlistItems','videos','videoCategories'):raise PublishError('resource_not_allowed')
         r=self.request('GET',BASE+resource,params=params)

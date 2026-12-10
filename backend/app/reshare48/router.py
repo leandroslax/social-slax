@@ -263,3 +263,20 @@ def share(identifier: str, user: User = Depends(roles("admin", "editor")), db: S
         raise HTTPException(404, "Arquivo ainda não gerado.")
     token, exp = make("reshare", row.id)
     return {"url": "/api/public-download/" + token, "expires_at": exp}
+
+
+@router.post("/covers", status_code=201)
+def upload_cover(file: UploadFile = File(...), user: User = Depends(roles("admin", "editor"))):
+    import secrets
+    from pathlib import Path
+    from ..config import settings
+    suffix = ".png" if (file.filename or "").lower().endswith(".png") else ".jpg"
+    folder = Path("/data/media/covers")
+    folder.mkdir(parents=True, exist_ok=True)
+    identifier = secrets.token_hex(16)
+    target = folder / (identifier + suffix)
+    data = file.file.read(3 * 1024 * 1024 + 1)
+    if len(data) > 3 * 1024 * 1024:
+        raise HTTPException(413, "Capa maior que 3 MB.")
+    target.write_bytes(data)
+    return {"cover_id": identifier + suffix}
