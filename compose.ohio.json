@@ -200,7 +200,13 @@
             "create_host_path": false
           }
         },
-        "./secrets/ytdlp:/run/secrets/ytdlp:ro"
+        "./secrets/ytdlp:/run/secrets/ytdlp:ro",
+        {
+          "type": "bind",
+          "source": "/opt/slax-social/secrets/longcuts_import_token",
+          "target": "/run/secrets/longcuts_import_token",
+          "read_only": true
+        }
       ]
     },
     "db": {

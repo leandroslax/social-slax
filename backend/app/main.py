@@ -151,7 +151,7 @@ async def guard(request: Request, call_next):
         is_upload = (
             request.url.path == '/api/platform/assets/upload' and request.method == 'POST' and content_type == 'application/octet-stream'
         ) or (
-            (request.url.path in ('/api/reshare48/sources','/api/longcuts/videos') or __import__('re').fullmatch(r'/api/pro/brands/[0-9a-fA-F-]{36}/logo',request.url.path)) and request.method == 'POST' and content_type.startswith('multipart/form-data')
+            (request.url.path in ('/api/reshare48/sources','/api/longcuts/videos','/api/longcuts/import') or __import__('re').fullmatch(r'/api/pro/brands/[0-9a-fA-F-]{36}/logo',request.url.path)) and request.method == 'POST' and content_type.startswith('multipart/form-data')
         )
         if not is_upload and not request.headers.get('content-type', '').startswith('application/json'):
             return JSONResponse({'detail': 'Utilize JSON.'}, status_code=415)

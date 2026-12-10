@@ -1,4 +1,4 @@
-from fastapi import APIRouter, Depends, File, Form, HTTPException, UploadFile
+from fastapi import APIRouter, Depends, File, Form, HTTPException, Request, UploadFile
 from fastapi.responses import FileResponse
 from pydantic import Field
 from sqlalchemy import select
@@ -45,6 +45,38 @@ def _serialize(video, clips=None):
             for c in clips
         ]
     return data
+
+
+@router.post("/import", status_code=201)
+def import_video(
+    file: UploadFile = File(...),
+    title: str = Form(""),
+    source_url: str = Form(""),
+    request: Request = None,
+    db: Session = Depends(database),
+):
+    import hmac
+    from pathlib import Path
+    token = request.headers.get("x-import-token", "")
+    try:
+        expected = Path("/run/secrets/longcuts_import_token").read_text().strip()
+    except OSError:
+        expected = ""
+    if not expected or not hmac.compare_digest(token, expected):
+        raise HTTPException(403, "Token de importação inválido.")
+    try:
+        video = service.import_file(db, user_from_token(db), file, title, source_url)
+    except ValueError as exc:
+        raise HTTPException(413 if str(exc) == "file_too_large" else 422, str(exc)) from None
+    return _serialize(video)
+
+
+def user_from_token(db):
+    from ..models import User
+    row = db.scalar(select(User).where(User.role == "admin", User.active.is_(True)).limit(1))
+    if not row:
+        raise HTTPException(403, "Nenhum administrador ativo para importar.")
+    return row
 
 
 @router.get("/videos")

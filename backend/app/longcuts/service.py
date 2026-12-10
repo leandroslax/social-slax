@@ -74,6 +74,13 @@ def upload(db, user, file, title):
     return video
 
 
+def import_file(db, user, file, title, source_url=""):
+    video = upload(db, user, file, title)
+    video.source_url = source_url[:500]
+    db.commit()
+    return video
+
+
 def plan(db, user, video, count, seconds, scene_aware=False, speech_aware=False, captions=False):
     if count not in (3, 4, 5, 10):
         raise ValueError("invalid_count")
