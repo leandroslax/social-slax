@@ -41,6 +41,19 @@ def verification(pub,video_id):
     status=row.get('status',{});snippet=row.get('snippet',{})
     return {'video_id':video_id,'url':'https://www.youtube.com/shorts/'+video_id,'channel_id':CHANNEL,'channel_name':CHANNEL_NAME,'privacy':status.get('privacyStatus'),'upload_status':status.get('uploadStatus'),'processing_status':row.get('processingDetails',{}).get('processingStatus'),'description_matches':snippet.get('description')==pub.manifest['description'],'tags_match':set(snippet.get('tags',[]))==set(pub.manifest['tags']),'published_confirmed':status.get('privacyStatus')=='public' and status.get('uploadStatus')=='processed','real':True,'method':'youtube_data_api_from_ec2'}
 
+def stats(ids):
+    if not ids:return {'items':[]}
+    publisher=Publisher('/state',{'job_id':'stats'},'/data/media')
+    data=publisher.read('videos',{'part':'statistics,snippet','id':','.join(ids)})
+    items=[]
+    for row in data.get('items',[]):
+        stats=(row.get('statistics') or {})
+        items.append({'id':row['id'],'title':(row.get('snippet') or {}).get('title',''),
+                      'views':int(stats.get('viewCount',0)),'likes':int(stats.get('likeCount',0)),
+                      'comments':int(stats.get('commentCount',0))})
+    return {'items':items}
+
+
 def thumbnail(job_id,image_path):
     if not image_path.startswith('/data/media/covers/'):raise PublishError('invalid_cover_path')
     with SessionLocal() as db:
@@ -100,11 +113,14 @@ class Handler(BaseHTTPRequestHandler):
         self.respond(200,{'configured':ready,'channel_id':CHANNEL,'channel_name':CHANNEL_NAME})
     def do_POST(self):
         if not self.permitted():return self.respond(401,{'error':'unauthorized'})
-        if self.path not in ('/publish','/thumbnail'):return self.respond(404,{})
+        if self.path not in ('/publish','/thumbnail','/stats'):return self.respond(404,{})
         try:
             size=int(self.headers.get('Content-Length','0'))
-            if not 0<size<=1024:raise ValueError()
-            body=json.loads(self.rfile.read(size));identifier=str(UUID(body['job_id']))
+            if not 0<size<=16384:raise ValueError()
+            body=json.loads(self.rfile.read(size))
+            if self.path=='/stats':
+                self.respond(200,stats([str(value) for value in body.get('ids',[])][:50]));return
+            identifier=str(UUID(body['job_id']))
             if self.path=='/thumbnail':
                 self.respond(200,thumbnail(identifier,str(body.get('image_path',''))))
             else:

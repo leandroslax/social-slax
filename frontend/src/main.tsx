@@ -2,6 +2,7 @@ import {RegistrationForm,EmailConfirmation,confirmationToken} from './Registrati
 import {PublishingChat} from './PublishingChat'
 import { PublishQueue } from './PublishQueue'
 import { LongCuts } from './LongCuts'
+import { Analytics } from './Analytics'
 import { AiSelector } from './AiSelector'
 import { ViralFeed } from './ViralFeed'
 import { Agents } from './Agents'
@@ -74,6 +75,7 @@ function App() {
     <div className="overview-columns"><section className="panel"><div className="panel-heading"><div><h2>Na sua mesa</h2><p>As pautas mais recentes da operação.</p></div><button className="text-button" onClick={() => go('briefs')}>Ver todas <ArrowRight size={15}/></button></div>{dashboard?.recent.length ? <div className="recent-list">{dashboard.recent.map(b => <button className="recent-item" key={b.id} onClick={() => setEdit(b)}><span className="document-icon"><FileText size={19}/></span><div><small>{b.category}</small><strong>{b.title}</strong><span>{date(b.updated_at)}</span></div><Badge status={b.status}/><ChevronRight size={16}/></button>)}</div> : <Empty title="Toda boa história começa aqui" text="Adicione sua primeira pauta e dê forma às próximas publicações." action={user.role === 'viewer' ? undefined : () => setEdit('new')}/>}</section><section className="panel next-panel"><div className="panel-heading"><div><h2>O próximo capítulo</h2><p>Uma plataforma que cresce com você.</p></div><span className="small-icon"><ArrowUpRight size={18}/></span></div><div className="chapter"><span className="chapter-number current"><Check size={16}/></span><div><strong>Sua central editorial</strong><p>Pautas, equipe e aprovações.</p><span className="live-label">DISPONÍVEL AGORA</span></div></div>{[{ icon: Radio, title: 'Radar de tendências', text: 'Descubra o que merece virar pauta.', phase: '02' }, { icon: Video, title: 'Estúdio de vídeos', text: 'Transforme roteiros em histórias.', phase: '03' }, { icon: CalendarDays, title: 'Publicação e calendário', text: 'O conteúdo certo, no momento certo.', phase: '04' }].map(c => <div className="chapter" key={c.phase}><span className="chapter-number"><c.icon size={17}/></span><div><strong>{c.title}</strong><p>{c.text}</p></div><small>FASE {c.phase}</small></div>)}<div className="chapter-footer"><CircleHelp size={14}/> Evolução por etapas, com sua aprovação.</div></section></div><div className="bottom-note"><span><span className="status-dot"/> Operação editorial manual</span><span>Ideias com propósito. Conteúdo com responsabilidade.</span></div></>}
     {page === 'agents' && <Agents/>}
     {page === 'viralfeed' && <ViralFeed onGo={go}/>}
+    {page === 'analytics' && <Analytics/>}
     {page === 'longcuts' && <LongCuts/>}
     {page === 'publishqueue' && <PublishQueue/>}
     {page === 'publishchat' && <PublishingChat user={user}/>}
