@@ -94,7 +94,7 @@
         "interval": "20s",
         "retries": 5
       },
-      "image": "slax-social-api:0.5.10-ai38",
+      "image": "slax-social-api:0.5.16-ai5",
       "init": true,
       "logging": {
         "driver": "json-file",
@@ -303,7 +303,7 @@
         "AV35_ENABLED": "false",
         "VIDEOAPI_ENABLED": "false"
       },
-      "image": "slax-social-api:0.5.10-ai38",
+      "image": "slax-social-api:0.5.16-ai5",
       "init": true,
       "logging": {
         "driver": "json-file",
@@ -449,7 +449,7 @@
         "interval": "1m0s",
         "retries": 3
       },
-      "image": "slax-social-api:0.5.10-ai38",
+      "image": "slax-social-api:0.5.16-ai5",
       "init": true,
       "logging": {
         "driver": "json-file",
@@ -563,7 +563,7 @@
         "retries": 3,
         "start_period": "30s"
       },
-      "image": "slax-social-api:0.5.10-ai38",
+      "image": "slax-social-api:0.5.16-ai5",
       "init": true,
       "logging": {
         "driver": "json-file",
@@ -572,7 +572,7 @@
           "max-size": "10m"
         }
       },
-      "mem_limit": "1073741824",
+      "mem_limit": "4g",
       "networks": {
         "internal": null,
         "research": null
@@ -634,7 +634,8 @@
           }
         },
         "./secrets/ytdlp:/run/secrets/ytdlp:ro"
-      ]
+      ],
+      "memswap_limit": "4g"
     },
     "web": {
       "cap_drop": [
@@ -661,7 +662,7 @@
         "interval": "20s",
         "retries": 5
       },
-      "image": "slax-social-web:0.5.10-ai18",
+      "image": "slax-social-web:0.5.16-ai5",
       "logging": {
         "driver": "json-file",
         "options": {
@@ -752,7 +753,7 @@
         "retries": 3,
         "start_period": "30s"
       },
-      "image": "slax-social-api:0.5.10-ai38",
+      "image": "slax-social-api:0.5.16-ai5",
       "init": true,
       "logging": {
         "driver": "json-file",
@@ -841,7 +842,7 @@
       }
     },
     "publisher": {
-      "image": "slax-social-api:0.5.10-ai22",
+      "image": "slax-social-api:0.5.16-ai5",
       "entrypoint": [
         "python",
         "-m",
