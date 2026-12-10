@@ -7,6 +7,7 @@ URL=${1:?uso: youtube-import.sh URL}
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 YTDLP="$ROOT/.venv/bin/yt-dlp"; [ -x "$YTDLP" ] || YTDLP=$(command -v yt-dlp)
 TOKEN=${SLAX_IMPORT_TOKEN:-$(cat "$HOME/.slax-import-token")}
+command -v ffmpeg >/dev/null || { echo "ffmpeg ausente: brew install ffmpeg" >&2; exit 1; }
 TMP=$(mktemp -d); trap 'rm -rf "$TMP"' EXIT
 "$YTDLP" -f "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[ext=mp4]" --merge-output-format mp4 \
   -o "$TMP/%(title).80s.%(ext)s" "$URL"
