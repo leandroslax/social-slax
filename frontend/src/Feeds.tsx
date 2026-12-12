@@ -70,8 +70,8 @@ export function Feeds() {
       {error && <p className="error" role="alert">{error}</p>}
       {notice && <p role="status">{notice}</p>}
       <section className="panel settings-panel">
-        <h2><Plus size={16}/> Fila local (Mac)</h2>
-        <p className="hint">Cole links que o seu Mac deve baixar. Rode no Mac: <code>python scripts/mac-agent.py</code>. O agente envia para a EC2 e o fluxo segue até publicar.</p>
+        <h2><Plus size={16}/> Repositório de links</h2>
+        <p className="hint">Envie links para o repositório. O Mac baixa e envia para a EC2; um publicador diário posta até 6 por dia, até 01/01/2028.</p>
         <form className="pro-form" onSubmit={async e => { e.preventDefault(); const d = new FormData(e.currentTarget); setBusy('local'); setError(''); try { await api('/local-jobs', { urls: String(d.get('links')).split('\n').map(v => v.trim()).filter(Boolean), publish: d.get('publish') === 'on' }); setNotice('Links enviados para a fila local.'); await load() } catch (err) { setError((err as Error).message) } finally { setBusy('') } }}>
           <label>Links (um por linha)<textarea name="links" rows={3} required placeholder="https://youtube.com/...\nhttps://instagram.com/reel/..." /></label>
           <label className="checkbox-label"><input name="publish" type="checkbox" defaultChecked /> Publicar ao chegar</label>
@@ -120,11 +120,11 @@ export function Feeds() {
         </form>
       </section>
       <section className="panel">
-        <h2>Fila local — status ({localJobs.length})</h2>
+        <h2>Repositório — links ({localJobs.length})</h2>
         {!localJobs.length && <p className="hint">Nenhum link na fila local.</p>}
         {localJobs.map(j => <article className="pro-card" key={j.id}>
           <h3>{j.url.slice(0, 70)}</h3>
-          <p>{j.status} · {stageLabel[j.job_stage || ''] || j.job_stage || 'sem job'}{j.error ? ' · ' + j.error.slice(0, 80) : ''}</p>
+          <p>{j.status} · {j.job_stage ? (stageLabel[j.job_stage] || j.job_stage) : (j.status === 'uploaded' ? 'Pronto para publicar' : 'Aguardando Mac')}{j.error ? ' · ' + j.error.slice(0, 80) : ''}</p>
           {j.published_url && <a className="button secondary" href={j.published_url} target="_blank" rel="noreferrer">Abrir vídeo</a>}
         </article>)}
       </section>

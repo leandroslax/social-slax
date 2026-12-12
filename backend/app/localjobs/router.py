@@ -81,24 +81,6 @@ def upload(identifier: str, request: Request, file: UploadFile = File(...), titl
     job.title = video.title
     job.status = "uploaded"
     db.commit()
-    if job.publish:
-        from ..publishing import workflow
-        from ..reshare48.models import ReshareSource
-        source = ReshareSource(title=video.title[:200], origin="local", path=video.path, author="R4DAR",
-                               rights_class="third_party_unauthorized", rights_status="confirmed", mode="real",
-                               duration=video.duration, width=video.width, height=video.height, bytes=video.size,
-                               created_by=admin.id)
-        db.add(source); db.commit()
-        from ..editorialpro.models import Job
-        publish_job = Job(kind="publish_chat", key="local:" + job.id, state="queued", created_by=admin.id,
-                          payload={"text": job.text, "source_id": source.id, "publish": True, "rights_confirmed": True,
-                                   "rights_declared": True, "watermark": job.watermark, "captions": job.captions,
-                                   "orientation": job.orientation, "fit": job.fit, "mode": "publish", "targets": ["youtube"], "long_form": video.duration > 180.1},
-                          result={"source_id": source.id, "stage": "queued"})
-        db.add(publish_job); db.commit()
-        job.source_id = source.id
-        db.commit()
-        celery.send_task("slax.publishing.execute", args=[publish_job.id], queue="slax-video")
     return _out(job)
 
 

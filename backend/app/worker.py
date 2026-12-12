@@ -102,6 +102,8 @@ celery.conf.beat_schedule['feeds-tick'] = {'task': 'slax.feeds.tick', 'schedule'
 
 
 from celery.schedules import crontab  # noqa: E402
-from .publishing.daily import requeue_quota as publishing_daily  # noqa: E402
+from .publishing.daily import requeue_quota as publishing_daily, publish_pool  # noqa: E402
 celery.task(name='slax.publishing.daily')(publishing_daily)
 celery.conf.beat_schedule['publishing-daily'] = {'task': 'slax.publishing.daily', 'schedule': crontab(hour=6, minute=0)}
+celery.task(name='slax.publishing.pool')(publish_pool)
+celery.conf.beat_schedule['publishing-pool'] = {'task': 'slax.publishing.pool', 'schedule': crontab(minute=15)}
