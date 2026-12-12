@@ -2,7 +2,10 @@ import { useEffect, useState } from 'react'
 import { LoaderCircle, Play, Plus, Trash2 } from 'lucide-react'
 import { api } from './api'
 
-type Feed = { id: string; name: string; url: string; platform: string; interval_minutes: number; active: boolean; publish: boolean; watermark: boolean; captions: boolean; orientation: string; fit: string; last_run_at: string; last_state: string; last_error: string }
+const stageOrder: Record<string, number> = { queued: 8, downloading: 22, downloaded: 35, writing: 45, written: 55, rendering: 70, ready: 85, publishing: 92, published: 100, prepared: 100, failed: 100 }
+const stageLabel: Record<string, string> = { queued: 'Na fila', downloading: 'Baixando', downloaded: 'Baixado', writing: 'Gerando descrição', written: 'Descrição pronta', rendering: 'Aplicando selo', ready: 'Pronto', publishing: 'Publicando', published: 'Publicado', prepared: 'Prévia pronta', failed: 'Falhou' }
+
+type Feed = { id: string; name: string; url: string; platform: string; interval_minutes: number; active: boolean; publish: boolean; watermark: boolean; captions: boolean; orientation: string; fit: string; last_run_at: string; last_state: string; last_error: string; job_id?: string; job_state?: string; job_stage?: string; job_error?: string }
 
 export function Feeds() {
   const [items, setItems] = useState<Feed[]>([])
@@ -60,6 +63,8 @@ export function Feeds() {
           <h3>{f.name || f.url.slice(0, 50)}</h3>
           <p>{f.platform} · a cada {f.interval_minutes} min · {f.publish ? 'publica' : 'só prévia'} · {f.orientation} / {f.fit}</p>
           <p>Última: {f.last_run_at ? new Date(f.last_run_at).toLocaleString('pt-BR') : 'nunca'} · {f.last_state || '—'}</p>
+          <div style={{ height: 8, background: 'rgba(0,0,0,.08)', borderRadius: 4, overflow: 'hidden', margin: '8px 0' }}><div style={{ height: '100%', width: `${stageOrder[f.job_stage || ''] || 0}%`, background: '#4c7a34', transition: 'width .4s' }} /></div>
+          <p className="hint">{stageLabel[f.job_stage || ''] || f.job_stage || 'Sem execução'} {f.job_state ? '· ' + f.job_state : ''}</p>
           {f.last_error && <p className="error">{f.last_error}</p>}
           <button className="button secondary" disabled={busy === f.id} onClick={() => run(f.id)}><Play size={14}/> Executar agora</button>
           <button className="button secondary" disabled={busy === f.id} onClick={() => remove(f.id)}><Trash2 size={14}/> Excluir</button>

@@ -32,13 +32,25 @@ def _out(feed):
             "interval_minutes": feed.interval_minutes, "active": feed.active, "publish": feed.publish,
             "watermark": feed.watermark, "captions": feed.captions, "orientation": feed.orientation,
             "fit": feed.fit, "last_run_at": feed.last_run_at.isoformat() if feed.last_run_at else "",
-            "last_state": feed.last_state, "last_error": feed.last_error}
+            "last_state": feed.last_state, "last_error": feed.last_error, "job_id": feed.job_id,
+            "job_state": "", "job_stage": ""}
 
 
 @router.get("")
 def list_feeds(user: User = Depends(roles("admin", "editor")), db: Session = Depends(database)):
     rows = list(db.scalars(select(Feed).order_by(Feed.created_at.desc())))
-    return {"items": [_out(row) for row in rows]}
+    from ..editorialpro.models import Job
+    items = []
+    for row in rows:
+        data = _out(row)
+        if row.job_id:
+            job = db.get(Job, row.job_id)
+            if job:
+                data["job_state"] = job.state
+                data["job_stage"] = (job.result or {}).get("stage", "")
+                data["job_error"] = job.error or ""
+        items.append(data)
+    return {"items": items}
 
 
 @router.post("", status_code=201)

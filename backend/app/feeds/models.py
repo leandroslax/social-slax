@@ -22,6 +22,7 @@ class Feed(Base):
     orientation: Mapped[str] = mapped_column(String(12), default="vertical")
     fit: Mapped[str] = mapped_column(String(10), default="crop")
     text: Mapped[str] = mapped_column(Text, default="")
+    job_id: Mapped[str] = mapped_column(String(36), default="")
     last_run_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
     last_state: Mapped[str] = mapped_column(String(20), default="")
     last_error: Mapped[str] = mapped_column(Text, default="")
