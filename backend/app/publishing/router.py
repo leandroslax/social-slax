@@ -31,6 +31,8 @@ class Message(BaseModel):
     cover_id:str=''
     clip_id:str=''
     video_id:str=''
+    orientation:Literal['vertical','original']='vertical'
+    fit:Literal['crop','pad']='crop'
     recurrence:Literal['none','daily','weekly']='none'
     rights_confirmed:bool=False
     watermark:bool=True
@@ -126,7 +128,7 @@ def message(identifier:UUID,data:Message,user:User=Depends(roles('admin')),db:Se
     if bool(source)==bool(url):raise HTTPException(422,'Envie um arquivo ou um único link de vídeo.')
     existing_rights=bool(source and service.rights_ok(source,db,'shorts')[0])
     if data.publish and not preview_only and not (data.rights_confirmed or existing_rights):raise HTTPException(422,'Confirme que tem direitos para editar e publicar este vídeo, ou escolha preparar prévia.')
-    payload={'conversation_id':chat.id,'text':data.text,'source_id':source.id if source else None,'url':url,'publish':data.publish and not preview_only,'rights_confirmed':data.rights_confirmed or existing_rights,'rights_declared':data.rights_confirmed,'request_fingerprint':request_fingerprint,'targets':['youtube'],'mode':data.mode,'scheduled_at':data.scheduled_at,'cover_id':data.cover_id,'recurrence':data.recurrence,'clip_id':data.clip_id,'video_id':data.video_id}
+    payload={'conversation_id':chat.id,'text':data.text,'source_id':source.id if source else None,'url':url,'publish':data.publish and not preview_only,'rights_confirmed':data.rights_confirmed or existing_rights,'rights_declared':data.rights_confirmed,'request_fingerprint':request_fingerprint,'targets':['youtube'],'mode':data.mode,'scheduled_at':data.scheduled_at,'cover_id':data.cover_id,'recurrence':data.recurrence,'clip_id':data.clip_id,'video_id':data.video_id,'orientation':data.orientation,'fit':data.fit}
     if chat.title=='Chat de publicação':chat.title='Publicação · '+re.sub(r'https://\S+','vídeo',data.text)[:65]
     key=user.id+':'+str(data.key)
     job=enqueue(db,user,KIND,key,payload)

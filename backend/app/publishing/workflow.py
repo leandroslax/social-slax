@@ -99,7 +99,9 @@ def execute(identifier):
                 if render is None:
                     watermark_opt=bool(job.payload.get('watermark',True))
                     captions_opt=bool(job.payload.get('captions',True))
-                    render=service.create_job(db,actor,source,'shorts',{'mode':'watermark_only' if watermark_opt else 'shorts_canvas','shorts_canvas':True,'captions':captions_opt,'watermark':{'style':'mascot','position':'tr','opacity':0.18 if watermark_opt else 0.0,'size':12}})
+                    orientation=job.payload.get('orientation','vertical')
+                    fit_opt=job.payload.get('fit','crop')
+                    render=service.create_job(db,actor,source,'shorts',{'mode':'watermark_only' if (watermark_opt and orientation=='original') else 'adapt','shorts_canvas':orientation=='vertical','fit':fit_opt,'captions':captions_opt,'watermark':{'style':'mascot','position':'tr','opacity':0.18 if watermark_opt else 0.0,'size':12}})
                     render.editorial=job.result['editorial'];db.commit();save('rendering',render_id=render.id)
                 if render.status!='done':
                     save('rendering');service.render_job(db,render.id);db.refresh(render)

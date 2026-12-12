@@ -370,10 +370,14 @@ def build_command(job, source, preview=False, srt=None):
         files[name] = path
 
     zoom = max(1.0, min(2.0, float(cfg.get("zoom") or 1.0)))
-    chain = [
-        "scale=1080:1920:force_original_aspect_ratio=increase",
-        "crop=1080:1920",
-    ]
+    fit_mode = (cfg.get('fit') or 'crop')
+    if fit_mode == 'pad':
+        chain = ["scale=1080:-2", "pad=1080:1920:(ow-iw)/2:(oh-ih)/2:color=black"]
+    else:
+        chain = [
+            "scale=1080:1920:force_original_aspect_ratio=increase",
+            "crop=1080:1920",
+        ]
     if zoom > 1.0:
         chain = [f"crop=trunc(iw/{zoom}/2)*2:trunc(ih/{zoom}/2)*2", "scale=1080:1920:force_original_aspect_ratio=increase", "crop=1080:1920"]
     chain.append("setsar=1")
