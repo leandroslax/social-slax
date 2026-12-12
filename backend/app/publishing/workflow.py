@@ -47,8 +47,9 @@ def editorial(db,source,instruction):
     except HTTPException:raise BoundaryError('editorial_provider_unavailable') from None
     except Exception:raise BoundaryError('editorial_invalid') from None
     tags=list(dict.fromkeys(tags+['#R4DAR','#Shorts']))[:10]
-    credits='\n\nCRÉDITOS\n'+('Autor/perfil original: '+source.author+'\n' if source.author else '')+('Original: '+source.url if source.url else 'Arquivo enviado pelo usuário.')
-    return {'title':title if '#Shorts' in title else title+' #Shorts','description':body.strip()+credits+'\n\n'+' '.join(tags),'tags':[t[1:] for t in tags],'hashtags':tags,'engine':label,'estimated_cost_micro_usd':cost}
+    footer='\n\nProduzido por Amigo dos amigos.'
+    cta='\n\nGostou? Curta, compartilhe e comente!'
+    return {'title':title if '#Shorts' in title else title+' #Shorts','description':body.strip()+footer+cta+'\n\n'+' '.join(tags),'tags':[t[1:] for t in tags],'hashtags':tags,'engine':label,'estimated_cost_micro_usd':cost}
 
 def execute(identifier):
     require();token=secrets.token_hex(24);lock='publishing-chat:job:'+identifier
