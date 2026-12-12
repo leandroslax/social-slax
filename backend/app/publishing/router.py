@@ -30,6 +30,7 @@ class Message(BaseModel):
     scheduled_at:str=''
     cover_id:str=''
     clip_id:str=''
+    video_id:str=''
     recurrence:Literal['none','daily','weekly']='none'
     rights_confirmed:bool=False
     watermark:bool=True
@@ -92,6 +93,12 @@ def message(identifier:UUID,data:Message,user:User=Depends(roles('admin')),db:Se
     preview_only=bool(re.search(r'(?:não|nao)\s+publi|(?:s[oó]|apenas)\s+(?:prepar|pr[eé]via)',data.text,re.I))
     if data.publish and not preview_only and not root_scope():raise HTTPException(409,'Conecte o YouTube deste perfil antes de publicar.')
     source=None;url=data.url.strip()
+    if data.video_id:
+        from ..longcuts.models import LongVideo
+        video=db.get(LongVideo,data.video_id)
+        if not video or not video.path or video.status not in ("uploaded","done","processing"):raise HTTPException(404,'Vídeo não encontrado ou indisponível.')
+        source=ReshareSource(title=(video.title or 'Vídeo importado')[:200],origin='import',path=video.path,author='R4DAR',rights_class='third_party_unauthorized',rights_status='pending',mode='real',duration=float(video.duration or 0),width=int(video.width or 0),height=int(video.height or 0),bytes=int(video.size or 0),created_by=user.id)
+        db.add(source);db.commit()
     if data.clip_id:
         from ..longcuts.models import LongClip, LongVideo
         clip=db.get(LongClip,data.clip_id)
@@ -99,7 +106,7 @@ def message(identifier:UUID,data:Message,user:User=Depends(roles('admin')),db:Se
         video=db.get(LongVideo,clip.video_id)
         source=ReshareSource(title=((video.title if video else 'Corte')+' · corte '+str(clip.position+1))[:200],origin='longcut',path=clip.path,author='R4DAR',rights_class='third_party_unauthorized',rights_status='pending',mode='real',duration=max(0.0,clip.end-clip.start),width=1080,height=1920,bytes=__import__('os').path.getsize(clip.path) if __import__('os').path.exists(clip.path) else 0,created_by=user.id)
         db.add(source);db.commit()
-    if data.source_id and not data.clip_id:
+    if data.source_id and not data.clip_id and not data.video_id:
         source=db.get(ReshareSource,str(data.source_id))
         if not source or source.created_by!=user.id:raise HTTPException(404,'Arquivo não encontrado para este usuário.')
     if not url and not source:
@@ -118,7 +125,7 @@ def message(identifier:UUID,data:Message,user:User=Depends(roles('admin')),db:Se
     if bool(source)==bool(url):raise HTTPException(422,'Envie um arquivo ou um único link de vídeo.')
     existing_rights=bool(source and service.rights_ok(source,db,'shorts')[0])
     if data.publish and not preview_only and not (data.rights_confirmed or existing_rights):raise HTTPException(422,'Confirme que tem direitos para editar e publicar este vídeo, ou escolha preparar prévia.')
-    payload={'conversation_id':chat.id,'text':data.text,'source_id':source.id if source else None,'url':url,'publish':data.publish and not preview_only,'rights_confirmed':data.rights_confirmed or existing_rights,'rights_declared':data.rights_confirmed,'request_fingerprint':request_fingerprint,'targets':['youtube'],'mode':data.mode,'scheduled_at':data.scheduled_at,'cover_id':data.cover_id,'recurrence':data.recurrence,'clip_id':data.clip_id}
+    payload={'conversation_id':chat.id,'text':data.text,'source_id':source.id if source else None,'url':url,'publish':data.publish and not preview_only,'rights_confirmed':data.rights_confirmed or existing_rights,'rights_declared':data.rights_confirmed,'request_fingerprint':request_fingerprint,'targets':['youtube'],'mode':data.mode,'scheduled_at':data.scheduled_at,'cover_id':data.cover_id,'recurrence':data.recurrence,'clip_id':data.clip_id,'video_id':data.video_id}
     if chat.title=='Chat de publicação':chat.title='Publicação · '+re.sub(r'https://\S+','vídeo',data.text)[:65]
     key=user.id+':'+str(data.key)
     job=enqueue(db,user,KIND,key,payload)

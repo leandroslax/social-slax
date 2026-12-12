@@ -36,7 +36,7 @@ def _serialize(video, clips=None):
     data = {
         "id": video.id, "title": video.title, "duration": video.duration,
         "width": video.width, "height": video.height, "size": video.size,
-        "status": video.status, "stage": video.stage, "progress": video.progress, "error": video.error,
+        "status": video.status, "stage": video.stage, "progress": video.progress, "error": video.error, "source_url": video.source_url,
         "created_at": video.created_at.isoformat(),
     }
     if clips is not None:
