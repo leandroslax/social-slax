@@ -1,0 +1,79 @@
+from typing import Literal
+
+from fastapi import APIRouter, Depends, HTTPException
+from pydantic import Field
+from sqlalchemy import select
+from sqlalchemy.orm import Session
+
+from ..audiovisual.contracts import Contract
+from ..db import database
+from ..models import User
+from ..security import roles
+from . import service
+from .models import Feed
+
+router = APIRouter(prefix="/api/feeds", tags=["feeds"])
+
+
+class FeedIn(Contract):
+    name: str = Field(default="", max_length=120)
+    url: str = Field(min_length=10, max_length=500)
+    interval_minutes: int = Field(default=360, ge=15, le=10080)
+    publish: bool = True
+    watermark: bool = True
+    captions: bool = False
+    orientation: Literal["vertical", "original"] = "vertical"
+    fit: Literal["crop", "pad"] = "crop"
+    text: str = Field(default="", max_length=2000)
+
+
+def _out(feed):
+    return {"id": feed.id, "name": feed.name, "url": feed.url, "platform": feed.platform,
+            "interval_minutes": feed.interval_minutes, "active": feed.active, "publish": feed.publish,
+            "watermark": feed.watermark, "captions": feed.captions, "orientation": feed.orientation,
+            "fit": feed.fit, "last_run_at": feed.last_run_at.isoformat() if feed.last_run_at else "",
+            "last_state": feed.last_state, "last_error": feed.last_error}
+
+
+@router.get("")
+def list_feeds(user: User = Depends(roles("admin", "editor")), db: Session = Depends(database)):
+    rows = list(db.scalars(select(Feed).order_by(Feed.created_at.desc())))
+    return {"items": [_out(row) for row in rows]}
+
+
+@router.post("", status_code=201)
+def create_feed(data: FeedIn, user: User = Depends(roles("admin")), db: Session = Depends(database)):
+    try:
+        url, platform = __import__("app.reshare48.linkdownload", fromlist=["canonical"]).canonical(data.url)
+    except Exception:
+        raise HTTPException(422, "Link não suportado para captação automática.") from None
+    feed = Feed(name=data.name, url=url, platform=platform, interval_minutes=data.interval_minutes,
+                publish=data.publish, watermark=data.watermark, captions=data.captions,
+                orientation=data.orientation, fit=data.fit, text=data.text, created_by=user.id)
+    db.add(feed)
+    db.commit()
+    return _out(feed)
+
+
+@router.delete("/{identifier}")
+def delete_feed(identifier: str, user: User = Depends(roles("admin")), db: Session = Depends(database)):
+    feed = db.get(Feed, identifier)
+    if not feed:
+        raise HTTPException(404, "Agendamento não encontrado.")
+    db.delete(feed)
+    db.commit()
+    return {"deleted": identifier}
+
+
+@router.post("/{identifier}/run")
+def run_now(identifier: str, user: User = Depends(roles("admin")), db: Session = Depends(database)):
+    feed = db.get(Feed, identifier)
+    if not feed:
+        raise HTTPException(404, "Agendamento não encontrado.")
+    try:
+        return service.run_feed(db, feed)
+    except Exception as exc:
+        feed.last_state = "failed"
+        feed.last_error = str(exc)[:500]
+        db.commit()
+        raise HTTPException(422, str(exc)[:200]) from None

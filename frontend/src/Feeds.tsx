@@ -1,0 +1,70 @@
+import { useEffect, useState } from 'react'
+import { LoaderCircle, Play, Plus, Trash2 } from 'lucide-react'
+import { api } from './api'
+
+type Feed = { id: string; name: string; url: string; platform: string; interval_minutes: number; active: boolean; publish: boolean; watermark: boolean; captions: boolean; orientation: string; fit: string; last_run_at: string; last_state: string; last_error: string }
+
+export function Feeds() {
+  const [items, setItems] = useState<Feed[]>([])
+  const [error, setError] = useState(''), [notice, setNotice] = useState(''), [busy, setBusy] = useState('')
+  const load = () => api<{ items: Feed[] }>('/feeds').then(r => setItems(r.items)).catch(e => setError(e.message))
+  useEffect(() => { load() }, [])
+  const submit = async (form: HTMLFormElement) => {
+    const data = new FormData(form)
+    setBusy('new'); setError(''); setNotice('')
+    try {
+      await api('/feeds', {
+        name: data.get('name'), url: data.get('url'), interval_minutes: Number(data.get('interval_minutes')),
+        publish: data.get('publish') === 'on', watermark: data.get('watermark') === 'on',
+        captions: data.get('captions') === 'on', orientation: data.get('orientation'),
+        fit: data.get('fit'), text: data.get('text'),
+      })
+      form.reset(); setNotice('Agendamento criado.'); await load()
+    } catch (e) { setError((e as Error).message) } finally { setBusy('') }
+  }
+  const run = async (id: string) => {
+    setBusy(id); setError('')
+    try { await api(`/feeds/${id}/run`, {}); setNotice('Execução disparada.'); await load() }
+    catch (e) { setError((e as Error).message) } finally { setBusy('') }
+  }
+  const remove = async (id: string) => {
+    setBusy(id)
+    try { await api(`/feeds/${id}`, undefined, 'DELETE'); await load() } catch (e) { setError((e as Error).message) } finally { setBusy('') }
+  }
+  return (
+    <>
+      <div className="page-heading"><div><span className="eyebrow muted">CAPTAÇÃO AUTOMÁTICA</span><h1>Agendador de vídeos<span className="green-period">.</span></h1>
+        <p>Busca o link no intervalo definido, prepara a descrição e publica.</p></div></div>
+      {error && <p className="error" role="alert">{error}</p>}
+      {notice && <p role="status">{notice}</p>}
+      <section className="panel settings-panel">
+        <h2><Plus size={16}/> Novo agendamento</h2>
+        <form className="pro-form" onSubmit={e => { e.preventDefault(); submit(e.currentTarget) }}>
+          <label>Nome<input name="name" placeholder="Ex.: GTA no X" /></label>
+          <label>Link (X, YouTube ou Instagram)<input name="url" required placeholder="https://x.com/.../status/..." /></label>
+          <label>Intervalo (minutos)<input name="interval_minutes" type="number" min={15} max={10080} defaultValue={360} /></label>
+          <label>Formato<select name="orientation" defaultValue="vertical"><option value="vertical">Vertical 9:16</option><option value="original">Manter original</option></select></label>
+          <label>Enquadramento<select name="fit" defaultValue="crop"><option value="crop">Cortar laterais</option><option value="pad">Faixas pretas</option></select></label>
+          <label>Instrução para a IA<textarea name="text" rows={2} placeholder="Publique com linguagem jovem e hashtags do jogo." /></label>
+          <label className="checkbox-label"><input name="publish" type="checkbox" defaultChecked /> Publicar automaticamente</label>
+          <label className="checkbox-label"><input name="watermark" type="checkbox" defaultChecked /> Selo R4DAR</label>
+          <label className="checkbox-label"><input name="captions" type="checkbox" /> Legendas</label>
+          <button className="button" disabled={!!busy}>{busy === 'new' ? <LoaderCircle className="spin" size={15}/> : <Plus size={15}/>} Criar</button>
+          <p className="hint">YouTube e Instagram podem bloquear o download na EC2; X funciona. Se falhar, o erro aparece na lista.</p>
+        </form>
+      </section>
+      <section className="panel">
+        <h2>Agendamentos ({items.length})</h2>
+        {!items.length && <p className="hint">Nenhum agendamento.</p>}
+        {items.map(f => <article className="pro-card" key={f.id}>
+          <h3>{f.name || f.url.slice(0, 50)}</h3>
+          <p>{f.platform} · a cada {f.interval_minutes} min · {f.publish ? 'publica' : 'só prévia'} · {f.orientation} / {f.fit}</p>
+          <p>Última: {f.last_run_at ? new Date(f.last_run_at).toLocaleString('pt-BR') : 'nunca'} · {f.last_state || '—'}</p>
+          {f.last_error && <p className="error">{f.last_error}</p>}
+          <button className="button secondary" disabled={busy === f.id} onClick={() => run(f.id)}><Play size={14}/> Executar agora</button>
+          <button className="button secondary" disabled={busy === f.id} onClick={() => remove(f.id)}><Trash2 size={14}/> Excluir</button>
+        </article>)}
+      </section>
+    </>
+  )
+}
