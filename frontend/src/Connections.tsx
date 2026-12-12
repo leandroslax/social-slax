@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { api, workspaceHeaders } from './api'
 
-type Status = { x: { connected: boolean; bytes: number }; instagram: { connected: boolean; bytes: number }; x_api: boolean }
+type Status = { x: { connected: boolean; bytes: number }; instagram: { connected: boolean; bytes: number }; x_api: boolean; google: boolean }
 
 export function Connections() {
   const [status, setStatus] = useState<Status | null>(null)
@@ -44,6 +44,16 @@ export function Connections() {
           <button className="button secondary" onClick={() => remove(platform)} disabled={!!busy}>Remover</button>
         </section>
       ))}
+      <section className="panel settings-panel">
+        <h2>Google (Custom Search API)</h2>
+        <p className="hint">Crie uma chave em console.cloud.google.com e um CX em programmablesearchengine.google.com. Use para descobrir links de posts.</p>
+        <p>Status: {status?.google ? 'configurado' : 'não configurado'}</p>
+        <form className="pro-form" onSubmit={async e => { e.preventDefault(); const d = new FormData(e.currentTarget); setBusy('google'); setError(''); try { await api('/connections/google', { key: d.get('key'), cx: d.get('cx') }); setNotice('Google configurado.'); await load() } catch (err) { setError((err as Error).message) } finally { setBusy('') } }}>
+          <label>API key<input name="key" type="password" required /></label>
+          <label>CX (Search Engine ID)<input name="cx" required /></label>
+          <button className="button" disabled={!!busy}>Salvar</button>
+        </form>
+      </section>
     </>
   )
 }

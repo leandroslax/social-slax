@@ -162,5 +162,23 @@ def search(data: SearchIn, user: User = Depends(roles("admin", "editor"))):
     if "instagram" in data.platforms:
         warnings.append("Instagram: API/conta não configurada")
     if "google" in data.platforms:
-        warnings.append("Google: busca não configurada")
+        try:
+            import httpx
+            from pathlib import Path
+            key = (Path("/connections/google_key")).read_text().strip()
+            cx = (Path("/connections/google_cx")).read_text().strip()
+            with httpx.Client(timeout=15, trust_env=False) as client:
+                response = client.get("https://www.googleapis.com/customsearch/v1",
+                    params={"key": key, "cx": cx, "q": data.query, "num": 10})
+            if response.status_code != 200:
+                raise ValueError("cota/chave")
+            import re as _re
+            for row in response.json().get("items", []):
+                link = row.get("link", "")
+                if not _re.search(r"(x\.com|twitter\.com|instagram\.com|youtube\.com|youtu\.be)", link):
+                    continue
+                items.append({"platform": "google", "title": row.get("title", ""),
+                              "channel": row.get("displayLink", ""), "url": link})
+        except Exception as exc:
+            warnings.append("Google: busca indisponível (" + str(exc)[:60] + ")")
     return {"items": items, "warnings": warnings}

@@ -23,6 +23,7 @@ def status(user: User = Depends(roles("admin"))):
         "x": _status("x_cookies.txt"),
         "instagram": _status("instagram_cookies.txt"),
         "x_api": (Path("/run/secrets/x_client_id").is_file() and Path("/run/secrets/x_client_secret").is_file()),
+        "google": (ROOT / "google_key").is_file() and (ROOT / "google_cx").is_file(),
     }
 
 
@@ -69,3 +70,15 @@ def test(platform: str, user: User = Depends(roles("admin"))):
     if proc.returncode != 0:
         raise HTTPException(422, ("Falha: " + (proc.stderr or "").strip()[-180:]) or "Falha no teste.")
     return {"ok": True, "title": (proc.stdout or "").strip()[:160]}
+
+
+@router.post("/google")
+def save_google(data: dict, user: User = Depends(roles("admin"))):
+    key = str(data.get("key", "")).strip()
+    cx = str(data.get("cx", "")).strip()
+    if len(key) < 20 or len(cx) < 10:
+        raise HTTPException(422, "Chave ou CX inválidos.")
+    ROOT.mkdir(parents=True, exist_ok=True)
+    (ROOT / "google_key").write_text(key); (ROOT / "google_key").chmod(0o600)
+    (ROOT / "google_cx").write_text(cx); (ROOT / "google_cx").chmod(0o600)
+    return {"saved": True}
