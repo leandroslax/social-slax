@@ -60,3 +60,18 @@ def tick():
                 feed.last_error = str(exc)[:500]
                 db.commit()
         return {"ran": ran}
+
+
+def run_by_id(identifier):
+    with SessionLocal() as db:
+        feed = db.get(Feed, identifier)
+        if not feed:
+            return {"error": "not_found"}
+        try:
+            return run_feed(db, feed)
+        except Exception as exc:
+            feed.last_run_at = now()
+            feed.last_state = "failed"
+            feed.last_error = str(exc)[:500]
+            db.commit()
+            return {"error": str(exc)[:200]}

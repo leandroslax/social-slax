@@ -34,12 +34,30 @@ export function Feeds() {
     setBusy(id)
     try { await api(`/feeds/${id}`, undefined, 'DELETE'); await load() } catch (e) { setError((e as Error).message) } finally { setBusy('') }
   }
+  const campaign = async (form: HTMLFormElement) => {
+    const data = new FormData(form)
+    setBusy('campaign'); setError(''); setNotice('')
+    try {
+      await api('/feeds/campaign', { theme: data.get('theme'), links: String(data.get('links')).split('\n').map(v => v.trim()).filter(Boolean), publish: data.get('publish') === 'on' })
+      form.reset(); setNotice('Campanha criada e jobs disparados.'); await load()
+    } catch (e) { setError((e as Error).message) } finally { setBusy('') }
+  }
+
   return (
     <>
       <div className="page-heading"><div><span className="eyebrow muted">CAPTAÇÃO AUTOMÁTICA</span><h1>Agendador de vídeos<span className="green-period">.</span></h1>
         <p>Busca o link no intervalo definido, prepara a descrição e publica.</p></div></div>
       {error && <p className="error" role="alert">{error}</p>}
       {notice && <p role="status">{notice}</p>}
+      <section className="panel settings-panel">
+        <h2><Plus size={16}/> Campanha (vários links)</h2>
+        <form className="pro-form" onSubmit={e => { e.preventDefault(); campaign(e.currentTarget) }}>
+          <label>Tema<input name="theme" defaultValue="GTA" required /></label>
+          <label>Links (um por linha)<textarea name="links" rows={4} required placeholder="https://x.com/...\nhttps://youtube.com/..." /></label>
+          <label className="checkbox-label"><input name="publish" type="checkbox" defaultChecked /> Publicar automaticamente</label>
+          <button className="button" disabled={!!busy}>{busy === 'campaign' ? <LoaderCircle className="spin" size={15}/> : <Plus size={15}/>} Criar campanha</button>
+        </form>
+      </section>
       <section className="panel settings-panel">
         <h2><Plus size={16}/> Novo agendamento</h2>
         <form className="pro-form" onSubmit={e => { e.preventDefault(); submit(e.currentTarget) }}>

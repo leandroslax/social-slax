@@ -89,3 +89,38 @@ def run_now(identifier: str, user: User = Depends(roles("admin")), db: Session =
         feed.last_error = str(exc)[:500]
         db.commit()
         raise HTTPException(422, str(exc)[:200]) from None
+
+
+class CampaignIn(Contract):
+    theme: str = Field(default="GTA", max_length=80)
+    links: list[str] = Field(min_length=1, max_length=10)
+    publish: bool = True
+    watermark: bool = True
+    captions: bool = True
+    orientation: Literal["vertical", "original"] = "vertical"
+    fit: Literal["crop", "pad"] = "crop"
+    text: str = Field(default="", max_length=2000)
+
+
+@router.post("/campaign", status_code=201)
+def campaign(data: CampaignIn, user: User = Depends(roles("admin")), db: Session = Depends(database)):
+    created = []
+    for index, link in enumerate(data.links, start=1):
+        link = link.strip()
+        if not link:
+            continue
+        try:
+            url, platform = __import__("app.reshare48.linkdownload", fromlist=["canonical"]).canonical(link)
+        except Exception:
+            continue
+        feed = Feed(name=f"{data.theme} #{index}", url=url, platform=platform, interval_minutes=10080,
+                    publish=data.publish, watermark=data.watermark, captions=data.captions,
+                    orientation=data.orientation, fit=data.fit, text=data.text or f"Publique este vídeo de {data.theme}.",
+                    created_by=user.id)
+        db.add(feed); db.commit()
+        from ..worker import celery
+        celery.send_task("slax.feeds.run", args=[feed.id], queue="slax-video")
+        created.append(_out(feed))
+    if not created:
+        raise HTTPException(422, "Nenhum link válido.")
+    return {"items": created}
