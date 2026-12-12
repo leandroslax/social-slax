@@ -58,7 +58,7 @@ async def lifespan(app):
     yield
 
 
-app = FastAPI(title='SLAX Social', version='0.5.16', docs_url=None, redoc_url=None,
+app = FastAPI(title='SLAX Social', version='0.5.17', docs_url=None, redoc_url=None,
               openapi_url=None, lifespan=lifespan)
 app.include_router(radar_router)
 app.include_router(studio_router)

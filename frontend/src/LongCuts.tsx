@@ -13,6 +13,7 @@ export function LongCuts() {
   const [sceneAware, setSceneAware] = useState(true)
   const [speechAware, setSpeechAware] = useState(false)
   const [captions, setCaptions] = useState(true)
+  const [fit, setFit] = useState('crop')
   const [busy, setBusy] = useState('')
   const [error, setError] = useState('')
   const [notice, setNotice] = useState('')
@@ -50,7 +51,7 @@ export function LongCuts() {
   const plan = async () => {
     setBusy('plan'); setError(''); setNotice('')
     try {
-      await api(`/longcuts/videos/${selected}/plan`, { count, seconds, scene_aware: sceneAware, speech_aware: speechAware, captions })
+      await api(`/longcuts/videos/${selected}/plan`, { count, seconds, scene_aware: sceneAware, speech_aware: speechAware, captions, fit })
       setNotice('Cortes enfileirados. As prévias aparecem conforme ficam prontas.')
       await load()
     } catch (e) { setError((e as Error).message) } finally { setBusy('') }
@@ -88,6 +89,7 @@ export function LongCuts() {
             <label>Quantidade<select value={count} onChange={e => setCount(Number(e.target.value))}>
               {[3, 4, 5, 10].map(n => <option key={n} value={n}>{n} cortes</option>)}
             </select></label>
+            <label>Enquadramento<select value={fit} onChange={e => setFit(e.target.value)}><option value="blur">Fundo desfocado (recomendado)</option><option value="crop">Preencher e cortar laterais</option><option value="pad">Faixas pretas</option></select></label>
             <label>Duração de cada corte<select value={seconds} onChange={e => setSeconds(Number(e.target.value))}>
               {[15, 30, 45, 60].map(s => <option key={s} value={s}>{s} s</option>)}
             </select></label>

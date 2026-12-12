@@ -1,3 +1,5 @@
+from typing import Literal
+
 from fastapi import APIRouter, Depends, File, Form, HTTPException, Request, UploadFile
 from pathlib import Path
 
@@ -23,6 +25,7 @@ class PlanIn(Contract):
     scene_aware: bool = False
     speech_aware: bool = False
     captions: bool = False
+    fit: Literal['crop','blur','pad'] = 'crop'
 
 
 def _video(db, identifier):
@@ -110,7 +113,7 @@ def plan(
 ):
     video = _video(db, identifier)
     try:
-        clips = service.plan(db, user, video, data.count, data.seconds, data.scene_aware, data.speech_aware, data.captions)
+        clips = service.plan(db, user, video, data.count, data.seconds, data.scene_aware, data.speech_aware, data.captions, data.fit)
     except ValueError as exc:
         raise HTTPException(422, str(exc)) from None
     if settings().environment == "production":

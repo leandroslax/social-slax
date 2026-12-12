@@ -81,7 +81,7 @@ def import_file(db, user, file, title, source_url=""):
     return video
 
 
-def plan(db, user, video, count, seconds, scene_aware=False, speech_aware=False, captions=False):
+def plan(db, user, video, count, seconds, scene_aware=False, speech_aware=False, captions=False, fit='crop'):
     if count not in (3, 4, 5, 10):
         raise ValueError("invalid_count")
     if not MIN_SECONDS <= seconds <= MAX_SECONDS:
@@ -103,6 +103,7 @@ def plan(db, user, video, count, seconds, scene_aware=False, speech_aware=False,
         clips.append(clip)
     video.stage = "queued"
     video.progress = 0
+    video.fit_mode = fit if fit in ("crop","blur","pad") else "crop"
     video.scene_aware = bool(scene_aware)
     video.speech_aware = bool(speech_aware)
     video.captions = bool(captions)
@@ -185,10 +186,25 @@ def _render(video, clip, preview=False, srt=None):
     suffix = ".preview.mp4" if preview else ".mp4"
     target = folder / f"{clip.id}{suffix}"
     wm_width = 130
-    graph = (
-        "[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1,"
-        f"drawtext=fontfile={FONT}:text=R4DAR:fontsize=56:fontcolor=white@0.18:x=w-tw-40:y=40"
-    )
+    fit = getattr(video, "fit_mode", "crop")
+    if fit == "blur":
+        graph = (
+            "[0:v]split=2[bg0][fg0];"
+            "[bg0]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=20:2[bg];"
+            "[fg0]scale=1080:-2[fg];"
+            "[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1,"
+            f"drawtext=fontfile={FONT}:text=R4DAR:fontsize=56:fontcolor=white@0.18:x=w-tw-40:y=40"
+        )
+    elif fit == "pad":
+        graph = (
+            "[0:v]scale=1080:-2,pad=1080:1920:(ow-iw)/2:(oh-ih)/2:black,setsar=1,"
+            f"drawtext=fontfile={FONT}:text=R4DAR:fontsize=56:fontcolor=white@0.18:x=w-tw-40:y=40"
+        )
+    else:
+        graph = (
+            "[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1,"
+            f"drawtext=fontfile={FONT}:text=R4DAR:fontsize=56:fontcolor=white@0.18:x=w-tw-40:y=40"
+        )
     if srt:
         graph += ",subtitles=" + str(srt).replace(":", "\\:") + ":force_style='Fontsize=20,PrimaryColour=&HFFFFFF&'"
     if preview:

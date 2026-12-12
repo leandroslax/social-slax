@@ -14,6 +14,7 @@ class LongVideo(Base):
     title: Mapped[str] = mapped_column(String(200), default="")
     path: Mapped[str] = mapped_column(String(500), default="")
     source_url: Mapped[str] = mapped_column(String(500), default="")
+    fit_mode: Mapped[str] = mapped_column(String(10), default="crop")
     duration: Mapped[float] = mapped_column(Float, default=0.0)
     width: Mapped[int] = mapped_column(Integer, default=0)
     height: Mapped[int] = mapped_column(Integer, default=0)
