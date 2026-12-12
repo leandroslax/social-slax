@@ -3,6 +3,8 @@ import {PublishingChat} from './PublishingChat'
 import { PublishQueue } from './PublishQueue'
 import { LongCuts } from './LongCuts'
 import { Analytics } from './Analytics'
+import { Feeds } from './Feeds'
+import { Connections } from './Connections'
 import { AiSelector } from './AiSelector'
 import { ViralFeed } from './ViralFeed'
 import { Agents } from './Agents'
@@ -87,6 +89,8 @@ function App() {
     {page === 'agents' && <Agents/>}
     {page === 'viralfeed' && <ViralFeed onGo={go}/>}
     {page === 'analytics' && <Analytics/>}
+    {page === 'feeds' && <Feeds/>}
+    {page === 'connections' && <Connections/>}
     {page === 'longcuts' && <LongCuts/>}
     {page === 'publishqueue' && <PublishQueue/>}
     {page === 'publishchat' && <PublishingChat user={user}/>}
