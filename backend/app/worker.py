@@ -99,3 +99,9 @@ from .feeds.service import tick as feeds_tick, run_by_id as feeds_run  # noqa: E
 celery.task(name='slax.feeds.tick')(feeds_tick)
 celery.task(name='slax.feeds.run', acks_late=True)(feeds_run)
 celery.conf.beat_schedule['feeds-tick'] = {'task': 'slax.feeds.tick', 'schedule': 120.0}
+
+
+from celery.schedules import crontab  # noqa: E402
+from .publishing.daily import requeue_quota as publishing_daily  # noqa: E402
+celery.task(name='slax.publishing.daily')(publishing_daily)
+celery.conf.beat_schedule['publishing-daily'] = {'task': 'slax.publishing.daily', 'schedule': crontab(hour=6, minute=0)}

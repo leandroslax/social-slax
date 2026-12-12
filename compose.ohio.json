@@ -94,7 +94,7 @@
         "interval": "20s",
         "retries": 5
       },
-      "image": "slax-social-api:0.5.19-ai4",
+      "image": "slax-social-api:0.5.20-ai1",
       "init": true,
       "logging": {
         "driver": "json-file",
@@ -309,7 +309,7 @@
         "AV35_ENABLED": "false",
         "VIDEOAPI_ENABLED": "false"
       },
-      "image": "slax-social-api:0.5.19-ai4",
+      "image": "slax-social-api:0.5.20-ai1",
       "init": true,
       "logging": {
         "driver": "json-file",
@@ -456,7 +456,7 @@
         "interval": "1m0s",
         "retries": 3
       },
-      "image": "slax-social-api:0.5.19-ai4",
+      "image": "slax-social-api:0.5.20-ai1",
       "init": true,
       "logging": {
         "driver": "json-file",
@@ -465,7 +465,7 @@
           "max-size": "10m"
         }
       },
-      "mem_limit": "201326592",
+      "mem_limit": "512m",
       "networks": {
         "internal": null
       },
@@ -498,7 +498,8 @@
           "source": "media_data",
           "target": "/data/media"
         }
-      ]
+      ],
+      "memswap_limit": "512m"
     },
     "video-worker": {
       "cap_drop": [
@@ -570,7 +571,7 @@
         "retries": 3,
         "start_period": "30s"
       },
-      "image": "slax-social-api:0.5.19-ai4",
+      "image": "slax-social-api:0.5.20-ai1",
       "init": true,
       "logging": {
         "driver": "json-file",
@@ -761,7 +762,7 @@
         "retries": 3,
         "start_period": "30s"
       },
-      "image": "slax-social-api:0.5.19-ai4",
+      "image": "slax-social-api:0.5.20-ai1",
       "init": true,
       "logging": {
         "driver": "json-file",
@@ -850,7 +851,7 @@
       }
     },
     "publisher": {
-      "image": "slax-social-api:0.5.19-ai4",
+      "image": "slax-social-api:0.5.20-ai1",
       "entrypoint": [
         "python",
         "-m",
