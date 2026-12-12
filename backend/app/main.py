@@ -42,6 +42,9 @@ from .longcuts.router import router as longcuts_router
 from .public_download.router import router as public_download_router
 from .ops.router import router as ops_router
 from .analytics.router import router as analytics_router
+from .feeds.router import router as feeds_router
+from .connections.router import router as connections_router
+from .localjobs.router import router as localjobs_router
 from .agents.router import router as agents_router
 from .viral47.errors import ViralError
 from .reshare48.router import router as reshare48_router
@@ -81,6 +84,9 @@ app.include_router(longcuts_router)
 app.include_router(public_download_router)
 app.include_router(ops_router)
 app.include_router(analytics_router)
+app.include_router(feeds_router)
+app.include_router(connections_router)
+app.include_router(localjobs_router)
 app.include_router(agents_router)
 app.include_router(reshare48_router)
 
