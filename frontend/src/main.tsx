@@ -27,7 +27,7 @@ const nav: { id: Page; name: string; icon: LucideIcon; later?: string }[] = [
   {id:'publishchat',name:'Chat de publicação',icon:Sparkles},
   {id:'longcuts',name:'Cortes de vídeos longos',icon:Scissors},
   {id:'publishqueue',name:'Fila de publicação',icon:Activity}, {id:'editorchat',name:'Editor de conteúdo',icon:Sparkles}, { id: 'overview', name: 'Visão geral', icon: LayoutDashboard }, { id: 'briefs', name: 'Pautas e aprovação', icon: FileText },
-  { id: 'radar', name: 'Radar de tendências', icon: Radio }, { id: 'studio', name: 'Estúdio de vídeos', icon: Video },
+  { id: 'feeds', name: 'Agendador de vídeos', icon: CalendarDays }, { id: 'connections', name: 'Conexões', icon: Link2 }, { id: 'radar', name: 'Radar de tendências', icon: Radio }, { id: 'studio', name: 'Estúdio de vídeos', icon: Video },
   { id: 'calendar', name: 'Calendário', icon: CalendarDays, later: '04' }, { id: 'analytics', name: 'Analytics', icon: TrendingUp },
   { id: 'generated', name: 'Vídeos gerados por IA', icon: Video }, { id: 'viral', name: 'Radar de vídeos virais', icon: TrendingUp }, { id: 'queue', name: 'Fila de produção', icon: Activity }, { id: 'third', name: 'Vídeos de terceiros', icon: Link2 }, { id: 'upload', name: 'Upload de vídeos', icon: Plus }, { id: 'review', name: 'Revisão e aprovação', icon: ShieldCheck }, { id: 'social', name: 'Redes sociais', icon: Users }, { id: 'publications', name: 'Publicações e agendamentos', icon: CalendarDays }, { id: 'costs', name: 'Custos de IA', icon: CreditCard },
 ]
