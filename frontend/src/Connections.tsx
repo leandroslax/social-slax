@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { api } from './api'
+import { api, workspaceHeaders } from './api'
 
 type Status = { x: { connected: boolean; bytes: number }; instagram: { connected: boolean; bytes: number }; x_api: boolean }
 
@@ -14,7 +14,7 @@ export function Connections() {
     setBusy(platform); setError(''); setNotice('')
     try {
       const data = new FormData(); data.set('file', file)
-      const res = await fetch(`/api/connections/cookies/${platform}`, { method: 'POST', credentials: 'same-origin', headers: { 'X-Slax-Request': '1' }, body: data })
+      const res = await fetch(`/api/connections/cookies/${platform}`, { method: 'POST', credentials: 'same-origin', headers: { ...workspaceHeaders(), 'X-Slax-Request': '1' }, body: data })
       if (!res.ok) throw new Error((await res.json().catch(() => ({}))).detail || 'Falha no upload.')
       setNotice('Cookies salvos.'); await load()
     } catch (e) { setError((e as Error).message) } finally { setBusy(''); input.value = '' }
