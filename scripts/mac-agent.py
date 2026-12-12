@@ -1,0 +1,50 @@
+#!/usr/bin/env python3
+"""Agente local: baixa links no Mac e envia para a EC2 processar/publicar."""
+import json, subprocess, tempfile, pathlib, time, urllib.request
+
+BASE = "https://social.slax.com.br"
+TOKEN = pathlib.Path.home().joinpath(".slax-import-token").read_text().strip()
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+YTDLP = ROOT / ".venv/bin/yt-dlp"
+HEADERS = {"X-Import-Token": TOKEN, "Origin": BASE, "X-Slax-Request": "1"}
+
+
+def post(path, payload):
+    req = urllib.request.Request(BASE + path, data=json.dumps(payload).encode(),
+                                 headers={**HEADERS, "Content-Type": "application/json"}, method="POST")
+    with urllib.request.urlopen(req, timeout=30) as response:
+        return json.loads(response.read())
+
+
+def main():
+    print("Agente iniciado. Ctrl+C para parar.")
+    while True:
+        job = post("/api/local-jobs/claim", {}).get("job")
+        if not job:
+            time.sleep(10)
+            continue
+        print("Baixando", job["url"])
+        folder = pathlib.Path(tempfile.mkdtemp())
+        target = folder / "video.mp4"
+        try:
+            command = [str(YTDLP), "--no-playlist", "--no-warnings",
+                       "-f", "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[ext=mp4]", "--merge-output-format", "mp4",
+                       "-o", str(target), job["url"]]
+            subprocess.run(command, check=True)
+            upload = [ "curl", "-sS", "--fail-with-body",
+                "-F", f"file=@{target}", "-F", f"title={job.get('title') or ''}",
+                "-H", f"X-Import-Token: {TOKEN}", "-H", f"Origin: {BASE}", "-H", "X-Slax-Request: 1",
+                f"{BASE}/api/local-jobs/{job['id']}/upload"]
+            subprocess.run(upload, check=True)
+            print("Enviado", job["id"])
+        except Exception as exc:
+            print("Falhou", job["id"], str(exc)[:160])
+            try:
+                post(f"/api/local-jobs/{job['id']}/fail", {"error": str(exc)[:400]})
+            except Exception:
+                pass
+        time.sleep(2)
+
+
+if __name__ == "__main__":
+    main()

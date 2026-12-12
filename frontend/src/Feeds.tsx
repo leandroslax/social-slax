@@ -9,10 +9,11 @@ type Feed = { id: string; name: string; url: string; platform: string; interval_
 
 export function Feeds() {
   const [items, setItems] = useState<Feed[]>([])
+  const [localJobs, setLocalJobs] = useState<{id:string;url:string;status:string;error:string;title:string}[]>([])
   const [results, setResults] = useState<{platform:string;title:string;channel:string;url:string}[]>([])
   const [warnings, setWarnings] = useState<string[]>([]), [picked, setPicked] = useState<string[]>([])
   const [error, setError] = useState(''), [notice, setNotice] = useState(''), [busy, setBusy] = useState('')
-  const load = () => api<{ items: Feed[] }>('/feeds').then(r => setItems(r.items)).catch(e => setError(e.message))
+  const load = () => { api<{ items: Feed[] }>('/feeds').then(r => setItems(r.items)).catch(e => setError(e.message)); api<{ items: {id:string;url:string;status:string;error:string;title:string}[] }>('/local-jobs').then(r => setLocalJobs(r.items)).catch(() => {}) }
   useEffect(() => { load(); const t = setInterval(load, 8000); return () => clearInterval(t) }, [])
   const submit = async (form: HTMLFormElement) => {
     const data = new FormData(form)
@@ -69,6 +70,15 @@ export function Feeds() {
       {error && <p className="error" role="alert">{error}</p>}
       {notice && <p role="status">{notice}</p>}
       <section className="panel settings-panel">
+        <h2><Plus size={16}/> Fila local (Mac)</h2>
+        <p className="hint">Cole links que o seu Mac deve baixar. Rode no Mac: <code>python scripts/mac-agent.py</code>. O agente envia para a EC2 e o fluxo segue até publicar.</p>
+        <form className="pro-form" onSubmit={async e => { e.preventDefault(); const d = new FormData(e.currentTarget); setBusy('local'); setError(''); try { await api('/local-jobs', { urls: String(d.get('links')).split('\n').map(v => v.trim()).filter(Boolean), publish: d.get('publish') === 'on' }); setNotice('Links enviados para a fila local.'); await load() } catch (err) { setError((err as Error).message) } finally { setBusy('') } }}>
+          <label>Links (um por linha)<textarea name="links" rows={3} required placeholder="https://youtube.com/...\nhttps://instagram.com/reel/..." /></label>
+          <label className="checkbox-label"><input name="publish" type="checkbox" defaultChecked /> Publicar ao chegar</label>
+          <button className="button" disabled={!!busy}>{busy === 'local' ? <LoaderCircle className="spin" size={15}/> : <Plus size={15}/>} Enviar para fila local</button>
+        </form>
+      </section>
+      <section className="panel settings-panel">
         <h2><Plus size={16}/> Buscar vídeos por plataforma</h2>
         <form className="pro-form" onSubmit={e => { e.preventDefault(); search(e.currentTarget) }}>
           <label>Busca<input name="query" defaultValue="GTA 6" required /></label>
@@ -108,6 +118,14 @@ export function Feeds() {
           <button className="button" disabled={!!busy}>{busy === 'new' ? <LoaderCircle className="spin" size={15}/> : <Plus size={15}/>} Criar</button>
           <p className="hint">YouTube e Instagram podem bloquear o download na EC2; X funciona. Se falhar, o erro aparece na lista.</p>
         </form>
+      </section>
+      <section className="panel">
+        <h2>Fila local — status ({localJobs.length})</h2>
+        {!localJobs.length && <p className="hint">Nenhum link na fila local.</p>}
+        {localJobs.map(j => <article className="pro-card" key={j.id}>
+          <h3>{(j.title || j.url).slice(0, 70)}</h3>
+          <p>{j.status}{j.error ? ' · ' + j.error.slice(0, 80) : ''}</p>
+        </article>)}
       </section>
       <section className="panel">
         <h2>Agendamentos ({items.length})</h2>
