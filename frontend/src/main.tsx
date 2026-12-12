@@ -20,7 +20,7 @@ import { Radar, RadarPreview } from './Radar'
 import { Studio } from './Studio'
 import { PlatformHub } from './PlatformHub'
 
-type Page = 'longcuts' | 'publishqueue' | 'agents' | 'viralfeed' | 'publishchat' | 'editorchat' | 'generated' | 'viral' | 'queue' | 'third' | 'upload' | 'review' | 'social' | 'publications' | 'overview' | 'briefs' | 'radar' | 'studio' | 'calendar' | 'analytics' | 'costs' | 'audit' | 'users' | 'settings'
+type Page = 'feeds' | 'connections' | 'longcuts' | 'publishqueue' | 'agents' | 'viralfeed' | 'publishchat' | 'editorchat' | 'generated' | 'viral' | 'queue' | 'third' | 'upload' | 'review' | 'social' | 'publications' | 'overview' | 'briefs' | 'radar' | 'studio' | 'calendar' | 'analytics' | 'costs' | 'audit' | 'users' | 'settings'
 const nav: { id: Page; name: string; icon: LucideIcon; later?: string }[] = [
   {id:'agents',name:'Agentes de IA',icon:Bot},
   {id:'viralfeed',name:'Virais por categoria',icon:Flame},
