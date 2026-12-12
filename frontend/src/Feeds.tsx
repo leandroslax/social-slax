@@ -13,7 +13,7 @@ export function Feeds() {
   const [results, setResults] = useState<{platform:string;title:string;channel:string;url:string}[]>([])
   const [warnings, setWarnings] = useState<string[]>([]), [picked, setPicked] = useState<string[]>([])
   const [error, setError] = useState(''), [notice, setNotice] = useState(''), [busy, setBusy] = useState('')
-  const load = () => { api<{ items: Feed[] }>('/feeds').then(r => setItems(r.items)).catch(e => setError(e.message)); api<{ items: {id:string;url:string;status:string;error:string;title:string}[] }>('/local-jobs').then(r => setLocalJobs(r.items)).catch(() => {}) }
+  const load = () => { api<{ items: Feed[]; local: {id:string;url:string;status:string;error:string;title:string}[] }>('/feeds').then(r => { setItems(r.items); setLocalJobs(r.local || []) }).catch(e => setError(e.message)) }
   useEffect(() => { load(); const t = setInterval(load, 8000); return () => clearInterval(t) }, [])
   const submit = async (form: HTMLFormElement) => {
     const data = new FormData(form)

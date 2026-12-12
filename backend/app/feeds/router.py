@@ -50,7 +50,9 @@ def list_feeds(user: User = Depends(roles("admin", "editor")), db: Session = Dep
                 data["job_stage"] = (job.result or {}).get("stage", "")
                 data["job_error"] = job.error or ""
         items.append(data)
-    return {"items": items}
+    from ..localjobs.models import LocalJob
+    local = list(db.scalars(select(LocalJob).order_by(LocalJob.created_at.desc()).limit(50)))
+    return {"items": items, "local": [{"id": j.id, "url": j.url, "status": j.status, "error": j.error, "title": j.title} for j in local]}
 
 
 @router.post("", status_code=201)
