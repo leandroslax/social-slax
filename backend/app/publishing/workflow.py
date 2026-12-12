@@ -88,7 +88,12 @@ def execute(identifier):
                         register_rights(db,actor,candidate,SimpleNamespace(holder=source.author or 'Titular declarado pelo usuário',authorizer=actor.name,license_type='user_declared_authorization',evidence=source.evidence,valid_until=None,platforms=['youtube'],commercial=True,edit_allowed=True,status='authorized'))
                     service._audit(db,actor,'publishing_chat.rights_declared',source.id,{'request_id':job.id,'before':before,'declared':True});db.commit();save('downloaded',rights_registered=True,rights_confirmed=True)
                 if not job.result.get('editorial'):
-                    save('writing');plan=editorial(db,source,job.payload['text']);save('written',editorial=plan)
+                    save('writing')
+                    try:plan=editorial(db,source,job.payload['text'])
+                    except BoundaryError as exc:
+                        if str(exc)!='editorial_invalid':raise
+                        plan=editorial(db,source,job.payload['text'])
+                    save('written',editorial=plan)
                 render=db.get(ReshareJob,job.result.get('render_id',''))
                 if render is None:
                     watermark_opt=bool(job.payload.get('watermark',True))
