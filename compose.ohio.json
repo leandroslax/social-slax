@@ -806,7 +806,7 @@
       ]
     },
     "download-proxy": {
-      "image": "slax-social-api:0.5.7-download1",
+      "image": "slax-social-api:0.5.16-ai15",
       "entrypoint": [
         "python",
         "-m",

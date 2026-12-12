@@ -23,7 +23,9 @@ def video_link(value):
                 return 'https://www.youtube.com/watch?v=' + video_id(value), 'youtube'
             except BoundaryError:
                 raise ValueError() from None
-        if host in ('instagram.com', 'www.instagram.com') and re.fullmatch(r'/(?:reel|reels|p)/[A-Za-z0-9_-]+', path):
+        if host in ('x.com','www.x.com','mobile.x.com','twitter.com','www.twitter.com','mobile.twitter.com') and re.fullmatch(r'/[A-Za-z0-9_]+/status/[0-9]+(?:/video/[0-9]+)?', path):
+            host, platform = 'x.com', 'twitter'
+        elif host in ('instagram.com', 'www.instagram.com') and re.fullmatch(r'/(?:reel|reels|p)/[A-Za-z0-9_-]+', path):
             host, platform = 'www.instagram.com', 'instagram'
         elif host in ('tiktok.com', 'www.tiktok.com') and re.fullmatch(r'/@[A-Za-z0-9_.-]+/video/[0-9]+', path):
             host, platform = 'www.tiktok.com', 'tiktok'

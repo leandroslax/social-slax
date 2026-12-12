@@ -23,7 +23,7 @@ PROXY = "http://download-proxy:8080"
 def canonical(value):
     try: url, platform = video_link(value)
     except ViralError: raise BoundaryError("supported_public_video_link_required") from None
-    if platform not in ("youtube", "instagram", "tiktok") or "mock.invalid" in url:
+    if platform not in ("youtube", "instagram", "tiktok", "twitter") or "mock.invalid" in url:
         raise BoundaryError("supported_public_video_link_required")
     return url, platform
 

@@ -40,7 +40,7 @@ def main(url, folder, proxy):
         if (data.get("downloaded_bytes") or 0) > LIMIT: raise ValueError("file_too_large")
     options = {
         "proxy": proxy, "noplaylist": True, "playlist_items": "1",
-        "allowed_extractors": ["Youtube", "Instagram", "TikTok", "TikTokVM"],
+        "allowed_extractors": ["Youtube", "Instagram", "TikTok", "TikTokVM", "Twitter"],
         "format": "bv*[ext=mp4][height<=1920]+ba[ext=m4a]/b[ext=mp4][height<=1920]/bv*+ba/b",
         "merge_output_format": "mp4", "postprocessor_args": {"merger+ffmpeg_i": ["-protocol_whitelist", "file,pipe", "-threads", "1"], "merger+ffmpeg_o": ["-threads", "1"]},
         "outtmpl": str(folder / "video.%(ext)s"), "restrictfilenames": True,
@@ -60,8 +60,6 @@ def main(url, folder, proxy):
             options["cookiefile"] = str(_dst)
     except OSError:
         pass
-    options = {
-    }
     result = {}
     try:
         with YoutubeDL(options) as downloader:
