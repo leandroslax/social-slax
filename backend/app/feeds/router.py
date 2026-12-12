@@ -52,7 +52,16 @@ def list_feeds(user: User = Depends(roles("admin", "editor")), db: Session = Dep
         items.append(data)
     from ..localjobs.models import LocalJob
     local = list(db.scalars(select(LocalJob).order_by(LocalJob.created_at.desc()).limit(50)))
-    return {"items": items, "local": [{"id": j.id, "url": j.url, "status": j.status, "error": j.error, "title": j.title} for j in local]}
+    from ..editorialpro.models import Job
+    local_items = []
+    for item in local:
+        job = db.scalar(select(Job).where(Job.key == "local:" + item.id))
+        receipt = (job.result or {}).get("receipt", {}) if job else {}
+        local_items.append({"id": item.id, "url": item.url, "status": item.status, "error": item.error,
+                            "title": item.title, "job_state": job.state if job else "",
+                            "job_stage": (job.result or {}).get("stage", "") if job else "",
+                            "published_url": receipt.get("url", "")})
+    return {"items": items, "local": local_items}
 
 
 @router.post("", status_code=201)

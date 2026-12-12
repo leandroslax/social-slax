@@ -9,7 +9,7 @@ type Feed = { id: string; name: string; url: string; platform: string; interval_
 
 export function Feeds() {
   const [items, setItems] = useState<Feed[]>([])
-  const [localJobs, setLocalJobs] = useState<{id:string;url:string;status:string;error:string;title:string}[]>([])
+  const [localJobs, setLocalJobs] = useState<{id:string;url:string;status:string;error:string;title:string;job_state?:string;job_stage?:string;published_url?:string}[]>([])
   const [results, setResults] = useState<{platform:string;title:string;channel:string;url:string}[]>([])
   const [warnings, setWarnings] = useState<string[]>([]), [picked, setPicked] = useState<string[]>([])
   const [error, setError] = useState(''), [notice, setNotice] = useState(''), [busy, setBusy] = useState('')
@@ -123,8 +123,9 @@ export function Feeds() {
         <h2>Fila local — status ({localJobs.length})</h2>
         {!localJobs.length && <p className="hint">Nenhum link na fila local.</p>}
         {localJobs.map(j => <article className="pro-card" key={j.id}>
-          <h3>{(j.title || j.url).slice(0, 70)}</h3>
-          <p>{j.status}{j.error ? ' · ' + j.error.slice(0, 80) : ''}</p>
+          <h3>{j.url.slice(0, 70)}</h3>
+          <p>{j.status} · {stageLabel[j.job_stage || ''] || j.job_stage || 'sem job'}{j.error ? ' · ' + j.error.slice(0, 80) : ''}</p>
+          {j.published_url && <a className="button secondary" href={j.published_url} target="_blank" rel="noreferrer">Abrir vídeo</a>}
         </article>)}
       </section>
       <section className="panel">

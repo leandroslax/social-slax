@@ -93,7 +93,7 @@ def upload(identifier: str, request: Request, file: UploadFile = File(...), titl
         publish_job = Job(kind="publish_chat", key="local:" + job.id, state="queued", created_by=admin.id,
                           payload={"text": job.text, "source_id": source.id, "publish": True, "rights_confirmed": True,
                                    "rights_declared": True, "watermark": job.watermark, "captions": job.captions,
-                                   "orientation": job.orientation, "fit": job.fit, "mode": "publish", "targets": ["youtube"]},
+                                   "orientation": job.orientation, "fit": job.fit, "mode": "publish", "targets": ["youtube"], "long_form": video.duration > 180.1},
                           result={"source_id": source.id, "stage": "queued"})
         db.add(publish_job); db.commit()
         job.source_id = source.id

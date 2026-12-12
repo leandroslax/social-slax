@@ -74,7 +74,8 @@ def execute(identifier):
                     result=linkdownload.execute(db,SimpleNamespace(id=job.id,payload={'url':job.payload['url']},created_by=job.created_by),checkpoint)
                     source=db.get(ReshareSource,result['source_id']);save('downloaded',source_id=source.id,rights_confirmed=service.rights_ok(source,db,'shorts')[0])
                 else:save('downloaded',source_id=source.id,rights_confirmed=service.rights_ok(source,db,'shorts')[0])
-                if not source or not 0<source.duration<=180.1:raise BoundaryError('duration_limit_180_seconds')
+                long_form=bool(job.payload.get('long_form'))
+                if not source or (not long_form and not 0<source.duration<=180.1):raise BoundaryError('duration_limit_180_seconds')
                 actor=db.get(User,job.created_by)
                 if source.rights_status=='refused':raise BoundaryError('publication_rights_revoked')
                 if job.payload.get('rights_declared') and not job.result.get('rights_registered'):
@@ -101,7 +102,7 @@ def execute(identifier):
                     captions_opt=bool(job.payload.get('captions',True))
                     orientation=job.payload.get('orientation','vertical')
                     fit_opt=job.payload.get('fit','crop')
-                    render=service.create_job(db,actor,source,'shorts',{'mode':'watermark_only' if (watermark_opt and orientation=='original') else 'adapt','shorts_canvas':orientation=='vertical','fit':fit_opt,'captions':captions_opt,'watermark':{'style':'mascot','position':'tr','opacity':0.18 if watermark_opt else 0.0,'size':12}})
+                    render=service.create_job(db,actor,source,'shorts',{'mode':'watermark_only' if (watermark_opt and orientation=='original') else 'adapt','shorts_canvas':orientation=='vertical','fit':fit_opt,'long_form':long_form,'captions':captions_opt,'watermark':{'style':'mascot','position':'tr','opacity':0.18 if watermark_opt else 0.0,'size':12}})
                     render.editorial=job.result['editorial'];db.commit();save('rendering',render_id=render.id)
                 if render.status!='done':
                     save('rendering');service.render_job(db,render.id);db.refresh(render)

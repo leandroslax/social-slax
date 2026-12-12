@@ -142,7 +142,7 @@ def import_upload(db, user, file, data):
         source.path = str(target)
         source.duration, source.width, source.height = probe(target)
         if str(settings().media_root).startswith('/data/workspaces/') or settings().db_name.startswith('accounts18_'):
-            if source.duration>180.1:raise ReshareError('duration_limit_180_seconds')
+            if source.duration>180.1 and not (job.config or {}).get('long_form'):raise ReshareError('duration_limit_180_seconds')
             if min(source.width,source.height)>1080 or max(source.width,source.height)>1920:raise ReshareError('video_resolution_limit')
         _audit(db, user, "reshare.source_imported", source.id, {"sha": digest, "class": data.rights_class})
         db.commit()
