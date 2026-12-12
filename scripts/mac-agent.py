@@ -19,7 +19,12 @@ def post(path, payload):
 def main():
     print("Agente iniciado. Ctrl+C para parar.")
     while True:
-        job = post("/api/local-jobs/claim", {}).get("job")
+        try:
+            job = post("/api/local-jobs/claim", {}).get("job")
+        except Exception as exc:
+            print("API indisponível, tentando de novo:", str(exc)[:120])
+            time.sleep(15)
+            continue
         if not job:
             time.sleep(10)
             continue
@@ -35,12 +40,14 @@ def main():
                 "-F", f"file=@{target}", "-F", f"title={job.get('title') or ''}",
                 "-H", f"X-Import-Token: {TOKEN}", "-H", f"Origin: {BASE}", "-H", "X-Slax-Request: 1",
                 f"{BASE}/api/local-jobs/{job['id']}/upload"]
-            subprocess.run(upload, check=True)
+            up = subprocess.run(upload, capture_output=True, text=True)
+            if up.returncode != 0:
+                raise RuntimeError("upload: " + (up.stderr or up.stdout or "falhou")[:300])
             print("Enviado", job["id"])
         except Exception as exc:
             print("Falhou", job["id"], str(exc)[:160])
             try:
-                post(f"/api/local-jobs/{job['id']}/fail", {"error": str(exc)[:400]})
+                post(f"/api/local-jobs/{job['id']}/fail", {"error": str(exc).replace(TOKEN, "***")[:400]})
             except Exception:
                 pass
         time.sleep(2)
