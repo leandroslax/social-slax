@@ -31,6 +31,7 @@ def run_feed(db, feed):
                        "mode": "publish" if feed.publish else "prepare", "targets": ["youtube"]},
               result={"source_id": source_id, "stage": "queued"})
     db.add(job)
+    db.flush()
     feed.job_id = job.id
     feed.last_run_at = now()
     feed.last_state = "queued" if feed.publish else "prepared"

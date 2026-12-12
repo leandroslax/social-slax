@@ -13,7 +13,7 @@ export function Feeds() {
   const [warnings, setWarnings] = useState<string[]>([]), [picked, setPicked] = useState<string[]>([])
   const [error, setError] = useState(''), [notice, setNotice] = useState(''), [busy, setBusy] = useState('')
   const load = () => api<{ items: Feed[] }>('/feeds').then(r => setItems(r.items)).catch(e => setError(e.message))
-  useEffect(() => { load() }, [])
+  useEffect(() => { load(); const t = setInterval(load, 8000); return () => clearInterval(t) }, [])
   const submit = async (form: HTMLFormElement) => {
     const data = new FormData(form)
     setBusy('new'); setError(''); setNotice('')

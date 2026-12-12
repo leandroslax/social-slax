@@ -94,3 +94,8 @@ celery.task(name='slax.publishing.scheduled')(publishing_scheduled)
 celery.conf.beat_schedule['publishing-scheduled']={'task':'slax.publishing.scheduled','schedule':60.0}
 from .longcuts.tasks import render as longcuts_render  # noqa: E402
 celery.task(name='slax.longcuts.render', acks_late=True, soft_time_limit=3000, time_limit=3600)(longcuts_render)
+
+from .feeds.service import tick as feeds_tick, run_by_id as feeds_run  # noqa: E402
+celery.task(name='slax.feeds.tick')(feeds_tick)
+celery.task(name='slax.feeds.run', acks_late=True)(feeds_run)
+celery.conf.beat_schedule['feeds-tick'] = {'task': 'slax.feeds.tick', 'schedule': 120.0}

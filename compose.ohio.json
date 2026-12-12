@@ -94,7 +94,7 @@
         "interval": "20s",
         "retries": 5
       },
-      "image": "slax-social-api:0.5.16-ai5",
+      "image": "slax-social-api:0.5.19-ai4",
       "init": true,
       "logging": {
         "driver": "json-file",
@@ -309,7 +309,7 @@
         "AV35_ENABLED": "false",
         "VIDEOAPI_ENABLED": "false"
       },
-      "image": "slax-social-api:0.5.16-ai5",
+      "image": "slax-social-api:0.5.19-ai4",
       "init": true,
       "logging": {
         "driver": "json-file",
@@ -442,7 +442,8 @@
         "EDITORIAL_PLANNER_ENABLED": "false",
         "AV35_ENABLED": "false",
         "VIDEOAPI_ENABLED": "false",
-        "AI_VAULT_KEY_FILE": "/run/secrets/ai_vault_key"
+        "AI_VAULT_KEY_FILE": "/run/secrets/ai_vault_key",
+        "LINK_DOWNLOAD_ENABLED": "true"
       },
       "healthcheck": {
         "test": [
@@ -455,7 +456,7 @@
         "interval": "1m0s",
         "retries": 3
       },
-      "image": "slax-social-api:0.5.16-ai5",
+      "image": "slax-social-api:0.5.19-ai4",
       "init": true,
       "logging": {
         "driver": "json-file",
@@ -569,7 +570,7 @@
         "retries": 3,
         "start_period": "30s"
       },
-      "image": "slax-social-api:0.5.16-ai5",
+      "image": "slax-social-api:0.5.19-ai4",
       "init": true,
       "logging": {
         "driver": "json-file",
@@ -747,7 +748,8 @@
         "AV35_ENABLED": "false",
         "VIDEOAPI_ENABLED": "false",
         "AI_VAULT_KEY_FILE": "/run/secrets/ai_vault_key",
-        "YTDLP_COOKIES_FILE": "/run/secrets/ytdlp/cookies.txt"
+        "YTDLP_COOKIES_FILE": "/run/secrets/ytdlp/cookies.txt",
+        "LINK_DOWNLOAD_ENABLED": "true"
       },
       "healthcheck": {
         "test": [
@@ -759,7 +761,7 @@
         "retries": 3,
         "start_period": "30s"
       },
-      "image": "slax-social-api:0.5.16-ai5",
+      "image": "slax-social-api:0.5.19-ai4",
       "init": true,
       "logging": {
         "driver": "json-file",
@@ -848,7 +850,7 @@
       }
     },
     "publisher": {
-      "image": "slax-social-api:0.5.16-ai5",
+      "image": "slax-social-api:0.5.19-ai4",
       "entrypoint": [
         "python",
         "-m",
