@@ -9,6 +9,8 @@ type Feed = { id: string; name: string; url: string; platform: string; interval_
 
 export function Feeds() {
   const [items, setItems] = useState<Feed[]>([])
+  const [results, setResults] = useState<{platform:string;title:string;channel:string;url:string}[]>([])
+  const [warnings, setWarnings] = useState<string[]>([]), [picked, setPicked] = useState<string[]>([])
   const [error, setError] = useState(''), [notice, setNotice] = useState(''), [busy, setBusy] = useState('')
   const load = () => api<{ items: Feed[] }>('/feeds').then(r => setItems(r.items)).catch(e => setError(e.message))
   useEffect(() => { load() }, [])
@@ -34,6 +36,23 @@ export function Feeds() {
     setBusy(id)
     try { await api(`/feeds/${id}`, undefined, 'DELETE'); await load() } catch (e) { setError((e as Error).message) } finally { setBusy('') }
   }
+  const search = async (form: HTMLFormElement) => {
+    const data = new FormData(form)
+    setBusy('search'); setError(''); setNotice(''); setWarnings([]); setResults([]); setPicked([])
+    try {
+      const platforms = ['youtube','x','instagram','google'].filter(p => data.get(p) === 'on')
+      const r = await api<{items:{platform:string;title:string;channel:string;url:string}[];warnings:string[]}>('/feeds/search', { query: data.get('query'), platforms })
+      setResults(r.items); setWarnings(r.warnings)
+    } catch (e) { setError((e as Error).message) } finally { setBusy('') }
+  }
+  const pick = (url: string) => setPicked(list => list.includes(url) ? list.filter(v => v !== url) : [...list, url])
+  const campaignPicked = async () => {
+    if (!picked.length) return
+    setBusy('picked')
+    try { await api('/feeds/campaign', { theme: 'Busca', links: picked, publish: true }); setNotice('Campanha criada.'); setPicked([]); await load() }
+    catch (e) { setError((e as Error).message) } finally { setBusy('') }
+  }
+
   const campaign = async (form: HTMLFormElement) => {
     const data = new FormData(form)
     setBusy('campaign'); setError(''); setNotice('')
@@ -49,6 +68,22 @@ export function Feeds() {
         <p>Busca o link no intervalo definido, prepara a descrição e publica.</p></div></div>
       {error && <p className="error" role="alert">{error}</p>}
       {notice && <p role="status">{notice}</p>}
+      <section className="panel settings-panel">
+        <h2><Plus size={16}/> Buscar vídeos por plataforma</h2>
+        <form className="pro-form" onSubmit={e => { e.preventDefault(); search(e.currentTarget) }}>
+          <label>Busca<input name="query" defaultValue="GTA 6" required /></label>
+          <div style={{ display: 'flex', gap: 16, flexWrap: 'wrap' }}>
+            <label className="checkbox-label"><input name="youtube" type="checkbox" defaultChecked /> YouTube</label>
+            <label className="checkbox-label"><input name="x" type="checkbox" /> X</label>
+            <label className="checkbox-label"><input name="instagram" type="checkbox" /> Instagram</label>
+            <label className="checkbox-label"><input name="google" type="checkbox" /> Google</label>
+          </div>
+          <button className="button" disabled={!!busy}>{busy === 'search' ? <LoaderCircle className="spin" size={15}/> : <Plus size={15}/>} Buscar</button>
+        </form>
+        {warnings.map(w => <p key={w} className="hint">⚠️ {w}</p>)}
+        {results.map(r => <label key={r.url} className="checkbox-label"><input type="checkbox" checked={picked.includes(r.url)} onChange={() => pick(r.url)} /> {r.title} · {r.channel} ({r.platform})</label>)}
+        {results.length > 0 && <button className="button" disabled={!picked.length || !!busy} onClick={campaignPicked}>Criar campanha com {picked.length} selecionado(s)</button>}
+      </section>
       <section className="panel settings-panel">
         <h2><Plus size={16}/> Campanha (vários links)</h2>
         <form className="pro-form" onSubmit={e => { e.preventDefault(); campaign(e.currentTarget) }}>

@@ -124,3 +124,43 @@ def campaign(data: CampaignIn, user: User = Depends(roles("admin")), db: Session
     if not created:
         raise HTTPException(422, "Nenhum link válido.")
     return {"items": created}
+
+
+class SearchIn(Contract):
+    query: str = Field(min_length=2, max_length=120)
+    platforms: list[str] = Field(default_factory=lambda: ["youtube"])
+
+
+@router.post("/search")
+def search(data: SearchIn, user: User = Depends(roles("admin", "editor"))):
+    import json
+    from pathlib import Path
+    import httpx
+    from ..config import settings
+    items, warnings = [], []
+    if "youtube" in data.platforms:
+        try:
+            key = (Path(settings().pro_secret_dir) / "youtube_data_api_key").read_text().strip()
+            with httpx.Client(timeout=15, trust_env=False) as client:
+                response = client.get("https://www.googleapis.com/youtube/v3/search",
+                    params={"part": "snippet", "q": data.query, "type": "video", "maxResults": 10,
+                            "relevanceLanguage": "pt", "regionCode": "BR"}, headers={"X-Goog-Api-Key": key})
+            if response.status_code != 200:
+                raise ValueError("cota/permissão")
+            for row in response.json().get("items", []):
+                vid = (row.get("id") or {}).get("videoId")
+                if not vid:
+                    continue
+                snippet = row.get("snippet") or {}
+                items.append({"platform": "youtube", "title": snippet.get("title", ""),
+                              "channel": snippet.get("channelTitle", ""),
+                              "url": "https://www.youtube.com/watch?v=" + vid})
+        except Exception as exc:
+            warnings.append("YouTube: busca indisponível (" + str(exc)[:60] + ")")
+    if "x" in data.platforms:
+        warnings.append("X: API de busca paga não configurada")
+    if "instagram" in data.platforms:
+        warnings.append("Instagram: API/conta não configurada")
+    if "google" in data.platforms:
+        warnings.append("Google: busca não configurada")
+    return {"items": items, "warnings": warnings}
