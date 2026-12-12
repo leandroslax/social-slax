@@ -122,6 +122,7 @@ def message(identifier:UUID,data:Message,user:User=Depends(roles('admin')),db:Se
         for prior in previous:
             source=db.get(ReshareSource,prior.result.get('source_id',''))
             if source:break
+    if url and (data.video_id or data.clip_id or data.source_id):raise HTTPException(422,'Escolha o link ou um vídeo da lista (não os dois).')
     if bool(source)==bool(url):raise HTTPException(422,'Envie um arquivo ou um único link de vídeo.')
     existing_rights=bool(source and service.rights_ok(source,db,'shorts')[0])
     if data.publish and not preview_only and not (data.rights_confirmed or existing_rights):raise HTTPException(422,'Confirme que tem direitos para editar e publicar este vídeo, ou escolha preparar prévia.')
