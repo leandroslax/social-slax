@@ -77,6 +77,7 @@ export function AiSelector({ editable }: { editable: boolean }) {
             </div>
             <div className="modal-body">
               <p>Use o provedor pago já configurado, o modelo local ou a sua própria API compatível com OpenAI.</p>
+              <button type="button" className="button secondary" onClick={e => { const form = e.currentTarget.parentElement?.querySelector('form') as HTMLFormElement | null; if (form) { (form.elements.namedItem('base_url') as HTMLInputElement).value = 'https://integrate.api.nvidia.com/v1'; (form.elements.namedItem('model') as HTMLInputElement).value = 'nvidia/nemotron-3-ultra-550b-a55b'; } }}>Preencher NVIDIA Nemotron</button>
               <form onSubmit={e => { e.preventDefault(); saveCustom(e.currentTarget) }}>
                 <label>Base URL da API<input name="base_url" type="url" required defaultValue={settings.custom.base_url || 'https://api.openai.com/v1'} placeholder="https://api.openai.com/v1"/></label>
                 <label>Modelo<input name="model" required defaultValue={settings.custom.model || 'gpt-4o-mini'} placeholder="gpt-4o-mini"/></label>
