@@ -52,9 +52,11 @@ def publish_pool(limit=6):
             if at and datetime.fromtimestamp(at, timezone.utc).date() == today:
                 published_today += 1
         remaining = max(0, limit - published_today)
-        pending = list(db.scalars(select(LocalJob).where(LocalJob.status == "uploaded", LocalJob.publish.is_(True)).order_by(LocalJob.created_at).limit(remaining)))
+        pending = list(db.scalars(select(LocalJob).where(LocalJob.status == "uploaded", LocalJob.publish.is_(True)).order_by(LocalJob.created_at).limit(200)))
         due = []
         for item in pending:
+            if len(due) >= remaining:
+                break
             if db.scalar(select(Job).where(Job.key == "local:" + item.id)):
                 continue
             video = db.get(LongVideo, item.video_id) if item.video_id else None

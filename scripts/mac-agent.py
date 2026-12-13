@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Agente local: baixa links no Mac e envia para a EC2 processar/publicar."""
-import json, subprocess, tempfile, pathlib, time, urllib.request
+import json, os, subprocess, tempfile, pathlib, time, urllib.request
 
 BASE = "https://social.slax.com.br"
 TOKEN = pathlib.Path.home().joinpath(".slax-import-token").read_text().strip()
@@ -31,11 +31,19 @@ def main():
         print("Baixando", job["url"])
         folder = pathlib.Path(tempfile.mkdtemp())
         target = folder / "video.mp4"
+        platform_cookies = pathlib.Path.home() / (".slax-instagram-cookies.txt" if "instagram.com" in job["url"] else ".slax-cookies.txt")
+        extra = []
+        if platform_cookies.is_file():
+            extra = ["--cookies", str(platform_cookies)]
+        elif os.environ.get("SLAX_BROWSER"):
+            extra = ["--cookies-from-browser", os.environ["SLAX_BROWSER"]]
         try:
-            command = [str(YTDLP), "--no-playlist", "--no-warnings",
+            command = [str(YTDLP), "--no-playlist", "--no-warnings", *extra,
                        "-f", "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[ext=mp4]", "--merge-output-format", "mp4",
                        "-o", str(target), job["url"]]
-            subprocess.run(command, check=True)
+            down = subprocess.run(command, capture_output=True, text=True)
+            if down.returncode != 0:
+                raise RuntimeError((down.stderr or "yt-dlp falhou")[-400:])
             upload = [ "curl", "-sS", "--fail-with-body",
                 "-F", f"file=@{target}", "-F", f"title={job.get('title') or ''}",
                 "-H", f"X-Import-Token: {TOKEN}", "-H", f"Origin: {BASE}", "-H", "X-Slax-Request: 1",
