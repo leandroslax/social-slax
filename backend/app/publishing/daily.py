@@ -20,7 +20,7 @@ def requeue_quota():
             select(Job).where(
                 Job.kind == "publish_chat",
                 Job.state == "failed",
-                or_(Job.error.ilike("%quota%"), Job.error == "publication_daily_limit"),
+                or_(Job.error.ilike("%quota%"), Job.error == "publication_daily_limit", Job.error == "ambiguous_initialization_review_required", Job.error.ilike("upload_initialization_failed%")),
             ).order_by(Job.created_at).limit(DAILY_LIMIT)
         ))
         for job in rows:

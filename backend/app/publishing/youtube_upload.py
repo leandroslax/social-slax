@@ -117,11 +117,14 @@ class Publisher:
             m=self.manifest;self.op={'job_id':m['job_id'],'sha256':m['sha256'],'status':'initializing'};self.save()
             body={'snippet':{'title':m['title'],'description':m['description'],'tags':m['tags'],'categoryId':'20','defaultLanguage':'pt-BR','defaultAudioLanguage':m.get('audio_language','pt-BR')},'status':{'privacyStatus':'public','selfDeclaredMadeForKids':False,'license':'youtube','embeddable':True}}
             try:r=self.request('POST',UPLOAD,params={'uploadType':'resumable','part':'snippet,status','notifySubscribers':'true'},json=body,headers={'X-Upload-Content-Type':'video/mp4','X-Upload-Content-Length':str(self.media.stat().st_size)})
-            except httpx.HTTPError:
+            except httpx.HTTPError as exc:
+                self.op={}; self.save()
                 found=self._recent_match(channel)
                 if found:return self.finish({'id':found})
-                raise PublishError('initialization_unconfirmed_no_automatic_retry') from None
-            if r.status_code not in (200,201):raise PublishError('upload_initialization_failed_'+str(r.status_code))
+                raise PublishError('init_http_'+type(exc).__name__+'_'+str(exc)[:90].replace(' ','_')) from None
+            if r.status_code not in (200,201):
+                self.op={}; self.save()
+                raise PublishError('upload_initialization_failed_'+str(r.status_code)+'_'+(r.text or '')[:120].replace(' ','_'))
             self.op.update(session_url=session_url(r.headers.get('Location','')),status='uploading');self.save()
         if not self.op.get('session_url'):
             found=self._recent_match(channel)
