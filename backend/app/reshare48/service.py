@@ -17,6 +17,7 @@ from .errors import ReshareError
 from .models import ReshareJob, ReshareSource
 
 ASSET = Path(__file__).parent / "assets" / "watermark.png"
+FRAME = Path(__file__).parent / "assets" / "frame_amigodosamigos.png"
 MASCOT = Path(__file__).parent / "assets" / "mascot-original.png"
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 PROBE_TIMEOUT_SECONDS = 30
@@ -354,6 +355,7 @@ def build_command(job, source, preview=False, srt=None):
         return watermark_only_command(job, source, preview)
 
     cfg = job.config or {}
+    frame_on = bool(cfg.get("frame", True)) and job.template == "shorts"
     wm = cfg.get("watermark") or DEFAULT_CONFIG["watermark"]
     out_dir = Path(source.path).parent
     header = _wrap(TEMPLATES[job.template][0], 30)
@@ -381,7 +383,7 @@ def build_command(job, source, preview=False, srt=None):
     if zoom > 1.0:
         chain = [f"crop=trunc(iw/{zoom}/2)*2:trunc(ih/{zoom}/2)*2", "scale=1080:1920:force_original_aspect_ratio=increase", "crop=1080:1920"]
     chain.append("setsar=1")
-    if cfg.get("header", True):
+    if cfg.get("header", True) and not frame_on:
         chain += [
             "drawbox=x=0:y=0:w=1080:h=150:color=0x120000@0.55:t=fill",
             f"drawtext=fontfile={FONT}:textfile={files['header']}:expansion=none:fontsize=46:fontcolor=white:x=48:y=50",
@@ -391,7 +393,7 @@ def build_command(job, source, preview=False, srt=None):
             f"drawtext=fontfile={FONT}:textfile={files['subtitle']}:expansion=none:fontsize=38:"
             "fontcolor=white:box=1:boxcolor=0x000000@0.45:boxborderw=16:x=(w-text_w)/2:y=1480"
         )
-    if cfg.get("footer", True):
+    if cfg.get("footer", True) and not frame_on:
         chain += [
             "drawbox=x=0:y=1740:w=1080:h=180:color=0x120000@0.72:t=fill",
             f"drawtext=fontfile={FONT}:textfile={files['footer']}:expansion=none:fontsize=34:fontcolor=white:x=48:y=1772",
@@ -401,19 +403,31 @@ def build_command(job, source, preview=False, srt=None):
                 f"drawtext=fontfile={FONT}:textfile={files['credit']}:expansion=none:fontsize=22:"
                 "fontcolor=0xD8D8D8@0.9:x=48:y=1842"
             )
-    wm_width = int(1080 * float(wm["size"]) / 100)
-    margin = 48
-    x, y = {
-        "br": (1080 - wm_width - margin, 1920 - margin - 200),
-        "bl": (margin, 1920 - margin - 200),
-        "tr": (1080 - wm_width - margin, 150 + margin),
-        "tl": (margin, 150 + margin),
-    }[wm["position"]]
-    graph = (
-        f"[0:v]{','.join(chain)}[base];"
-        f"[1:v]scale={wm_width}:-1,format=rgba,colorchannelmixer=aa={float(wm['opacity'])}[wm];"
-        f"[base][wm]overlay=x={x}:y={y}"
-    )
+    if frame_on:
+        import re as _re
+        title = (cfg.get("short_title") or source.title or "Vídeo")[:34]
+        title = _re.sub(r"[^\x00-\uFFFF]", "", title).replace("\n", " ")
+        title_file = out_dir / (job.id + ".title.txt")
+        title_file.write_text(title, encoding="utf8")
+        graph = (
+            f"[0:v]{','.join(chain)}[base];"
+            "[1:v]scale=1080:1920[frame];"
+            f"[base][frame]overlay=0:0,drawtext=fontfile={FONT}:textfile={title_file}:expansion=none:fontsize=40:fontcolor=white:x=192:y=116"
+        )
+    else:
+        wm_width = int(1080 * float(wm["size"]) / 100)
+        margin = 48
+        x, y = {
+            "br": (1080 - wm_width - margin, 1920 - margin - 200),
+            "bl": (margin, 1920 - margin - 200),
+            "tr": (1080 - wm_width - margin, 150 + margin),
+            "tl": (margin, 150 + margin),
+        }[wm["position"]]
+        graph = (
+            f"[0:v]{','.join(chain)}[base];"
+            f"[1:v]scale={wm_width}:-1,format=rgba,colorchannelmixer=aa={float(wm['opacity'])}[wm];"
+            f"[base][wm]overlay=x={x}:y={y}"
+        )
     if srt:
         graph += ",subtitles=" + str(srt).replace(":", "\\:") + ":force_style='Fontsize=30,PrimaryColour=&HFFFFFF&,OutlineColour=&H000000&,BorderStyle=1,Outline=2'"
     if preview:
@@ -424,7 +438,7 @@ def build_command(job, source, preview=False, srt=None):
     target = out_dir / f"{job.id}{suffix}"
     cmd = [
         "ffmpeg", "-nostdin", "-v", "error", "-y", "-threads", "1", "-i", str(source.path),
-        "-threads", "1", "-i", str(ASSET), "-filter_complex_threads", "1",
+        "-threads", "1", "-i", str(FRAME if frame_on else ASSET), "-filter_complex_threads", "1",
         "-filter_complex", graph, "-map", "[v]", "-map", "0:a?",
         "-c:v", "libx264", "-preset", "veryfast", "-crf", "27" if preview else "20",
         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",

@@ -102,7 +102,7 @@ def execute(identifier):
                     captions_opt=bool(job.payload.get('captions',True))
                     orientation=job.payload.get('orientation','vertical')
                     fit_opt=job.payload.get('fit','crop')
-                    render=service.create_job(db,actor,source,'shorts',{'mode':'watermark_only' if (watermark_opt and orientation=='original') else 'adapt','shorts_canvas':orientation=='vertical','fit':fit_opt,'long_form':long_form,'captions':captions_opt,'watermark':{'style':'mascot','position':'tr','opacity':0.18 if watermark_opt else 0.0,'size':12}})
+                    render=service.create_job(db,actor,source,'shorts',{'mode':'watermark_only' if (watermark_opt and orientation=='original') else 'adapt','shorts_canvas':orientation=='vertical','fit':fit_opt,'long_form':long_form,'captions':captions_opt,'frame':True,'short_title':((plan.get('title') if 'plan' in locals() else '') or source.title)[:34],'watermark':{'style':'mascot','position':'tr','opacity':0.18 if watermark_opt else 0.0,'size':12}})
                     render.editorial=job.result['editorial'];db.commit();save('rendering',render_id=render.id)
                 if render.status!='done':
                     save('rendering');service.render_job(db,render.id);db.refresh(render)

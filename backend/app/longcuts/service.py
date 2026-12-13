@@ -1,4 +1,5 @@
 """Long video cutter: upload, plan and render vertical clips with watermark."""
+import re
 import hashlib
 import shutil
 import subprocess
@@ -8,7 +9,7 @@ from sqlalchemy import select
 
 from ..config import settings
 from ..models import Audit, now, uid
-from ..reshare48.service import ASSET, FONT
+from ..reshare48.service import ASSET, FONT, FRAME
 from .models import LongClip, LongVideo
 
 MAX_SECONDS = 60
@@ -185,26 +186,21 @@ def _render(video, clip, preview=False, srt=None):
     folder = Path(video.path).parent
     suffix = ".preview.mp4" if preview else ".mp4"
     target = folder / f"{clip.id}{suffix}"
-    wm_width = 130
     fit = getattr(video, "fit_mode", "crop")
     if fit == "blur":
-        graph = (
-            "[0:v]split=2[bg0][fg0];"
-            "[bg0]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=20:2[bg];"
-            "[fg0]scale=1080:-2[fg];"
-            "[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1,"
-            f"drawtext=fontfile={FONT}:text=R4DAR:fontsize=56:fontcolor=white@0.18:x=w-tw-40:y=40"
-        )
+        base = ("[0:v]split=2[bg0][fg0];"
+                "[bg0]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=20:2[bg];"
+                "[fg0]scale=1080:-2[fg];"
+                "[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1[base]")
     elif fit == "pad":
-        graph = (
-            "[0:v]scale=1080:-2,pad=1080:1920:(ow-iw)/2:(oh-ih)/2:black,setsar=1,"
-            f"drawtext=fontfile={FONT}:text=R4DAR:fontsize=56:fontcolor=white@0.18:x=w-tw-40:y=40"
-        )
+        base = "[0:v]scale=1080:-2,pad=1080:1920:(ow-iw)/2:(oh-ih)/2:black,setsar=1[base]"
     else:
-        graph = (
-            "[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1,"
-            f"drawtext=fontfile={FONT}:text=R4DAR:fontsize=56:fontcolor=white@0.18:x=w-tw-40:y=40"
-        )
+        base = "[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1[base]"
+    title = re.sub(r"[^\x00-\uFFFF]", "", (video.title or "Corte"))[:32].replace("\n", " ")
+    title_path = folder / (clip.id + ".title.txt")
+    title_path.write_text(title, encoding="utf8")
+    graph = (base + ";[1:v]scale=1080:1920[frame];[base][frame]overlay=0:0[ov];"
+             f"[ov]drawtext=fontfile={FONT}:textfile={title_path}:expansion=none:fontsize=40:fontcolor=white:x=192:y=116")
     if srt:
         graph += ",subtitles=" + str(srt).replace(":", "\\:") + ":force_style='Fontsize=20,PrimaryColour=&HFFFFFF&'"
     if preview:
@@ -213,6 +209,7 @@ def _render(video, clip, preview=False, srt=None):
     cmd = [
         "ffmpeg", "-nostdin", "-v", "error", "-y",
         "-ss", f"{clip.start:.2f}", "-t", f"{clip.end - clip.start:.2f}", "-i", video.path,
+        "-i", str(FRAME),
         "-filter_complex_threads", "1", "-filter_complex", graph, "-map", "[v]", "-map", "0:a?",
         "-c:v", "libx264", "-preset", "veryfast", "-crf", "27" if preview else "20", "-threads", "1",
         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart",
