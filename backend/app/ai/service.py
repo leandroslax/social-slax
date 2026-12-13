@@ -27,7 +27,7 @@ def status(db):
         "options": [
             {"id": "alibaba", "label": "Alibaba Qwen Flash (pago)", "available": al["alibaba_available"]},
             {"id": "qwen", "label": "Qwen local (" + providers.settings().local_ai_model + ")", "available": providers.local_available()},
-            {"id": "custom", "label": "Minha API (OpenAI compatível)", "available": custom_ready},
+            {"id": "custom", "label": ("NVIDIA Nemotron (Minha API)" if "nvidia" in (row.custom_model or "").lower() else "Minha API (OpenAI compatível)"), "available": custom_ready},
         ],
         "custom": {
             "base_url": row.custom_base_url,
