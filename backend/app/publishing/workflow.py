@@ -46,7 +46,7 @@ def editorial(db,source,instruction):
         if set(re.findall(r'\b\d+(?:[.,]\d+)*\b',title+' '+body))-set(re.findall(r'\b\d+(?:[.,]\d+)*\b',allowed)):raise ValueError()
     except HTTPException:raise BoundaryError('editorial_provider_unavailable') from None
     except Exception:raise BoundaryError('editorial_invalid') from None
-    tags=list(dict.fromkeys(tags))[:8]+['#R4DAR','#Shorts']
+    tags=list(dict.fromkeys(tags))[:8]+['#AmigoDosAmigos','#Shorts']
     footer='\n\nProduzido por Amigo dos amigos.'
     cta='\n\nGostou? Curta, compartilhe e comente!'
     return {'title':title if '#Shorts' in title else title+' #Shorts','description':body.strip()+footer+cta+'\n\n'+' '.join(tags),'tags':[t[1:] for t in tags],'hashtags':tags,'engine':label,'estimated_cost_micro_usd':cost}
