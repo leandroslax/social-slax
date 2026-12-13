@@ -62,8 +62,8 @@ export function AiSelector({ editable }: { editable: boolean }) {
           </option>
         ))}
       </select>
-      <button type="button" className="icon-button" aria-label="Editar API de IA" onClick={() => setOpen(true)}>
-        <Settings2 size={16}/>
+      <button type="button" className="button secondary" style={{minHeight:32,padding:"6px 10px",fontSize:11}} aria-label="Configurar IA" onClick={() => setOpen(true)}>
+        <Settings2 size={14}/> Configurar IA
       </button>
       {busy === 'test' && <LoaderCircle className="spin" size={14}/>}
       {notice && <span className="ai-note">{notice}</span>}
