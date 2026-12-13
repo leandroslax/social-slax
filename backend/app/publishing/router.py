@@ -142,7 +142,7 @@ def action(identifier:UUID,job_id:UUID,action:Literal['cancel','retry'],user:Use
         if job.state not in ('queued','running') or job.result.get('stage') in ('publishing','uploaded','published'):raise HTTPException(409,'Envio iniciado ou pedido encerrado; não é possível cancelar pelo chat.')
         job.state='cancelled';job.lease=None;db.commit()
     else:
-        if not (job.state=='failed' and job.attempts<3 or job.state=='succeeded' and job.result.get('stage')=='uploaded' and job.attempts<12):raise HTTPException(409,'Retentativa indisponível.')
+        if not (job.state=='failed' and job.attempts<8 or job.state=='succeeded' and job.result.get('stage')=='uploaded' and job.attempts<12):raise HTTPException(409,'Retentativa indisponível.')
         job.state='queued';job.error='';db.commit();dispatch(job)
     return result(db,chat)
 

@@ -405,7 +405,8 @@ def build_command(job, source, preview=False, srt=None):
             )
     if frame_on:
         import re as _re
-        title = (cfg.get("short_title") or source.title or "Vídeo")[:34]
+        title = (cfg.get("short_title") or source.title or "Vídeo")
+        if len(title) > 26: title = title[:26].rstrip() + "…"
         title = _re.sub(r"[^\x00-\uFFFF]", "", title).replace("\n", " ")
         title_file = out_dir / (job.id + ".title.txt")
         title_file.write_text(title, encoding="utf8")

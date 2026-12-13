@@ -196,7 +196,7 @@ def _render(video, clip, preview=False, srt=None):
         base = "[0:v]scale=1080:-2,pad=1080:1920:(ow-iw)/2:(oh-ih)/2:black,setsar=1[base]"
     else:
         base = "[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1[base]"
-    title = re.sub(r"[^\x00-\uFFFF]", "", (video.title or "Corte"))[:32].replace("\n", " ")
+    title = re.sub(r"[^\x00-\uFFFF]", "", (video.title or "Corte"))[:26].rstrip() + "…" if len((video.title or "")) > 26 else re.sub(r"[^\x00-\uFFFF]", "", (video.title or "Corte"))
     title_path = folder / (clip.id + ".title.txt")
     title_path.write_text(title, encoding="utf8")
     graph = (base + ";[1:v]scale=1080:1920[frame];[base][frame]overlay=0:0[ov];"
