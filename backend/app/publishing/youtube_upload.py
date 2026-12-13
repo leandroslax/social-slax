@@ -98,6 +98,17 @@ class Publisher:
         receipt={'job_id':self.manifest['job_id'],'video_id':identifier,'url':self.op['url'],'channel_id':EXPECTED,'requested_visibility':'public','sha256':self.manifest['sha256'],'status':'uploaded','uploaded_at':int(time.time())}
         atomic(self.root/('receipt-'+self.manifest['job_id']+'.json'),json.dumps(receipt,indent=2).encode())
         return receipt
+    def _recent_match(self,channel):
+        playlist=(channel.get('contentDetails') or {}).get('relatedPlaylists',{}).get('uploads')
+        if not playlist:return ''
+        try:items=self.read('playlistItems',{'part':'snippet','playlistId':playlist,'maxResults':20})
+        except Exception:return ''
+        want=self.manifest['title'].casefold()
+        for item in items:
+            snippet=item.get('snippet') or {}
+            if (snippet.get('title') or '').casefold()==want:
+                return (snippet.get('resourceId') or {}).get('videoId','')
+        return ''
     def run(self):
         self.verify_manifest();channel=self.verify_channel()
         if self.op.get('video_id'):return {'video_id':self.op['video_id'],'url':self.op['url'],'already_uploaded':True}
@@ -106,10 +117,16 @@ class Publisher:
             m=self.manifest;self.op={'job_id':m['job_id'],'sha256':m['sha256'],'status':'initializing'};self.save()
             body={'snippet':{'title':m['title'],'description':m['description'],'tags':m['tags'],'categoryId':'20','defaultLanguage':'pt-BR','defaultAudioLanguage':m.get('audio_language','pt-BR')},'status':{'privacyStatus':'public','selfDeclaredMadeForKids':False,'license':'youtube','embeddable':True}}
             try:r=self.request('POST',UPLOAD,params={'uploadType':'resumable','part':'snippet,status','notifySubscribers':'true'},json=body,headers={'X-Upload-Content-Type':'video/mp4','X-Upload-Content-Length':str(self.media.stat().st_size)})
-            except httpx.HTTPError:raise PublishError('initialization_unconfirmed_no_automatic_retry') from None
+            except httpx.HTTPError:
+                found=self._recent_match(channel)
+                if found:return self.finish({'id':found})
+                raise PublishError('initialization_unconfirmed_no_automatic_retry') from None
             if r.status_code not in (200,201):raise PublishError('upload_initialization_failed_'+str(r.status_code))
             self.op.update(session_url=session_url(r.headers.get('Location','')),status='uploading');self.save()
-        if not self.op.get('session_url'):raise PublishError('ambiguous_initialization_review_required')
+        if not self.op.get('session_url'):
+            found=self._recent_match(channel)
+            if found:return self.finish({'id':found})
+            raise PublishError('ambiguous_initialization_review_required')
         total=self.media.stat().st_size;url=session_url(self.op['session_url']);offset=0
         r=self.request('PUT',url,headers={'Content-Length':'0','Content-Range':'bytes */'+str(total)},content=b'')
         if r.status_code in (200,201):return self.finish(r.json())
